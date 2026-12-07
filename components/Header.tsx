@@ -15,7 +15,7 @@ function normalized(value: string) {
   return value.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
 }
 
-type KoaTheme = "light" | "dark" | "neon";
+type KoaTheme = "light" | "dark";
 
 export default function Header() {
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -30,7 +30,7 @@ export default function Header() {
 
   useEffect(() => {
     const current = document.documentElement.getAttribute("data-koa-theme");
-    if (current === "dark" || current === "neon") setTheme(current);
+    if (current === "dark") setTheme(current);
   }, []);
 
   function selectTheme(next: KoaTheme) {
@@ -64,7 +64,7 @@ export default function Header() {
   return (
     <>
       <a className="site-skip" href="#site-content">Skip to content</a>
-      <header className="koa-header" onKeyDown={(event) => {
+      <header className="koa-header koa-shell-bar" onKeyDown={(event) => {
         if (event.key !== "Escape") return;
         if (active) {
           triggers.current[active]?.focus();
@@ -79,7 +79,6 @@ export default function Header() {
             <span className="koa-brand-mark" aria-hidden="true">
               <img className="koa-logo koa-logo--light" src="/koa-mark.svg" alt="" width={82} height={36} />
               <img className="koa-logo koa-logo--dark" src="/koa-mark-dark.svg" alt="" width={82} height={36} />
-              <img className="koa-logo koa-logo--neon" src="/koa-mark-neon.svg" alt="" width={82} height={36} />
             </span>
             <span className="koa-brand-copy">
               <strong>The kOA</strong>
@@ -93,7 +92,6 @@ export default function Header() {
               <select id="koa-theme" aria-label="Appearance theme" value={theme} onChange={(event) => selectTheme(event.target.value as KoaTheme)}>
                 <option value="light">Light</option>
                 <option value="dark">Dark</option>
-                <option value="neon">Neon</option>
               </select>
             </div>
             <button type="button" className="koa-icon" onClick={toggleSearch} aria-label="Search">
@@ -133,13 +131,13 @@ export default function Header() {
           </nav>
         </div>
       </header>
-      <dialog ref={modal} className="koa-search" aria-labelledby="site-search-title">
+      <dialog ref={modal} className="koa-search koa-dialog" aria-labelledby="site-search-title">
         <div className="koa-search-heading">
           <h2 id="site-search-title">Search kOA</h2>
           <form method="dialog"><button className="koa-icon" aria-label="Close search"><X size={20} aria-hidden="true" /></button></form>
         </div>
         <label htmlFor="site-search">Search capabilities, systems and documentation</label>
-        <input ref={searchInput} id="site-search" type="search" placeholder="Try learning, offline or UCKK"
+        <input ref={searchInput} id="site-search" className="koa-input" type="search" placeholder="Try learning, offline or UCKK"
           value={query} onChange={(event) => setQuery(event.target.value)} />
         <p aria-live="polite" className="koa-result-count">{terms.length ? results.length + " results" : " "}</p>
         <ul>

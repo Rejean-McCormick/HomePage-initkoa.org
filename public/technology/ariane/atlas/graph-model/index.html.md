@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/technology/ariane/atlas/graph-model/index.html.md
 > Route: /technology/ariane/atlas/graph-model
 > Source: app\technology\ariane\atlas\graph-model\page.mdx
-> Generated: 2026-11-17T19:53:58.849Z
+> Generated: 2026-12-06T14:30:57.608Z
 
 [Open the HTML page](https://initkoa.org/technology/ariane/atlas/graph-model)
 

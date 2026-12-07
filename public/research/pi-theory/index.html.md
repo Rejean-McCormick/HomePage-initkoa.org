@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/research/pi-theory/index.html.md
 > Route: /research/pi-theory
 > Source: app\research\pi-theory\page.mdx
-> Generated: 2026-11-17T19:53:58.849Z
+> Generated: 2026-12-06T14:30:57.608Z
 
 [Open the HTML page](https://initkoa.org/research/pi-theory)
 

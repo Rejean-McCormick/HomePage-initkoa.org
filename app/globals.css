@@ -42,25 +42,7 @@ h4 {
 }
 
 /* Public navigation and capability-led home */
-:root {
-  --koa-ink: #132928;
-  --koa-muted: #48605e;
-  --koa-line: #d3dfdb;
-  --koa-paper: #fafbfa;
-  --koa-accent: #1e6864;
-  --koa-accent-hover: #164d49;
-  --koa-surface: #ffffff;
-  --koa-soft: #eef4f1;
-  --koa-panel-alt: #f3f6f4;
-  --koa-link: #1e6864;
-  --koa-focus: #1e6864;
-  --koa-glow: transparent;
-  --koa-hero-start: #123436;
-  --koa-hero-middle: #194d48;
-  --koa-hero-end: #1e6864;
-  --koa-font-ui: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  --koa-font-editorial: Georgia, "Times New Roman", serif;
-}
+
 html { scroll-padding-top: 6rem; }
 .koa-header, .koa-home, .koa-search { font-family: var(--koa-font-ui); color: var(--koa-ink); }
 .koa-header { position: sticky; top: 0; z-index: 40; background: var(--koa-surface); border-bottom: 1px solid var(--koa-line); box-shadow: 0 2px 12px #13292809; }
@@ -115,7 +97,7 @@ html { scroll-padding-top: 6rem; }
 .koa-capabilities li { display: flex; flex-direction: column; min-width: 0; background: var(--koa-surface); padding: 1.15rem; }
 .koa-capabilities h3, .koa-mosaic h3 { margin: 0 0 .55rem; font-size: 1.08rem; }
 .koa-capabilities p, .koa-mosaic p, .koa-connections p { color: var(--koa-muted); margin-bottom: 1rem; }
-.koa-capabilities a { margin-top: auto; display: inline-flex; gap: .4rem; align-items: center; color: var(--koa-accent); font-weight: 650; font-size: .9rem; text-decoration: underline; text-underline-offset: .2rem; }
+.koa-capabilities a { margin-top: auto; display: inline-flex; gap: .4rem; align-items: center; color: var(--koa-link); font-weight: 650; font-size: .9rem; text-decoration: underline; text-underline-offset: .2rem; }
 .koa-capabilities a svg, .koa-connections a svg { flex-shrink: 0; }
 .koa-mosaic { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .8rem; margin-top: 1.4rem; background: var(--koa-soft); padding: 1.2rem; }
 .koa-mosaic p { margin: 0; }
@@ -154,27 +136,27 @@ html { scroll-padding-top: 6rem; }
 /* kOA Connections: a single, accessible directory rather than scattered navigation. */
 .koa-connections-page{max-width:86rem;margin:0 auto;padding:clamp(1.25rem,4vw,3.5rem);color:var(--koa-ink);font-family:var(--koa-font-ui)}
 .koa-connections-intro{max-width:70rem;margin:2rem 0 2.5rem}
-.koa-connections-eyebrow{font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;color:#1e6864;font-weight:750}
+.koa-connections-eyebrow{font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;color:var(--koa-brand-primary);font-weight:750}
 .koa-connections-intro h1{font-family:var(--koa-font-editorial);font-size:clamp(2rem,3.2vw,3rem);line-height:1.15;margin:.65rem 0 1rem}
 .koa-connections-intro>p{font-size:1.08rem;line-height:1.7}
 .koa-connections-note{padding:1rem 1.2rem;background:var(--koa-soft);border-left:4px solid var(--koa-accent);color:var(--koa-ink);border-radius:.4rem;font-size:.9rem!important;line-height:1.6!important;margin-top:1.3rem}
 .koa-directory{max-width:86rem}.koa-directory-search{display:grid;gap:.45rem;max-width:42rem}.koa-directory-search label{display:flex;align-items:center;gap:.35rem;font-weight:700}
 .koa-directory-search input{padding:.85rem 1rem;border:1px solid var(--koa-line);border-radius:.6rem;background:var(--koa-surface);color:var(--koa-ink);width:100%}
 .koa-directory-tabs{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.15rem 0}.koa-directory-tabs button{padding:.55rem .9rem;border:1px solid var(--koa-line);border-radius:50rem;background:var(--koa-surface);color:var(--koa-link);font-size:.9rem;font-weight:700}
-.koa-directory-tabs button[aria-pressed="true"]{background:#1e6864;color:white;border-color:#1e6864}
+.koa-directory-tabs button[aria-pressed="true"]{background:var(--koa-brand-primary);color:white;border-color:var(--koa-brand-primary)}
 .koa-directory-count{font-size:.9rem;color:var(--koa-muted);margin-bottom:1.15rem}
 .koa-directory-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:1rem;align-items:stretch}
 .koa-directory-card{padding:1.3rem;display:flex;flex-direction:column;border:1px solid var(--koa-line);border-radius:.85rem;background:var(--koa-surface);box-shadow:0 3px 12px #10362e0b;min-width:0}
-.koa-directory-type{font-size:.75rem;font-weight:800;color:#1e6864;text-transform:uppercase;letter-spacing:.07em;margin:0 0 .6rem}
+.koa-directory-type{font-size:.75rem;font-weight:800;color:var(--koa-brand-primary);text-transform:uppercase;letter-spacing:.07em;margin:0 0 .6rem}
 .koa-directory-card h2{font-family:var(--koa-font-editorial);font-size:1.24rem;line-height:1.35;margin:0 0 .7rem;color:var(--koa-ink);overflow-wrap:anywhere}
 .koa-directory-card>p:not(.koa-directory-type){font-size:.9rem;line-height:1.6;margin:.2rem 0 .8rem;color:var(--koa-muted)}
 .koa-directory-card .koa-directory-status{font-size:.78rem!important;color:var(--koa-muted)!important;font-weight:650}
-.koa-directory-link{margin-top:auto;display:inline-flex;gap:.35rem;align-items:center;font-weight:750;color:#1e6864;text-decoration:underline;text-underline-offset:.2rem}
+.koa-directory-link{margin-top:auto;display:inline-flex;gap:.35rem;align-items:center;font-weight:750;color:var(--koa-brand-primary);text-decoration:underline;text-underline-offset:.2rem}
 .koa-directory-related{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1rem;padding-top:1rem;border-top:1px solid var(--koa-line);font-size:.79rem}
-.koa-directory-related strong{width:100%;color:var(--koa-muted)}.koa-directory-related a{color:#1e6864;text-decoration:underline}
+.koa-directory-related strong{width:100%;color:var(--koa-muted)}.koa-directory-related a{color:var(--koa-brand-primary);text-decoration:underline}
 .koa-directory-empty{grid-column:1/-1;padding:1.5rem;border:1px dashed #97b3a9;border-radius:.7rem}
 .koa-connections-footer{border-top:1px solid var(--koa-line);margin:3rem 0 0;padding:1.4rem 0;display:flex;flex-wrap:wrap;gap:1rem 1.5rem}
-.koa-connections-footer a{color:#1e6864;text-decoration:underline;font-weight:650}
+.koa-connections-footer a{color:var(--koa-brand-primary);text-decoration:underline;font-weight:650}
 .koa-connections-page :focus-visible{outline:3px solid var(--koa-focus);outline-offset:3px}
 @media(prefers-reduced-motion:reduce){.koa-connections-page *{scroll-behavior:auto!important}}
 
@@ -225,45 +207,13 @@ html { scroll-padding-top: 6rem; }
 .koa-directory-tabs button[aria-pressed="true"] { color: #fff; background: var(--koa-accent); border-color: var(--koa-accent); }
 
 
-/* kOA themes — Light (neutral), Dark and Neon. Logo remains the original SVG. */
+/* Shared themes are generated in app/design/tokens.css. */
 :root { color-scheme: light; }
-:root[data-koa-theme="dark"] {
-  color-scheme: dark;
-  --koa-paper: #0c1716;
-  --koa-ink: #e7f3ef;
-  --koa-muted: #adcac1;
-  --koa-line: #34544e;
-  --koa-surface: #152521;
-  --koa-soft: #1d342e;
-  --koa-panel-alt: #192c27;
-  --koa-link: #89ddcb;
-  --koa-focus: #a0f1dc;
-  --koa-accent-hover: #277c72;
-  --koa-glow: transparent;
-  --koa-hero-start: #0e2825;
-  --koa-hero-middle: #123e38;
-  --koa-hero-end: #19584f;
-}
-:root[data-koa-theme="neon"] {
-  color-scheme: dark;
-  --koa-paper: #060e12;
-  --koa-ink: #ecfff9;
-  --koa-muted: #afd0cc;
-  --koa-line: #2b6860;
-  --koa-surface: #101f23;
-  --koa-soft: #173035;
-  --koa-panel-alt: #102529;
-  --koa-link: #7affd8;
-  --koa-focus: #a0ffe8;
-  --koa-accent-hover: #287b70;
-  --koa-glow: rgba(102, 255, 218, .20);
-  --koa-hero-start: #06181c;
-  --koa-hero-middle: #0b393d;
-  --koa-hero-end: #17655e;
-}
+
+
 /* Component surfaces: variables govern both appearance and readable text. */
 :root[data-koa-theme] body { background: var(--koa-paper); color: var(--koa-ink); }
-:root[data-koa-theme] .koa-header { background: var(--koa-surface); border-color: var(--koa-line); }
+:root[data-koa-theme] .koa-header { border-color: var(--koa-line); }
 :root[data-koa-theme] .koa-header .koa-brand-copy small { color: var(--koa-muted); }
 :root[data-koa-theme] .koa-header .koa-nav-group > a { color: var(--koa-ink); }
 :root[data-koa-theme] .koa-header .koa-nav-group > a:is(:hover, [aria-current="page"]) { color: var(--koa-link); }
@@ -284,7 +234,7 @@ html { scroll-padding-top: 6rem; }
 :root[data-koa-theme] .koa-connections-list a:hover { background: var(--koa-soft); }
 :root[data-koa-theme] .koa-connections-list a span span { color: var(--koa-muted); }
 :root[data-koa-theme] .koa-directory-type, :root[data-koa-theme] .koa-directory-link, :root[data-koa-theme] .koa-directory-related a, :root[data-koa-theme] .koa-connections-footer a, :root[data-koa-theme] .koa-connections-eyebrow { color: var(--koa-link); }
-:root[data-koa-theme] .koa-directory-tabs button[aria-pressed="true"] { background: #1e6864; color: #fff; border-color: #1e6864; }
+:root[data-koa-theme] .koa-directory-tabs button[aria-pressed="true"] { background: var(--koa-brand-primary); color: #fff; border-color: var(--koa-brand-primary); }
 :root[data-koa-theme] .koa-directory-card { background: var(--koa-surface); border-color: var(--koa-line); }
 :root[data-koa-theme] .koa-directory-card h2, :root[data-koa-theme] .koa-directory-card>p { color: var(--koa-ink); }
 :root[data-koa-theme] .koa-directory-related { border-color: var(--koa-line); }
@@ -308,51 +258,40 @@ html { scroll-padding-top: 6rem; }
 /* Theme-specific logo SVGs provide their own colors: no white backdrop needed. */
 /* Legacy content with light utility classes: recolor only in alternate themes.
    Do not override text-white on dark/brand buttons or repaint all links. */
-:root:is([data-koa-theme="dark"],[data-koa-theme="neon"]) .site-shell :is(.bg-white,.bg-slate-50,.bg-gray-50,.bg-slate-100,.bg-gray-100) { background-color: var(--koa-surface); }
-:root:is([data-koa-theme="dark"],[data-koa-theme="neon"]) .site-shell [class*="bg-slate-50/"] { background-color: var(--koa-panel-alt); }
-:root:is([data-koa-theme="dark"],[data-koa-theme="neon"]) .site-shell :is(.text-slate-900,.text-slate-800,.text-slate-700,.text-gray-900,.text-gray-800,.text-gray-700) { color: var(--koa-ink); }
-:root:is([data-koa-theme="dark"],[data-koa-theme="neon"]) .site-shell :is(.text-slate-600,.text-slate-500,.text-gray-600,.text-gray-500) { color: var(--koa-muted); }
-:root:is([data-koa-theme="dark"],[data-koa-theme="neon"]) .site-shell :is(.border-slate-100,.border-slate-200,.border-gray-100,.border-gray-200) { border-color: var(--koa-line); }
-:root:is([data-koa-theme="dark"],[data-koa-theme="neon"]) .site-shell :is(.text-primary,.text-blue-500,.text-sky-500,.text-cyan-500,.text-blue-600,.text-sky-600,.text-cyan-600,.text-blue-700,.text-sky-700,.text-cyan-700) { color: var(--koa-link); }
-:root:is([data-koa-theme="dark"],[data-koa-theme="neon"]) .site-shell :is(.bg-blue-50,.bg-sky-50,.bg-cyan-50,.bg-blue-100,.bg-sky-100,.bg-cyan-100) { background-color: var(--koa-soft); }
-:root:is([data-koa-theme="dark"],[data-koa-theme="neon"]) .site-shell :is(.text-blue-800,.text-sky-800,.text-cyan-800,.text-blue-900,.text-sky-900,.text-cyan-900) { color: var(--koa-ink); }
+:root[data-koa-theme="dark"] .site-shell :is(.bg-white,.bg-slate-50,.bg-gray-50,.bg-slate-100,.bg-gray-100) { background-color: var(--koa-surface); }
+:root[data-koa-theme="dark"] .site-shell [class*="bg-slate-50/"] { background-color: var(--koa-panel-alt); }
+:root[data-koa-theme="dark"] .site-shell :is(.text-slate-900,.text-slate-800,.text-slate-700,.text-gray-900,.text-gray-800,.text-gray-700) { color: var(--koa-ink); }
+:root[data-koa-theme="dark"] .site-shell :is(.text-slate-600,.text-slate-500,.text-gray-600,.text-gray-500) { color: var(--koa-muted); }
+:root[data-koa-theme="dark"] .site-shell :is(.border-slate-100,.border-slate-200,.border-gray-100,.border-gray-200) { border-color: var(--koa-line); }
+:root[data-koa-theme="dark"] .site-shell :is(.text-primary,.text-blue-500,.text-sky-500,.text-cyan-500,.text-blue-600,.text-sky-600,.text-cyan-600,.text-blue-700,.text-sky-700,.text-cyan-700) { color: var(--koa-link); }
+:root[data-koa-theme="dark"] .site-shell :is(.bg-blue-50,.bg-sky-50,.bg-cyan-50,.bg-blue-100,.bg-sky-100,.bg-cyan-100) { background-color: var(--koa-soft); }
+:root[data-koa-theme="dark"] .site-shell :is(.text-blue-800,.text-sky-800,.text-cyan-800,.text-blue-900,.text-sky-900,.text-cyan-900) { color: var(--koa-ink); }
 /* Exact legacy foreground utilities; omit generic links and filled buttons. */
-:root:is([data-koa-theme="dark"],[data-koa-theme="neon"]) .site-shell [class~="text-[#1e6864]"] { color: var(--koa-link); }
-:root:is([data-koa-theme="dark"],[data-koa-theme="neon"]) .site-shell [class~="text-[#132928]"] { color: var(--koa-ink); }
-:root:is([data-koa-theme="dark"],[data-koa-theme="neon"]) .site-shell [class~="text-[#48605e]"] { color: var(--koa-muted); }
+:root[data-koa-theme="dark"] .site-shell [class~="text-[#1e6864]"] { color: var(--koa-link); }
+:root[data-koa-theme="dark"] .site-shell [class~="text-[#132928]"] { color: var(--koa-ink); }
+:root[data-koa-theme="dark"] .site-shell [class~="text-[#48605e]"] { color: var(--koa-muted); }
 /* Do not let theme text overrides change the white-on-brand button contract. */
-:root[data-koa-theme] .koa-button-primary, :root[data-koa-theme] a.koa-button-primary { color: #fff; background: #1e6864; }
+:root[data-koa-theme] .koa-button-primary, :root[data-koa-theme] a.koa-button-primary { color: #fff; background: var(--koa-brand-primary); }
 :root[data-koa-theme] .koa-button-primary:hover, :root[data-koa-theme] a.koa-button-primary:hover { color: #fff; background: var(--koa-accent-hover); }
 :root[data-koa-theme] .koa-hero .koa-button-primary, :root[data-koa-theme] .koa-hero a.koa-button-primary { background: #dcece7; color: #123436; }
 :root[data-koa-theme] .koa-hero .koa-button-secondary, :root[data-koa-theme] .koa-hero a.koa-button-secondary { color: #fff; border-color: #b2cac4; }
 :root[data-koa-theme] .koa-hero .koa-button-secondary:hover, :root[data-koa-theme] .koa-hero a.koa-button-secondary:hover { color: #fff; background: #24504d; }
 :root[data-koa-theme] .koa-hero :is(h1,.koa-hero-copy,.koa-hero-copy p) { color: #f4fff9; }
-/* Neon: futuristic treatment is an accent on existing components, not a layout rewrite. */
-:root[data-koa-theme="neon"] .koa-header { box-shadow: 0 0 0 1px var(--koa-glow), 0 3px 32px rgba(58,255,211,.08); }
-:root[data-koa-theme="neon"] .koa-hero { background-image: radial-gradient(circle at 82% 25%, rgba(91,255,217,.15), transparent 46%), linear-gradient(125deg, var(--koa-hero-start),var(--koa-hero-middle) 60%,var(--koa-hero-end)); }
-:root[data-koa-theme="neon"] :is(.koa-directory-card,.koa-connections-list a,.koa-capabilities li) { box-shadow: inset 0 1px 0 rgba(125,255,226,.035), 0 0 0 1px rgba(125,255,226,.035); }
-:root[data-koa-theme="neon"] :is(.koa-directory-card,.koa-connections-list a):hover { border-color: #66dabb; box-shadow: 0 0 21px rgba(91,255,214,.14); }
-:root[data-koa-theme="neon"] .koa-button-primary { box-shadow: 0 0 17px rgba(81,255,210,.22); }
-@media (prefers-reduced-motion: reduce) { :root[data-koa-theme="neon"] * { animation-duration: .01ms !important; transition-duration: .01ms !important; } }
+
 
 /* Identity lockup: typography restored from 11151935, with the official UCKK mark. */
 .koa-brand { gap: .75rem; text-decoration: none; }
 .koa-brand-mark { display: grid; place-items: center; width: 5.125rem; height: 2.25rem; flex-shrink: 0; }
 .koa-brand-mark .koa-logo { grid-area: 1 / 1; display: block; width: 5.125rem; height: 2.25rem; max-width: none; object-fit: contain; background: transparent; padding: 0; border-radius: 0; }
-.koa-brand-mark .koa-logo--dark,
-.koa-brand-mark .koa-logo--neon { display: none; }
+.koa-brand-mark .koa-logo--dark { display: none; }
 .koa-brand-copy { display: flex; flex-direction: column; justify-content: center; gap: .15rem; line-height: 1; }
 .koa-header .koa-brand-copy strong { font-family: var(--koa-font-ui); font-weight: 700; font-size: 1.125rem; line-height: 1; letter-spacing: -.025em; color: var(--koa-link); }
 .koa-header .koa-brand-copy small { font-family: var(--koa-font-ui); font-weight: 500; font-size: .75rem; line-height: 1.1; letter-spacing: .1em; text-transform: uppercase; color: var(--koa-muted); }
 /* A single visible logo per theme; the browser applies this before React hydration. */
-:root[data-koa-theme="dark"] .koa-brand-mark .koa-logo--light,
-:root[data-koa-theme="neon"] .koa-brand-mark .koa-logo--light { display: none; }
+ :root[data-koa-theme="dark"] .koa-brand-mark .koa-logo--light { display:none; }
 :root[data-koa-theme="dark"] .koa-brand-mark .koa-logo--dark { display: block; }
-:root[data-koa-theme="neon"] .koa-brand-mark .koa-logo--neon { display: block; }
-/* Dark text and logo both readable on a dark header. Neon uses a genuine neon-colored SVG. */
+/* Dark text and logo both readable on a dark header. */
 :root[data-koa-theme="dark"] .koa-header .koa-brand-copy strong { color: #ffffff; }
-:root[data-koa-theme="neon"] .koa-header .koa-brand-copy strong { color: #7affd8; }
-:root[data-koa-theme="neon"] .koa-brand-mark .koa-logo--neon { filter: drop-shadow(0 0 5px rgba(122,255,216,.58)); }
 @media (max-width: 26rem) {
   .koa-brand { gap: .5rem; }
   .koa-brand-mark, .koa-brand-mark .koa-logo { width: 4.5rem; height: 2rem; }

@@ -1,0 +1,64 @@
+/* Consumer layout only; import reference.css before this file. */
+body.koa-ui { margin:0; }
+.koa-ui .koa-header.koa-shell-bar { border-radius:0; }
+.koa-ui .koa-header-inner { min-height:4.5rem; gap:var(--koa-space3); }
+.koa-ui .koa-nav-group > a { padding-inline:var(--koa-space2); border-radius:var(--koa-radius-small); min-height:var(--koa-target-size); display:flex; align-items:center; }
+.koa-ui .koa-nav-group > a:is(:hover,[aria-current="page"]) { background:var(--koa-selection); text-decoration:none; }
+.koa-ui .koa-nav-group > a[aria-current="page"] { box-shadow:inset 0 -3px var(--koa-brand-primary); }
+.koa-ui :is(.koa-subnav,.koa-search) { border:1px solid var(--koa-control-line); border-block-start:3px solid var(--koa-brand-primary); border-radius:var(--koa-radius-panel); box-shadow:var(--koa-shadow-overlay); background:var(--koa-surface); }
+.koa-ui :is(.koa-icon,.koa-nav-trigger) { min-width:var(--koa-target-size); min-height:var(--koa-target-size); border-radius:var(--koa-radius-small); }
+.koa-ui .koa-theme-control { border-radius:var(--koa-radius-small); border-color:var(--koa-control-line); min-height:var(--koa-target-size); }
+.koa-ui .koa-theme-control select { width:auto; min-height:var(--koa-target-size); }
+.koa-ui .koa-search input { border-color:var(--koa-control-line); min-height:var(--koa-target-size); border-radius:var(--koa-radius-small); }
+.koa-ui .site-shell { --tw-prose-body:var(--koa-text); --tw-prose-headings:var(--koa-text); }
+.koa-ui .site-shell :is(.prose,.prose-slate,.prose-lg), .koa-ui .site-shell.prose { --tw-prose-body:var(--koa-text); --tw-prose-headings:var(--koa-text); --tw-prose-lead:var(--koa-muted); --tw-prose-links:var(--koa-focus); --tw-prose-bold:var(--koa-text); --tw-prose-counters:var(--koa-muted); --tw-prose-bullets:var(--koa-focus); --tw-prose-hr:var(--koa-line); --tw-prose-quotes:var(--koa-text); --tw-prose-quote-borders:var(--koa-brand-primary); --tw-prose-captions:var(--koa-muted); --tw-prose-code:var(--koa-focus); --tw-prose-pre-code:var(--koa-text); --tw-prose-pre-bg:var(--koa-raised); --tw-prose-th-borders:var(--koa-line); --tw-prose-td-borders:var(--koa-line); }
+.koa-ui .site-shell :where(h1,h2,h3,h4,.font-serif) { font-family:var(--koa-font-ui); }
+.koa-ui .site-shell > footer { border-block-start:3px solid var(--koa-brand-primary); color:var(--koa-muted); }
+.koa-ui .site-shell > footer a { color:var(--koa-focus); }
+.koa-ui .koa-home { max-width:82rem; margin-inline:auto; padding:clamp(1rem,4vw,3rem); display:grid; gap:clamp(2rem,5vw,4rem); }
+.koa-ui .koa-home-intro { display:grid; grid-template-columns:minmax(0,1.6fr) minmax(0,1fr); align-items:center; gap:var(--koa-space6); }
+.koa-ui .koa-home-intro h1 { font-size:clamp(2.3rem,5vw,4rem); }
+.koa-ui .koa-home h2 { font-size:clamp(1.4rem,3vw,2rem); font-weight:650; margin:0 0 var(--koa-space4); }
+.koa-ui .koa-home h3 { font-size:1.1rem; font-weight:650; }
+.koa-ui .koa-home .koa-reference-card { text-decoration:none; }
+.koa-ui .koa-home .koa-reference-card .koa-card-link { color:var(--koa-focus); margin-block-start:auto; display:flex; align-items:center; gap:var(--koa-space2); font-weight:600; font-size:.85rem; }
+.koa-ui .koa-knowledge-mark { display:grid; gap:var(--koa-space3); align-content:center; min-width:0; }
+.koa-ui .koa-knowledge-mark svg { color:var(--koa-focus); width:100%; height:auto; max-height:14rem; }
+.koa-ui .koa-home-steps { list-style:none; padding:0; margin:0; display:grid; gap:var(--koa-space3); counter-reset:step; }
+.koa-ui .koa-home-steps li { counter-increment:step; display:grid; grid-template-columns:auto minmax(0,1fr); align-items:start; gap:var(--koa-space3); }
+.koa-ui .koa-home-steps li::before { content:counter(step,decimal-leading-zero); font:600 .85rem/1.4 var(--koa-font-mono); color:var(--koa-brand-on-primary); background:var(--koa-brand-primary); border-radius:var(--koa-radius-small); padding:var(--koa-space2); }
+.koa-ui .koa-home-steps p { color:var(--koa-muted); margin:var(--koa-space1) 0 0; }
+.koa-ui .koa-home-directory { margin-block-start:var(--koa-space4); }
+.koa-ui .koa-home-directory summary { cursor:pointer; font-weight:600; color:var(--koa-focus); }
+.koa-ui .koa-home-directory nav { margin-block-start:var(--koa-space4); }
+.koa-ui .koa-home-directory nav a { color:var(--koa-focus); }
+.koa-ui :is(.koa-directory-card,.koa-connections-list a,.koa-capabilities li) { border-radius:var(--koa-radius-panel); border-start-end-radius:var(--koa-radius-small); }
+.koa-ui .koa-directory-card { display:flex; gap:var(--koa-space2); }
+.koa-ui .koa-directory-card::before { background:var(--koa-brand-primary); }
+.koa-ui .koa-directory-search input { border-color:var(--koa-control-line); border-radius:var(--koa-radius-small); }
+.koa-ui .koa-directory-tabs { gap:var(--koa-space1); }
+.koa-ui .koa-directory-tabs button { border-radius:var(--koa-radius-small); min-height:var(--koa-target-size); }
+.koa-ui .koa-directory-tabs button[aria-pressed="true"] { color:var(--koa-brand-on-primary); background:var(--koa-brand-primary); }
+.koa-ui .site-shell :where(input:not([type=checkbox]):not([type=radio]):not([type=range]),select,textarea) { border-color:var(--koa-control-line); }
+.koa-ui .site-shell :where(.rounded-xl,.rounded-2xl) { border-radius:var(--koa-radius-panel); }
+@media(max-width:52rem) { .koa-ui .koa-home-intro { grid-template-columns:minmax(0,1fr); } }
+@media(max-width:28rem) { .koa-ui .koa-header-inner { gap:var(--koa-space1); padding-inline:var(--koa-space2); } .koa-ui .koa-brand-copy { display:none; } .koa-ui .koa-theme-control { padding-inline:var(--koa-space1); } }
+@media(prefers-reduced-motion:reduce) { .koa-ui .site-shell :is(a,button,input,select,textarea) { transition:none; } }
+
+.koa-ui .site-shell.prose > :where(main,article):not(.not-prose) > h1:first-child,
+.koa-ui .site-shell.prose > h1:first-child { border-block-start:3px solid var(--koa-brand-primary); padding-block-start:var(--koa-space4); font-weight:650; }
+.koa-ui .site-shell :where(.prose blockquote, .koa-reading blockquote) { border-inline-start:3px solid var(--koa-brand-primary); }
+.koa-ui .site-shell :where(.prose pre) { border:1px solid var(--koa-line); border-radius:var(--koa-radius-panel); }
+.koa-ui .site-shell :where(.prose th) { background:var(--koa-raised); }
+.koa-ui .site-shell :is(.koa-original-initiative,.technology-overview,.koa-reading) { background:var(--koa-canvas); }
+.koa-ui .site-shell .technology-overview > header { color:var(--koa-text); }
+.koa-ui .site-shell .technology-overview > footer { color:var(--koa-text); }
+.koa-ui .site-shell .technology-overview > footer :is(p,a) { color:var(--koa-text); }
+.koa-ui .site-shell .technology-overview > footer a:hover { background:var(--koa-raised); }
+.koa-ui .site-shell :is(.koa-original-initiative,.technology-overview,.koa-reading) :is(.bg-white,.bg-slate-50,.bg-gray-50):not(.text-white) { background-color:var(--koa-surface); }
+.koa-ui .site-shell :is(.koa-original-initiative,.technology-overview,.koa-reading) :is(.bg-slate-100,.bg-teal-50,.bg-gray-100) { background-color:var(--koa-raised); }
+.koa-ui .site-shell :is(.koa-original-initiative,.technology-overview,.koa-reading) :is(.border-slate-200,.border-gray-200,.border-gray-100,.border-slate-100) { border-color:var(--koa-line); }
+/* The 44px controls need earlier collapse than the historical header. */
+@media(max-width:85rem) { .koa-ui .koa-header-inner { flex-wrap:wrap; } .koa-ui .koa-mobile-toggle { display:grid; } .koa-ui .koa-nav { display:none; order:3; width:100%; max-height:70vh; overflow:auto; padding-bottom:var(--koa-space2); } .koa-ui .koa-nav[data-open="true"] {display:block;} .koa-ui .koa-nav-group {display:grid;grid-template-columns:1fr auto;border-top:1px solid var(--koa-line);} .koa-ui .koa-nav-group .koa-subnav {position:static;grid-column:1/-1;box-shadow:none;} }
+@supports (backdrop-filter:blur(1px)) and (color:color-mix(in srgb,red,transparent)) { :root[data-koa-theme="dark"] .koa-ui .koa-header.koa-shell-bar { background:color-mix(in srgb,var(--koa-crystal-tint) var(--koa-crystal-opacity),transparent); } }
+@media(prefers-reduced-transparency:reduce) { :root[data-koa-theme="dark"] .koa-ui .koa-header.koa-shell-bar {background:var(--koa-crystal-tint);backdrop-filter:none;} }

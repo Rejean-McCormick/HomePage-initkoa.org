@@ -15,19 +15,19 @@ const normalize = (value: string) =>
 
 function EntryCard({ entry }: { entry: TechnologyEntry }) {
   return (
-    <article className="group flex h-full flex-col rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition-colors hover:border-teal-400 hover:shadow-md sm:p-6">
+    <article className="koa-reference-card h-full">
       <div className="mb-4 flex items-center justify-between gap-4">
         <span className="rounded-full bg-slate-100 px-2.5 py-1 text-[11px] font-bold uppercase tracking-wider text-slate-600">
           {entry.kind}
         </span>
-        {entry.internal ? <span className="text-[11px] font-medium text-teal-700">kOA page</span> : null}
+        {entry.internal ? <span className="text-[11px] font-medium text-[var(--koa-focus)]">kOA page</span> : null}
       </div>
       <h3 className="text-xl font-semibold tracking-tight text-slate-900">{entry.name}</h3>
       <p className="mt-2 text-xs font-medium text-slate-600">Catalogued · deployment status not verified here</p>
       <p className="mt-2 flex-1 text-sm leading-6 text-slate-600">{entry.description}</p>
       <div className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-3 border-t border-slate-100 pt-4 text-sm font-semibold">
         {entry.internal ? (
-          <Link href={entry.internal} className="inline-flex items-center gap-1 text-teal-800 hover:underline">
+          <Link href={entry.internal} className="inline-flex items-center gap-1 text-[var(--koa-focus)] hover:underline">
             Explore <ArrowRight aria-hidden="true" className="h-4 w-4" />
           </Link>
         ) : null}
@@ -59,7 +59,7 @@ export default function TechnologyCatalog() {
   return (
     <section id="catalogue" className="mx-auto max-w-7xl px-5 py-20 sm:px-8 lg:px-10" aria-labelledby="catalogue-title">
       <div className="mb-10 max-w-3xl">
-        <span className="text-xs font-bold uppercase tracking-[0.22em] text-teal-700">Technology catalog</span>
+        <span className="text-xs font-bold uppercase tracking-[0.22em] text-[var(--koa-focus)]">Technology catalog</span>
         <h2 id="catalogue-title" className="mt-3 text-3xl font-semibold tracking-tight text-slate-950 sm:text-5xl">
           Explore projects
         </h2>
@@ -70,7 +70,7 @@ export default function TechnologyCatalog() {
         </p>
       </div>
 
-      <div className="mb-8 rounded-2xl border border-slate-200 bg-white p-4 shadow-sm sm:p-5">
+      <div className="mb-8 koa-crystal koa-context-panel">
         <label htmlFor="technology-search" className="mb-2 block text-sm font-semibold text-slate-800">
           Search by name or function
         </label>
@@ -83,17 +83,17 @@ export default function TechnologyCatalog() {
             placeholder="Try Kristal, learning, identity or publishing"
             value={search}
             onChange={(event) => setSearch(event.target.value)}
-            className="w-full rounded-xl border border-slate-300 bg-slate-50 py-3 pl-11 pr-4 text-base text-slate-900 outline-none placeholder:text-slate-400 focus:border-teal-600 focus:ring-2 focus:ring-teal-100"
+            className="koa-input w-full pl-11"
           />
         </div>
-        <div className="mt-4 flex flex-wrap gap-2" role="group" aria-label="Filter by category">
+        <div className="mt-4 koa-tabs" role="group" aria-label="Filter by category">
           <button type="button" aria-pressed={category === 'all'} onClick={() => setCategory('all')}
-            className={`rounded-full px-4 py-2 text-sm font-semibold transition-colors ${category === 'all' ? 'bg-slate-900 text-white' : 'border border-slate-200 bg-slate-50 text-slate-700 hover:border-teal-500'}`}>
+            className={`koa-button ${category === 'all' ? 'koa-primary' : ''}`}>
             All ({TECHNOLOGY_CATALOG.length})
           </button>
           {TECHNOLOGY_CATEGORIES.map((item) => (
             <button type="button" key={item.id} aria-pressed={category === item.id} onClick={() => setCategory(item.id)}
-              className={`rounded-full px-4 py-2 text-sm font-semibold transition-colors ${category === item.id ? 'bg-slate-900 text-white' : 'border border-slate-200 bg-slate-50 text-slate-700 hover:border-teal-500'}`}>
+              className={`koa-button ${category === item.id ? 'koa-primary' : ''}`}>
               {item.name}
             </button>
           ))}
@@ -103,7 +103,7 @@ export default function TechnologyCatalog() {
       <div aria-live="polite" className="mb-5 flex min-h-8 flex-wrap items-center justify-between gap-3 text-sm text-slate-600">
         <p><strong className="text-slate-900">{visible.length}</strong> {visible.length === 1 ? 'project' : 'projects'} found</p>
         {(search || category !== 'all') ? (
-          <button type="button" onClick={() => { setSearch(''); setCategory('all'); }} className="inline-flex items-center gap-1 font-semibold text-teal-800 hover:underline">
+          <button type="button" onClick={() => { setSearch(''); setCategory('all'); }} className="inline-flex items-center gap-1 font-semibold text-[var(--koa-focus)] hover:underline">
             <X aria-hidden="true" className="h-4 w-4" /> Clear filters
           </button>
         ) : null}

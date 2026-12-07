@@ -1,6 +1,11 @@
 // app/layout.tsx
+import "./design/tokens.css";
+import "./design/legacy-bridge.css";
 import "./globals.css";
 import "./koa-correctoflay.css";
+import "./design/primitives.css";
+import "./design/reference.css";
+import "./design/site.css";
 import Header from "@/components/Header";
 import { ReactNode } from "react";
 import type { Metadata } from "next";
@@ -37,7 +42,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html lang="en" suppressHydrationWarning>
       <head>
-        <script dangerouslySetInnerHTML={{ __html: `(function(){try{var t=localStorage.getItem('koa-theme');if(t==='dark'||t==='neon'){document.documentElement.setAttribute('data-koa-theme',t);}}catch(e){}})();` }} />
+        <script dangerouslySetInnerHTML={{ __html: `(function(){try{var t=localStorage.getItem('koa-theme');if(t==='neon'){t='dark';localStorage.setItem('koa-theme',t);}if(t==='dark'){document.documentElement.setAttribute('data-koa-theme',t);}}catch(e){}})();` }} />
         {/* Primary AI discovery entrypoint */}
         <link rel="help" href="/llms.txt" title="AI Access" />
 
@@ -92,7 +97,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         />
       </head>
 
-      <body className="koa-site min-h-screen flex flex-col antialiased">
+      <body className="koa-site koa-ui min-h-screen flex flex-col antialiased">
         <Header />
 
         <div id="site-content" tabIndex={-1} className="site-shell max-w-4xl mx-auto px-6 py-12 prose prose-slate flex-grow w-full">
@@ -103,7 +108,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
               © {new Date().getFullYear()} The kOA Initiative. Architected by{" "}
               <a
                 href="/about"
-                className="hover:text-[#1e6864] transition-colors font-medium"
+                className="hover:text-[var(--koa-focus)] transition-colors font-medium"
               >
                 Réjean McCormick
               </a>
@@ -116,7 +121,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
               <a href="/links">Contact &amp; channels</a>
               <a
                 href="/llms.txt"
-                className="hover:text-[#1e6864] transition-colors"
+                className="hover:text-[var(--koa-focus)] transition-colors"
               >
                 AI access
               </a>

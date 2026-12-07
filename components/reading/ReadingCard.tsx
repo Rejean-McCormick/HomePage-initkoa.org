@@ -54,16 +54,16 @@ export function ReadingCard({
   const formattedSource = formatSource(source);
 
   return (
-    <article className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition hover:border-slate-300 hover:shadow-md">
-      <div className="mb-3 flex flex-wrap items-center gap-2 text-xs text-slate-500">
+    <article className="koa-reference-card">
+      <div className="mb-3 flex flex-wrap items-center gap-2 text-xs text-[var(--koa-muted)]">
         {formattedSource ? (
-          <span className="rounded-full bg-slate-100 px-2.5 py-1 font-medium text-slate-700">
+          <span className="rounded-full bg-[var(--koa-raised)] px-2.5 py-1 font-medium text-[var(--koa-text)]">
             {formattedSource}
           </span>
         ) : null}
 
         {language ? (
-          <span className="rounded-full bg-slate-100 px-2.5 py-1 uppercase text-slate-600">
+          <span className="rounded-full bg-[var(--koa-raised)] px-2.5 py-1 uppercase text-[var(--koa-muted)]">
             {language}
           </span>
         ) : null}
@@ -83,14 +83,14 @@ export function ReadingCard({
         ) : null}
       </div>
 
-      <h2 className="text-xl font-semibold tracking-tight text-slate-950">
-        <Link href={href} className="hover:text-[#1e6864]">
+      <h2 className="text-xl font-semibold tracking-tight text-[var(--koa-text)]">
+        <Link href={href} className="hover:text-[var(--koa-focus)]">
           {title}
         </Link>
       </h2>
 
       {description ? (
-        <p className="mt-2 line-clamp-3 text-sm leading-6 text-slate-600">
+        <p className="mt-2 line-clamp-3 text-sm leading-6 text-[var(--koa-muted)]">
           {description}
         </p>
       ) : null}
@@ -101,7 +101,7 @@ export function ReadingCard({
             <li key={topic}>
               <Link
                 href={`/reading/topic/${encodeURIComponent(topic)}`}
-                className="rounded-full border border-slate-200 px-2.5 py-1 text-xs text-slate-600 hover:border-slate-300 hover:text-slate-950"
+                className="rounded-full border border-[var(--koa-line)] px-2.5 py-1 text-xs text-[var(--koa-muted)] hover:border-[var(--koa-control-line)] hover:text-[var(--koa-text)]"
               >
                 {topic.replaceAll("_", " ")}
               </Link>

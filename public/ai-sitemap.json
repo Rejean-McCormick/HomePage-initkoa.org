@@ -5,7 +5,7 @@
     "url": "https://initkoa.org",
     "markdown_url": "https://initkoa.org/index.html.md",
     "markdown_path": "/index.html.md",
-    "summary": "Build on what others know and do. kOA brings together tools for learning, creating, making decisions and organizing work. It turns knowledge, skills and results into resources othe…",
+    "summary": "The kOA Initiative Knowledge in common. kOA is an infrastructure where different kinds of knowledge crystallize around a shared question. Each Kristal records where people’s accoun…",
     "source": "app\\page.tsx"
   },
   {
@@ -61,6 +61,15 @@
     "markdown_path": "/evidence/index.html.md",
     "summary": "Evidence & Documentation Start with the claim you want to examine and choose the evidence that can answer it. Specifications and responsibilities The public architecture map descri…",
     "source": "app\\evidence\\page.tsx"
+  },
+  {
+    "route": "/fr",
+    "title": "/fr",
+    "url": "https://initkoa.org/fr",
+    "markdown_url": "https://initkoa.org/fr/index.html.md",
+    "markdown_path": "/fr/index.html.md",
+    "summary": "Découvrir kOA en français kOA explore une infrastructure de connaissances partagées pour relier les sources, la délibération, les décisions et l'action collective, avec des règles…",
+    "source": "app\\fr\\page.tsx"
   },
   {
     "route": "/infrastructures",
@@ -446,7 +455,7 @@
     "url": "https://initkoa.org/initiatives/ukraine-peace-plan",
     "markdown_url": "https://initkoa.org/initiatives/ukraine-peace-plan/index.html.md",
     "markdown_path": "/initiatives/ukraine-peace-plan/index.html.md",
-    "summary": "\"A comprehensive framework: Freeze the war, Vote on legitimacy, Rebuild with transparency.\" **Freeze. Vote. Rebuild.** This is not just a ceasefire proposal; it is a total reimagin…",
+    "summary": "\"A comprehensive framework: Freeze the war, Vote on legitimacy, Rebuild with transparency.\" **Status: independent policy proposal — not an agreed peace settlement, a government pos…",
     "source": "app\\initiatives\\ukraine-peace-plan\\page.mdx"
   },
   {
@@ -1132,6 +1141,15 @@
     "markdown_path": "/principles/map/index.html.md",
     "summary": "Principles A small set of design commitments that guide the kOA ecosystem. Two domains are intentionally separated. Core axioms 1. Radical Lucidity Face reality as it is. Prefer ev…",
     "source": "app\\principles\\map\\page.js"
+  },
+  {
+    "route": "/privacy",
+    "title": "/privacy",
+    "url": "https://initkoa.org/privacy",
+    "markdown_url": "https://initkoa.org/privacy/index.html.md",
+    "markdown_path": "/privacy/index.html.md",
+    "summary": "Privacy & site data This page describes features visible in the website source. It is an informational summary, not a substitute for a reviewed legal privacy notice. Appearance pre…",
+    "source": "app\\privacy\\page.tsx"
   },
   {
     "route": "/research",

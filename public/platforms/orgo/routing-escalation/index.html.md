@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/platforms/orgo/routing-escalation/index.html.md
 > Route: /platforms/orgo/routing-escalation
 > Source: app\platforms\orgo\routing-escalation\page.mdx
-> Generated: 2026-11-17T19:53:58.849Z
+> Generated: 2026-12-06T14:30:57.608Z
 
 [Open the HTML page](https://initkoa.org/platforms/orgo/routing-escalation)
 

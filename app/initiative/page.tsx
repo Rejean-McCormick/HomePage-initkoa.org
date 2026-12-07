@@ -10,9 +10,9 @@ export const metadata = {
 
 export default function InitiativeVisionPage() {
   return (
-    <main className="koa-original-initiative not-prose min-h-screen bg-white text-slate-900 selection:bg-[#1e6864] selection:text-white">
+    <main className="koa-original-initiative not-prose min-h-screen bg-[var(--koa-canvas)] text-[var(--koa-text)]">
       {/* HERO / INTRODUCTION */}
-      <section className="pt-28 pb-16 px-6 border-b border-gray-100">
+      <section className="koa-mineral koa-signature mx-auto max-w-7xl mt-6 pt-12 pb-12 px-6">
         <div className="max-w-6xl mx-auto">
           <div className="text-center">
             <div className="inline-flex items-center rounded-full border border-gray-200 bg-white px-4 py-1.5 text-sm text-slate-600">
@@ -64,13 +64,13 @@ export default function InitiativeVisionPage() {
           <div className="mt-10 flex flex-col sm:flex-row gap-6 justify-center items-center">
             <Link
               href="/why"
-              className="px-8 py-3 bg-slate-900 text-white rounded-sm font-medium hover:bg-[#1e6864] transition-colors duration-300 min-w-[220px] text-center"
+              className="koa-button koa-primary min-w-[220px]"
             >
               Start with the problem
             </Link>
             <Link
               href="/platforms"
-              className="px-8 py-3 border border-gray-300 text-slate-600 rounded-sm font-medium hover:border-slate-900 hover:text-slate-900 transition-all duration-300 min-w-[220px] text-center"
+              className="koa-button min-w-[220px]"
             >
               Explore the platforms
             </Link>
@@ -364,19 +364,19 @@ export default function InitiativeVisionPage() {
           <div className="mt-10 flex flex-col sm:flex-row gap-6 justify-center items-center">
             <Link
               href="/why"
-              className="px-8 py-3 bg-slate-900 text-white rounded-sm font-medium hover:bg-[#1e6864] transition-colors duration-300 min-w-[220px] text-center"
+              className="koa-button koa-primary min-w-[220px]"
             >
               Read the diagnosis
             </Link>
             <Link
               href="/platforms"
-              className="px-8 py-3 border border-gray-300 text-slate-600 rounded-sm font-medium hover:border-slate-900 hover:text-slate-900 transition-all duration-300 min-w-[220px] text-center"
+              className="koa-button min-w-[220px]"
             >
               See the architecture
             </Link>
             <Link
               href="/initiatives"
-              className="px-8 py-3 border border-gray-300 text-slate-600 rounded-sm font-medium hover:border-slate-900 hover:text-slate-900 transition-all duration-300 min-w-[220px] text-center"
+              className="koa-button min-w-[220px]"
             >
               Browse initiatives
             </Link>
@@ -404,7 +404,7 @@ function FeatureCard({
   body: string;
 }) {
   return (
-    <div className="rounded-md border border-gray-200 bg-white p-5">
+    <div className="koa-reference-card">
       <h3 className="text-base font-medium text-slate-900">{title}</h3>
       <p className="mt-2 text-sm text-slate-600 leading-relaxed">{body}</p>
     </div>
@@ -421,7 +421,7 @@ function FlowStep({
   body: string;
 }) {
   return (
-    <div className="rounded-md border border-gray-200 bg-white p-5">
+    <div className="koa-reference-card">
       <div className="text-xs tracking-[0.18em] uppercase text-slate-400">{number}</div>
       <h3 className="mt-2 text-base font-medium text-slate-900">{title}</h3>
       <p className="mt-2 text-sm text-slate-600 leading-relaxed">{body}</p>

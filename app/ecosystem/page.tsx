@@ -38,17 +38,17 @@ export default function EcosystemArchitecture() {
           { label: 'Registered repositories', value: finalArchitecture.scope.repository_count },
           { label: 'Proposed owner boundaries', value: finalArchitecture.scope.boundary_count },
         ].map((item) => (
-          <div key={item.label} className="rounded-xl border border-slate-200 bg-slate-50 p-5">
+          <div key={item.label} className="koa-reference-card">
             <dt className="text-sm text-slate-600">{item.label}</dt>
             <dd className="mt-2 text-3xl font-semibold tabular-nums text-[#1e6864]">{item.value}</dd>
           </div>
         ))}
       </dl>
-      <section className="mt-10 rounded-xl border border-[#1e6864]/30 bg-[#f0f7f3] p-6" aria-labelledby="interactive-map-title">
+      <section className="mt-10 koa-crystal koa-context-panel" aria-labelledby="interactive-map-title">
         <p className="text-xs font-bold uppercase tracking-widest text-[#1e6864]">Public interactive atlas</p>
         <h2 id="interactive-map-title" className="mt-2 text-2xl font-semibold text-slate-900">Explore the ecosystem through its documented paths</h2>
         <p className="mt-3 leading-7 text-slate-700">The kOA Graph links applications, ownership boundaries, contracts and dated documentation. Its public repository inventory is different in scope from the 24 target functional chains below. A mapped relationship does not by itself establish a live production integration.</p>
-        <p className="mt-4"><a href="/connections?type=architecture" className="inline-flex items-center rounded-md bg-[#1e6864] px-5 py-3 font-semibold text-white hover:bg-[#164d49]">Explore Ecosystem Connections →</a></p>
+        <p className="mt-4"><a href="/connections?type=architecture" className="koa-button koa-primary">Explore Ecosystem Connections →</a></p>
       </section>
       <section className="mt-12" aria-labelledby="functional-groups">
         <div className="flex flex-wrap justify-between items-baseline gap-4">
@@ -57,7 +57,7 @@ export default function EcosystemArchitecture() {
         </div>
         <div className="grid gap-5 md:grid-cols-2 mt-6">
           {categories.map((group) => (
-            <div key={group.title} className="rounded-xl border border-slate-200 p-5">
+            <div key={group.title} className="koa-reference-card">
               <h3 className="font-semibold text-slate-900 mb-3">{group.title}</h3>
               <ul className="space-y-2 text-sm">
                 {group.ids.map((id) => {

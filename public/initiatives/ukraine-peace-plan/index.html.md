@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/initiatives/ukraine-peace-plan/index.html.md
 > Route: /initiatives/ukraine-peace-plan
 > Source: app\initiatives\ukraine-peace-plan\page.mdx
-> Generated: 2026-11-17T19:53:58.849Z
+> Generated: 2026-12-06T14:30:57.608Z
 
 [Open the HTML page](https://initkoa.org/initiatives/ukraine-peace-plan)
 
@@ -12,9 +12,13 @@
 
 # Ukraine Peace & Reconstruction Plan
 
+**Status: independent policy proposal — not an agreed peace settlement, a government position or a validated implementation.**
+
+The scenarios and prescriptions below are the author's hypotheses. Feasibility, consent of affected populations, sovereignty, international law, security guarantees and credible verification require independent scrutiny. Consult the framework risks (/initiatives/ukraine-peace-plan/fvr/risks/overview) and source archive (/initiatives/ukraine-peace-plan/fvr/appendices/source-archive) before treating any claim as established.
+
 **Freeze. Vote. Rebuild.**
 
-This is not just a ceasefire proposal; it is a total reimagining of post-conflict recovery. The proposal replaces the deadlock of trench warfare with a verification-first settlement architecture and a reconstruction model built on transparency, neutrality, and operational sequencing.
+This is a proposed approach to post-conflict recovery, not a settled diplomatic framework. It envisages replacing the deadlock of trench warfare with a verification-first settlement architecture and a reconstruction model built on transparency, neutrality, and operational sequencing.
 
 ## 1. The Core Vision
 

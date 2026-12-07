@@ -83,15 +83,15 @@ export default function ConnectionsExplorer() {
     <section className="koa-directory" aria-label="Connections directory">
       <div className="koa-directory-search">
         <label htmlFor="koa-connection-query"><Search size={17} aria-hidden="true" /> Search the connections</label>
-        <input id="koa-connection-query" type="search" placeholder="Try Orgo, FC-07, Kristal, provenance…" value={query} onChange={e => { setQuery(e.target.value); setVisibleCount(18); }} />
+        <input id="koa-connection-query" className="koa-input" type="search" placeholder="Try Orgo, FC-07, Kristal, provenance…" value={query} onChange={e => { setQuery(e.target.value); setVisibleCount(18); }} />
       </div>
-      <div className="koa-directory-tabs" role="group" aria-label="Connection category">
-        {tabs.map(tab => <button key={tab.key} type="button" aria-pressed={kind === tab.key} onClick={() => { setKind(tab.key); setVisibleCount(18); }}>{tab.label}</button>)}
+      <div className="koa-directory-tabs koa-tabs" role="group" aria-label="Connection category">
+        {tabs.map(tab => <button className="koa-button" key={tab.key} type="button" aria-pressed={kind === tab.key} onClick={() => { setKind(tab.key); setVisibleCount(18); }}>{tab.label}</button>)}
       </div>
       <p className="koa-directory-count" aria-live="polite">{filtered.length} connections · {registry.repositories.length} systems in the target design · {registry.repositories.filter(r => r.in_audit_reference_inventory).length} in the audit reference inventory</p>
       <p className="koa-directory-count" aria-live="polite">Showing {Math.min(visibleCount, filtered.length)} of {filtered.length} matching connections</p>
       <div className="koa-directory-grid" id="koa-connection-results">
-        {visibleRecords.map(record => <article className="koa-directory-card" key={record.id}>
+        {visibleRecords.map(record => <article className="koa-directory-card koa-reference-card" key={record.id}>
           <p className="koa-directory-type">{record.kind === "architecture" ? "Functional chain" : record.kind === "applications" ? "Application" : record.kind === "journeys" ? "Journey" : "Evidence"}</p>
           <h2>{record.title}</h2>
           <p>{record.description}</p>
@@ -103,7 +103,7 @@ export default function ConnectionsExplorer() {
       </div>
       {visibleCount < filtered.length ? (
         <div className="my-6 text-center">
-          <button type="button" aria-controls="koa-connection-results" onClick={() => setVisibleCount(c => c + 18)} className="rounded-lg border px-5 py-3 font-semibold hover:underline">
+          <button type="button" aria-controls="koa-connection-results" onClick={() => setVisibleCount(c => c + 18)} className="koa-button">
             Show more connections ({filtered.length - visibleCount} remaining)
           </button>
         </div>

@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/technology/ariane/concepts/ui-as-data/index.html.md
 > Route: /technology/ariane/concepts/ui-as-data
 > Source: app\technology\ariane\concepts\ui-as-data\page.mdx
-> Generated: 2026-11-17T19:53:58.849Z
+> Generated: 2026-12-06T14:30:57.608Z
 
 [Open the HTML page](https://initkoa.org/technology/ariane/concepts/ui-as-data)
 

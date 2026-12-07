@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/initiatives/civic-governance/modules/economy/solidarity/index.html.md
 > Route: /initiatives/civic-governance/modules/economy/solidarity
 > Source: app\initiatives\civic-governance\modules\economy\solidarity\page.mdx
-> Generated: 2026-11-17T19:53:58.849Z
+> Generated: 2026-12-06T14:30:57.608Z
 
 [Open the HTML page](https://initkoa.org/initiatives/civic-governance/modules/economy/solidarity)
 

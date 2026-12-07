@@ -14,8 +14,8 @@ export function Card({ title, description, children, href }: CardProps) {
   const content = children || description;
 
   const cardContent = (
-    <div className="block bg-[var(--koa-surface)] border border-[var(--koa-line)] rounded-xl p-6 hover:border-primary hover:shadow-sm transition-colors h-full">
-      <h3 className="font-serif text-lg font-medium text-[var(--koa-ink)] mb-2">{title}</h3>
+    <div className="koa-reference-card h-full">
+      <h3 className="text-lg font-semibold text-[var(--koa-ink)] mb-2">{title}</h3>
       <div className="text-sm text-[var(--koa-muted)] leading-relaxed">
         {content}
       </div>

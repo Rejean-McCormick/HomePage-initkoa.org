@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/research/index.html.md
 > Route: /research
 > Source: app\research\page.js
-> Generated: 2026-11-17T19:53:58.849Z
+> Generated: 2026-12-06T14:30:57.608Z
 
 [Open the HTML page](https://initkoa.org/research)
 
@@ -48,9 +48,9 @@ a personal/interpretive line of inquiry and is kept separate from civic legitima
 
 Read →
 
-More modules coming
+Research topics under review
 
-as pages are migrated from technical drafts
+Not published as reviewed papers; no release date is committed
 
 Semantic sovereignty & offline knowledge infrastructure
 

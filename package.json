@@ -15,7 +15,8 @@
     "reading:sync": "npm run reading:import && npm run reading:validate && npm run reading:ai-index",
     "context-packs:validate": "node scripts/validate-context-packs.mjs",
     "architecture:validate": "node scripts/validate-final-system.mjs",
-    "connections:generate": "node scripts/generate-koa-connections.mjs"
+    "connections:generate": "node scripts/generate-koa-connections.mjs",
+    "design:check": "node scripts/check-ambient-ui.mjs"
   },
   "dependencies": {
     "@mdx-js/loader": "^3.1.1",

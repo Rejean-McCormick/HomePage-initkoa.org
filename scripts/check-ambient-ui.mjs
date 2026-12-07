@@ -1,0 +1,14 @@
+import { readFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
+import assert from 'node:assert/strict';
+const path = new URL('../app/design/', import.meta.url);
+const manifest=JSON.parse(readFileSync(new URL('manifest.json',path),'utf8'));
+for (const [file,{sha256}] of Object.entries(manifest.files)) assert.equal(createHash('sha256').update(readFileSync(new URL(file,path))).digest('hex'),sha256,`Modified vendored file: ${file}`);
+const tokens=JSON.parse(readFileSync(new URL('tokens.json',path),'utf8'));
+assert.equal(tokens.brand.primary.toUpperCase(),'#1E6864');
+assert.ok(!Object.hasOwn(tokens.systems,'kor')&&!Object.hasOwn(tokens.systems,'homepage'));
+const page=readFileSync(new URL('../app/page.tsx',import.meta.url),'utf8');
+const layout=readFileSync(new URL('../app/layout.tsx',import.meta.url),'utf8');
+assert.ok(!page.includes('atelier.css')&&!page.includes('atelier-'));
+for(const name of ['tokens.css','primitives.css','reference.css','site.css'])assert.ok(layout.includes('design/'+name));
+console.log('Ambient UI vendored integrity, palette scope and root imports passed.');

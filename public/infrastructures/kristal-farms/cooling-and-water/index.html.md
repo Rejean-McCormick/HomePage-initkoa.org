@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/infrastructures/kristal-farms/cooling-and-water/index.html.md
 > Route: /infrastructures/kristal-farms/cooling-and-water
 > Source: app\infrastructures\kristal-farms\cooling-and-water\page.mdx
-> Generated: 2026-11-17T19:53:58.849Z
+> Generated: 2026-12-06T14:30:57.608Z
 
 [Open the HTML page](https://initkoa.org/infrastructures/kristal-farms/cooling-and-water)
 
