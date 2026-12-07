@@ -6,6 +6,9 @@ import "./koa-correctoflay.css";
 import "./design/primitives.css";
 import "./design/reference.css";
 import "./design/site.css";
+import "./design/facet-shared.css";
+import "./design/facet-host.css";
+import "./design/gateway.css";
 import Header from "@/components/Header";
 import { ReactNode } from "react";
 import type { Metadata } from "next";
@@ -97,7 +100,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         />
       </head>
 
-      <body className="koa-site koa-ui min-h-screen flex flex-col antialiased">
+      <body className="koa-site koa-ui koa-facet min-h-screen flex flex-col antialiased">
         <Header />
 
         <div id="site-content" tabIndex={-1} className="site-shell max-w-4xl mx-auto px-6 py-12 prose prose-slate flex-grow w-full">
@@ -123,7 +126,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
                 href="/llms.txt"
                 className="hover:text-[var(--koa-focus)] transition-colors"
               >
-                AI access
+                Machine-readable documentation
               </a>
             </nav>
           </footer>

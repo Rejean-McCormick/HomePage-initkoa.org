@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/infrastructures/kin-city/roadmap/index.html.md
 > Route: /infrastructures/kin-city/roadmap
 > Source: app\infrastructures\kin-city\roadmap\page.tsx
-> Generated: 2026-12-06T14:30:57.608Z
+> Generated: 2026-12-07T16:01:33.368Z
 
 [Open the HTML page](https://initkoa.org/infrastructures/kin-city/roadmap)
 

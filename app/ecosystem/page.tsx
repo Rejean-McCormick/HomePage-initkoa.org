@@ -20,7 +20,7 @@ export default function EcosystemArchitecture() {
       <p className="text-xs uppercase tracking-widest font-bold text-[#1e6864]">Ecosystem / architecture</p>
       <h1 className="mt-3 text-4xl font-semibold tracking-tight text-slate-900">How the kOA ecosystem fits together</h1>
       <p className="mt-5 text-lg leading-8 text-slate-700">
-        The digital ecosystem connects knowledge, language, collaboration and operations. Learning environments, creative work and infrastructure give these capabilities places to be used and passed on.
+        The digital ecosystem is a sociotechnical operating system: structured knowledge, collective judgment, coordinated execution and transmission work together without merging their authorities. It is not an AI. AI tools may assist, but the core architecture is designed to operate independently of them. Local and offline deployment paths are qualified per component.
       </p>
       <ul className="mt-5 flex flex-wrap gap-x-5 gap-y-2 text-sm font-semibold text-[#1e6864]">
         <li><Link href="/platforms">Platforms</Link></li>

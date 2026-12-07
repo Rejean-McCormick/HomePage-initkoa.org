@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/infrastructures/kristal-farms/power-and-grid/index.html.md
 > Route: /infrastructures/kristal-farms/power-and-grid
 > Source: app\infrastructures\kristal-farms\power-and-grid\page.mdx
-> Generated: 2026-12-06T14:30:57.608Z
+> Generated: 2026-12-07T16:01:33.368Z
 
 [Open the HTML page](https://initkoa.org/infrastructures/kristal-farms/power-and-grid)
 

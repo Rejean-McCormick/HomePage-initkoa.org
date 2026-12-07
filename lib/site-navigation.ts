@@ -6,7 +6,7 @@ export const AUDIT_MAP_URL =
   "https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/?lang=en#cartographie";
 export const SITE_TITLE = "kOA — Knowledge in Common";
 export const SITE_DESCRIPTION =
-  "Tools for learning, creating, making decisions and organizing work that others can verify, adapt and pass on.";
+  "A sociotechnical operating system for collective action: knowledge, judgment, coordinated work and transmission, with an AI-independent core.";
 
 export const capabilities = [
   { id: "understand", title: "Find & understand", description: "Follow a claim back to its sources and see what is still uncertain.", href: "/technology/kristal", link: "Explore Kristal" },
@@ -21,7 +21,9 @@ export const capabilities = [
 
 export const navigation = [
   { label: "Explore", href: "/#capabilities", links: [
-    { label: "What you can do", href: "/#capabilities", keywords: "learn create decide work capacity" },
+    { label: "Four capabilities", href: "/#capabilities", keywords: "knowledge learn create decide work capacity" },
+    { label: "AI independence and offline operation", href: "/#autonomy", keywords: "no AI optional local-first offline autonomy" },
+    { label: "Applications and contexts", href: "/#applications", keywords: "organizations institutions communities research education" },
     { label: "Koali Scenario Mosaic", href: MOSAIC_URL, keywords: "scenarios examples webby" },
   ] },
   { label: "Ecosystem", href: "/ecosystem", links: [
@@ -34,6 +36,8 @@ export const navigation = [
   ] },
   { label: "Learning & Culture", href: "/learning-and-culture", links: [
     { label: "Learning and publishing", href: "/learning-and-culture", keywords: "learn publish ekole education" },
+    { label: "Ékole learning engine", href: "/learning-and-culture#learning", keywords: "ekole curriculum pathways" },
+    { label: "Publication and language", href: "/learning-and-culture#publishing", keywords: "semantik architect bokristal books distribution" },
     { label: "King Klown Univers-City", href: UNIVERSITY_URL, keywords: "uckk moodle campus course account" },
     { label: "Kin City", href: "/infrastructures/kin-city", keywords: "virtual city roblox" },
     { label: "Kréature", href: "/learning-and-culture#kreature", keywords: "king klown myth story French" },

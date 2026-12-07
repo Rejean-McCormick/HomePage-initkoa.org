@@ -4,18 +4,18 @@
 > Markdown mirror: https://initkoa.org/initiative/index.html.md
 > Route: /initiative
 > Source: app\initiative\page.tsx
-> Generated: 2026-12-06T14:30:57.608Z
+> Generated: 2026-12-07T16:01:33.368Z
 
 [Open the HTML page](https://initkoa.org/initiative)
 
-Civic utilities for a fragmented world
+The kOA Initiative
 
 kOA
 
-Shared infrastructure for turning knowledge into coordinated action.
+A sociotechnical operating system for collective action.
 
-kOA is a knowledge-to-action initiative for civic life, institutional coordination,
-and collaborative empowerment. It is designed to help communities and organizations
+kOA is a knowledge-to-action initiative for communities, organizations, institutional coordination,
+learning and cultural transmission. It is designed to help communities and organizations
 turn knowledge into
 deliberation ,
 legitimate decisions ,
@@ -26,7 +26,7 @@ It begins from a simple diagnosis: modern societies generate enormous volumes of
 information, expertise, reports, testimony, and analysis, yet repeatedly fail to
 convert them into coherent, accountable, and timely action. Knowledge remains siloed.
 Deliberation degrades into noise. Decisions become opaque. Execution drifts. Memory
-disappears. kOA exists to close that loop.
+disappears. kOA exists to close that loop. Its core is designed to work without AI; optional AI tools may assist without becoming the source of authority. Local and offline deployment paths are architectural requirements, with coverage qualified per component.
 
 Start with the problem
 

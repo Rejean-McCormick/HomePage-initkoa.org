@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/ecosystem/index.html.md
 > Route: /ecosystem
 > Source: app\ecosystem\page.tsx
-> Generated: 2026-12-06T14:30:57.608Z
+> Generated: 2026-12-07T16:01:33.368Z
 
 [Open the HTML page](https://initkoa.org/ecosystem)
 
@@ -12,7 +12,7 @@ Ecosystem / architecture
 
 How the kOA ecosystem fits together
 
-The digital ecosystem connects knowledge, language, collaboration and operations. Learning environments, creative work and infrastructure give these capabilities places to be used and passed on.
+The digital ecosystem is a sociotechnical operating system: structured knowledge, collective judgment, coordinated execution and transmission work together without merging their authorities. It is not an AI. AI tools may assist, but the core architecture is designed to operate independently of them. Local and offline deployment paths are qualified per component.
 
 Platforms
 

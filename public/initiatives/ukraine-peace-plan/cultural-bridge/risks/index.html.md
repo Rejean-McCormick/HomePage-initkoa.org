@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/initiatives/ukraine-peace-plan/cultural-bridge/risks/index.html.md
 > Route: /initiatives/ukraine-peace-plan/cultural-bridge/risks
 > Source: app\initiatives\ukraine-peace-plan\cultural-bridge\risks\page.mdx
-> Generated: 2026-12-06T14:30:57.608Z
+> Generated: 2026-12-07T16:01:33.368Z
 
 [Open the HTML page](https://initkoa.org/initiatives/ukraine-peace-plan/cultural-bridge/risks)
 

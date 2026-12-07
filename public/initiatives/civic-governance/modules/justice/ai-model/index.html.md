@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/initiatives/civic-governance/modules/justice/ai-model/index.html.md
 > Route: /initiatives/civic-governance/modules/justice/ai-model
 > Source: app\initiatives\civic-governance\modules\justice\ai-model\page.mdx
-> Generated: 2026-12-06T14:30:57.608Z
+> Generated: 2026-12-07T16:01:33.368Z
 
 [Open the HTML page](https://initkoa.org/initiatives/civic-governance/modules/justice/ai-model)
 

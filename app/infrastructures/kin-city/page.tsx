@@ -10,26 +10,23 @@ export const metadata = {
 
 export default function KinCityPage() {
   return (
-    <main className="min-h-screen bg-neutral-50 selection:bg-[#1e6864] selection:text-white">
+    <main className="min-h-screen facet-kin-city">
       
       {/* HERO SECTION */}
-      <section className="relative bg-[#1e6864] text-white py-24 overflow-hidden">
-        {/* Abstract background element representing the "Mandala" */}
-        <div className="absolute top-0 right-0 -mr-20 -mt-20 w-96 h-96 bg-white rounded-full opacity-10 blur-3xl"></div>
-        <div className="absolute bottom-0 left-0 -ml-20 -mb-20 w-72 h-72 bg-teal-900 rounded-full opacity-20 blur-2xl"></div>
+      <section className="facet-kin-hero relative py-12 overflow-hidden">
         
         <div className="max-w-6xl mx-auto px-6 relative z-10 text-center">
           <h1 className="text-5xl md:text-6xl font-bold mb-6 font-serif">Welcome to Kin City</h1>
-          <p className="text-xl md:text-2xl text-teal-50 max-w-3xl mx-auto mb-10 font-light">
+          <p className="text-lg facet-kin-lead max-w-3xl mx-auto mb-10 font-light">
             A virtual city for the kOA Initiative. Explore a 
             <strong> living city </strong> where knowledge, ethics, and creativity converge.
           </p>
           
           {/* ROBLOX PROTOTYPE CTA */}
-          <div className="bg-white/95 backdrop-blur-sm text-[#1e6864] p-8 rounded-2xl shadow-xl max-w-2xl mx-auto border border-teal-100">
+          <div className="facet-surface facet-kin-prototype max-w-3xl mx-auto">
             <div className="flex flex-col md:flex-row items-center gap-6">
-              <div className="bg-[#1e6864]/10 p-4 rounded-full">
-                <Construction className="w-10 h-10 text-[#1e6864]" />
+              <div className="facet-tile-icon">
+                <Construction className="w-6 h-6" />
               </div>
               <div className="text-left flex-1">
                 <h3 className="text-2xl font-bold mb-2">Roblox prototype</h3>
@@ -42,7 +39,7 @@ export default function KinCityPage() {
                 href="https://www.roblox.com/share?code=c3afe88847f9a64c858a379eb16dd07e&type=ExperienceDetails&stamp=1794866261456"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="bg-[#1e6864] text-white font-bold py-3 px-6 rounded-lg hover:bg-[#154d4b] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1e6864] flex items-center gap-2"
+                className="facet-action" data-primary
               >
                 Open Kin City on Roblox <ArrowRight className="w-4 h-4" aria-hidden="true" />
               </a>

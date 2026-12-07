@@ -5,7 +5,7 @@ import type { ReactNode } from "react";
 export const metadata = {
   title: "The kOA Initiative — Vision & operating principles",
   description:
-    "kOA is shared civic infrastructure for turning knowledge into deliberation, legitimate decisions, coordinated execution, and durable public memory.",
+    "kOA is a sociotechnical operating system for collective action, learning and institutional continuity.",
 };
 
 export default function InitiativeVisionPage() {
@@ -16,7 +16,7 @@ export default function InitiativeVisionPage() {
         <div className="max-w-6xl mx-auto">
           <div className="text-center">
             <div className="inline-flex items-center rounded-full border border-gray-200 bg-white px-4 py-1.5 text-sm text-slate-600">
-              Civic utilities for a fragmented world
+              The kOA Initiative
             </div>
 
             <h1 className="text-6xl md:text-8xl font-serif font-medium mt-6 mb-8 tracking-tight text-slate-900">
@@ -24,12 +24,12 @@ export default function InitiativeVisionPage() {
             </h1>
 
             <p className="text-2xl md:text-4xl text-slate-900 max-w-5xl mx-auto mb-6 leading-tight font-serif">
-              Shared infrastructure for turning knowledge into coordinated action.
+              A sociotechnical operating system for collective action.
             </p>
 
             <p className="text-lg md:text-xl text-slate-600 max-w-5xl mx-auto leading-relaxed font-light">
-              kOA is a knowledge-to-action initiative for civic life, institutional coordination,
-              and collaborative empowerment. It is designed to help communities and organizations
+              kOA is a knowledge-to-action initiative for communities, organizations, institutional coordination,
+              learning and cultural transmission. It is designed to help communities and organizations
               turn <strong className="text-slate-900 font-semibold">knowledge</strong> into{" "}
               <strong className="text-slate-900 font-semibold">deliberation</strong>,{" "}
               <strong className="text-slate-900 font-semibold">legitimate decisions</strong>,{" "}
@@ -42,11 +42,11 @@ export default function InitiativeVisionPage() {
               information, expertise, reports, testimony, and analysis, yet repeatedly fail to
               convert them into coherent, accountable, and timely action. Knowledge remains siloed.
               Deliberation degrades into noise. Decisions become opaque. Execution drifts. Memory
-              disappears. kOA exists to close that loop.
+              disappears. kOA exists to close that loop. Its core is designed to work without AI; optional AI tools may assist without becoming the source of authority. Local and offline deployment paths are architectural requirements, with coverage qualified per component.
             </p>
           </div>
 
-          <div className="mt-12 grid grid-cols-1 md:grid-cols-3 gap-5">
+          <div className="mt-12 grid grid-cols-1 md:grid-cols-2 gap-5">
             <FeatureCard
               title="Structured knowledge"
               body="Move beyond scattered documents and disconnected expertise. kOA treats knowledge as infrastructure: portable, verifiable, reusable, and linked to provenance."
@@ -59,6 +59,7 @@ export default function InitiativeVisionPage() {
               title="Execution with memory"
               body="Turn decisions into accountable work, escalation paths, closure, and institutional learning — so civic energy does not vanish between discussion and follow-through."
             />
+            <FeatureCard title="Learning and transmission" body="Make structured knowledge accessible through education, publishing, multilingual expression and cultural work." />
           </div>
 
           <div className="mt-10 flex flex-col sm:flex-row gap-6 justify-center items-center">

@@ -16,3 +16,7 @@ Use the central `scripts/stage-consumer.py` to produce a pinned candidate bundle
 ## Documentation
 
 The [GitHub Wiki](https://github.com/Rejean-McCormick/HomePage-initkoa.org/wiki) remains the editorial source where present. Facet Pages is not yet activated; the central generator produces a candidate workflow once the actual immutable design commit is available. Verify public visibility, disclosure approval and Pages ownership before publishing. Do not enable a second publisher if this repository already owns a Pages site.
+
+## 0.9.2 source integration
+
+The public shell, gateway and Kin City hero now consume the Facet primitives and centrally generated tokens. `app/design/facet-host.css` reconciles older routes without changing their business logic. Run `npm run design:check`, `npm run lint` and `npm run build` locally. Re-generate shared assets with the central `scripts/vendor-homepage.py` and never edit vendored files directly. Full runtime qualification is pending.

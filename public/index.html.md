@@ -4,85 +4,178 @@
 > Markdown mirror: https://initkoa.org/index.html.md
 > Route: /
 > Source: app\page.tsx
-> Generated: 2026-12-06T14:30:57.608Z
+> Generated: 2026-12-07T16:01:33.368Z
 
 [Open the HTML page](https://initkoa.org)
 
 The kOA Initiative
-
 Knowledge in common.
 
-kOA is an infrastructure where different kinds of knowledge crystallize around a shared question. Each Kristal records where people’s accounts converge, where they differ and what each draws on.
+A sociotechnical operating system for collective action.
 
-How Kristals work →
-A worked example ↓
-See evidence →
-Get in touch →
+kOA helps people build organizations capable of understanding their situation, making informed choices, coordinating work and preserving what they learn — from small groups to complex institutions.
 
-Different observations connected to one shared question -$ />)}
-Shared question · Connected knowledge
+Explore the ecosystem →
+How it works ↓
 
-Where would you like to begin?
+Not an AI. The core is designed to work without AI, with local and offline deployment paths and human authority.
 
-Where does this idea come from?
+The operating cycle From understanding to action.
 
-In a Kristal, an idea stays connected to its sources, the corrections made along the way and the questions still open.
+Know. Make evidence, context and uncertainty explicit.
 
-The Kristal model ↗
+Choose. Deliberate and decide under visible rules.
 
-What do we learn by practising together?
+Act. Coordinate responsibilities, work and results.
 
-Two people know different ways to do the same thing. Trying them side by side reveals what each method makes possible.
+Remember. Preserve what happened and what was learned.
 
-Learning pathways ↗
+↺ What we learn informs the next cycle.
 
-How do we decide together?
+Four complementary capabilities A system for more than knowledge.
 
-The decision workflow shows how a group compares options and records the reasons for its choice.
+Four ways to build collective capacity. Memory connects them; infrastructure supports them.
 
-The decision workflow ↗
+01 · Knowledge Structure knowledge
 
-An illustrative scenario
+Keep sources, evidence, uncertainty, relationships and corrections together so knowledge can be examined, shared and reused.
 
-What should grow in the neighbourhood garden?
+Kristal · SenTient · Konstellation
 
-In spring, neighbours are weighing an orchard against a vegetable garden. One has known the plot for twenty years. Another has just spent his first winter there. What comes into view when they put their observations together?
+Explore Kristal →
 
-More scenarios ↗
+02 · Collective intelligence Deliberate and choose
 
-The observations come together
+Bring different perspectives and expertise into explicit decision processes. Inspect the reasoning, rules and limits of a choice without replacing legitimate human authority.
 
-One neighbour records the hours of shade. A gardener brings soil readings. Each observation keeps its date and source.
+Konnaxion · ethiKos · EkoH · SmartVote
 
-An option emerges
+Explore collective intelligence → Decision workflow →
 
-The group overlays the readings with neighbours’ recollections of flooding. A sunny strip stays dry in spring. They propose trying a vegetable bed there.
+03 · Coordinated action Organize and act
 
-The findings crystallize
+Turn intentions into responsibilities, tasks, workflows and follow-through. Keep roles, exceptions and operational memory available as teams change.
 
-The group brings the map, the accounts and the proposal together in a Kristal. One question stays open. Will that strip hold enough moisture in August?
+Orgo · Koali · Interaction Kernel
 
-Elsewhere in kOA
+Explore Orgo → Operations workflow →
 
-The initiative
-Ecosystem map
-Evidence and tests
-Reading library
-Audio and video
+04 · Transmission Teach, publish and share
 
-All kOA capabilities
+Give knowledge forms people can learn from, teach, read and adapt. Develop multilingual expressions, learning pathways and portable editions.
 
-Tracing a source
-Learning and sharing
-Creating together
-Making decisions together
-Organizing work
-Coordinating a response
-Documenting results
-Publishing and distribution
+Ékole · UCKK · SemantiK Architect · BoKristal
+
+Explore learning and publishing → Learning pathways →
+
+Built for autonomy No AI required. No single point of authority.
+
+kOA is an architecture of explicit structures, protocols and responsibilities, not a generative model. AI tools may assist where appropriate; they are optional, replaceable and not the source of authority.
+
+AI-independent core
+
+Knowledge, rules and workflows are designed to remain useful without a model.
+
+Local and offline
+
+Local deployment and offline operation are design requirements. Network services and synchronization still need connectivity.
+
+Human-governed
+
+Explicit permissions, roles and decision rules preserve accountable human authority.
+
+Portable and modular
+
+Shared interfaces, separate authority, portable knowledge and local autonomy.
+
+Availability and offline coverage depend on the component, version and deployment profile. Review evidence and qualification status.
+
+Knowledge must reach people Learning, publication and cultural transmission.
+
+The ecosystem is not only a place to produce knowledge. It develops ways to make that knowledge accessible, understandable and reusable.
+
+Ékole
+
+A learning engine for structured pathways and reusable educational materials, separate from the authority that approves curricula.
+
+Learning engine and content →
+UCKK
+
+King Klown Univers-City provides a Moodle-based environment for courses, challenges, assemblies and educational resources.
+
+Open Univers-City ↗
+Publishing and language
+
+SemantiK Architect explores structured multilingual expression. BoKristal is a prototype for portable reading editions.
+
+SemantiK Architect → Reading library →
+
+Across scales and domains Different contexts. A common operating logic.
+
+From a temporary team to a permanent institution, the same principles can support different responsibilities and governance models. These are intended application contexts, not claims of deployment or scale already demonstrated.
+
+Communities & groups
+
+Organize around shared goals and preserve collective experience.
+
+Organizations & businesses
+
+Retain expertise, make responsibilities explicit and coordinate work.
+
+Research & institutions
+
+Trace evidence, support deliberation and improve institutional continuity.
+
+Education & culture
+
+Make learning and creative collaboration accessible and reusable.
+
+Explore Scenario Mosaic ↗ Collaborative spaces →
+
+A simple worked example: a neighbourhood garden In spring, neighbours weigh an orchard against a vegetable garden. One has known the plot for twenty years; another has just spent his first winter there.
+
+Record shade and soil readings with dates and sources.
+
+Compare the readings with neighbours’ accounts of flooding and propose a trial vegetable bed.
+
+Preserve the map, accounts and proposal in a Kristal. Keep the question of moisture in August open.
+
+This illustrative scenario shows a small part of the operating cycle. It does not define the scale or scope of kOA.
+
+The wider initiative Beyond the digital ecosystem.
+
+kOA is also a media, cultural and infrastructure initiative. Its software is one part of a broader effort to make knowledge useful and accessible.
+
+Digital ecosystem
+
+Systems, protocols, collaboration and execution.
+
+Architecture
+Knowledge & education
+
+Learning, publication and reusable knowledge.
+
+Explore
+Culture & media
+
+Stories, music, performance and creative expression.
+
+Watch & listen
+Infrastructure
+
+Kin City, Kristal Farms and resilient settings for cooperation.
+
+Explore projects
+
+Evidence and participation Explore what exists, what is being tested, and what is proposed.
+
+Specifications, prototypes, scoped tests and deployed services are different forms of evidence. The public documentation distinguishes them so that claims can be inspected and challenged.
+
+Evidence and status → Ecosystem map The initiative Get in touch
 
 A creation by King Klown
 
 External links
 
-- [More scenarios ↗](https://koaliscenariomosaic.netlify.app/)
+- [Open Univers-City ↗](https://uckk.org/)
+- [Explore Scenario Mosaic ↗](https://koaliscenariomosaic.netlify.app/)

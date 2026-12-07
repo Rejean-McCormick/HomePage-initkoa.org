@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/infrastructures/kin-city/philosophy/index.html.md
 > Route: /infrastructures/kin-city/philosophy
 > Source: app\infrastructures\kin-city\philosophy\page.tsx
-> Generated: 2026-12-06T14:30:57.608Z
+> Generated: 2026-12-07T16:01:33.368Z
 
 [Open the HTML page](https://initkoa.org/infrastructures/kin-city/philosophy)
 

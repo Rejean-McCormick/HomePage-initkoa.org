@@ -21,13 +21,12 @@ export default function WhyPage() {
         <p className="mt-5 text-lg md:text-xl text-slate-600 leading-relaxed max-w-3xl">
           We live in a paradox: <strong>information is abundant</strong>, yet our ability to turn it into{" "}
           <strong>coordinated action</strong> stays weak. kOA is an attempt to close the loop:{" "}
-          <strong>knowledge → deliberation → decisions → execution → institutional memory</strong>—with governance-grade
-          guarantees (auditable, offline-capable, non-capturable by default).
+          <strong>knowledge → deliberation → decisions → execution → institutional memory</strong>—with explicit design requirements for auditability, offline capability and resistance to capture. These requirements need qualification in each deployment.
         </p>
 
         <div className="mt-7 flex flex-wrap gap-3 not-prose">
           <Link
-            href="/initiatives"
+            href="/ecosystem"
             className="text-sm px-4 py-2 rounded-md bg-slate-900 text-white hover:bg-[#1e6864] transition-colors"
           >
             Explore the ecosystem →
@@ -82,7 +81,7 @@ export default function WhyPage() {
 
         <h2>The response: a Sociotechnical Operating System</h2>
         <p>
-          kOA is built as an operating layer (not “just a platform”): the fusion of{" "}
+          kOA is designed as an operating layer (not “just a platform” or an AI): the combination of{" "}
           <strong>technology + governance + operational workflow</strong>. A sociotechnical OS must be able to answer,
           reliably:
         </p>
@@ -105,6 +104,9 @@ export default function WhyPage() {
           </li>
         </ol>
 
+        <h2>AI independence and transmission</h2>
+        <p>The core is designed to operate without a generative AI model. Optional AI tools may assist, but explicit rules, human authority and portable knowledge remain essential. Learning, education, language and publication are also part of the cycle: knowledge must be understandable and reusable by others.</p>
+        <p><Link href="/learning-and-culture">Explore learning, publishing and culture</Link>.</p>
         <h2>The design constraints (non-negotiables)</h2>
         <div className="not-prose border border-slate-200 rounded-lg p-5 bg-white">
           <ul className="m-0 list-disc pl-5 text-slate-700 text-sm">

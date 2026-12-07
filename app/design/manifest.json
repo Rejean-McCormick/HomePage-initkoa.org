@@ -1,14 +1,15 @@
 {
   "source": "kOA-UI_Design-Definition",
-  "version": "0.5.0",
+  "version": "0.9.2",
+  "visualVersion": "0.8.0",
   "files": {
     "tokens.css": {
       "source": "dist/tokens.css",
-      "sha256": "e2ff3ac2fac015be46107aa935ce82736a64b319033ff1e64cc75b749de2ffac"
+      "sha256": "f9fc93167353df44a577c1a85aff58947da1d94254c071f3e60b6adabb8fef92"
     },
     "tokens.json": {
       "source": "dist/tokens.json",
-      "sha256": "1258854244829692c2d6db2c9068cb9e4ef3f3ec9e48842e23837ed960abed2f"
+      "sha256": "9f597fd8c21e695a9e3ec144430715eb76257f5a0984f0ed25a2a59ad4229e43"
     },
     "primitives.css": {
       "source": "adapters/primitives.css",
@@ -17,6 +18,14 @@
     "reference.css": {
       "source": "components/reference.css",
       "sha256": "31909649ef8b4b069c915e6335f1edafa7571593abe01a1a0a96ede860195359"
+    },
+    "facet-shared.css": {
+      "source": "components/facet-shared.css",
+      "sha256": "d79ef206649bb8189196d63e6d758b83bfe9f07e2db7eeedab62293c4620cde5"
+    },
+    "Facet.tsx": {
+      "source": "adapters/react/Facet.tsx",
+      "sha256": "8d22d8eb4d981004590f7f0e48b3238062fff2d5099a29211e06970846695031"
     }
   }
 }

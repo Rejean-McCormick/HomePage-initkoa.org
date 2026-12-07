@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/principles/civic-principles-ethics/transparency-and-accountability/index.html.md
 > Route: /principles/civic-principles-ethics/transparency-and-accountability
 > Source: app\principles\civic-principles-ethics\transparency-and-accountability\page.js
-> Generated: 2026-12-06T14:30:57.608Z
+> Generated: 2026-12-07T16:01:33.368Z
 
 [Open the HTML page](https://initkoa.org/principles/civic-principles-ethics/transparency-and-accountability)
 

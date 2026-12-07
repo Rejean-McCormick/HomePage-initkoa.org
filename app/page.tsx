@@ -1,9 +1,10 @@
+import { FacetHero, FacetHeroCopy, FacetEyebrow, FacetTileIcon, FacetSurface } from "@/app/design/Facet";
 import SiteLink from "@/components/SiteLink";
-import { BookOpen, Network, Gem } from "lucide-react";
+import { BookOpen, Network, Gem, Workflow, ShieldCheck, WifiOff, Users, Cpu, ArrowRight, GraduationCap, Building2, Library, Globe, Layers } from "lucide-react";
+import { MOSAIC_URL, UNIVERSITY_URL } from "@/lib/site-navigation";
 
-const title = "kOA — Knowledge in Common";
-const description = "kOA is an infrastructure where observations, experience and different perspectives crystallize around a shared question.";
-
+const title = "kOA — Knowledge in common";
+const description = "A sociotechnical operating system for collective action. Connect knowledge, collective judgment, coordinated work and learning, without requiring AI.";
 export const metadata = {
   title, description, alternates: { canonical: "/" },
   openGraph: { title, description, url: "/", locale: "en_CA", type: "website" },
@@ -11,93 +12,96 @@ export const metadata = {
 
 export default function HomePage() {
   return (
-    <main lang="en" className="koa-home not-prose">
-      <section className="koa-home-intro koa-mineral koa-signature" aria-labelledby="home-title">
-        <div className="koa-home-copy">
-          <p className="koa-eyebrow">The kOA Initiative</p>
-          <h1 id="home-title" className="koa-heading">Knowledge in common.</h1>
-          <p className="koa-lead">kOA is an infrastructure where different kinds of knowledge crystallize around a shared question. Each Kristal records where people’s accounts converge, where they differ and what each draws on.</p>
-          <div className="koa-action-row">
-            <SiteLink className="koa-button koa-primary" href="/technology/kristal">How Kristals work <span aria-hidden="true">→</span></SiteLink>
-            <a className="koa-button" href="#exemple">A worked example <span aria-hidden="true">↓</span></a>
-            <SiteLink className="koa-button koa-ghost" href="/evidence">See evidence <span aria-hidden="true">→</span></SiteLink>
-            <SiteLink className="koa-button koa-ghost" href="/links">Get in touch <span aria-hidden="true">→</span></SiteLink>
+    <main lang="en" className="koa-home koa-public-gateway not-prose">
+      <FacetHero className="gateway-hero" aria-labelledby="home-title">
+        <FacetHeroCopy>
+          <FacetEyebrow>The kOA Initiative</FacetEyebrow>
+          <h1 id="home-title" className="facet-display">Knowledge in common.</h1>
+          <p className="gateway-subtitle">A sociotechnical operating system for collective action.</p>
+          <p className="facet-lead">kOA helps people build organizations capable of understanding their situation, making informed choices, coordinating work and preserving what they learn — from small groups to complex institutions.</p>
+          <div className="facet-actions">
+            <SiteLink className="facet-action" data-primary href="/ecosystem">Explore the ecosystem <span aria-hidden="true">→</span></SiteLink>
+            <a className="facet-action" href="#capabilities">How it works <span aria-hidden="true">↓</span></a>
           </div>
-        </div>
-        <div className="koa-knowledge-mark koa-crystal koa-context-panel" aria-label="Conceptual representation of a Kristal">
-          <svg viewBox="0 0 300 190" role="img" aria-labelledby="knowledge-figure"><title id="knowledge-figure">Different observations connected to one shared question</title><g stroke="currentColor" fill="none" strokeWidth="1.5"><path opacity=".35" d="M150 22 271 83 222 164 78 164 29 83Z M150 22 150 95 271 83 M29 83 150 95 78 164 M222 164 150 95"/><path d="M150 45 207 83 184 140 116 140 93 83Z M150 45 150 95 207 83 M93 83 150 95 116 140 M184 140 150 95"/><circle cx="150" cy="95" r="7" fill="var(--koa-brand-primary)"/>{[[150,22],[271,83],[222,164],[78,164],[29,83]].map(([x,y])=><circle key={`${x}-${y}`} cx={x} cy={y} r="5" fill="var(--koa-surface)"/>)}</g></svg>
-          <p className="koa-eyebrow">Shared question · Connected knowledge</p>
-        </div>
-      </section>
-
-      <section id="capabilities" className="koa-home-section" aria-labelledby="parcours-title">
-        <div className="koa-home-section-inner">
-          <h2 id="parcours-title">Where would you like to begin?</h2>
-          <div className="koa-grid">
-            <SiteLink href="/technology/kristal" className="koa-reference-card" id="understand">
-              <Gem size={28} aria-hidden="true" />
-              <h3>Where does this idea come from?</h3>
-              <p>In a Kristal, an idea stays connected to its sources, the corrections made along the way and the questions still open.</p>
-              <span className="koa-card-link">The Kristal model <b aria-hidden="true">↗</b></span>
-            </SiteLink>
-            <SiteLink href="/learning-and-culture#learning" className="koa-reference-card" id="learn">
-              <BookOpen size={28} aria-hidden="true" />
-              <h3>What do we learn by practising together?</h3>
-              <p>Two people know different ways to do the same thing. Trying them side by side reveals what each method makes possible.</p>
-              <span className="koa-card-link">Learning pathways <b aria-hidden="true">↗</b></span>
-            </SiteLink>
-            <SiteLink href="/ecosystem/functional-chains/FC-07" className="koa-reference-card" id="choose">
-              <Network size={28} aria-hidden="true" />
-              <h3>How do we decide together?</h3>
-              <p>The decision workflow shows how a group compares options and records the reasons for its choice.</p>
-              <span className="koa-card-link">The decision workflow <b aria-hidden="true">↗</b></span>
-            </SiteLink>
-          </div>
-        </div>
-      </section>
-
-      <section id="exemple" className="koa-mineral koa-signature" aria-labelledby="case-title">
-        <div className="koa-home-intro">
-          <div>
-            <p className="koa-eyebrow">An illustrative scenario</p>
-            <h2 id="case-title">What should grow in the neighbourhood garden?</h2>
-            <p>In spring, neighbours are weighing an orchard against a vegetable garden. One has known the plot for twenty years. Another has just spent his first winter there. What comes into view when they put their observations together?</p>
-            <SiteLink className="koa-button" href="https://koaliscenariomosaic.netlify.app/">More scenarios <span aria-hidden="true">↗</span></SiteLink>
-          </div>
-          <ol className="koa-home-steps">
-            <li><div><h3>The observations come together</h3><p>One neighbour records the hours of shade. A gardener brings soil readings. Each observation keeps its date and source.</p></div></li>
-            <li><div><h3>An option emerges</h3><p>The group overlays the readings with neighbours’ recollections of flooding. A sunny strip stays dry in spring. They propose trying a vegetable bed there.</p></div></li>
-            <li><div><h3>The findings crystallize</h3><p>The group brings the map, the accounts and the proposal together in a Kristal. One question stays open. Will that strip hold enough moisture in August?</p></div></li>
+          <p className="gateway-independence"><ShieldCheck size={19} aria-hidden="true" /><span><strong>Not an AI.</strong> The core is designed to work without AI, with local and offline deployment paths and human authority.</span></p>
+        </FacetHeroCopy>
+        <div className="gateway-loop" aria-labelledby="loop-title">
+          <div className="gateway-loop-heading"><FacetEyebrow>The operating cycle</FacetEyebrow><h2 id="loop-title">From understanding to action.</h2></div>
+          <ol className="gateway-loop-list">
+            <li><FacetTileIcon><Gem size={23} aria-hidden="true" /></FacetTileIcon><div><strong>Know.</strong><p>Make evidence, context and uncertainty explicit.</p></div></li>
+            <li><FacetTileIcon><Users size={23} aria-hidden="true" /></FacetTileIcon><div><strong>Choose.</strong><p>Deliberate and decide under visible rules.</p></div></li>
+            <li><FacetTileIcon><Workflow size={23} aria-hidden="true" /></FacetTileIcon><div><strong>Act.</strong><p>Coordinate responsibilities, work and results.</p></div></li>
+            <li><FacetTileIcon><BookOpen size={23} aria-hidden="true" /></FacetTileIcon><div><strong>Remember.</strong><p>Preserve what happened and what was learned.</p></div></li>
           </ol>
+          <p className="gateway-loop-return"><span aria-hidden="true">↺</span> What we learn informs the next cycle.</p>
+        </div>
+      </FacetHero>
+
+      <section id="capabilities" className="koa-home-section" aria-labelledby="capabilities-title">
+        <div className="gateway-heading"><FacetEyebrow>Four complementary capabilities</FacetEyebrow><h2 id="capabilities-title">A system for more than knowledge.</h2><p>Four ways to build collective capacity. Memory connects them; infrastructure supports them.</p></div>
+        <div className="gateway-pillars">
+          <FacetSurface id="understand" className="gateway-pillar">
+            <FacetTileIcon><Gem size={24} aria-hidden="true" /></FacetTileIcon><FacetEyebrow>01 · Knowledge</FacetEyebrow><h3>Structure knowledge</h3><p>Keep sources, evidence, uncertainty, relationships and corrections together so knowledge can be examined, shared and reused.</p><p className="gateway-systems">Kristal · SenTient · Konstellation</p><SiteLink className="gateway-link" href="/technology/kristal">Explore Kristal <span aria-hidden="true">→</span></SiteLink>
+          </FacetSurface>
+          <FacetSurface id="choose" className="gateway-pillar">
+            <FacetTileIcon><Users size={24} aria-hidden="true" /></FacetTileIcon><FacetEyebrow>02 · Collective intelligence</FacetEyebrow><h3>Deliberate and choose</h3><p>Bring different perspectives and expertise into explicit decision processes. Inspect the reasoning, rules and limits of a choice without replacing legitimate human authority.</p><p className="gateway-systems">Konnaxion · ethiKos · EkoH · SmartVote</p><SiteLink className="gateway-link" href="/platforms/konnaxion">Explore collective intelligence <span aria-hidden="true">→</span></SiteLink><SiteLink className="gateway-link" href="/ecosystem/functional-chains/FC-07">Decision workflow <span aria-hidden="true">→</span></SiteLink>
+          </FacetSurface>
+          <FacetSurface id="act" className="gateway-pillar">
+            <FacetTileIcon><Workflow size={24} aria-hidden="true" /></FacetTileIcon><FacetEyebrow>03 · Coordinated action</FacetEyebrow><h3>Organize and act</h3><p>Turn intentions into responsibilities, tasks, workflows and follow-through. Keep roles, exceptions and operational memory available as teams change.</p><p className="gateway-systems">Orgo · Koali · Interaction Kernel</p><SiteLink className="gateway-link" href="/platforms/orgo">Explore Orgo <span aria-hidden="true">→</span></SiteLink><SiteLink id="respond" className="gateway-link" href="/ecosystem/functional-chains/FC-08">Operations workflow <span aria-hidden="true">→</span></SiteLink>
+          </FacetSurface>
+          <FacetSurface id="publish" className="gateway-pillar">
+            <FacetTileIcon><GraduationCap size={24} aria-hidden="true" /></FacetTileIcon><FacetEyebrow>04 · Transmission</FacetEyebrow><h3>Teach, publish and share</h3><p>Give knowledge forms people can learn from, teach, read and adapt. Develop multilingual expressions, learning pathways and portable editions.</p><p className="gateway-systems">Ékole · UCKK · SemantiK Architect · BoKristal</p><SiteLink className="gateway-link" href="/learning-and-culture">Explore learning and publishing <span aria-hidden="true">→</span></SiteLink><SiteLink id="learn" className="gateway-link" href="/learning-and-culture#learning">Learning pathways <span aria-hidden="true">→</span></SiteLink>
+          </FacetSurface>
         </div>
       </section>
 
-      <section className="koa-mineral" aria-label="Further reading">
-        <div className="koa-home-section-inner">
-          <h2>Elsewhere in kOA</h2>
-          <nav className="koa-action-row" aria-label="kOA resources">
-            <SiteLink className="koa-button" href="/initiative">The initiative</SiteLink>
-            <SiteLink className="koa-button" href="/connections">Ecosystem map</SiteLink>
-            <SiteLink className="koa-button" href="/evidence">Evidence and tests</SiteLink>
-            <SiteLink className="koa-button" href="/reading">Reading library</SiteLink>
-            <SiteLink className="koa-button" href="/play">Audio and video</SiteLink>
-          </nav>
-          <details className="koa-home-directory">
-            <summary>All kOA capabilities</summary>
-            <nav className="koa-grid" aria-label="All capabilities">
-              <SiteLink href="/technology/kristal">Tracing a source</SiteLink>
-              <SiteLink href="/learning-and-culture#learning">Learning and sharing</SiteLink>
-              <SiteLink id="create" href="/platforms/konnaxion">Creating together</SiteLink>
-              <SiteLink href="/ecosystem/functional-chains/FC-07">Making decisions together</SiteLink>
-              <SiteLink id="act" href="/platforms/orgo">Organizing work</SiteLink>
-              <SiteLink id="respond" href="/ecosystem/functional-chains/FC-08">Coordinating a response</SiteLink>
-              <SiteLink id="remember" href="/evidence">Documenting results</SiteLink>
-              <SiteLink id="publish" href="/learning-and-culture#publishing">Publishing and distribution</SiteLink>
-            </nav>
-          </details>
-          <p className="koa-muted text-sm mt-6">A creation by King Klown</p>
+      <FacetSurface id="autonomy" className="gateway-autonomy" aria-labelledby="autonomy-title">
+        <div className="gateway-heading"><FacetEyebrow>Built for autonomy</FacetEyebrow><h2 id="autonomy-title">No AI required. No single point of authority.</h2><p>kOA is an architecture of explicit structures, protocols and responsibilities, not a generative model. AI tools may assist where appropriate; they are optional, replaceable and not the source of authority.</p></div>
+        <div className="gateway-principles">
+          <div><Cpu aria-hidden="true" size={22}/><h3>AI-independent core</h3><p>Knowledge, rules and workflows are designed to remain useful without a model.</p></div>
+          <div><WifiOff aria-hidden="true" size={22}/><h3>Local and offline</h3><p>Local deployment and offline operation are design requirements. Network services and synchronization still need connectivity.</p></div>
+          <div><ShieldCheck aria-hidden="true" size={22}/><h3>Human-governed</h3><p>Explicit permissions, roles and decision rules preserve accountable human authority.</p></div>
+          <div><Layers aria-hidden="true" size={22}/><h3>Portable and modular</h3><p>Shared interfaces, separate authority, portable knowledge and local autonomy.</p></div>
+        </div>
+        <p className="gateway-note">Availability and offline coverage depend on the component, version and deployment profile. <SiteLink href="/evidence">Review evidence and qualification status.</SiteLink></p>
+      </FacetSurface>
+
+      <section className="koa-home-section" aria-labelledby="transmission-title">
+        <div className="gateway-heading"><FacetEyebrow>Knowledge must reach people</FacetEyebrow><h2 id="transmission-title">Learning, publication and cultural transmission.</h2><p>The ecosystem is not only a place to produce knowledge. It develops ways to make that knowledge accessible, understandable and reusable.</p></div>
+        <div className="gateway-transmission">
+          <FacetSurface className="gateway-channel"><FacetTileIcon><GraduationCap aria-hidden="true" size={24}/></FacetTileIcon><h3>Ékole</h3><p>A learning engine for structured pathways and reusable educational materials, separate from the authority that approves curricula.</p><SiteLink className="gateway-link" href="/learning-and-culture#learning">Learning engine and content <span aria-hidden="true">→</span></SiteLink></FacetSurface>
+          <FacetSurface className="gateway-channel"><FacetTileIcon><Library aria-hidden="true" size={24}/></FacetTileIcon><h3>UCKK</h3><p>King Klown Univers-City provides a Moodle-based environment for courses, challenges, assemblies and educational resources.</p><SiteLink className="gateway-link" href={UNIVERSITY_URL}>Open Univers-City <span aria-hidden="true">↗</span></SiteLink></FacetSurface>
+          <FacetSurface className="gateway-channel"><FacetTileIcon><BookOpen aria-hidden="true" size={24}/></FacetTileIcon><h3>Publishing and language</h3><p>SemantiK Architect explores structured multilingual expression. BoKristal is a prototype for portable reading editions.</p><SiteLink className="gateway-link" href="/technology/architect">SemantiK Architect <span aria-hidden="true">→</span></SiteLink><SiteLink className="gateway-link" href="/reading">Reading library <span aria-hidden="true">→</span></SiteLink></FacetSurface>
         </div>
       </section>
+
+      <FacetSurface id="applications" className="gateway-applications" aria-labelledby="applications-title">
+        <div className="gateway-heading"><FacetEyebrow>Across scales and domains</FacetEyebrow><h2 id="applications-title">Different contexts. A common operating logic.</h2><p>From a temporary team to a permanent institution, the same principles can support different responsibilities and governance models. These are intended application contexts, not claims of deployment or scale already demonstrated.</p></div>
+        <div className="gateway-contexts">
+          <div><Users size={22} aria-hidden="true"/><h3>Communities &amp; groups</h3><p>Organize around shared goals and preserve collective experience.</p></div>
+          <div><Building2 size={22} aria-hidden="true"/><h3>Organizations &amp; businesses</h3><p>Retain expertise, make responsibilities explicit and coordinate work.</p></div>
+          <div><Network size={22} aria-hidden="true"/><h3>Research &amp; institutions</h3><p>Trace evidence, support deliberation and improve institutional continuity.</p></div>
+          <div><Globe size={22} aria-hidden="true"/><h3>Education &amp; culture</h3><p>Make learning and creative collaboration accessible and reusable.</p></div>
+        </div>
+        <div className="facet-actions"><SiteLink className="facet-action" data-primary href={MOSAIC_URL}>Explore Scenario Mosaic <span aria-hidden="true">↗</span></SiteLink><SiteLink id="create" className="facet-action" href="/platforms/konnaxion">Collaborative spaces <span aria-hidden="true">→</span></SiteLink></div>
+        <details id="exemple" className="gateway-example"><summary>A simple worked example: a neighbourhood garden</summary><p>In spring, neighbours weigh an orchard against a vegetable garden. One has known the plot for twenty years; another has just spent his first winter there.</p><ol><li>Record shade and soil readings with dates and sources.</li><li>Compare the readings with neighbours’ accounts of flooding and propose a trial vegetable bed.</li><li>Preserve the map, accounts and proposal in a Kristal. Keep the question of moisture in August open.</li></ol><p>This illustrative scenario shows a small part of the operating cycle. It does not define the scale or scope of kOA.</p></details>
+      </FacetSurface>
+
+      <section className="koa-home-section" aria-labelledby="initiative-title">
+        <div className="gateway-heading"><FacetEyebrow>The wider initiative</FacetEyebrow><h2 id="initiative-title">Beyond the digital ecosystem.</h2><p>kOA is also a media, cultural and infrastructure initiative. Its software is one part of a broader effort to make knowledge useful and accessible.</p></div>
+        <div className="gateway-branches">
+          <SiteLink href="/ecosystem" className="facet-destination"><FacetTileIcon><Layers aria-hidden="true" size={24}/></FacetTileIcon><h3>Digital ecosystem</h3><p>Systems, protocols, collaboration and execution.</p><span className="facet-destination-foot">Architecture <ArrowRight size={16} aria-hidden="true"/></span></SiteLink>
+          <SiteLink href="/learning-and-culture" className="facet-destination"><FacetTileIcon><BookOpen aria-hidden="true" size={24}/></FacetTileIcon><h3>Knowledge &amp; education</h3><p>Learning, publication and reusable knowledge.</p><span className="facet-destination-foot">Explore <ArrowRight size={16} aria-hidden="true"/></span></SiteLink>
+          <SiteLink href="/play" className="facet-destination"><FacetTileIcon><Globe aria-hidden="true" size={24}/></FacetTileIcon><h3>Culture &amp; media</h3><p>Stories, music, performance and creative expression.</p><span className="facet-destination-foot">Watch &amp; listen <ArrowRight size={16} aria-hidden="true"/></span></SiteLink>
+          <SiteLink href="/infrastructures" className="facet-destination"><FacetTileIcon><Building2 aria-hidden="true" size={24}/></FacetTileIcon><h3>Infrastructure</h3><p>Kin City, Kristal Farms and resilient settings for cooperation.</p><span className="facet-destination-foot">Explore projects <ArrowRight size={16} aria-hidden="true"/></span></SiteLink>
+        </div>
+      </section>
+
+      <FacetSurface id="remember" className="gateway-evidence" aria-labelledby="evidence-title">
+        <div className="gateway-heading"><FacetEyebrow>Evidence and participation</FacetEyebrow><h2 id="evidence-title">Explore what exists, what is being tested, and what is proposed.</h2><p>Specifications, prototypes, scoped tests and deployed services are different forms of evidence. The public documentation distinguishes them so that claims can be inspected and challenged.</p></div>
+        <nav className="facet-actions" aria-label="Further reading"><SiteLink className="facet-action" data-primary href="/evidence">Evidence and status <span aria-hidden="true">→</span></SiteLink><SiteLink className="facet-action" href="/connections">Ecosystem map</SiteLink><SiteLink className="facet-action" href="/initiative">The initiative</SiteLink><SiteLink className="facet-action" href="/links">Get in touch</SiteLink></nav>
+        <p className="gateway-note">A creation by King Klown</p>
+      </FacetSurface>
     </main>
   );
 }

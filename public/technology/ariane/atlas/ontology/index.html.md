@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/technology/ariane/atlas/ontology/index.html.md
 > Route: /technology/ariane/atlas/ontology
 > Source: app\technology\ariane\atlas\ontology\page.mdx
-> Generated: 2026-12-06T14:30:57.608Z
+> Generated: 2026-12-07T16:01:33.368Z
 
 [Open the HTML page](https://initkoa.org/technology/ariane/atlas/ontology)
 

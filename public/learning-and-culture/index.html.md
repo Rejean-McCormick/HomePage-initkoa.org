@@ -4,40 +4,48 @@
 > Markdown mirror: https://initkoa.org/learning-and-culture/index.html.md
 > Route: /learning-and-culture
 > Source: app\learning-and-culture\page.tsx
-> Generated: 2026-12-06T14:30:57.608Z
+> Generated: 2026-12-07T16:01:33.368Z
 
 [Open the HTML page](https://initkoa.org/learning-and-culture)
 
-Learning & Culture
+Transmission Knowledge must reach people.
 
-Explore how people can learn a skill, share a method, publish a result or take part in a creative project.
+Learning, publishing and culture are fundamental parts of kOA. Knowledge becomes more useful when people can understand it, practise it, teach it and carry it into other contexts.
 
-Learn and practise
+Learning environments
 
-Ékole is a learning engine. KonnectED is the learning and skills area within Konnaxion. Kin City is a virtual-city prototype exploring how people could navigate these kinds of experiences.
+Ékole is a learning engine. KonnectED is the learning and skills area within Konnaxion. Kin City is a virtual-city prototype exploring how people could navigate learning and civic experiences.
 
-Find Ékole and its learning tools in the catalog
+Ékole
 
-Explore Konnaxion and KonnectED
+Structured learning pathways, with reusable content packs including Québec and Pastorale. The engine is separate from curricular authority.
 
-Read about the Kin City prototype
+Find Ékole in the catalog → Konnaxion and KonnectED →
+UCKK — King Klown Univers-City
 
-Publish and pass on what you learn
+Moodle-based courses, challenges, assemblies and educational resources. Some areas may require sign-in.
 
-King Klown Univers-City is the Moodle-based environment for courses, challenges, assemblies and educational resources. Spek and SemantiK Architect address different parts of publishing structured material and expressing it in human languages.
+Open Univers-City ↗ Kin City prototype →
 
-Open King Klown Univers-City (some areas may require sign-in)
+Publishing and language
 
-Browse published reading material
+Knowledge can take different forms while retaining its provenance and meaning. Spek and SemantiK Architect address different parts of publishing structured material and expressing it in human languages.
 
-Read about structured multilingual rendering
+Structured editions
 
-Explore King Klown and Kréature
+BoKristal is a prototype for portable local reading and distribution of authorized Kristal projections. It does not replace the canonical knowledge source.
 
-King Klown uses stories, music and performance to make difficult ideas easier to approach. Kréature lets readers enter through story, practical method or technical anatomy. From there, explore a learning or project space to see where the ideas can be put to use.
+Browse published reading material → Explore publishing tools →
+SemantiK Architect
 
-Read the Kréature guide
+Research and engineering toward structured multilingual expression, preserving meaning, context and nuance. Language quality and integration must be qualified rather than assumed.
 
-Watch & listen
+Explore the language architecture →
 
-Find the King Klown channels
+Culture and media King Klown and Kréature
+
+Stories, music and performance help people approach difficult ideas. Kréature lets readers enter through story, practical method or technical anatomy, then explore learning or project spaces.
+
+Kréature guide Watch & listen Channels
+
+These platforms and prototypes have distinct qualification and access conditions. Review evidence and status.

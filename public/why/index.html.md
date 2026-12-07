@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/why/index.html.md
 > Route: /why
 > Source: app\why\page.tsx
-> Generated: 2026-12-06T14:30:57.608Z
+> Generated: 2026-12-07T16:01:33.368Z
 
 [Open the HTML page](https://initkoa.org/why)
 
@@ -14,7 +14,7 @@ Why this exists
 
 We live in a paradox: information is abundant , yet our ability to turn it into
 coordinated action stays weak. kOA is an attempt to close the loop:
-knowledge → deliberation → decisions → execution → institutional memory —with governance-grade
+knowledge → deliberation → decisions → execution → institutional memory —with explicit design requirements for auditability, offline capability and resistance to capture. These requirements need qualification in each deployment.
 
 Explore the ecosystem →
 
@@ -43,7 +43,7 @@ Memory resets — each cycle re-learns the same lessons; institutions forget.
 
 The response: a Sociotechnical Operating System
 
-kOA is built as an operating layer (not “just a platform”): the fusion of
+kOA is designed as an operating layer (not “just a platform” or an AI): the combination of
 technology + governance + operational workflow . A sociotechnical OS must be able to answer,
 
 What is true enough to act on?
@@ -55,6 +55,12 @@ How do we decide without erasing legitimacy or competence?
 How do decisions become tasks, escalation, closure, and memory?
 
 How do we audit the whole chain later?
+
+AI independence and transmission
+
+The core is designed to operate without a generative AI model. Optional AI tools may assist, but explicit rules, human authority and portable knowledge remain essential. Learning, education, language and publication are also part of the cycle: knowledge must be understandable and reusable by others.
+
+Explore learning, publishing and culture .
 
 The design constraints (non-negotiables)
 

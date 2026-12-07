@@ -10,5 +10,14 @@ assert.ok(!Object.hasOwn(tokens.systems,'kor')&&!Object.hasOwn(tokens.systems,'h
 const page=readFileSync(new URL('../app/page.tsx',import.meta.url),'utf8');
 const layout=readFileSync(new URL('../app/layout.tsx',import.meta.url),'utf8');
 assert.ok(!page.includes('atelier.css')&&!page.includes('atelier-'));
-for(const name of ['tokens.css','primitives.css','reference.css','site.css'])assert.ok(layout.includes('design/'+name));
-console.log('Ambient UI vendored integrity, palette scope and root imports passed.');
+for(const name of ['tokens.css','primitives.css','reference.css','site.css','facet-shared.css','facet-host.css'])assert.ok(layout.includes('design/'+name));
+assert.equal(manifest.visualVersion,'0.8.0');
+assert.ok(!page.includes('<FacetKristal') && !page.includes('knowledge-figure'));
+assert.ok(page.includes('gateway-loop') && page.includes('Not an AI.'));
+const knowledge = page.match(/<FacetSurface id="understand"[\s\S]*?<\/FacetSurface>/)?.[0];
+assert.ok(knowledge?.includes('className="gateway-pillar"') && knowledge.includes('<FacetTileIcon><Gem size={24}'), 'Knowledge must use the common pillar icon');
+assert.ok(!page.includes('kristal-simple.webp') && !knowledge.includes('<figure') && !knowledge.includes('<Image') && !knowledge.includes('<img'), 'No crystal illustration in the knowledge pillar');
+assert.ok(layout.includes('design/gateway.css'));
+for (const id of ['capabilities','understand','learn','create','choose','act','respond','remember','publish','exemple','autonomy','applications']) assert.ok(page.includes(`id="${id}"`), `Missing public anchor: ${id}`);
+assert.ok(layout.includes('koa-facet'));
+console.log('Facet vendored integrity, palette scope and root imports passed.');
