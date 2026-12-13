@@ -14,9 +14,9 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'Context Packs — AI-first reference bundles | kOA',
+  title: 'Context Packs — AI-first reference bundles | kOA Digital Ecosystem',
   description:
-    'Context packs meant to be loaded into AI systems first: for understanding, validating, and steering conversations around kOA systems and general design principles.',
+    'Context packs meant to be loaded into AI systems first: for understanding, validating, and steering conversations around ecosystem systems and general design principles.',
   alternates: { canonical: '/technology/context-packs' },
 };
 
@@ -97,7 +97,7 @@ const PRESENTATION: Record<string, PackPresentation> = {
     title: 'kOA Digital Ecosystem Context Pack',
     scope: 'Architecture and contracts',
     description:
-      'System-level architecture, artifact contracts, workflow boundaries, distribution, and integration across the kOA ecosystem.',
+      'System-level architecture, artifact contracts, workflow boundaries, distribution, and integration across the kOA Digital Ecosystem.',
   },
   'koa-linux': {
     title: 'kOA Linux Context Pack',
@@ -331,16 +331,17 @@ export default function ContextPacksPage() {
         </div>
       </section>
 
+      <p className="mb-4"><a className="underline" href="/research">December 2026 research programme and institutional overview</a></p>
       <PackSection
-        title="kOA system packs"
-        description="These packs are generated from the retained public repositories and related kOA systems."
+        title="Digital Ecosystem system packs"
+        description="These source-attributed packs preserve the documentation of their respective repositories. For current public positioning, see the December 2026 research programme."
         packs={systemPacks}
       />
 
       {generalPacks.length > 0 ? (
         <PackSection
           title="General packs"
-          description="Broader operating frames that are not tied to one specific kOA repository."
+          description="Broader operating frames that are not tied to one specific ecosystem repository."
           packs={generalPacks}
         />
       ) : null}

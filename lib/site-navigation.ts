@@ -6,7 +6,7 @@ export const AUDIT_MAP_URL =
   "https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/?lang=en#cartographie";
 export const SITE_TITLE = "kOA — Knowledge in Common";
 export const SITE_DESCRIPTION =
-  "A sociotechnical operating system for collective action: knowledge, judgment, coordinated work and transmission, with an AI-independent core.";
+  "The kOA Initiative: the kOA Digital Ecosystem, political and institutional proposals, the King Klown Universe and related projects.";
 
 export const capabilities = [
   { id: "understand", title: "Find & understand", description: "Follow a claim back to its sources and see what is still uncertain.", href: "/technology/kristal", link: "Explore Kristal" },
@@ -26,13 +26,13 @@ export const navigation = [
     { label: "Applications and contexts", href: "/#applications", keywords: "organizations institutions communities research education" },
     { label: "Koali Scenario Mosaic", href: MOSAIC_URL, keywords: "scenarios examples webby" },
   ] },
-  { label: "Ecosystem", href: "/ecosystem", links: [
+  { label: "kOA Digital Ecosystem", href: "/ecosystem", links: [
     { label: "Systems and responsibilities", href: "/ecosystem", keywords: "architecture owners" },
     { label: "Ecosystem Connections", href: "/connections", keywords: "koa graph cartography bridge aliases relationships journeys audit applications evidence directory" },
     { label: "Functional chains", href: "/ecosystem/functional-chains", keywords: "target design contracts" },
     { label: "Platforms", href: "/platforms", keywords: "konnaxion orgo" },
     { label: "Technology catalog", href: "/technology", keywords: "kristal semantik language software" },
-    { label: "Infrastructures", href: "/infrastructures", keywords: "offline energy local computing" },
+    { label: "Research programme", href: "/research", keywords: "research engineering partnerships" },
   ] },
   { label: "Learning & Culture", href: "/learning-and-culture", links: [
     { label: "Learning and publishing", href: "/learning-and-culture", keywords: "learn publish ekole education" },
@@ -43,11 +43,13 @@ export const navigation = [
     { label: "Kréature", href: "/learning-and-culture#kreature", keywords: "king klown myth story French" },
     { label: "Watch & Listen", href: "/play", keywords: "videos music media play" },
   ] },
-  { label: "Research & Proposals", href: "/initiatives", links: [
-    { label: "The kOA Initiative", href: "/initiative", keywords: "original vision philosophy operating loop manifesto sociotechnical infrastructure" },
-    { label: "Why kOA?", href: "/why", keywords: "mission principles" },
-    { label: "Research", href: "/research", keywords: "hypotheses pi" },
+  { label: "Initiative & Proposals", href: "/initiatives", links: [
+    { label: "The kOA Initiative", href: "/initiative", keywords: "initiative technology politics king klown culture" },
+    { label: "Why the Digital Ecosystem?", href: "/why", keywords: "mission principles" },
+    { label: "Research & partnerships", href: "/research", keywords: "engineering sovereignty knowledge human collective capacity research dossiers" },
     { label: "Civic Governance Proposal", href: "/initiatives/civic-governance", keywords: "constitution governance" },
+    { label: "Infrastructures", href: "/infrastructures", keywords: "offline energy local computing" },
+    { label: "Pi Theory", href: "/research/pi-theory", keywords: "philosophy metaphysics" },
     { label: "Kristal Farms", href: "/infrastructures/kristal-farms", keywords: "renewable remote compute energy" },
     { label: "Ukraine Peace Plan", href: "/initiatives/ukraine-peace-plan", keywords: "freeze vote rebuild proposal" },
   ] },

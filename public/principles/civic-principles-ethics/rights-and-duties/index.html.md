@@ -3,8 +3,8 @@
 > Canonical HTML: https://initkoa.org/principles/civic-principles-ethics/rights-and-duties
 > Markdown mirror: https://initkoa.org/principles/civic-principles-ethics/rights-and-duties/index.html.md
 > Route: /principles/civic-principles-ethics/rights-and-duties
-> Source: app\principles\civic-principles-ethics\rights-and-duties\page.js
-> Generated: 2026-12-07T16:01:33.368Z
+> Source: app/principles/civic-principles-ethics/rights-and-duties/page.js
+> Generated: 2026-12-13T12:33:26.473Z
 
 [Open the HTML page](https://initkoa.org/principles/civic-principles-ethics/rights-and-duties)
 

@@ -3,8 +3,8 @@
 > Canonical HTML: https://initkoa.org/platforms/konnaxion/konnected/kintsugi
 > Markdown mirror: https://initkoa.org/platforms/konnaxion/konnected/kintsugi/index.html.md
 > Route: /platforms/konnaxion/konnected/kintsugi
-> Source: app\platforms\konnaxion\konnected\kintsugi\page.mdx
-> Generated: 2026-12-07T16:01:33.368Z
+> Source: app/platforms/konnaxion/konnected/kintsugi/page.mdx
+> Generated: 2026-12-13T12:33:26.473Z
 
 [Open the HTML page](https://initkoa.org/platforms/konnaxion/konnected/kintsugi)
 

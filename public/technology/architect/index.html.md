@@ -3,8 +3,8 @@
 > Canonical HTML: https://initkoa.org/technology/architect
 > Markdown mirror: https://initkoa.org/technology/architect/index.html.md
 > Route: /technology/architect
-> Source: app\technology\architect\page.mdx
-> Generated: 2026-12-07T16:01:33.368Z
+> Source: app/technology/architect/page.mdx
+> Generated: 2026-12-13T12:33:26.473Z
 
 [Open the HTML page](https://initkoa.org/technology/architect)
 
@@ -14,9 +14,9 @@
 
 > Cette présentation décrit une version de l’architecture. Pour l’état actuel du moteur, les limites et ses contrats de lecture, consulter le dépôt SemantiK Architect (https://github.com/Rejean-McCormick/SemantiK-Architect).
 
-**Semantik Architect** is a deterministic multilingual rendering and natural-language generation layer for structured knowledge.
+**SemantiK Architect** is a deterministic multilingual rendering and natural-language generation layer for structured knowledge.
 
-It can be used as a general **rule-based NLG toolkit** for structured data, with inspiration from **Abstract Wikipedia** and **Wikifunctions**. In the kOA ecosystem, it also acts as the rendering surface for **Kristal v5**: turning structured, scoped, traceable knowledge into readable multilingual text without flattening uncertainty, authority, or disagreement.
+It can be used as a general **rule-based NLG toolkit** for structured data, with inspiration from **Abstract Wikipedia** and **Wikifunctions**. In the kOA Digital Ecosystem, it also acts as the rendering surface for structured Kristal knowledge: turning structured, scoped, traceable knowledge into readable multilingual text without flattening uncertainty, authority, or disagreement.
 
 Its job is not to invent facts.
 

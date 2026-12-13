@@ -3,12 +3,12 @@
 > Canonical HTML: https://initkoa.org/technology/kristal/what-it-does
 > Markdown mirror: https://initkoa.org/technology/kristal/what-it-does/index.html.md
 > Route: /technology/kristal/what-it-does
-> Source: app\technology\kristal\what-it-does\page.mdx
-> Generated: 2026-12-07T16:01:33.368Z
+> Source: app/technology/kristal/what-it-does/page.mdx
+> Generated: 2026-12-13T12:33:26.473Z
 
 [Open the HTML page](https://initkoa.org/technology/kristal/what-it-does)
 
-"Kristal turns structured epistemic work into portable, verifiable artifacts that preserve provenance, certainty, authority, scope, and reader-policy labels across the kOA ecosystem.",
+"Kristal turns structured epistemic work into portable, verifiable artifacts that preserve provenance, certainty, authority, scope, and reader-policy labels across the kOA Digital Ecosystem.",
 
 # Kristal — What it does
 
@@ -72,7 +72,7 @@ This makes disagreement easier to locate, inspect, and resolve.
 
 ### 3) An offline-capable runtime surface
 
-In kOA, many important contexts are degraded:
+In kOA Digital Ecosystem, many important contexts are degraded:
 
 * crisis response;
 * fieldwork;
@@ -105,7 +105,7 @@ This is the core of Kristal v5.
 
 A Kristal may be signed, content-addressed, queryable, and portable while still containing assertions that are hypothetical, disputed, fictional, mythological, low-certainty, rejected by one authority channel, recognized by another, or hidden by a reader policy.
 
-## Where Kristals appear in kOA
+## Where Kristals appear in kOA Digital Ecosystem
 
 Kristals are a shared substrate beneath multiple layers.
 

@@ -14,7 +14,7 @@ export default function PrinciplesPage() {
       <h1 className="text-4xl font-bold mb-6">Principles</h1>
 
       <p className="text-xl text-gray-600 mb-6">
-        These principles guide how the kOA ecosystem is designed, governed, and communicated.
+        These principles present philosophical, civic and cultural commitments explored within the kOA Initiative.
       </p>
 
       <div className="mb-10 max-w-3xl space-y-4 text-gray-700">

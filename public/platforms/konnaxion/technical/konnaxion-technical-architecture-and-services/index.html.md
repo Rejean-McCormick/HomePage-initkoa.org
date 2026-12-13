@@ -3,8 +3,8 @@
 > Canonical HTML: https://initkoa.org/platforms/konnaxion/technical/konnaxion-technical-architecture-and-services
 > Markdown mirror: https://initkoa.org/platforms/konnaxion/technical/konnaxion-technical-architecture-and-services/index.html.md
 > Route: /platforms/konnaxion/technical/konnaxion-technical-architecture-and-services
-> Source: app\platforms\konnaxion\technical\konnaxion-technical-architecture-and-services\page.mdx
-> Generated: 2026-12-07T16:01:33.368Z
+> Source: app/platforms/konnaxion/technical/konnaxion-technical-architecture-and-services/page.mdx
+> Generated: 2026-12-13T12:33:26.473Z
 
 [Open the HTML page](https://initkoa.org/platforms/konnaxion/technical/konnaxion-technical-architecture-and-services)
 
@@ -23,9 +23,9 @@ Use this page as the reference for development and integration work.
 
 ## 1. Platform overview
 
-### 1.1 Konnaxion’s role in kOA
+### 1.1 Konnaxion’s role in kOA Digital Ecosystem
 
-Konnaxion is the kOA platform layer for learning, deliberation, civic participation, collaboration, cultural preservation, project coordination, reputation, and decision support.
+Konnaxion is a platform in the kOA Digital Ecosystem for learning, deliberation, civic participation, collaboration, cultural preservation, project coordination, reputation, and decision support.
 
 In the Kristal v5 architecture, Konnaxion also acts as a distribution and runtime surface for Kristal artifacts.
 
@@ -41,7 +41,7 @@ Konnaxion may:
 
 Konnaxion does not decide universal truth. It distributes, activates, filters, renders, and preserves structured epistemic artifacts according to declared policies.
 
-### 1.2 kOA module map
+### 1.2 Konnaxion module map
 
 Konnaxion’s architecture is organized into six top-level modules:
 
@@ -52,7 +52,7 @@ Konnaxion’s architecture is organized into six top-level modules:
 * **Kollective Intelligence** – reputation, voting, scoring, and decision analytics
 * **System / Core** – authentication, storage, search, analytics, Kristal integration, activation, verification, and operational services
 
-Each kOA module is implemented as one or more Django apps with:
+Each Konnaxion module is implemented as one or more Django apps with:
 
 * **service code names** such as `multidimensional_scoring`, `public_consultation`, or `dynamic_weighted_vote`
 * **OLTP models** for transactional platform state
@@ -781,7 +781,7 @@ For Kristal-specific events, also include:
 
 ## 9. Summary
 
-Konnaxion is the kOA platform surface where civic learning, debate, consultation, collaboration, culture, voting, and reputation meet operational distribution.
+Konnaxion is a platform in the kOA Digital Ecosystem where civic learning, debate, consultation, collaboration, culture, voting, and reputation meet operational distribution.
 
 In the Kristal v5 ecosystem, Konnaxion is also the layer that makes structured epistemic artifacts usable:
 

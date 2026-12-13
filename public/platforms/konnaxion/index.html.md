@@ -3,8 +3,8 @@
 > Canonical HTML: https://initkoa.org/platforms/konnaxion
 > Markdown mirror: https://initkoa.org/platforms/konnaxion/index.html.md
 > Route: /platforms/konnaxion
-> Source: app\platforms\konnaxion\page.tsx
-> Generated: 2026-12-07T16:01:33.368Z
+> Source: app/platforms/konnaxion/page.tsx
+> Generated: 2026-12-13T12:33:26.473Z
 
 [Open the HTML page](https://initkoa.org/platforms/konnaxion)
 
@@ -12,17 +12,15 @@ Konnaxion
 
 Learn • Deliberate • Decide • Build • Distribute • Preserve
 
-Konnaxion is the public coordination spine of the kOA ecosystem. It brings learning,
+Konnaxion is the collaboration and deliberation platform of the kOA Digital Ecosystem. It brings learning,
 structured deliberation, collective decision interfaces, builder coordination, and durable public memory into
-one coherent civic platform.
+autonomous collaborative environments.
 
 The goal is simple: help communities move from knowledge to
 legitimate decisions to executed work and
 verifiable public memory —without turning governance into a black box.
 
-In the Kristal v5 stack, Konnaxion is the public distribution and runtime surface: it can expose Kristal
-Exchanges, Runtime Packs, reader policies, authority-scoped references, and preserved disagreement without
-pretending that every visible assertion has the same certainty, authority, or scope.
+Konnaxion Worlds provides scoped collaborative environments. Konnaxion owns participation, deliberation and finalized DecisionRecords; operational execution belongs to Orgo. Knowledge is accessed through admitted contracts and remains governed by its declared owners.
 
 In this stack, EkoH is the expertise + ethics ledger (weights + audit context),
 Smart Vote is the decision engine (modalities + readings + publication), and

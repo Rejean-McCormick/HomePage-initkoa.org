@@ -3,8 +3,8 @@
 > Canonical HTML: https://initkoa.org/technology/kristal/trust-and-provenance
 > Markdown mirror: https://initkoa.org/technology/kristal/trust-and-provenance/index.html.md
 > Route: /technology/kristal/trust-and-provenance
-> Source: app\technology\kristal\trust-and-provenance\page.mdx
-> Generated: 2026-12-07T16:01:33.368Z
+> Source: app/technology/kristal/trust-and-provenance/page.mdx
+> Generated: 2026-12-13T12:33:26.473Z
 
 [Open the HTML page](https://initkoa.org/technology/kristal/trust-and-provenance)
 
@@ -89,7 +89,7 @@ Validated does not always mean “maximum certainty.” It means the assertion s
 
 ## Trust is not one global score
 
-kOA does not assume one universal truth authority.
+kOA Digital Ecosystem does not assume one universal truth authority.
 
 Instead, trust is **scoped**, **plural**, and **policy-driven**.
 

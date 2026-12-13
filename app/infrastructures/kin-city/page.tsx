@@ -5,7 +5,7 @@ import { ArrowRight, Map, Box, Users, Shield, Cpu, Construction } from 'lucide-r
 
 export const metadata = {
   title: 'Kin City – The Virtual Interface',
-  description: 'A living, breathing virtual city where the Mouvement Koa ecosystem comes to life.',
+  description: 'A virtual-city prototype within the kOA Initiative.',
 };
 
 export default function KinCityPage() {

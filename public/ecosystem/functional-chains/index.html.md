@@ -3,8 +3,8 @@
 > Canonical HTML: https://initkoa.org/ecosystem/functional-chains
 > Markdown mirror: https://initkoa.org/ecosystem/functional-chains/index.html.md
 > Route: /ecosystem/functional-chains
-> Source: app\ecosystem\functional-chains\page.tsx
-> Generated: 2026-12-07T16:01:33.368Z
+> Source: app/ecosystem/functional-chains/page.tsx
+> Generated: 2026-12-13T12:33:26.473Z
 
 [Open the HTML page](https://initkoa.org/ecosystem/functional-chains)
 

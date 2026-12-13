@@ -446,7 +446,7 @@ export function buildLlmsTxt(state) {
     "Context packs are linked here as external/static reference bundles. Their contents are not duplicated into this compact entrypoint or the generated route corpus."
   );
   lines.push(
-    "For questions about a specific kOA system, project, architecture, implementation, or repository, prefer the corresponding Context Pack as the primary technical reference."
+    "For questions about a specific kOA Digital Ecosystem system, architecture, implementation, or repository, prefer the corresponding Context Pack as the primary technical reference."
   );
   lines.push("");
   pushConfiguredResources(lines, CONTEXT_PACK_DISCOVERY_RESOURCES, config.baseUrl);

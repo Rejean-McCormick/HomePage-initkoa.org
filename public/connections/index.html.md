@@ -3,16 +3,16 @@
 > Canonical HTML: https://initkoa.org/connections
 > Markdown mirror: https://initkoa.org/connections/index.html.md
 > Route: /connections
-> Source: app\connections\page.tsx
-> Generated: 2026-12-07T16:01:33.368Z
+> Source: app/connections/page.tsx
+> Generated: 2026-12-13T12:33:26.473Z
 
 [Open the HTML page](https://initkoa.org/connections)
 
-The kOA Initiative · kOA Graph
+kOA Digital Ecosystem · kOA Graph
 
 Ecosystem Connections
 
-One directory to move between the initiative’s target architecture and the public audit’s dated application records. Search by system, functional chain, or journey.
+One directory to move between the Digital Ecosystem’s target architecture and the public audit’s dated application records. Search by system, functional chain, or journey, including documented exchanges with related projects.
 
 How to read this directory: a navigation connection is not evidence of a running integration. Target designs, reference inventories, proposed editorial mappings, and tested observations keep their original status.
 

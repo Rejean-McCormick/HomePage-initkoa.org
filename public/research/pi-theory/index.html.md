@@ -3,8 +3,8 @@
 > Canonical HTML: https://initkoa.org/research/pi-theory
 > Markdown mirror: https://initkoa.org/research/pi-theory/index.html.md
 > Route: /research/pi-theory
-> Source: app\research\pi-theory\page.mdx
-> Generated: 2026-12-07T16:01:33.368Z
+> Source: app/research/pi-theory/page.mdx
+> Generated: 2026-12-13T12:33:26.473Z
 
 [Open the HTML page](https://initkoa.org/research/pi-theory)
 
@@ -53,4 +53,4 @@ We propose **Immanent Causality**: The structure of reality is built into the st
 
 > "From the cut, a sequence unfolds."
 
-Pi Theory serves as the **Metaphysical Kernel** of the kOA project. It suggests that the universe is not random, but oriented towards complexity, connection, and "Good." It bridges the gap between the cold logic of the machine and the warm intuition of the mystic.
+Pi Theory is a metaphysical exploration within the wider kOA Initiative. It suggests that the universe is not random, but oriented towards complexity, connection, and "Good." It bridges the gap between the cold logic of the machine and the warm intuition of the mystic.

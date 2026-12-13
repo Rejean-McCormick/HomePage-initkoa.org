@@ -102,14 +102,15 @@ export default function AboutPage() {
 
       <hr className="my-8 border-slate-200" />
 
-      <h2>What I’m building (kOA)</h2>
+      <h2>What I’m building — the kOA Initiative</h2>
       <p>
-        kOA is built around a closed operational loop: <strong>learn → deliberate → decide → execute → preserve</strong>.
+        The kOA Digital Ecosystem supports the collective capacity cycle: <strong>know → choose → act → remember</strong>.
         The goal is not “more content” or “more AI”, but <strong>legitimate decisions</strong> that can be audited,
         and <strong>reliable execution</strong> that still works under real constraints (outages, low connectivity, offline).
       </p>
 
-      <h3>Two-layer public architecture</h3>
+      <p>The wider kOA Initiative also includes political and institutional proposals and the King Klown Universe.</p>
+      <h3>Research, technology and creative work</h3>
       <ul>
         <li>
           <strong>Operational spine</strong>: platforms, infrastructure, and governance mechanics that can be inspected,
@@ -120,8 +121,7 @@ export default function AboutPage() {
           retrievable, and reusable across tools and environments.
         </li>
         <li>
-          <strong>Cultural diffusion</strong>: narrative formats used as pedagogy and onboarding—designed to return to
-          operational clarity, not replace it.
+          <strong>King Klown Universe</strong>: artistic, narrative and cultural work.
         </li>
       </ul>
 

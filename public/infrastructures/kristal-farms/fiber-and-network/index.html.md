@@ -3,8 +3,8 @@
 > Canonical HTML: https://initkoa.org/infrastructures/kristal-farms/fiber-and-network
 > Markdown mirror: https://initkoa.org/infrastructures/kristal-farms/fiber-and-network/index.html.md
 > Route: /infrastructures/kristal-farms/fiber-and-network
-> Source: app\infrastructures\kristal-farms\fiber-and-network\page.mdx
-> Generated: 2026-12-07T16:01:33.368Z
+> Source: app/infrastructures/kristal-farms/fiber-and-network/page.mdx
+> Generated: 2026-12-13T12:33:26.473Z
 
 [Open the HTML page](https://initkoa.org/infrastructures/kristal-farms/fiber-and-network)
 

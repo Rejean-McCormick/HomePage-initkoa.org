@@ -13,7 +13,7 @@ export default function PrinciplesPage() {
       <h1 className="text-4xl font-bold mb-6">Principles</h1>
 
       <p className="text-xl text-gray-600 mb-10">
-        A small set of design commitments that guide the kOA ecosystem. Two domains are intentionally separated.
+        A map of philosophical and civic commitments explored within the kOA Initiative.
       </p>
 
       {/* CORE AXIOMS */}

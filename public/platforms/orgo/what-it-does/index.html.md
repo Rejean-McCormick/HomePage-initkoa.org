@@ -3,8 +3,8 @@
 > Canonical HTML: https://initkoa.org/platforms/orgo/what-it-does
 > Markdown mirror: https://initkoa.org/platforms/orgo/what-it-does/index.html.md
 > Route: /platforms/orgo/what-it-does
-> Source: app\platforms\orgo\what-it-does\page.mdx
-> Generated: 2026-12-07T16:01:33.368Z
+> Source: app/platforms/orgo/what-it-does/page.mdx
+> Generated: 2026-12-13T12:33:26.473Z
 
 [Open the HTML page](https://initkoa.org/platforms/orgo/what-it-does)
 
@@ -74,7 +74,7 @@ Orgo is not “another dashboard.” It replaces fragility with a system:
 
 It supports governance by making execution observable and correctable.
 
-## Where this fits in the kOA ecosystem
+## Where this fits in the kOA Digital Ecosystem
 
 - **Konnaxion**: public coordination, deliberation, knowledge, legitimacy workflows
 - **Orgo**: execution, routing, closure, durable operational memory

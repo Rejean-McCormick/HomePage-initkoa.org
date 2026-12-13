@@ -4,7 +4,7 @@ import Link from 'next/link';
 export const metadata = {
   title: 'Konnaxion — Public Coordination Platform',
   description:
-    'The public coordination spine of the kOA ecosystem: learn, deliberate, decide, build, distribute, and preserve public memory through modular civic utilities.',
+    'Collaboration, participation, deliberation and decision workflows within the kOA Digital Ecosystem.',
 };
 
 export default function KonnaxionPage() {
@@ -22,9 +22,9 @@ export default function KonnaxionPage() {
 
         <div className="prose prose-slate prose-lg text-slate-600 leading-relaxed max-w-none">
           <p>
-            Konnaxion is the <strong>public coordination spine</strong> of the kOA ecosystem. It brings learning,
+            Konnaxion is the <strong>collaboration and deliberation platform</strong> of the kOA Digital Ecosystem. It brings learning,
             structured deliberation, collective decision interfaces, builder coordination, and durable public memory into
-            one coherent civic platform.
+            autonomous collaborative environments.
           </p>
           <p>
             The goal is simple: help communities move from <strong>knowledge</strong> to{' '}
@@ -32,9 +32,7 @@ export default function KonnaxionPage() {
             <strong>verifiable public memory</strong>—without turning governance into a black box.
           </p>
           <p>
-            In the Kristal v5 stack, Konnaxion is the public distribution and runtime surface: it can expose Kristal
-            Exchanges, Runtime Packs, reader policies, authority-scoped references, and preserved disagreement without
-            pretending that every visible assertion has the same certainty, authority, or scope.
+            Konnaxion Worlds provides scoped collaborative environments. Konnaxion owns participation, deliberation and finalized DecisionRecords; operational execution belongs to Orgo. Knowledge is accessed through admitted contracts and remains governed by its declared owners.
           </p>
           <p className="text-sm">
             In this stack, <strong>EkoH</strong> is the expertise + ethics ledger (weights + audit context),{' '}

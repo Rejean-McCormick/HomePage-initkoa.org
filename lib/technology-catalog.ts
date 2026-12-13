@@ -6,7 +6,8 @@ export type TechnologyCategory =
   | 'knowledge'
   | 'learning'
   | 'creative'
-  | 'research';
+  | 'research'
+  | 'related';
 
 export type TechnologyEntry = {
   name: string;
@@ -27,7 +28,8 @@ export const TECHNOLOGY_CATEGORIES: {
   { id: 'knowledge', name: 'Knowledge & language', description: 'Structure, examine and publish knowledge with its provenance.' },
   { id: 'learning', name: 'Learning & transmission', description: 'Design courses and help people learn and share what they know.' },
   { id: 'creative', name: 'Creative tools & interfaces', description: 'Composition, stories, characters and virtual environments.' },
-  { id: 'research', name: 'Research & infrastructure', description: 'Research, prototypes and physical infrastructure projects.' },
+  { id: 'research', name: 'Research & engineering', description: 'Research, prototypes and engineering tools.' },
+  { id: 'related', name: 'Related initiative projects', description: 'King Klown Universe projects and other related initiatives.' },
 ];
 
 const GH = 'https://github.com/Rejean-McCormick/';
@@ -80,10 +82,10 @@ export const TECHNOLOGY_CATALOG: TechnologyEntry[] = [
   { name: 'Kontexte', category: 'learning', kind: 'Application', description: 'Reusable situations, adaptive roles and localized learning activities.', repository: GH + 'Kontexte' },
   { name: 'Kompose', category: 'learning', kind: 'Tool', description: 'Designs, checks and simulates learning capsules locally.', repository: GH + 'Kompose' },
   { name: 'Akor', category: 'learning', kind: 'Application', description: 'Collaborative learning missions that give learners complementary roles.', repository: GH + 'Akor' },
-  { name: 'King Klown Univers-City', category: 'learning', kind: 'Application', description: 'Moodle-based courses, challenges, assemblies, archives and educational publications.', repository: GH + 'UCKK' },
+  { name: 'King Klown Univers-City', category: 'related', kind: 'Application', description: 'King Klown Universe: Moodle-based courses, challenges, assemblies, archives and educational publications.', repository: GH + 'UCKK' },
   { name: 'Médiathèque', category: 'learning', kind: 'Application', description: 'Preserves sources, snapshots, representations and rights for media resources.', repository: GH + 'Mediatheque' },
   { name: 'Kalendar', category: 'learning', kind: 'Application', description: 'Local, private and printable family and school calendar for Québec.', repository: GH + 'Kalendar' },
-  { name: 'UCKK Ops Console', category: 'learning', kind: 'Tool', description: 'Local administration and operational tools for King Klown Univers-City.', repository: GH + 'UCKK-Ops-Console' },
+  { name: 'UCKK Ops Console', category: 'related', kind: 'Tool', description: 'Related project tooling for King Klown Univers-City; see the repository for publication and integration contracts.', repository: GH + 'UCKK-Ops-Console' },
 
   // Création : ce ne sont pas des systèmes d'autorité.
   { name: 'Kolor', category: 'creative', kind: 'Application', description: 'Bilingual character illustration, posing and export studio.', repository: GH + 'Kolor' },
@@ -93,7 +95,7 @@ export const TECHNOLOGY_CATALOG: TechnologyEntry[] = [
 
   // Recherche : ne pas assimiler ces travaux à des services déployés.
   { name: 'Âme artificielle / EL', category: 'research', kind: 'Research', description: 'Research into how personality mechanisms, affects and memories can be modelled.', repository: GH + 'Ame-Artificielle', internal: '/technology/ame-artificielle' },
-  { name: 'Kristal Farms', category: 'research', kind: 'Research', description: 'Research into flexible computing near renewable energy and under community constraints.', repository: GH + 'Kristal-Farms', internal: '/infrastructures/kristal-farms' },
-  { name: 'Kin City', category: 'research', kind: 'Application', description: 'Virtual-city prototype for exploring learning, culture and institutions.', repository: GH + 'Kin-City', internal: '/infrastructures/kin-city' },
+  { name: 'Kristal Farms', category: 'related', kind: 'Research', description: 'Research into flexible computing near renewable energy and under community constraints.', repository: GH + 'Kristal-Farms', internal: '/infrastructures/kristal-farms' },
+  { name: 'Kin City', category: 'related', kind: 'Application', description: 'Virtual-city prototype for exploring learning, culture and institutions.', repository: GH + 'Kin-City', internal: '/infrastructures/kin-city' },
   { name: 'LevelUpDiag', category: 'research', kind: 'Tool', description: 'Independent diagnostic tools for checking technical boundaries.', repository: GH + 'LevelUpDiag' },
 ];

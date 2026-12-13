@@ -3,22 +3,24 @@
 > Canonical HTML: https://initkoa.org/ecosystem
 > Markdown mirror: https://initkoa.org/ecosystem/index.html.md
 > Route: /ecosystem
-> Source: app\ecosystem\page.tsx
-> Generated: 2026-12-07T16:01:33.368Z
+> Source: app/ecosystem/page.tsx
+> Generated: 2026-12-13T12:33:26.473Z
 
 [Open the HTML page](https://initkoa.org/ecosystem)
 
 Ecosystem / architecture
 
-How the kOA ecosystem fits together
+How the kOA Digital Ecosystem fits together
 
-The digital ecosystem is a sociotechnical operating system: structured knowledge, collective judgment, coordinated execution and transmission work together without merging their authorities. It is not an AI. AI tools may assist, but the core architecture is designed to operate independently of them. Local and offline deployment paths are qualified per component.
+The kOA Digital Ecosystem is a modular, multilingual, polycentric sociotechnical infrastructure designed to increase human collective capacity while preserving individual freedom and organizational autonomy. Apolitical in scope, it supports people and autonomous organizations in knowing, choosing, acting and remembering together. Its core is designed to operate without AI; local and offline capabilities are qualified per component and deployment profile.
+
+Governed composition of cumulative capabilities, and composition without implicit transfer of authority, unify the architecture. Increasing collective power without diminishing individual freedom.
 
 Platforms
 
 Learning & Culture
 
-Infrastructures
+Research & partnerships
 
 Evidence & Documentation
 
@@ -39,7 +41,7 @@ Browse all 24 chains
 
 Boundaries that matter
 
-Skope/EncyK collects research; Médiathèque preserves sources; Framework and the Authoring Kit control semantic identity and local builds. Konnaxion owns civic decisions, while Orgo owns real Cases and Tasks. An educational preview cannot create work or write to Moodle without separate authority.
+Skope/EncyK collects research; Médiathèque preserves sources; Kristal Framework defines identity and validation contracts; declared owners and recognition authorities govern instances. The Authoring Kit supports local construction and checking. Konnaxion owns participation and finalized DecisionRecords, while Orgo owns real Cases and Tasks. An educational preview cannot create work or write to Moodle without separate authority.
 
 Koali Spaces is an optional presentation layer. Content qualification, publication consent and host activation are separate lifecycle decisions.
 

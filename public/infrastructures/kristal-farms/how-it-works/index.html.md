@@ -3,8 +3,8 @@
 > Canonical HTML: https://initkoa.org/infrastructures/kristal-farms/how-it-works
 > Markdown mirror: https://initkoa.org/infrastructures/kristal-farms/how-it-works/index.html.md
 > Route: /infrastructures/kristal-farms/how-it-works
-> Source: app\infrastructures\kristal-farms\how-it-works\page.mdx
-> Generated: 2026-12-07T16:01:33.368Z
+> Source: app/infrastructures/kristal-farms/how-it-works/page.mdx
+> Generated: 2026-12-13T12:33:26.473Z
 
 [Open the HTML page](https://initkoa.org/infrastructures/kristal-farms/how-it-works)
 

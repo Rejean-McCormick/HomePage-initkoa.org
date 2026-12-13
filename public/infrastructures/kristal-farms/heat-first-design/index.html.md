@@ -3,8 +3,8 @@
 > Canonical HTML: https://initkoa.org/infrastructures/kristal-farms/heat-first-design
 > Markdown mirror: https://initkoa.org/infrastructures/kristal-farms/heat-first-design/index.html.md
 > Route: /infrastructures/kristal-farms/heat-first-design
-> Source: app\infrastructures\kristal-farms\heat-first-design\page.mdx
-> Generated: 2026-12-07T16:01:33.368Z
+> Source: app/infrastructures/kristal-farms/heat-first-design/page.mdx
+> Generated: 2026-12-13T12:33:26.473Z
 
 [Open the HTML page](https://initkoa.org/infrastructures/kristal-farms/heat-first-design)
 

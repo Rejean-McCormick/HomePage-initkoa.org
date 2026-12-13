@@ -3,14 +3,14 @@
 > Canonical HTML: https://initkoa.org/initiatives/civic-governance/constitution
 > Markdown mirror: https://initkoa.org/initiatives/civic-governance/constitution/index.html.md
 > Route: /initiatives/civic-governance/constitution
-> Source: app\initiatives\civic-governance\constitution\page.tsx
-> Generated: 2026-12-07T16:01:33.368Z
+> Source: app/initiatives/civic-governance/constitution/page.tsx
+> Generated: 2026-12-13T12:33:26.473Z
 
 [Open the HTML page](https://initkoa.org/initiatives/civic-governance/constitution)
 
 The Civic Constitution
 
-If kOA is an operating system, the Constitution is the kernel : the rules that bind power.
+The Constitution sets out the proposed civic governance rules that bind power.
 It exists to prevent capture—so the system serves the public, not the operators.
 
 Non-domination
@@ -46,7 +46,7 @@ View Rights
 
 From text to enforceable guarantees
 
-A constitution that cannot be verified becomes a story. kOA treats constitutional principles as
+A constitution that cannot be verified becomes a story. The civic governance proposal treats constitutional principles as
 enforceable constraints : decisions, delegations, and allocations must remain
 inspectable; critical functions must continue under degraded conditions; and power must remain
 contestable.

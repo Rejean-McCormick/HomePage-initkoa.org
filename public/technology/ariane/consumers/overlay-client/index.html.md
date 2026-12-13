@@ -3,8 +3,8 @@
 > Canonical HTML: https://initkoa.org/technology/ariane/consumers/overlay-client
 > Markdown mirror: https://initkoa.org/technology/ariane/consumers/overlay-client/index.html.md
 > Route: /technology/ariane/consumers/overlay-client
-> Source: app\technology\ariane\consumers\overlay-client\page.mdx
-> Generated: 2026-12-07T16:01:33.368Z
+> Source: app/technology/ariane/consumers/overlay-client/page.mdx
+> Generated: 2026-12-13T12:33:26.473Z
 
 [Open the HTML page](https://initkoa.org/technology/ariane/consumers/overlay-client)
 

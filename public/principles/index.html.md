@@ -3,14 +3,14 @@
 > Canonical HTML: https://initkoa.org/principles
 > Markdown mirror: https://initkoa.org/principles/index.html.md
 > Route: /principles
-> Source: app\principles\page.js
-> Generated: 2026-12-07T16:01:33.368Z
+> Source: app/principles/page.js
+> Generated: 2026-12-13T12:33:26.473Z
 
 [Open the HTML page](https://initkoa.org/principles)
 
 Principles
 
-These principles guide how the kOA ecosystem is designed, governed, and communicated.
+These principles present philosophical, civic and cultural commitments explored within the kOA Initiative.
 
 The key idea is clarity + separation :
 civic rules must be legible and contestable, technical systems must be verifiable, and

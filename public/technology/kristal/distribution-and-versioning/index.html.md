@@ -3,8 +3,8 @@
 > Canonical HTML: https://initkoa.org/technology/kristal/distribution-and-versioning
 > Markdown mirror: https://initkoa.org/technology/kristal/distribution-and-versioning/index.html.md
 > Route: /technology/kristal/distribution-and-versioning
-> Source: app\technology\kristal\distribution-and-versioning\page.mdx
-> Generated: 2026-12-07T16:01:33.368Z
+> Source: app/technology/kristal/distribution-and-versioning/page.mdx
+> Generated: 2026-12-13T12:33:26.473Z
 
 [Open the HTML page](https://initkoa.org/technology/kristal/distribution-and-versioning)
 

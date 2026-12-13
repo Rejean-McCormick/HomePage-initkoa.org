@@ -3,8 +3,8 @@
 > Canonical HTML: https://initkoa.org/platforms/orgo/security-audit
 > Markdown mirror: https://initkoa.org/platforms/orgo/security-audit/index.html.md
 > Route: /platforms/orgo/security-audit
-> Source: app\platforms\orgo\security-audit\page.mdx
-> Generated: 2026-12-07T16:01:33.368Z
+> Source: app/platforms/orgo/security-audit/page.mdx
+> Generated: 2026-12-13T12:33:26.473Z
 
 [Open the HTML page](https://initkoa.org/platforms/orgo/security-audit)
 

@@ -15,7 +15,7 @@ import {
 export const metadata = {
   title: 'Initiatives – kOA',
   description:
-    'Three layers of action: Theory (diagnosis and principles), Governance (rules and institutions), and Technology (tools that make coordination auditable and real).',
+    'Scientific and technological research, political and institutional proposals, artistic creation and related projects.',
 };
 
 export default function InitiativesPage() {
@@ -26,13 +26,11 @@ export default function InitiativesPage() {
         <h1 className="text-5xl font-bold mb-6 text-[#1e6864]">Initiatives</h1>
 
         <p className="text-xl text-slate-600 max-w-3xl mx-auto leading-relaxed">
-          The kOA Initiative is organized as three layers of action:{' '}
-          <span className="font-bold text-[#1e6864]">Theory</span> (the diagnosis and guiding principles),{' '}
-          <span className="font-bold text-[#1e6864]">Governance</span> (rules and institutions), and{' '}
-          <span className="font-bold text-[#1e6864]">Technology</span> (tools that make coordination concrete, verifiable, and scalable).
+          Explore scientific and technological research, political and institutional proposals, artistic creation and other projects within the kOA Initiative.
         </p>
       </div>
 
+      <section className="mb-12 grid gap-6 md:grid-cols-2"><Link href="/learning-and-culture#kreature" className="block p-7 border border-slate-200 rounded-2xl bg-white"><h2 className="text-2xl font-bold">King Klown Universe</h2><p>Stories, music, education and symbolic exploration.</p></Link><Link href="/ecosystem" className="block p-7 border border-slate-200 rounded-2xl bg-white"><h2 className="text-2xl font-bold">kOA Digital Ecosystem</h2><p>Infrastructure for human collective capacity.</p></Link></section>
       {/* SECTION 1: THEORY */}
       <section className="mb-20">
         <div className="flex items-center mb-8">
@@ -84,7 +82,7 @@ export default function InitiativesPage() {
               Research
             </h3>
             <p className="text-slate-600 leading-relaxed mb-6">
-              Working papers and models behind the ecosystem: governance, knowledge systems, and collective intelligence.
+              The four research axes of the kOA Digital Ecosystem.
             </p>
             <div className="flex items-center text-[#1e6864] font-bold group-hover:translate-x-1 transition-transform">
               Browse <ArrowRight className="ml-2 w-4 h-4" />
@@ -94,13 +92,13 @@ export default function InitiativesPage() {
       </section>
 
       {/* SECTION 2: CIVIC GOVERNANCE */}
-      <section className="mb-20">
+      <section id="politics" className="mb-20">
         <div className="flex items-center mb-8">
           <div className="bg-[#1e6864]/10 p-3 rounded-full mr-4 border border-[#1e6864]/20">
             <Landmark className="w-8 h-8 text-[#1e6864]" />
           </div>
           <div>
-            <h2 className="text-3xl font-bold text-[#1e6864]">Governance</h2>
+            <h2 className="text-3xl font-bold text-[#1e6864]">Political initiatives</h2>
             <p className="text-slate-500">Rules, rights, and modules for real-world institutional replacement.</p>
           </div>
         </div>

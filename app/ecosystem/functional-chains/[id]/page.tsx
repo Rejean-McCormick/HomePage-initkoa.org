@@ -8,7 +8,7 @@ export function generateStaticParams() {
 
 export function generateMetadata({ params }: { params: { id: string } }) {
   const chain = getFunctionalChain(params.id);
-  return { title: chain ? `${chain.id}: ${chain.title} — kOA` : 'Functional chain not found — kOA' };
+  return { title: chain ? `${chain.id}: ${chain.title} — kOA Digital Ecosystem` : 'Functional chain not found — kOA Digital Ecosystem' };
 }
 
 export default function ChainDetail({ params }: { params: { id: string } }) {

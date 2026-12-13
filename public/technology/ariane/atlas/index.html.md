@@ -3,8 +3,8 @@
 > Canonical HTML: https://initkoa.org/technology/ariane/atlas
 > Markdown mirror: https://initkoa.org/technology/ariane/atlas/index.html.md
 > Route: /technology/ariane/atlas
-> Source: app\technology\ariane\atlas\page.tsx
-> Generated: 2026-12-07T16:01:33.368Z
+> Source: app/technology/ariane/atlas/page.tsx
+> Generated: 2026-12-13T12:33:26.473Z
 
 [Open the HTML page](https://initkoa.org/technology/ariane/atlas)
 

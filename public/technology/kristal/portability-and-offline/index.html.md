@@ -3,8 +3,8 @@
 > Canonical HTML: https://initkoa.org/technology/kristal/portability-and-offline
 > Markdown mirror: https://initkoa.org/technology/kristal/portability-and-offline/index.html.md
 > Route: /technology/kristal/portability-and-offline
-> Source: app\technology\kristal\portability-and-offline\page.mdx
-> Generated: 2026-12-07T16:01:33.368Z
+> Source: app/technology/kristal/portability-and-offline/page.mdx
+> Generated: 2026-12-13T12:33:26.473Z
 
 [Open the HTML page](https://initkoa.org/technology/kristal/portability-and-offline)
 
@@ -93,7 +93,7 @@ A Runtime Pack should therefore preserve enough metadata for the local reader to
 
 Offline systems can be dangerous if they silently drift into unverified state.
 
-kOA uses a simple rule:
+kOA Digital Ecosystem uses a simple rule:
 
 Users may still inspect what is locally available, but the interface should clearly mark what is verified, what is
 stale, what is outside the active reader policy, and what cannot be relied on until required checks succeed.

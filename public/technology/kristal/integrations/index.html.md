@@ -3,12 +3,12 @@
 > Canonical HTML: https://initkoa.org/technology/kristal/integrations
 > Markdown mirror: https://initkoa.org/technology/kristal/integrations/index.html.md
 > Route: /technology/kristal/integrations
-> Source: app\technology\kristal\integrations\page.mdx
-> Generated: 2026-12-07T16:01:33.368Z
+> Source: app/technology/kristal/integrations/page.mdx
+> Generated: 2026-12-13T12:33:26.473Z
 
 [Open the HTML page](https://initkoa.org/technology/kristal/integrations)
 
-"How Kristals plug into the kOA ecosystem as portable epistemic artifacts with explicit provenance, scope, certainty, authority, validation, and reader-policy labels.",
+"How Kristals plug into the kOA Digital Ecosystem as portable epistemic artifacts with explicit provenance, scope, certainty, authority, validation, and reader-policy labels.",
 
 # Kristal — Integrations
 
@@ -24,7 +24,7 @@ A Kristal is not a magic truth object. It is a structured artifact that preserve
 * how it was validated,
 * and which reader policy makes it visible.
 
-This page explains **where Kristals show up** in the kOA ecosystem and **what they enable**.
+This page explains **where Kristals show up** in the kOA Digital Ecosystem and **what they enable**.
 
 ## The integration rule of thumb
 
@@ -123,7 +123,7 @@ Federation does not flatten everything into one voice.
 
 It makes plural authority usable.
 
-## Where Kristals integrate in kOA
+## Where Kristals integrate in kOA Digital Ecosystem
 
 ### Konnaxion — public knowledge, distribution, and legitimacy
 

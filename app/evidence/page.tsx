@@ -2,8 +2,8 @@ import SiteLink from "@/components/SiteLink";
 import { MOSAIC_URL } from "@/lib/site-navigation";
 
 export const metadata = {
-  title: "Evidence & Documentation — kOA",
-  description: "Find specifications, dated tests, prototypes, and scenarios for the kOA ecosystem.",
+  title: "Evidence & Documentation — kOA Digital Ecosystem",
+  description: "Find specifications, dated tests, prototypes, and scenarios for the kOA Digital Ecosystem.",
   alternates: { canonical: "/evidence" },
 };
 
@@ -12,6 +12,9 @@ export default function Evidence() {
     <main>
       <h1>Evidence &amp; Documentation</h1>
       <p>Start with the claim you want to examine and choose the evidence that can answer it.</p>
+      <h2>December 2026 research corpus</h2>
+      <p>Read the institutional overview and four research dossiers, including their dated evidence, qualification scopes and limitations.</p>
+      <p><SiteLink href="/research">Research programme and PDF documents</SiteLink></p>
       <h2>Specifications and responsibilities</h2>
       <p>The public architecture map describes the intended system and the responsibilities of its components.</p>
       <p><SiteLink href="/ecosystem/functional-chains">Browse the functional chains</SiteLink> · <SiteLink href="/technology/context-packs">Open the Context Packs</SiteLink></p>
@@ -21,7 +24,7 @@ export default function Evidence() {
       <h2>Engineering evidence</h2>
       <p>The public audit links systems to scoped tests and dated records. Check the tested versions, environment and outcome before drawing conclusions about current operation.</p>
       <p><SiteLink href="/connections?type=evidence">Find the public engineering audit and application records</SiteLink></p>
-      <h2>Prototypes and scenario examples</h2>
+      <h2>Related prototypes and scenario examples</h2>
       <p>Kin City documents a virtual-city prototype. The Mosaic illustrates workflows across different domains. Kristal Farms documents research, concepts and site questions.</p>
       <ul>
         <li><SiteLink href={MOSAIC_URL}>Explore scenario examples</SiteLink></li>

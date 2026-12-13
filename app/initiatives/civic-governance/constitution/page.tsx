@@ -22,7 +22,7 @@ export default function ConstitutionPage() {
         </h1>
 
         <p className="text-xl text-slate-600 max-w-3xl mx-auto leading-relaxed">
-          If kOA is an operating system, the Constitution is the <strong>kernel</strong>: the rules that bind power.
+          The Constitution sets out the proposed civic governance rules that bind power.
           It exists to prevent capture—so the system serves the public, not the operators.
         </p>
 
@@ -128,7 +128,7 @@ export default function ConstitutionPage() {
 
             <div className="prose prose-lg text-slate-600 max-w-none">
               <p className="mb-4">
-                A constitution that cannot be verified becomes a story. kOA treats constitutional principles as
+                A constitution that cannot be verified becomes a story. The civic governance proposal treats constitutional principles as
                 <strong> enforceable constraints</strong>: decisions, delegations, and allocations must remain
                 inspectable; critical functions must continue under degraded conditions; and power must remain
                 contestable.

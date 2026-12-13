@@ -3,8 +3,8 @@
 > Canonical HTML: https://initkoa.org/infrastructures/kin-city/zones
 > Markdown mirror: https://initkoa.org/infrastructures/kin-city/zones/index.html.md
 > Route: /infrastructures/kin-city/zones
-> Source: app\infrastructures\kin-city\zones\page.tsx
-> Generated: 2026-12-07T16:01:33.368Z
+> Source: app/infrastructures/kin-city/zones/page.tsx
+> Generated: 2026-12-13T12:33:26.473Z
 
 [Open the HTML page](https://initkoa.org/infrastructures/kin-city/zones)
 

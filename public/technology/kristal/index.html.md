@@ -3,8 +3,8 @@
 > Canonical HTML: https://initkoa.org/technology/kristal
 > Markdown mirror: https://initkoa.org/technology/kristal/index.html.md
 > Route: /technology/kristal
-> Source: app\technology\kristal\page.tsx
-> Generated: 2026-12-07T16:01:33.368Z
+> Source: app/technology/kristal/page.tsx
+> Generated: 2026-12-13T12:33:26.473Z
 
 [Open the HTML page](https://initkoa.org/technology/kristal)
 
@@ -31,7 +31,7 @@ What it does
 
 Where it fits in the ecosystem
 
-Kristals are the memory objects that flow through kOA. They stabilize knowledge so
+Kristals are the memory objects that flow through kOA Digital Ecosystem. They stabilize knowledge so
 deliberation, learning, decision-making, publishing, and runtime systems can work from
 artifacts people can inspect, filter, validate, contest, and preserve.
 
@@ -53,7 +53,7 @@ shards, or policies for declared scopes.
 4
 
 Distribute: Reference Artifacts and Runtime Packs move through
-Konnaxion, Orgo, Architect, and other kOA systems under explicit reader policies.
+Konnaxion, Orgo, Architect, and other ecosystem systems under explicit reader policies.
 
 The core principle
 

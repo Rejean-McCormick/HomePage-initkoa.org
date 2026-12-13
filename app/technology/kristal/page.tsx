@@ -13,9 +13,9 @@ ShieldCheck,
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-title: 'Kristal — Portable Epistemic Artifacts | kOA',
+title: 'Kristal — Portable Epistemic Artifacts | kOA Digital Ecosystem',
 description:
-'Kristal is the portable epistemic artifact system in the kOA ecosystem: scoped validation, explicit certainty, plural authority, reader policies, offline-capable runtime packs, and durable versioning for governable knowledge.',
+'Kristal is the portable epistemic artifact system in the kOA Digital Ecosystem: scoped validation, explicit certainty, plural authority, reader policies, offline-capable runtime packs, and durable versioning for governable knowledge.',
 alternates: { canonical: '/technology/kristal' },
 };
 
@@ -86,11 +86,11 @@ return ( <main className="max-w-5xl mx-auto px-6 py-12">
     </div>
   </section>
 
-  {/* How it fits in kOA */}
+  {/* How it fits in kOA Digital Ecosystem */}
   <section className="mb-14">
     <h2 className="text-2xl font-bold text-slate-900 mb-4">Where it fits in the ecosystem</h2>
     <p className="text-slate-600 max-w-3xl leading-relaxed mb-6">
-      Kristals are the memory objects that flow through kOA. They stabilize knowledge so
+      Kristals are the memory objects that flow through kOA Digital Ecosystem. They stabilize knowledge so
       deliberation, learning, decision-making, publishing, and runtime systems can work from
       artifacts people can inspect, filter, validate, contest, and preserve.
     </p>
@@ -133,7 +133,7 @@ return ( <main className="max-w-5xl mx-auto px-6 py-12">
           </span>
           <div>
             <strong>Distribute:</strong> Reference Artifacts and Runtime Packs move through
-            Konnaxion, Orgo, Architect, and other kOA systems under explicit reader policies.
+            Konnaxion, Orgo, Architect, and other ecosystem systems under explicit reader policies.
           </div>
         </li>
       </ol>

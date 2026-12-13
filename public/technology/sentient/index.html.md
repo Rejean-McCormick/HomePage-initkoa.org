@@ -3,8 +3,8 @@
 > Canonical HTML: https://initkoa.org/technology/sentient
 > Markdown mirror: https://initkoa.org/technology/sentient/index.html.md
 > Route: /technology/sentient
-> Source: app\technology\sentient\page.mdx
-> Generated: 2026-12-07T16:01:33.368Z
+> Source: app/technology/sentient/page.mdx
+> Generated: 2026-12-13T12:33:26.473Z
 
 [Open the HTML page](https://initkoa.org/technology/sentient)
 
@@ -19,7 +19,7 @@
 
 ## 1. Executive Summary
 
-**SenTient** is the proposed semantic resolution and transformation engine of the Koa ecosystem.
+**SenTient** is the proposed semantic resolution and transformation engine of the kOA Digital Ecosystem.
 
 Its intended role is to bridge messy, ambiguous, multilingual, or semi-structured inputs with structured epistemic artifacts that can later be compiled, validated, federated, queried, and rendered.
 

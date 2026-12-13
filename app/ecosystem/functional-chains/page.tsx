@@ -2,8 +2,8 @@ import Link from 'next/link';
 import { finalArchitecture } from '@/lib/final-system';
 
 export const metadata = {
-  title: '24 functional chains — kOA target system',
-  description: 'The target functional capabilities of the federated kOA ecosystem, explicitly distinguished from implemented or deployed behavior.',
+  title: '24 functional chains — kOA Digital Ecosystem target system',
+  description: 'The target functional capabilities of the federated kOA Digital Ecosystem, explicitly distinguished from implemented or deployed behavior.',
 };
 
 export default function FunctionalChainsIndex() {

@@ -3,16 +3,16 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Why — The Diagnosis (kOA)",
+  title: "Why — The Diagnosis (kOA Digital Ecosystem)",
   description:
-    "Why kOA exists: information is abundant, but knowledge rarely becomes legitimate decisions, accountable execution, and institutional memory. kOA is built as a sociotechnical operating system: governable, auditable, offline-capable.",
+    "Why the kOA Digital Ecosystem exists: information is abundant, but knowledge rarely becomes legitimate decisions, accountable execution, and institutional memory. The infrastructure is designed for governed, auditable and offline-capable collaboration.",
 };
 
 export default function WhyPage() {
   return (
     <main className="max-w-4xl mx-auto px-6 py-24">
       <header className="mb-10">
-        <p className="text-sm font-mono text-slate-500 mb-3">kOA / The Diagnosis</p>
+        <p className="text-sm font-mono text-slate-500 mb-3">kOA Digital Ecosystem / The Diagnosis</p>
 
         <h1 className="text-4xl md:text-5xl font-serif font-medium tracking-tight text-slate-900">
           Why this exists
@@ -20,7 +20,7 @@ export default function WhyPage() {
 
         <p className="mt-5 text-lg md:text-xl text-slate-600 leading-relaxed max-w-3xl">
           We live in a paradox: <strong>information is abundant</strong>, yet our ability to turn it into{" "}
-          <strong>coordinated action</strong> stays weak. kOA is an attempt to close the loop:{" "}
+          <strong>coordinated action</strong> stays weak. The ecosystem is an attempt to close the loop:{" "}
           <strong>knowledge → deliberation → decisions → execution → institutional memory</strong>—with explicit design requirements for auditability, offline capability and resistance to capture. These requirements need qualification in each deployment.
         </p>
 
@@ -55,7 +55,7 @@ export default function WhyPage() {
       <section className="prose prose-slate max-w-none">
         <h2>The real failure is not “lack of information”</h2>
         <p>
-          Most systems optimize for attention, engagement, and convenience. Civic-grade work needs different properties:
+          Most systems optimize for attention, engagement, and convenience. Collective and institutional work needs different properties:
           legitimacy, repeatability, and auditability. When those are missing, societies and organizations experience the
           same failure pattern:
         </p>
@@ -79,10 +79,10 @@ export default function WhyPage() {
           </li>
         </ul>
 
-        <h2>The response: a Sociotechnical Operating System</h2>
+        <h2>The response: infrastructure for human collective capacity</h2>
         <p>
-          kOA is designed as an operating layer (not “just a platform” or an AI): the combination of{" "}
-          <strong>technology + governance + operational workflow</strong>. A sociotechnical OS must be able to answer,
+          The kOA Digital Ecosystem is designed as modular sociotechnical infrastructure combining{" "}
+          <strong>technology + governance + operational workflow</strong>. Such infrastructure must be able to answer,
           reliably:
         </p>
 

@@ -3,16 +3,16 @@
 > Canonical HTML: https://initkoa.org/technology/kristal/overview
 > Markdown mirror: https://initkoa.org/technology/kristal/overview/index.html.md
 > Route: /technology/kristal/overview
-> Source: app\technology\kristal\overview\page.mdx
-> Generated: 2026-12-07T16:01:33.368Z
+> Source: app/technology/kristal/overview/page.mdx
+> Generated: 2026-12-13T12:33:26.473Z
 
 [Open the HTML page](https://initkoa.org/technology/kristal/overview)
 
-"Kristal is the portable, verifiable epistemic artifact layer of the kOA ecosystem: a way to publish, audit, distribute, query, and read structured knowledge with explicit provenance, certainty, authority, and scope.",
+"Kristal is the portable, verifiable epistemic artifact layer of the kOA Digital Ecosystem: a way to publish, audit, distribute, query, and read structured knowledge with explicit provenance, certainty, authority, and scope.",
 
 # Kristal (Overview)
 
-A **Kristal** is the core epistemic artifact of the kOA ecosystem.
+A **Kristal** is the core epistemic artifact of the kOA Digital Ecosystem.
 
 It is designed to make structured knowledge **portable**, **verifiable**, **traceable**, and **usable under degraded conditions** — including offline.
 

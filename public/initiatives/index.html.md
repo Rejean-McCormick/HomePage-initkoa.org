@@ -3,17 +3,22 @@
 > Canonical HTML: https://initkoa.org/initiatives
 > Markdown mirror: https://initkoa.org/initiatives/index.html.md
 > Route: /initiatives
-> Source: app\initiatives\page.tsx
-> Generated: 2026-12-07T16:01:33.368Z
+> Source: app/initiatives/page.tsx
+> Generated: 2026-12-13T12:33:26.473Z
 
 [Open the HTML page](https://initkoa.org/initiatives)
 
 Initiatives
 
-The kOA Initiative is organized as three layers of action:
-Theory (the diagnosis and guiding principles),
-Governance (rules and institutions), and
-Technology (tools that make coordination concrete, verifiable, and scalable).
+Explore scientific and technological research, political and institutional proposals, artistic creation and other projects within the kOA Initiative.
+
+King Klown Universe
+
+Stories, music, education and symbolic exploration.
+
+kOA Digital Ecosystem
+
+Infrastructure for human collective capacity.
 
 Theory
 
@@ -33,11 +38,11 @@ Explore
 
 Research
 
-Working papers and models behind the ecosystem: governance, knowledge systems, and collective intelligence.
+The four research axes of the kOA Digital Ecosystem.
 
 Browse
 
-Governance
+Political initiatives
 
 Rules, rights, and modules for real-world institutional replacement.
 

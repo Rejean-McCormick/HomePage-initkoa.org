@@ -5,7 +5,7 @@ export const DEFAULT_BASE_URL = "https://initkoa.org";
 export const DEFAULT_SITE_LABEL = "initkoa.org";
 export const DEFAULT_PROJECT_TITLE = "kOA INITIATIVE";
 export const DEFAULT_PROJECT_DESCRIPTION =
-  "kOA brings together tools for learning, creating, making decisions and organizing work so others can verify, adapt and build on the results.";
+  "The kOA Initiative includes the kOA Digital Ecosystem, political and institutional proposals, the King Klown Universe and related projects.";
 
 export const DEFAULT_EXCLUDE_PREFIXES = Object.freeze([
   "/admin",

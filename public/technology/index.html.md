@@ -3,16 +3,16 @@
 > Canonical HTML: https://initkoa.org/technology
 > Markdown mirror: https://initkoa.org/technology/index.html.md
 > Route: /technology
-> Source: app\technology\page.tsx
-> Generated: 2026-12-07T16:01:33.368Z
+> Source: app/technology/page.tsx
+> Generated: 2026-12-13T12:33:26.473Z
 
 [Open the HTML page](https://initkoa.org/technology)
 
-kOA / TECHNOLOGY
+kOA Digital Ecosystem / TECHNOLOGY
 
 Technology and applications
 
-Find the applications, foundations and research behind the kOA ecosystem.
+Find the applications, foundations and research behind the kOA Digital Ecosystem, alongside related initiative projects.
 Each entry describes a role and links to its documentation.
 
 Explore the catalog

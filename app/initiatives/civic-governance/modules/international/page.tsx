@@ -18,7 +18,7 @@ export default function InternationalPage() {
         <h1 className="text-4xl font-bold text-slate-900 mb-4">International Strategy</h1>
 
         <p className="text-xl text-slate-600">
-          Applying the kOA operating system to geopolitics. We replace moralizing diplomacy with
+          Applying the civic governance proposal to geopolitics. We replace moralizing diplomacy with
           <strong> technocratic neutrality</strong> and <strong> construction competitions</strong>.
         </p>
       </div>

@@ -3,65 +3,87 @@
 > Canonical HTML: https://initkoa.org/research
 > Markdown mirror: https://initkoa.org/research/index.html.md
 > Route: /research
-> Source: app\research\page.js
-> Generated: 2026-12-07T16:01:33.368Z
+> Source: app/research/page.js
+> Generated: 2026-12-13T12:33:26.473Z
 
 [Open the HTML page](https://initkoa.org/research)
 
-Working Theory
+kOA Digital Ecosystem · December 2026
 
-Research & Theory
+Cumulative Human Capacity Research Programme
 
-The research layer of kOA: models, arguments, and design constraints behind a governable
-knowledge-to-action ecosystem—built to be auditable, domain-bounded, and usable in real institutions.
+Research and engineering for modular, multilingual and polycentric sociotechnical infrastructure that increases human collective capacity while preserving individual freedom and organizational autonomy.
 
-Evidence & Models
+Two principles unify the programme: governed composition of cumulative capabilities, and composition without implicit transfer of authority.
 
-Governance & Legitimacy
+Institutional and Technological Overview
 
-Design Constraints
+An introduction for research, technology and institutional partners, covering the architecture, distinctive properties, selected engineering evidence and opportunities for collaboration.
 
-Research stance
+Read the overview (PDF, EN) →
 
-kOA research is not a doctrine. It is a set of testable claims, design proposals, and governance
-constraints meant to be challenged, revised, and improved.
+Four complementary research perspectives
 
-Empirical layer
-data • evaluation • replication
+Each dossier investigates a distinct research question. They complement each other without forming mandatory runtime layers.
 
-Normative layer
-rights • legitimacy • constraints
+Research dossier · A
 
-Where a line of work is labeled optional , it is explicitly separated from civic duties,
-decision rights, and technical requirements. See
+Beyond Writing Code
 
-Principles
+Abstraction, Human Orchestration and Evidence-Based AI-Assisted Engineering
 
-Active research lines
+Investigates human-directed automation, reusable engineering capabilities, experimental orchestration and evidence-based qualification.
 
-Optional
+Read dossier A (PDF, EN) →
 
-Pi Theory
+Research dossier · B
 
-A speculative research thread exploring π as a recurring structure across patterns and models. This is
-a personal/interpretive line of inquiry and is kept separate from civic legitimacy and technical requirements.
+Engineering for Human and Institutional Sovereignty
 
-Read →
+A Reproducible, Deterministic and Resilient Digital Infrastructure for Long-Term Collective Autonomy
 
-Research topics under review
+Studies reproducible operating environments, local autonomy, resilience, safe degradation and voluntary refederation.
 
-Not published as reviewed papers; no release date is committed
+Read dossier B (PDF, EN) →
 
-Semantic sovereignty & offline knowledge infrastructure
+Research dossier · C
 
-Domain-bounded collective intelligence (merit, safety, scale)
+Knowledge as Infrastructure
 
-Governable knowledge-to-action systems (auditability, legitimacy)
+Semantic Sovereignty, Multilingual Communication and Knowledge Interoperability
 
-Institutional design: rights, due process, accountability mechanisms
+Examines semantic identity, native knowledge structures, multilingual realization, provenance and governed reuse across representations.
 
-Technology
+Read dossier C (PDF, EN) →
 
-Governance
+Research dossier · D
 
-Principles
+Human Collective Capacity
+
+A Sociotechnical Infrastructure for Composable, Autonomous and Cumulative Collaboration
+
+Studies the composition of human capabilities, contextual expertise, collective discernment, coordination and cumulative learning.
+
+Read dossier D (PDF, EN) →
+
+Selected engineering evidence
+
+21 September 2026: local qualification of the Konnaxion–Orgo decision-to-action and operational impact return path, including replay integrity.
+
+November 2026: 4,445 passing GF Wordbench tests reported by the project.
+
+11 December 2026: private knowledge qualification reporting 2,060 references without drift and six priority language flows.
+
+These records concern specific tested versions and environments. They do not establish independent validation or production readiness of the whole ecosystem.
+
+Evidence & documentation →
+
+Research and technology partnerships
+
+The programme seeks funded, remote research and engineering partnerships with defined responsibilities, resources and deliverables: independent evaluation, targeted development, experiments, pilots and deployment. Collaboration builds on existing technology and should be possible without mandatory travel or relocation.
+
+The proposed first step is to identify a relevant research area, agree on a bounded scope and establish a viable funding and collaboration mechanism. AI-assisted engineering, intellectual property, confidentiality and compensation should be addressed explicitly.
+
+Contact Réjean McCormick →
+
+Increasing collective power without diminishing individual freedom.

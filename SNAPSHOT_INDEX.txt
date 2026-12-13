@@ -1,21 +1,63 @@
 ZmartZnap snapshot file index
-Files included: 702
+Files included: 763
 
 .env.example
 .eslintrc.json
+.gitattributes
 .gitignore
+.koa-correctoflay-backup/app/layout.tsx
+.koa-correctoflay-backup/manifest.json
+.koa-correctoflay-backup/next.config.mjs
+.koa-quality-backup/20261119-154805/original/app/infrastructures/kristal-farms/page.tsx
+.koa-quality-backup/20261119-154805/original/app/initiatives/ukraine-peace-plan/page.mdx
+.koa-quality-backup/20261119-154805/original/app/koa-correctoflay.css
+.koa-quality-backup/20261119-154805/original/app/layout.tsx
+.koa-quality-backup/20261119-154805/original/app/page.tsx
+.koa-quality-backup/20261119-154805/original/app/play/page.tsx
+.koa-quality-backup/20261119-154805/original/app/reading/[slug]/page.tsx
+.koa-quality-backup/20261119-154805/original/app/reading/layout.tsx
+.koa-quality-backup/20261119-154805/original/app/reading/page.tsx
+.koa-quality-backup/20261119-154805/original/app/reading/source/[source]/page.tsx
+.koa-quality-backup/20261119-154805/original/app/reading/topic/[topic]/page.tsx
+.koa-quality-backup/20261119-154805/original/app/research/page.js
+.koa-quality-backup/20261119-154805/original/app/robots.ts
+.koa-quality-backup/20261119-154805/original/app/sitemap.ts
+.koa-quality-backup/20261119-154805/original/app/technology/context-packs/page.tsx
+.koa-quality-backup/20261119-154805/original/app/technology/TechnologyCatalog.tsx
+.koa-quality-backup/20261119-154805/original/components/ConnectionsExplorer.tsx
+.koa-quality-backup/20261119-154805/original/components/reading/ReadingToc.tsx
+.koa-quality-backup/20261119-154805/original/lib/reading/markdown.ts
+.koa-quality-backup/20261119-154805/original/lib/reading/queries.ts
+.koa-quality-backup/20261119-154805/original/lib/reading/toc.ts
+.koa-quality-backup/20261119-154805/original/lib/site-navigation.ts
+.koa-quality-backup/20261119-154805/original/next.config.mjs
+.koa-quality-backup/20261119-154805/original/public/inventory.code-tech.catalog.json
+.koa-quality-backup/20261119-154805/restore-manifest.json
 _diagnostics/vercel-build-20260612_184142/report.txt
 _diagnostics/vercel-build-20260612_184211/report.txt
 _diagnostics/vercel-build-20260612_184211/summary.txt
 app/about/page.js
 app/admin/catalog/page.tsx
 app/api/unfurl/route.ts
+app/atelier.css
 app/connections/page.tsx
+app/design/facet-host.css
+app/design/facet-shared.css
+app/design/Facet.tsx
+app/design/gateway.css
+app/design/legacy-bridge.css
+app/design/manifest.json
+app/design/primitives.css
+app/design/reference.css
+app/design/site.css
+app/design/tokens.css
+app/design/tokens.json
 app/diagnosis/page.js
 app/ecosystem/functional-chains/[id]/page.tsx
 app/ecosystem/functional-chains/page.tsx
 app/ecosystem/page.tsx
 app/evidence/page.tsx
+app/fr/page.tsx
 app/globals.css
 app/go/[...slug]/route.ts
 app/infrastructures/kin-city/page.tsx
@@ -151,6 +193,7 @@ app/initiatives/ukraine-peace-plan/fvr/vote/voting-system/page.mdx
 app/initiatives/ukraine-peace-plan/layout.tsx
 app/initiatives/ukraine-peace-plan/page.mdx
 app/initiatives/ukraine-peace-plan/summary/page.mdx
+app/koa-correctoflay.css
 app/kreature/anatomie/ame/ame-artificielle/page.tsx
 app/kreature/anatomie/corps/orgo/page.tsx
 app/kreature/anatomie/esprit/konnaxion/ethikos/konsultations/page.tsx
@@ -267,6 +310,7 @@ app/principles/glossary/page.js
 app/principles/logos/page.tsx
 app/principles/map/page.js
 app/principles/page.js
+app/privacy/page.tsx
 app/reading/[slug]/page.tsx
 app/reading/layout.tsx
 app/reading/page.tsx
@@ -346,6 +390,7 @@ components/Card.tsx
 components/ConnectionsExplorer.tsx
 components/Header.tsx
 components/PageSection.js
+components/PlayClient.tsx
 components/reading/ReadingCard.tsx
 components/reading/ReadingEmptyState.tsx
 components/reading/ReadingFilters.tsx
@@ -390,8 +435,13 @@ content/reading-inbox/.gitkeep
 content/reading-inbox/Hacking Reality_ practical_guide_for_the_next_Christ.md
 context_pack_policy.json
 data/koa-connections.registry.json
+docs/AMBIENT_UI_MIGRATION.md
+docs/CODE_A_METTRE_A_JOUR_MULTILINGUE.md
 docs/context-packs/corpus-policy.md
+docs/facet-integration.md
 docs/FINAL_SYSTEM_ARCHITECTURE.md
+docs/gateway-editorial-refactor.md
+docs/MULTILINGUE_ARCHITECTURE.md
 docs/reading-db-upgrade/00-overview.md
 docs/reading-db-upgrade/01-data-model.md
 docs/reading-db-upgrade/02-import-pipeline.md
@@ -399,9 +449,11 @@ docs/reading-db-upgrade/03-nextjs-reading-ui.md
 docs/reading-db-upgrade/04-ai-accessibility.md
 docs/reading-db-upgrade/99-ai-drift-guardrails.md
 docs/TECHNOLOGY_REFACTOR_2026-11-15.md
+facet-consumer.json
 fix-context-pack-directory-provenance.patch
 generate_link_map.py
 HANDOFF_BRANCH10.md
+ILLUSTRATION-PROMPTS.md
 initkoa-delivery-test/context-packs-sitemap.xml
 initkoa-delivery-test/index.headers.txt
 initkoa-delivery-test/index.json
@@ -421,6 +473,7 @@ INSTALLATION_THEMES_FR.md
 KOA_CONNECTIONS_UPDATE_FR.md
 layoutWrap.py
 lib/final-system.ts
+lib/home-navigation.ts
 lib/koa-connections-public.json
 lib/reading/chunk.ts
 lib/reading/constants.ts
@@ -447,8 +500,10 @@ next.config.mjs
 OVERLAY_INSTALLATION_FR.md
 package.json
 postcss.config.js
+PROMPTS-ILLUSTRATIONS.md
 public/.generated-md-mirrors.json
 public/about/index.html.md
+public/atelier/planche.webp
 public/connections/index.html.md
 public/context-packs/ame-artificielle-context-pack.txt
 public/context-packs/book-civilizational-coherence-context-pack.txt
@@ -482,7 +537,9 @@ public/diagnosis/index.html.md
 public/ecosystem/functional-chains/index.html.md
 public/ecosystem/index.html.md
 public/evidence/index.html.md
+public/fr/index.html.md
 public/google6c403ef3e303c408.html
+public/images/facet/kristal-simple.webp
 public/index.html.md
 public/infrastructures/index.html.md
 public/infrastructures/kin-city/index.html.md
@@ -611,6 +668,7 @@ public/principles/glossary/index.html.md
 public/principles/index.html.md
 public/principles/logos/index.html.md
 public/principles/map/index.html.md
+public/privacy/index.html.md
 public/reading/ai-index.json
 public/research/index.html.md
 public/research/pi-theory/index.html.md
@@ -674,6 +732,7 @@ public/technology/voting-machine/index.html.md
 public/technology/voting-machine/integration/index.html.md
 public/technology/voting-machine/specifications/index.html.md
 public/why/index.html.md
+README.md
 README.txt
 README_APPLICATION.md
 scripts/ai-assets/cleaners/index.mjs
@@ -684,11 +743,13 @@ scripts/ai-assets/pipeline.mjs
 scripts/ai-assets/route-utils.mjs
 scripts/ai-assets/route-walker.mjs
 scripts/ai-assets/write-artifacts.mjs
+scripts/check-ambient-ui.mjs
 scripts/generate-ai-assets.mjs
 scripts/generate-koa-connections.mjs
 scripts/generate-reading-ai-index.mjs
 scripts/import-medium-rss.mjs
 scripts/import-reading-md-to-db.mjs
+scripts/quality-regression.mjs
 scripts/tmp-check-reading-supabase.mjs
 scripts/validate-context-packs.mjs
 scripts/validate-final-system.mjs
@@ -697,11 +758,11 @@ SMARTDUMP_INDEX.txt
 STYLE_COHERENCE_PASS_FR.md
 styles/globals.css
 supabase/migrations/20260525_reading_core.sql
+supabase/migrations/20261119_archive_test_reading_document.sql
 tailwind.config.js
 tools/context_pack_builder.pyw
 tools/context_pack_policy.json
 tsconfig.json
-tsconfig.tsbuildinfo
 validate-context-packs.mjs
 
 Index file: SNAPSHOT_INDEX.txt

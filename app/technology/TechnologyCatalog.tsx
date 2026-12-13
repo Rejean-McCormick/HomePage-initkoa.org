@@ -20,10 +20,10 @@ function EntryCard({ entry }: { entry: TechnologyEntry }) {
         <span className="rounded-full bg-slate-100 px-2.5 py-1 text-[11px] font-bold uppercase tracking-wider text-slate-600">
           {entry.kind}
         </span>
-        {entry.internal ? <span className="text-[11px] font-medium text-[var(--koa-focus)]">kOA page</span> : null}
+        {entry.internal ? <span className="text-[11px] font-medium text-[var(--koa-focus)]">Site page</span> : null}
       </div>
       <h3 className="text-xl font-semibold tracking-tight text-slate-900">{entry.name}</h3>
-      <p className="mt-2 text-xs font-medium text-slate-600">Catalogued · deployment status not verified here</p>
+      <p className="mt-2 text-xs font-medium text-slate-600">{entry.category === 'related' ? 'Related initiative project' : 'Catalogued · deployment status not verified here'}</p>
       <p className="mt-2 flex-1 text-sm leading-6 text-slate-600">{entry.description}</p>
       <div className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-3 border-t border-slate-100 pt-4 text-sm font-semibold">
         {entry.internal ? (
@@ -64,7 +64,7 @@ export default function TechnologyCatalog() {
           Explore projects
         </h2>
         <p className="mt-4 text-base leading-7 text-slate-600">
-          Browse applications, systems and tools documented in the project repositories.
+          Browse applications, systems and tools of the kOA Digital Ecosystem alongside related initiative projects.
           Each entry describes a documented role, not a deployment certification. Check its source,
           dated engineering evidence and release history to determine implementation maturity.
         </p>

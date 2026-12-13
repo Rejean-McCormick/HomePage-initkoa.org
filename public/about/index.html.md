@@ -3,8 +3,8 @@
 > Canonical HTML: https://initkoa.org/about
 > Markdown mirror: https://initkoa.org/about/index.html.md
 > Route: /about
-> Source: app\about\page.js
-> Generated: 2026-12-07T16:01:33.368Z
+> Source: app/about/page.js
+> Generated: 2026-12-13T12:33:26.473Z
 
 [Open the HTML page](https://initkoa.org/about)
 
@@ -30,13 +30,15 @@ AI-ready reference bundles for retrieval, generation, and controlled context inj
 Full inventory / web presence
 All hubs, books, music, socials, code.
 
-What I’m building (kOA)
+What I’m building — the kOA Initiative
 
-kOA is built around a closed operational loop: learn → deliberate → decide → execute → preserve .
+The kOA Digital Ecosystem supports the collective capacity cycle: know → choose → act → remember .
 The goal is not “more content” or “more AI”, but legitimate decisions that can be audited,
 and reliable execution that still works under real constraints (outages, low connectivity, offline).
 
-Two-layer public architecture
+The wider kOA Initiative also includes political and institutional proposals and the King Klown Universe.
+
+Research, technology and creative work
 
 Operational spine : platforms, infrastructure, and governance mechanics that can be inspected,
 deployed, and used.
@@ -44,8 +46,7 @@ deployed, and used.
 Context layer : documentation and AI-ready context packs that make system knowledge portable,
 retrievable, and reusable across tools and environments.
 
-Cultural diffusion : narrative formats used as pedagogy and onboarding—designed to return to
-operational clarity, not replace it.
+King Klown Universe : artistic, narrative and cultural work.
 
 Contact
 

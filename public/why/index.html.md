@@ -3,17 +3,17 @@
 > Canonical HTML: https://initkoa.org/why
 > Markdown mirror: https://initkoa.org/why/index.html.md
 > Route: /why
-> Source: app\why\page.tsx
-> Generated: 2026-12-07T16:01:33.368Z
+> Source: app/why/page.tsx
+> Generated: 2026-12-13T12:33:26.473Z
 
 [Open the HTML page](https://initkoa.org/why)
 
-kOA / The Diagnosis
+kOA Digital Ecosystem / The Diagnosis
 
 Why this exists
 
 We live in a paradox: information is abundant , yet our ability to turn it into
-coordinated action stays weak. kOA is an attempt to close the loop:
+coordinated action stays weak. The ecosystem is an attempt to close the loop:
 knowledge → deliberation → decisions → execution → institutional memory —with explicit design requirements for auditability, offline capability and resistance to capture. These requirements need qualification in each deployment.
 
 Explore the ecosystem →
@@ -26,7 +26,7 @@ Long-form diagnosis →
 
 The real failure is not “lack of information”
 
-Most systems optimize for attention, engagement, and convenience. Civic-grade work needs different properties:
+Most systems optimize for attention, engagement, and convenience. Collective and institutional work needs different properties:
 legitimacy, repeatability, and auditability. When those are missing, societies and organizations experience the
 same failure pattern:
 
@@ -41,10 +41,10 @@ results.
 
 Memory resets — each cycle re-learns the same lessons; institutions forget.
 
-The response: a Sociotechnical Operating System
+The response: infrastructure for human collective capacity
 
-kOA is designed as an operating layer (not “just a platform” or an AI): the combination of
-technology + governance + operational workflow . A sociotechnical OS must be able to answer,
+The kOA Digital Ecosystem is designed as modular sociotechnical infrastructure combining
+technology + governance + operational workflow . Such infrastructure must be able to answer,
 
 What is true enough to act on?
 

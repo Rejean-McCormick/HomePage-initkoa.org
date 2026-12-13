@@ -3,8 +3,8 @@
 > Canonical HTML: https://initkoa.org/initiatives/civic-governance/modules
 > Markdown mirror: https://initkoa.org/initiatives/civic-governance/modules/index.html.md
 > Route: /initiatives/civic-governance/modules
-> Source: app\initiatives\civic-governance\modules\page.tsx
-> Generated: 2026-12-07T16:01:33.368Z
+> Source: app/initiatives/civic-governance/modules/page.tsx
+> Generated: 2026-12-13T12:33:26.473Z
 
 [Open the HTML page](https://initkoa.org/initiatives/civic-governance/modules)
 

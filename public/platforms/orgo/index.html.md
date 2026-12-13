@@ -3,8 +3,8 @@
 > Canonical HTML: https://initkoa.org/platforms/orgo
 > Markdown mirror: https://initkoa.org/platforms/orgo/index.html.md
 > Route: /platforms/orgo
-> Source: app\platforms\orgo\page.mdx
-> Generated: 2026-12-07T16:01:33.368Z
+> Source: app/platforms/orgo/page.mdx
+> Generated: 2026-12-13T12:33:26.473Z
 
 [Open the HTML page](https://initkoa.org/platforms/orgo)
 
@@ -19,7 +19,7 @@ It turns incoming signals, review requests, approvals, audits, and operational d
 
 Unlike chat-first coordination, generic ticketing tools, or CRMs, Orgo is designed for **sovereignty**. It can run as a **hermetic operating bubble**—independent of the public internet—while still supporting optional bridges to other systems when an organization chooses.
 
-In the kOA ecosystem, Orgo is the control plane for:
+In the kOA Digital Ecosystem, Orgo is the control plane for:
 
 * routing;
 * approval;

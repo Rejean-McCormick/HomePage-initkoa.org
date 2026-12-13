@@ -5,8 +5,8 @@ import TechnologyCatalog from './TechnologyCatalog';
 import { TECHNOLOGY_CATALOG, TECHNOLOGY_CATEGORIES } from '@/lib/technology-catalog';
 
 export const metadata: Metadata = {
-  title: 'Technology & applications — kOA',
-  description: 'Explore the systems, applications, tools and research that make up kOA.',
+  title: 'Technology & applications — kOA Digital Ecosystem',
+  description: 'Explore the kOA Digital Ecosystem systems, applications and tools, alongside related initiative projects.',
   alternates: { canonical: '/technology' },
 };
 
@@ -37,13 +37,13 @@ export default function TechnologyOverviewPage() {
       <header className="koa-mineral koa-signature mx-auto max-w-7xl mt-6">
         <div className="relative mx-auto max-w-7xl px-5 pb-8 pt-8 sm:px-8 lg:px-10">
           <div className="mb-9 flex flex-wrap items-center gap-3 text-xs font-bold uppercase tracking-[0.2em] text-[var(--koa-focus)]">
-            <span className="inline-block h-2 w-2 rounded-full bg-[var(--koa-brand-primary)]" /> kOA / TECHNOLOGY
+            <span className="inline-block h-2 w-2 rounded-full bg-[var(--koa-brand-primary)]" /> kOA Digital Ecosystem / TECHNOLOGY
           </div>
           <h1 className="max-w-5xl text-4xl font-semibold leading-tight tracking-tight sm:text-6xl lg:text-7xl">
             Technology and applications
           </h1>
           <p className="mt-7 max-w-3xl text-lg leading-8 text-[var(--koa-muted)] sm:text-xl">
-            Find the applications, foundations and research behind the kOA ecosystem.
+            Find the applications, foundations and research behind the kOA Digital Ecosystem, alongside related initiative projects.
             Each entry describes a role and links to its documentation.
           </p>
           <div className="mt-10 flex flex-wrap gap-3">

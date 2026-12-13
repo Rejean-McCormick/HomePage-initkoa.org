@@ -3,24 +3,26 @@
 > Canonical HTML: https://initkoa.org
 > Markdown mirror: https://initkoa.org/index.html.md
 > Route: /
-> Source: app\page.tsx
-> Generated: 2026-12-07T16:01:33.368Z
+> Source: app/page.tsx
+> Generated: 2026-12-13T12:33:26.473Z
 
 [Open the HTML page](https://initkoa.org)
 
 The kOA Initiative
 Knowledge in common.
 
-A sociotechnical operating system for collective action.
+kOA Digital Ecosystem
 
-kOA helps people build organizations capable of understanding their situation, making informed choices, coordinating work and preserving what they learn — from small groups to complex institutions.
+An apolitical, modular, multilingual and polycentric sociotechnical infrastructure designed to increase human collective capacity while preserving individual freedom and organizational autonomy.
 
 Explore the ecosystem →
 How it works ↓
 
+Increasing collective power without diminishing individual freedom.
+
 Not an AI. The core is designed to work without AI, with local and offline deployment paths and human authority.
 
-The operating cycle From understanding to action.
+The collective capacity cycle From understanding to action.
 
 Know. Make evidence, context and uncertainty explicit.
 
@@ -32,7 +34,7 @@ Remember. Preserve what happened and what was learned.
 
 ↺ What we learn informs the next cycle.
 
-Four complementary capabilities A system for more than knowledge.
+kOA Digital Ecosystem · Four complementary capabilities A system for more than knowledge.
 
 Four ways to build collective capacity. Memory connects them; infrastructure supports them.
 
@@ -64,13 +66,13 @@ Explore Orgo → Operations workflow →
 
 Give knowledge forms people can learn from, teach, read and adapt. Develop multilingual expressions, learning pathways and portable editions.
 
-Ékole · UCKK · SemantiK Architect · BoKristal
+Ékole · SemantiK Architect · BoKristal
 
 Explore learning and publishing → Learning pathways →
 
 Built for autonomy No AI required. No single point of authority.
 
-kOA is an architecture of explicit structures, protocols and responsibilities, not a generative model. AI tools may assist where appropriate; they are optional, replaceable and not the source of authority.
+The ecosystem is an architecture of explicit structures, protocols and responsibilities, not a generative model. AI tools may assist where appropriate; they are optional, replaceable and not the source of authority.
 
 AI-independent core
 
@@ -99,11 +101,11 @@ The ecosystem is not only a place to produce knowledge. It develops ways to make
 A learning engine for structured pathways and reusable educational materials, separate from the authority that approves curricula.
 
 Learning engine and content →
-UCKK
+Reusable knowledge
 
-King Klown Univers-City provides a Moodle-based environment for courses, challenges, assemblies and educational resources.
+Kristal preserves structured knowledge and its provenance for reuse across applications and languages.
 
-Open Univers-City ↗
+Explore Kristal →
 Publishing and language
 
 SemantiK Architect explores structured multilingual expression. BoKristal is a prototype for portable reading editions.
@@ -140,27 +142,27 @@ Compare the readings with neighbours’ accounts of flooding and propose a trial
 
 Preserve the map, accounts and proposal in a Kristal. Keep the question of moisture in August open.
 
-This illustrative scenario shows a small part of the operating cycle. It does not define the scale or scope of kOA.
+This illustrative scenario shows a small part of the collective capacity cycle.
 
-The wider initiative Beyond the digital ecosystem.
+The wider initiative Explore the kOA Initiative.
 
-kOA is also a media, cultural and infrastructure initiative. Its software is one part of a broader effort to make knowledge useful and accessible.
+kOA brings together technological research and engineering, political proposals, the King Klown Universe and other projects.
 
-Digital ecosystem
+kOA Digital Ecosystem
 
 Systems, protocols, collaboration and execution.
 
 Architecture
-Knowledge & education
+Political initiatives
 
-Learning, publication and reusable knowledge.
+Civic governance, institutional proposals and international affairs.
 
 Explore
-Culture & media
+King Klown Universe
 
 Stories, music, performance and creative expression.
 
-Watch & listen
+Explore
 Infrastructure
 
 Kin City, Kristal Farms and resilient settings for cooperation.
@@ -171,11 +173,10 @@ Evidence and participation Explore what exists, what is being tested, and what i
 
 Specifications, prototypes, scoped tests and deployed services are different forms of evidence. The public documentation distinguishes them so that claims can be inspected and challenged.
 
-Evidence and status → Ecosystem map The initiative Get in touch
+Evidence and status → Ecosystem map Research & partnerships The initiative Get in touch
 
 A creation by King Klown
 
 External links
 
-- [Open Univers-City ↗](https://uckk.org/)
 - [Explore Scenario Mosaic ↗](https://koaliscenariomosaic.netlify.app/)

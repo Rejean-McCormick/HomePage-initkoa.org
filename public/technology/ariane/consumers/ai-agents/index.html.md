@@ -3,8 +3,8 @@
 > Canonical HTML: https://initkoa.org/technology/ariane/consumers/ai-agents
 > Markdown mirror: https://initkoa.org/technology/ariane/consumers/ai-agents/index.html.md
 > Route: /technology/ariane/consumers/ai-agents
-> Source: app\technology\ariane\consumers\ai-agents\page.mdx
-> Generated: 2026-12-07T16:01:33.368Z
+> Source: app/technology/ariane/consumers/ai-agents/page.mdx
+> Generated: 2026-12-13T12:33:26.473Z
 
 [Open the HTML page](https://initkoa.org/technology/ariane/consumers/ai-agents)
 
