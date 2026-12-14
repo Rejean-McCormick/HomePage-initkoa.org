@@ -12,6 +12,14 @@ export default function Evidence() {
     <main>
       <h1>Evidence &amp; Documentation</h1>
       <p>Start with the claim you want to examine and choose the evidence that can answer it.</p>
+      <h2 id="engineering-references">Engineering references</h2>
+      <p>Go directly to the public ecosystem cartography, engineering audit, diagnostic tools and technical documentation.</p>
+      <ul>
+        <li><SiteLink href="https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/#cartographie">Ecosystem cartography</SiteLink> — Explore systems and their relationships.</li>
+        <li><SiteLink href="https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem-GitHub-Audit/wiki">Engineering audit wiki</SiteLink> — Consult audit documentation and evidence records.</li>
+        <li><SiteLink href="https://github.com/Rejean-McCormick/kOADiag">kOADiag</SiteLink> — Access the diagnostic tools repository.</li>
+        <li><SiteLink href="https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem/wiki">kOA Digital Ecosystem wiki</SiteLink> — Consult technical and architectural documentation.</li>
+      </ul>
       <h2>December 2026 research corpus</h2>
       <p>Read the institutional overview and four research dossiers, including their dated evidence, qualification scopes and limitations.</p>
       <p><SiteLink href="/research">Research programme and PDF documents</SiteLink></p>

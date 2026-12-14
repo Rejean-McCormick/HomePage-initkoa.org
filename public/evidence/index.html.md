@@ -4,13 +4,25 @@
 > Markdown mirror: https://initkoa.org/evidence/index.html.md
 > Route: /evidence
 > Source: app/evidence/page.tsx
-> Generated: 2026-12-13T12:33:26.473Z
+> Generated: 2026-12-14T01:24:12.135Z
 
 [Open the HTML page](https://initkoa.org/evidence)
 
 Evidence & Documentation
 
 Start with the claim you want to examine and choose the evidence that can answer it.
+
+Engineering references
+
+Go directly to the public ecosystem cartography, engineering audit, diagnostic tools and technical documentation.
+
+Ecosystem cartography — Explore systems and their relationships.
+
+Engineering audit wiki — Consult audit documentation and evidence records.
+
+kOADiag — Access the diagnostic tools repository.
+
+kOA Digital Ecosystem wiki — Consult technical and architectural documentation.
 
 December 2026 research corpus
 
@@ -52,4 +64,8 @@ Browse the reading library and its sources .
 
 External links
 
+- [Ecosystem cartography](https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/#cartographie)
+- [Engineering audit wiki](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem-GitHub-Audit/wiki)
+- [kOADiag](https://github.com/Rejean-McCormick/kOADiag)
+- [kOA Digital Ecosystem wiki](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem/wiki)
 - [Explore scenario examples](https://koaliscenariomosaic.netlify.app/)
