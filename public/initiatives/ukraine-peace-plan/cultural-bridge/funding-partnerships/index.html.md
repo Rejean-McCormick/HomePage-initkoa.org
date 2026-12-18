@@ -3,8 +3,8 @@
 > Canonical HTML: https://initkoa.org/initiatives/ukraine-peace-plan/cultural-bridge/funding-partnerships
 > Markdown mirror: https://initkoa.org/initiatives/ukraine-peace-plan/cultural-bridge/funding-partnerships/index.html.md
 > Route: /initiatives/ukraine-peace-plan/cultural-bridge/funding-partnerships
-> Source: app/initiatives/ukraine-peace-plan/cultural-bridge/funding-partnerships/page.mdx
-> Generated: 2026-12-13T12:33:26.473Z
+> Source: app\initiatives\ukraine-peace-plan\cultural-bridge\funding-partnerships\page.mdx
+> Generated: 2026-12-18T00:07:26.957Z
 
 [Open the HTML page](https://initkoa.org/initiatives/ukraine-peace-plan/cultural-bridge/funding-partnerships)
 

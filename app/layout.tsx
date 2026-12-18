@@ -9,7 +9,11 @@ import "./design/site.css";
 import "./design/facet-shared.css";
 import "./design/facet-host.css";
 import "./design/gateway.css";
+import "./design/ksm-world-connections.css";
+import "./design/portfolio.css";
+import "./design/links.css";
 import Header from "@/components/Header";
+import SiteFooter from "@/components/SiteFooter";
 import { ReactNode } from "react";
 import type { Metadata } from "next";
 import { Analytics } from "@vercel/analytics/next";
@@ -106,30 +110,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         <div id="site-content" tabIndex={-1} className="site-shell max-w-4xl mx-auto px-6 py-12 prose prose-slate flex-grow w-full">
           {children}
 
-          <footer className="mt-24 pt-8 border-t text-center text-sm font-sans not-prose">
-            <p>
-              © {new Date().getFullYear()} The kOA Initiative. Architected by{" "}
-              <a
-                href="/about"
-                className="hover:text-[var(--koa-focus)] transition-colors font-medium"
-              >
-                Réjean McCormick
-              </a>
-              .
-            </p>
-
-            <nav aria-label="Site information" className="mt-4 flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-xs">
-              <a href="/fr">Français</a>
-              <a href="/privacy">Privacy &amp; site data</a>
-              <a href="/links">Contact &amp; channels</a>
-              <a
-                href="/llms.txt"
-                className="hover:text-[var(--koa-focus)] transition-colors"
-              >
-                Machine-readable documentation
-              </a>
-            </nav>
-          </footer>
+          <SiteFooter />
         </div>
 
         <Analytics />

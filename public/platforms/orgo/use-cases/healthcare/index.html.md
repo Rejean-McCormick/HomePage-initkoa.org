@@ -3,8 +3,8 @@
 > Canonical HTML: https://initkoa.org/platforms/orgo/use-cases/healthcare
 > Markdown mirror: https://initkoa.org/platforms/orgo/use-cases/healthcare/index.html.md
 > Route: /platforms/orgo/use-cases/healthcare
-> Source: app/platforms/orgo/use-cases/healthcare/page.mdx
-> Generated: 2026-12-13T12:33:26.473Z
+> Source: app\platforms\orgo\use-cases\healthcare\page.mdx
+> Generated: 2026-12-18T00:07:26.957Z
 
 [Open the HTML page](https://initkoa.org/platforms/orgo/use-cases/healthcare)
 

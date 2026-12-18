@@ -1,0 +1,338 @@
+{
+  "format": "koa.homepage.scenario-crosswalk.v1",
+  "classification": "proposed_editorial_navigation_only",
+  "mosaic_alignment_sha256": "0953b35c3a18af0036d89901413a18f412c740b5bb75f5d6ea4b9ed59f8aabd2",
+  "architecture_owner_sha256": "d25789c3e10702e4a17902ae7f83da6a09648605033b5b4462248963520d83b4",
+  "featured": [
+    "ksm-roadworks",
+    "ksm-hospital-ops",
+    "ksm-ekole"
+  ],
+  "worlds": [
+    {
+      "world_key": "ksm-roadworks",
+      "domain": "public-services",
+      "chains": [
+        "FC-07",
+        "FC-08",
+        "FC-09",
+        "FC-22",
+        "FC-23"
+      ],
+      "capabilities": [
+        "choose",
+        "act"
+      ],
+      "keywords": [
+        "chantier",
+        "route",
+        "trafic",
+        "météo",
+        "workers",
+        "roads",
+        "traffic",
+        "weather"
+      ]
+    },
+    {
+      "world_key": "ksm-ekole",
+      "domain": "education",
+      "chains": [
+        "FC-06",
+        "FC-09",
+        "FC-10",
+        "FC-11",
+        "FC-22"
+      ],
+      "capabilities": [
+        "know",
+        "transmit"
+      ],
+      "keywords": [
+        "école",
+        "primaire",
+        "mobilité",
+        "Roblox",
+        "accessibilité",
+        "school",
+        "primary",
+        "accessibility"
+      ]
+    },
+    {
+      "world_key": "ksm-ekole-secondary",
+      "domain": "education",
+      "chains": [
+        "FC-08",
+        "FC-09",
+        "FC-10",
+        "FC-11",
+        "FC-22"
+      ],
+      "capabilities": [
+        "act",
+        "transmit"
+      ],
+      "keywords": [
+        "école",
+        "secondaire",
+        "stage",
+        "apprentissage",
+        "secondary",
+        "internship",
+        "learning"
+      ]
+    },
+    {
+      "world_key": "ksm-university",
+      "domain": "education",
+      "chains": [
+        "FC-07",
+        "FC-08",
+        "FC-09",
+        "FC-10",
+        "FC-11",
+        "FC-22"
+      ],
+      "capabilities": [
+        "know",
+        "choose",
+        "act",
+        "transmit"
+      ],
+      "keywords": [
+        "université",
+        "université Laval",
+        "recherche",
+        "diplôme",
+        "university",
+        "research",
+        "learning"
+      ]
+    },
+    {
+      "world_key": "ksm-police-ops",
+      "domain": "public-services",
+      "chains": [
+        "FC-06",
+        "FC-08",
+        "FC-09",
+        "FC-12",
+        "FC-13",
+        "FC-22"
+      ],
+      "capabilities": [
+        "know",
+        "act",
+        "transmit"
+      ],
+      "keywords": [
+        "police",
+        "loi",
+        "procédure",
+        "citoyen",
+        "law",
+        "procedure",
+        "citizen"
+      ]
+    },
+    {
+      "world_key": "ksm-hospital-ops",
+      "domain": "health",
+      "chains": [
+        "FC-06",
+        "FC-08",
+        "FC-09",
+        "FC-12",
+        "FC-20",
+        "FC-22"
+      ],
+      "capabilities": [
+        "know",
+        "act",
+        "transmit"
+      ],
+      "keywords": [
+        "hôpital",
+        "innu",
+        "langue",
+        "transport",
+        "hébergement",
+        "hospital",
+        "language",
+        "accommodation",
+        "patient"
+      ]
+    },
+    {
+      "world_key": "ksm-health-continuity",
+      "domain": "health",
+      "chains": [
+        "FC-06",
+        "FC-08",
+        "FC-09",
+        "FC-20",
+        "FC-22"
+      ],
+      "capabilities": [
+        "know",
+        "act"
+      ],
+      "keywords": [
+        "médecine",
+        "santé",
+        "diagnostic",
+        "clinical",
+        "medical",
+        "health"
+      ]
+    },
+    {
+      "world_key": "ksm-credentials",
+      "domain": "community",
+      "chains": [
+        "FC-07",
+        "FC-08",
+        "FC-09",
+        "FC-22"
+      ],
+      "capabilities": [
+        "choose",
+        "act"
+      ],
+      "keywords": [
+        "compétences",
+        "urgence",
+        "RCR",
+        "consentement",
+        "skills",
+        "credentials",
+        "consent"
+      ]
+    },
+    {
+      "world_key": "ksm-vehicle-diagnostics",
+      "domain": "daily-life",
+      "chains": [
+        "FC-04",
+        "FC-06",
+        "FC-09",
+        "FC-22"
+      ],
+      "capabilities": [
+        "know"
+      ],
+      "keywords": [
+        "mécanique",
+        "auto",
+        "diagnostic",
+        "voiture",
+        "vehicle",
+        "mechanics",
+        "car"
+      ]
+    },
+    {
+      "world_key": "ksm-recipes",
+      "domain": "daily-life",
+      "chains": [
+        "FC-04",
+        "FC-06",
+        "FC-09",
+        "FC-12",
+        "FC-13",
+        "FC-22"
+      ],
+      "capabilities": [
+        "know",
+        "transmit"
+      ],
+      "keywords": [
+        "recette",
+        "cuisine",
+        "ingrédients",
+        "recipe",
+        "cooking",
+        "ingredients"
+      ]
+    },
+    {
+      "world_key": "ksm-math-atlas",
+      "domain": "research-culture",
+      "chains": [
+        "FC-04",
+        "FC-06",
+        "FC-09",
+        "FC-13",
+        "FC-22"
+      ],
+      "capabilities": [
+        "know",
+        "transmit"
+      ],
+      "keywords": [
+        "mathématiques",
+        "preuve",
+        "Université Laval",
+        "crédit",
+        "mathematics",
+        "proof",
+        "attribution"
+      ]
+    },
+    {
+      "world_key": "ksm-news-evidence",
+      "domain": "research-culture",
+      "chains": [
+        "FC-02",
+        "FC-06",
+        "FC-09",
+        "FC-13",
+        "FC-22"
+      ],
+      "capabilities": [
+        "know",
+        "transmit"
+      ],
+      "keywords": [
+        "journalisme",
+        "médias",
+        "sources",
+        "provenance",
+        "journalism",
+        "media",
+        "evidence"
+      ]
+    },
+    {
+      "world_key": "ksm-jeremie",
+      "domain": "public-services",
+      "chains": [
+        "FC-06",
+        "FC-07",
+        "FC-08",
+        "FC-09",
+        "FC-13",
+        "FC-22"
+      ],
+      "capabilities": [
+        "know",
+        "choose",
+        "act",
+        "transmit"
+      ],
+      "keywords": [
+        "Jérémie",
+        "manifestation",
+        "parlement",
+        "danse",
+        "loi",
+        "protest",
+        "parliament",
+        "dance",
+        "law"
+      ]
+    }
+  ],
+  "focus_reference_sha256": "4b7e5efe422185541ddf4fe275a50c244746dde1548deece13381af0f286ca29"
+}

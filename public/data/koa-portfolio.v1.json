@@ -1,0 +1,1220 @@
+{
+  "format": "koa.public-portfolio.v1",
+  "as_of": "2026-12-16",
+  "architecture_as_of": "2026-12-03",
+  "architecture_blob_sha": "2b54e629dd36f29ea523b0545fa9b5663413e083",
+  "source": {
+    "profile": "https://github.com/Rejean-McCormick/Rejean-McCormick",
+    "architecture": "https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem/blob/main/docs/target/public-architecture.v1.json"
+  },
+  "classification": "editorial_public_navigation_not_deployment_evidence",
+  "groups": [
+    {
+      "id": "platform",
+      "fr": "Socle, confiance et plateforme",
+      "en": "Platform, trust & foundations"
+    },
+    {
+      "id": "action",
+      "fr": "Décision et travail",
+      "en": "Decision & operational work"
+    },
+    {
+      "id": "knowledge",
+      "fr": "Connaissance et sources",
+      "en": "Knowledge & sources"
+    },
+    {
+      "id": "transmission",
+      "fr": "Langue, éducation et création",
+      "en": "Language, education & creativity"
+    },
+    {
+      "id": "diagnostics",
+      "fr": "Diagnostics et preuves",
+      "en": "Diagnostics & evidence"
+    },
+    {
+      "id": "extensions",
+      "fr": "Applications et extensions",
+      "en": "Applications & extensions"
+    },
+    {
+      "id": "specialized",
+      "fr": "Exploration et outils spécialisés",
+      "en": "Exploration & specialized tools"
+    },
+    {
+      "id": "research",
+      "fr": "Recherche, institutions et infrastructure",
+      "en": "Research, institutions & infrastructure"
+    },
+    {
+      "id": "culture",
+      "fr": "Culture et littérature",
+      "en": "Culture & literature"
+    },
+    {
+      "id": "history",
+      "fr": "Références historiques",
+      "en": "Historical references"
+    }
+  ],
+  "entries": [
+    {
+      "id": "kOA-Digital-Ecosystem",
+      "group": "platform",
+      "scope": "core",
+      "description": {
+        "fr": "Coordination C0, conception du système cible et traçabilité des preuves et des contrats ; aucune autorité sur l’état des produits.",
+        "en": "C0 coordination, final-system design, evidence and contract traceability; no product state authority."
+      },
+      "repository": "https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem",
+      "site": "/ecosystem"
+    },
+    {
+      "id": "kOA-Linux-Koali",
+      "group": "platform",
+      "scope": "core",
+      "description": {
+        "fr": "Profils de plateforme, admission des versions, politiques d’exécution et autorisations de déploiement propres aux hôtes.",
+        "en": "Platform profiles, release admission, runtime policies and host-specific deployment authorization."
+      },
+      "repository": "https://github.com/Rejean-McCormick/kOA-Linux-Koali",
+      "site": null
+    },
+    {
+      "id": "Koali-Control-Panel",
+      "group": "platform",
+      "scope": "core",
+      "description": {
+        "fr": "Interface des opérateurs et développeurs pour préparer les builds locaux et les admissions sur la plateforme de façon sûre.",
+        "en": "Operator and developer workflow UI for safe local build and platform admission preparation."
+      },
+      "repository": "https://github.com/Rejean-McCormick/Koali-Control-Panel",
+      "site": null
+    },
+    {
+      "id": "Koali-Spaces",
+      "group": "platform",
+      "scope": "core",
+      "description": {
+        "fr": "Cadre de présentation facultatif des produits, navigation et cycle de vie des espaces, séparés de l’état métier.",
+        "en": "Optional product presentation shell, navigation and Space lifecycle, separate from business state."
+      },
+      "repository": "https://github.com/Rejean-McCormick/Koali-Spaces",
+      "site": null
+    },
+    {
+      "id": "Interaction-Kernel",
+      "group": "platform",
+      "scope": "core",
+      "description": {
+        "fr": "Enveloppes typées à adoption volontaire et profils de contrats entre propriétaires ; ne possède pas l’état métier des participants.",
+        "en": "Opt-in typed envelope and cross-owner contract profiles; no ownership of participant business state."
+      },
+      "repository": "https://github.com/Rejean-McCormick/Interaction-Kernel",
+      "site": null
+    },
+    {
+      "id": "Daat",
+      "group": "platform",
+      "scope": "core",
+      "description": {
+        "fr": "Adaptateurs versionnés de correspondance sémantique externe, d’identité et de frontières de politiques, avec contrôles de sécurité fournis par les propriétaires.",
+        "en": "Versioned external semantic mapping, identity and policy-boundary adapters with owner-injected security gates."
+      },
+      "repository": "https://github.com/Rejean-McCormick/Daat",
+      "site": null
+    },
+    {
+      "id": "Konfid",
+      "group": "platform",
+      "scope": "core",
+      "description": {
+        "fr": "Décisions d’identité et de politique à portée définie, qui doivent être vérifiées à chaque point d’application des effets du produit.",
+        "en": "Scoped identity/policy decisions requiring verification at each product effect-point enforcement port."
+      },
+      "repository": "https://github.com/Rejean-McCormick/Konfid",
+      "site": null
+    },
+    {
+      "id": "Konductor",
+      "group": "platform",
+      "scope": "core",
+      "description": {
+        "fr": "Travaux d’agents à portée limitée, points de contrôle, revue opérateur et demandes d’actions externes encadrées.",
+        "en": "Bounded agent jobs, checkpoints, operator review and mediated external action requests."
+      },
+      "repository": "https://github.com/Rejean-McCormick/Konductor",
+      "site": null
+    },
+    {
+      "id": "Konnaxion",
+      "group": "action",
+      "scope": "core",
+      "description": {
+        "fr": "Décisions civiques, participation, finalisation et état de reddition de comptes ; ne possède jamais les dossiers ni les tâches Orgo.",
+        "en": "Civic decisions, participation, finalization and accountability state, never Orgo Case/Task ownership."
+      },
+      "repository": "https://github.com/Rejean-McCormick/Konnaxion",
+      "site": "/platforms/konnaxion"
+    },
+    {
+      "id": "Konnaxion-Worlds",
+      "group": "action",
+      "scope": "core",
+      "description": {
+        "fr": "Autorité des contextes et versions des Worlds et Universes du domaine civique Konnaxion.",
+        "en": "World and Universe release/context authority for the Konnaxion civic domain."
+      },
+      "repository": "https://github.com/Rejean-McCormick/Konnaxion-Worlds",
+      "site": null
+    },
+    {
+      "id": "Orgo",
+      "group": "action",
+      "scope": "core",
+      "description": {
+        "fr": "Signaux, processus, dossiers, tâches et file d’envoi durables ; effets réels et rapprochement des états terminaux.",
+        "en": "Durable operational Signals, Workflows, Cases, Tasks, outbox, real effects and terminal reconciliation."
+      },
+      "repository": "https://github.com/Rejean-McCormick/Orgo",
+      "site": "/platforms/orgo"
+    },
+    {
+      "id": "Orgo-Worlds",
+      "group": "action",
+      "scope": "core",
+      "description": {
+        "fr": "Contexte des Worlds opérationnels et définitions de leurs versions sous l’autorité du domaine Orgo.",
+        "en": "Operational World context and release definitions under the Orgo domain owner."
+      },
+      "repository": "https://github.com/Rejean-McCormick/Orgo-Worlds",
+      "site": null
+    },
+    {
+      "id": "Konnaxion-Capsule-Manager",
+      "group": "action",
+      "scope": "core",
+      "description": {
+        "fr": "Orchestration de déploiements de capsules à portée définie, admission sur la plateforme et transmission aux agents privilégiés.",
+        "en": "Scoped capsule deployment orchestration, platform admission and privileged agent handoff."
+      },
+      "repository": "https://github.com/Rejean-McCormick/Konnaxion-Capsule-Manager",
+      "site": null
+    },
+    {
+      "id": "Skope",
+      "group": "knowledge",
+      "scope": "core",
+      "description": {
+        "fr": "Définition du périmètre de recherche et acquisition intégrée de sources EncyK pour les lots de candidats et de preuves non canoniques.",
+        "en": "Research scope selection and integrated EncyK source acquisition for noncanonical candidate/evidence packages."
+      },
+      "repository": "https://github.com/Rejean-McCormick/Skope",
+      "site": null
+    },
+    {
+      "id": "SenTient",
+      "group": "knowledge",
+      "scope": "core",
+      "description": {
+        "fr": "Extraction expérimentale et candidats sémantiques dérivés de preuves, soumis à une revue explicite.",
+        "en": "Experimental extraction and evidence-derived semantic candidates subject to explicit review."
+      },
+      "repository": "https://github.com/Rejean-McCormick/SenTient",
+      "site": null
+    },
+    {
+      "id": "Mediatheque",
+      "group": "knowledge",
+      "scope": "core",
+      "description": {
+        "fr": "Conservation durable des sources, instantanés, représentations et fichiers, avec reçus de source propres à chaque instance.",
+        "en": "Durable source, snapshot, representation and file custody with instance-scoped source receipts."
+      },
+      "repository": "https://github.com/Rejean-McCormick/Mediatheque",
+      "site": null
+    },
+    {
+      "id": "Mediatheque-blank",
+      "group": "knowledge",
+      "scope": "core",
+      "description": {
+        "fr": "Modèle d’instance isolée de bibliothèque de sources utilisant le moteur de conservation commun de Médiathèque.",
+        "en": "Isolated source library instance template using the shared Mediatheque custody engine."
+      },
+      "repository": "https://github.com/Rejean-McCormick/Mediatheque-blank",
+      "site": null
+    },
+    {
+      "id": "Kristal-Framework",
+      "group": "knowledge",
+      "scope": "core",
+      "description": {
+        "fr": "Identité sémantique canonique des Kristals, règles KQ/KP/KA/KS et profil de conformité versionné.",
+        "en": "Canonical Kristal semantic identity, KQ/KP/KA/KS rules and versioned conformance profile."
+      },
+      "repository": "https://github.com/Rejean-McCormick/Kristal-Framework",
+      "site": "/technology/kristal"
+    },
+    {
+      "id": "Kristal-Authoring-Kit",
+      "group": "knowledge",
+      "scope": "core",
+      "description": {
+        "fr": "Atelier local de création sémantique, validation selon un profil et outils de construction déterministe des Kristals.",
+        "en": "Local semantic authoring workspace, profile-bound validation and deterministic Kristal build tooling."
+      },
+      "repository": "https://github.com/Rejean-McCormick/Kristal-Authoring-Kit",
+      "site": null
+    },
+    {
+      "id": "diK",
+      "group": "knowledge",
+      "scope": "core",
+      "description": {
+        "fr": "Dictionnaires lexicaux multilingues et liaisons sémantiques-linguistiques révisées, séparés de l’identité KQ/KP.",
+        "en": "Multilingual lexical dictionaries and reviewed semantic language bindings, separate from KQ/KP identity."
+      },
+      "repository": "https://github.com/Rejean-McCormick/diK",
+      "site": null
+    },
+    {
+      "id": "Kristalizer",
+      "group": "knowledge",
+      "scope": "core",
+      "description": {
+        "fr": "Propositions révisées de correspondance, rapprochement des identités candidates et import préparatoire pour la création.",
+        "en": "Reviewed mapping, identity candidate reconciliation and staged authoring import proposals."
+      },
+      "repository": "https://github.com/Rejean-McCormick/Kristalizer",
+      "site": null
+    },
+    {
+      "id": "Arketype",
+      "group": "knowledge",
+      "scope": "core",
+      "description": {
+        "fr": "Matériel de modélisation et modèles non normatifs pour la création de Kristals ; ne définit pas l’identité canonique.",
+        "en": "Non-normative modeling and template material for Kristal authoring; cannot define canonical identity."
+      },
+      "repository": "https://github.com/Rejean-McCormick/Arketype",
+      "site": null
+    },
+    {
+      "id": "Kristal-Manager",
+      "group": "knowledge",
+      "scope": "core",
+      "description": {
+        "fr": "Inventaire local des instances, coordination et périmètre admissible de synchronisation ; n’est pas un éditeur implicite.",
+        "en": "Local instance inventory, coordination and eligible synchronization scope; not an implicit publisher."
+      },
+      "repository": "https://github.com/Rejean-McCormick/Kristal-Manager",
+      "site": null
+    },
+    {
+      "id": "kristal-public",
+      "group": "knowledge",
+      "scope": "core",
+      "description": {
+        "fr": "Collection publique de connaissances immuables et hébergement des versions de lecture autorisées.",
+        "en": "Authorized immutable public knowledge collection and read release hosting."
+      },
+      "repository": "https://github.com/Rejean-McCormick/kristal-public",
+      "site": null
+    },
+    {
+      "id": "Konstellation-Publisher",
+      "group": "knowledge",
+      "scope": "core",
+      "description": {
+        "fr": "Répétition des transactions de publication et préparation sûre des paquets ; aucune autorisation implicite de déploiement réel.",
+        "en": "Publication transaction rehearsal and safe packaging; not implicit live deployment permission."
+      },
+      "repository": "https://github.com/Rejean-McCormick/Konstellation-Publisher",
+      "site": null
+    },
+    {
+      "id": "Kristal-Integration-Pack",
+      "group": "knowledge",
+      "scope": "core",
+      "description": {
+        "fr": "Vues dérivées versionnées en lecture seule et adaptateurs pour les consommateurs, sans propriété de l’état canonique.",
+        "en": "Versioned derived read views and consumer adapters without canonical state ownership."
+      },
+      "repository": "https://github.com/Rejean-McCormick/Kristal-Integration-Pack",
+      "site": null
+    },
+    {
+      "id": "Konstellation",
+      "group": "knowledge",
+      "scope": "core",
+      "description": {
+        "fr": "Navigation et exploration en lecture seule des collections sémantiques approuvées et de leurs vues de sources.",
+        "en": "Navigation and read-only exploration of approved semantic collections and source views."
+      },
+      "repository": "https://github.com/Rejean-McCormick/Konstellation",
+      "site": null
+    },
+    {
+      "id": "Konstellation-Light",
+      "group": "knowledge",
+      "scope": "core",
+      "description": {
+        "fr": "Exploration légère, statique ou hors ligne, en lecture seule, d’artefacts de connaissance figés.",
+        "en": "Lightweight static or offline read-only exploration of pinned knowledge artifacts."
+      },
+      "repository": "https://github.com/Rejean-McCormick/Konstellation-Light",
+      "site": null
+    },
+    {
+      "id": "EncyKlopedia",
+      "group": "knowledge",
+      "scope": "core",
+      "description": {
+        "fr": "Encyclopédie multilingue en lecture seule et exploration publique de connaissances dérivées ; n’acquiert pas les sources.",
+        "en": "Read-only multilingual encyclopedia and public derived knowledge exploration; not a source acquirer."
+      },
+      "repository": "https://github.com/Rejean-McCormick/EncyKlopedia",
+      "site": null
+    },
+    {
+      "id": "Kompiler",
+      "group": "knowledge",
+      "scope": "core",
+      "description": {
+        "fr": "Compilateur local de packs de contexte à partir de vues dérivées de connaissances autorisées et figées.",
+        "en": "Local context-pack compiler from pinned derived, permitted knowledge views."
+      },
+      "repository": "https://github.com/Rejean-McCormick/Kompiler",
+      "site": null
+    },
+    {
+      "id": "Kontainer",
+      "group": "knowledge",
+      "scope": "core",
+      "description": {
+        "fr": "Conteneurs portables de connaissances et d’artefacts, vérifiés en intégrité et chiffrés facultativement.",
+        "en": "Integrity-checked, optionally encrypted portable knowledge and artifact containers."
+      },
+      "repository": "https://github.com/Rejean-McCormick/Kontainer",
+      "site": null
+    },
+    {
+      "id": "SemantiK-Architect",
+      "group": "transmission",
+      "scope": "core",
+      "description": {
+        "fr": "Planification typée du passage du sens à la langue et réalisation grammaticale fidèle, selon des ensembles d’exécution figés.",
+        "en": "Typed semantic-to-language planning and faithful grammatical realization under pinned runtime sets."
+      },
+      "repository": "https://github.com/Rejean-McCormick/SemantiK-Architect",
+      "site": "/technology/architect"
+    },
+    {
+      "id": "SemantiK_Runtime_Orchestrator",
+      "group": "transmission",
+      "scope": "core",
+      "description": {
+        "fr": "Ordonnancement des qualifications, promotion et retour arrière des ensembles d’exécution linguistiques versionnés, sans propriété de la vérité source.",
+        "en": "Versioned linguistic RuntimeSet qualification sequencing, promotion and rollback without source truth ownership."
+      },
+      "repository": "https://github.com/Rejean-McCormick/SemantiK_Runtime_Orchestrator",
+      "site": null
+    },
+    {
+      "id": "Spek",
+      "group": "transmission",
+      "scope": "core",
+      "description": {
+        "fr": "Mise en page éditoriale et sémantique révisée, distincte de l’autorisation des sources canoniques.",
+        "en": "Reviewed editorial and semantic publishing layout, distinct from canonical source authorization."
+      },
+      "repository": "https://github.com/Rejean-McCormick/Spek",
+      "site": null
+    },
+    {
+      "id": "Ekole",
+      "group": "transmission",
+      "scope": "core",
+      "description": {
+        "fr": "Moteur d’apprentissage indépendant du programme et expérience élève-enseignant ; les données de l’établissement et de Moodle restent séparées.",
+        "en": "Curriculum-neutral learning engine and student/teacher experience; institution and Moodle data stay separate."
+      },
+      "repository": "https://github.com/Rejean-McCormick/Ekole",
+      "site": "/learning-and-culture#learning"
+    },
+    {
+      "id": "Ekole-Quebec",
+      "group": "transmission",
+      "scope": "core",
+      "description": {
+        "fr": "Corpus québécois indépendant pour le moteur Ékole : cours et parcours candidats, sources Kristal. Le matériel exige une revue pédagogique.",
+        "en": "Independent Québec primary education content pack for Ekole Core, with candidate courses, learning pathways, and Kristal authoring sources."
+      },
+      "repository": "https://github.com/Rejean-McCormick/Ekole-Quebec",
+      "site": null
+    },
+    {
+      "id": "Ekole-Pastorale",
+      "group": "transmission",
+      "scope": "core",
+      "description": {
+        "fr": "Corpus indépendant de matériel et de contenus pédagogiques pastoraux exploité par le moteur neutre Ékole.",
+        "en": "Independent pastoral content pack and learning material consumed by the neutral Ekole engine."
+      },
+      "repository": "https://github.com/Rejean-McCormick/Ekole-Pastorale",
+      "site": null
+    },
+    {
+      "id": "Kontexte",
+      "group": "transmission",
+      "scope": "core",
+      "description": {
+        "fr": "Situations pédagogiques réutilisables à contexte culturel défini, destinées à la composition et aux simulations supervisées.",
+        "en": "Reusable culturally scoped pedagogical situations for composition and supervised simulations."
+      },
+      "repository": "https://github.com/Rejean-McCormick/Kontexte",
+      "site": null
+    },
+    {
+      "id": "Kompose",
+      "group": "transmission",
+      "scope": "core",
+      "description": {
+        "fr": "Composition de scénarios pédagogiques, aperçu de plans de cours et simulation ; ne crée pas directement de tâches Orgo.",
+        "en": "Educational scenario composition, lesson-plan preview and simulation; no direct Orgo Tasks."
+      },
+      "repository": "https://github.com/Rejean-McCormick/Kompose",
+      "site": null
+    },
+    {
+      "id": "Akor",
+      "group": "transmission",
+      "scope": "core",
+      "description": {
+        "fr": "Missions pédagogiques collaboratives et apprentissage par rôles ; les tâches opérationnelles réelles restent sous la responsabilité d’Orgo.",
+        "en": "Collaborative educational missions and role-based learning experiences; real operational Tasks remain owned by Orgo."
+      },
+      "repository": "https://github.com/Rejean-McCormick/Akor",
+      "site": null
+    },
+    {
+      "id": "UCKK-Assets",
+      "group": "transmission",
+      "scope": "core",
+      "description": {
+        "fr": "Médias et lots de ressources pédagogiques institutionnelles indépendants, avec provenance et droits d’utilisation.",
+        "en": "Independent institutional educational media and asset packs with provenance and usage rights."
+      },
+      "repository": "https://github.com/Rejean-McCormick/UCKK-Assets",
+      "site": null
+    },
+    {
+      "id": "UCKK-Ops-Console",
+      "group": "transmission",
+      "scope": "core",
+      "description": {
+        "fr": "Console des opérations pédagogiques institutionnelles et Moodle, ainsi que des approbations ; ne possède pas le référentiel sémantique canonique.",
+        "en": "Institutional learning/Moodle operations and approval console, not a canonical semantic owner."
+      },
+      "repository": "https://github.com/Rejean-McCormick/UCKK-Ops-Console",
+      "site": null
+    },
+    {
+      "id": "Iconik",
+      "group": "transmission",
+      "scope": "core",
+      "description": {
+        "fr": "Atelier visuel indépendant : catalogues de concepts, direction artistique, compositions éditables, import et génération d’images, revue, approbation et export WebP dérivé. Ne possède ni les données canoniques ni l’autorité de publication.",
+        "en": "Independent visual asset studio for project concept catalogs, art direction, editable compositions, image import and generation, review, approval and derived WebP exports; supports Konstellation, Ekole and generic Encyk workflows without owning canonical data or publication authority."
+      },
+      "repository": "https://github.com/Rejean-McCormick/Iconik",
+      "site": null
+    },
+    {
+      "id": "Karacter",
+      "group": "transmission",
+      "scope": "core",
+      "description": {
+        "fr": "Conception de personnages fictifs et atelier narratif sous le contrôle de l’auteur ; ne constitue pas un référentiel clinique ou sémantique canonique.",
+        "en": "Author-controlled fictional character design and narrative creative studio, not clinical or semantic canon."
+      },
+      "repository": "https://github.com/Rejean-McCormick/Karacter",
+      "site": null
+    },
+    {
+      "id": "Kolor",
+      "group": "transmission",
+      "scope": "core",
+      "description": {
+        "fr": "Atelier visuel de fiches de personnages et de palettes, avec exports de médias révisés pour les contenus pédagogiques.",
+        "en": "Character-sheet, palette and visual studio with reviewed media exports for educational content."
+      },
+      "repository": "https://github.com/Rejean-McCormick/Kolor",
+      "site": null
+    },
+    {
+      "id": "Klinik",
+      "group": "transmission",
+      "scope": "core",
+      "description": {
+        "fr": "Prototype d’ingénierie du raisonnement clinique : hypothèses progressivement affinées, projections privées et visualisation Konstellation. Lecture de la référence médicale Kristal envisagée sous autorisation distincte ; aucune validation clinique ni autorisation de soins.",
+        "en": "Clinical reasoning engineering prototype: progressively narrowed hypotheses, private projections and Konstellation visualization. Intended read-only medical Kristal consumption requires separate authorization; no clinical validation or patient-care approval."
+      },
+      "repository": "https://github.com/Rejean-McCormick/Klinik",
+      "site": null
+    },
+    {
+      "id": "HomePage-initkoa.org",
+      "group": "transmission",
+      "scope": "core",
+      "description": {
+        "fr": "Site public de l’initiative et parcours de découverte éditoriale ; aucune autorité normative sur les logiciels des produits.",
+        "en": "Public initiative website and editorial discovery routes; no normative authority over product software."
+      },
+      "repository": "https://github.com/Rejean-McCormick/HomePage-initkoa.org",
+      "site": "/"
+    },
+    {
+      "id": "initkoa-docs",
+      "group": "transmission",
+      "scope": "core",
+      "description": {
+        "fr": "Portail documentaire MkDocs regroupant les wikis approuvés des propriétaires et la documentation du système cible en lecture seule.",
+        "en": "MkDocs documentation portal aggregating approved owner wiki and final-system read-only documentation."
+      },
+      "repository": "https://github.com/Rejean-McCormick/initkoa-docs",
+      "site": null
+    },
+    {
+      "id": "Koali-Scenario-Mosaic",
+      "group": "transmission",
+      "scope": "core",
+      "description": {
+        "fr": "Mosaïque bilingue de scénarios et interface publique explicative ; ne possède pas les effets des processus réels.",
+        "en": "Bilingual scenario mosaic and explanatory public interface; does not own real workflow effects."
+      },
+      "repository": "https://github.com/Rejean-McCormick/Koali-Scenario-Mosaic",
+      "site": "/go/mosaic"
+    },
+    {
+      "id": "KonnaxionDiag",
+      "group": "diagnostics",
+      "scope": "core",
+      "description": {
+        "fr": "Diagnostics indépendants sur les révisions figées de Konnaxion et de ses capsules ou déploiements.",
+        "en": "Independent diagnostics over pinned Konnaxion and capsule/deployment revisions."
+      },
+      "repository": "https://github.com/Rejean-McCormick/KonnaxionDiag",
+      "site": null
+    },
+    {
+      "id": "LevelUpDiag-Orgo",
+      "group": "diagnostics",
+      "scope": "core",
+      "description": {
+        "fr": "Tests et diagnostics indépendants des effets opérationnels Orgo et du cycle de vie des tâches.",
+        "en": "Independent tests and diagnostics of Orgo operational effects and task lifecycles."
+      },
+      "repository": "https://github.com/Rejean-McCormick/LevelUpDiag-Orgo",
+      "site": null
+    },
+    {
+      "id": "KristalDiag",
+      "group": "diagnostics",
+      "scope": "core",
+      "description": {
+        "fr": "Diagnostics indépendants des builds et versions sémantiques, sur les révisions exactes et figées des sources et vérificateurs.",
+        "en": "Independent semantic build/release diagnostics on exact pinned source and verifier revisions."
+      },
+      "repository": "https://github.com/Rejean-McCormick/KristalDiag",
+      "site": null
+    },
+    {
+      "id": "LevelUpDiag-kOA-Linux",
+      "group": "diagnostics",
+      "scope": "core",
+      "description": {
+        "fr": "Diagnostics indépendants des profils de plateforme et de la préparation des versions ; n’autorise pas le déploiement.",
+        "en": "Independent platform profile and release-readiness diagnostics; no permission to deploy."
+      },
+      "repository": "https://github.com/Rejean-McCormick/LevelUpDiag-kOA-Linux",
+      "site": null
+    },
+    {
+      "id": "LevelUpDiag_SemantiK-Architect",
+      "group": "diagnostics",
+      "scope": "core",
+      "description": {
+        "fr": "Tests indépendants et qualification de l’environnement d’exécution linguistique des profils SemantiK Architect.",
+        "en": "Independent tests and language-runtime qualification for SemantiK Architect profiles."
+      },
+      "repository": "https://github.com/Rejean-McCormick/LevelUpDiag_SemantiK-Architect",
+      "site": null
+    },
+    {
+      "id": "MediKristal-LevelUpDiag-",
+      "group": "diagnostics",
+      "scope": "core",
+      "description": {
+        "fr": "Vérificateur d’ingénierie indépendant du MediKristal historique ; ni qualification de Klinik, ni homologation clinique.",
+        "en": "Independent engineering verification of legacy medical-domain software; Klinik compatibility requires separate qualification, not clinical certification."
+      },
+      "repository": "https://github.com/Rejean-McCormick/MediKristal-LevelUpDiag-",
+      "site": null
+    },
+    {
+      "id": "kOA-Doc-Server",
+      "group": "diagnostics",
+      "scope": "companion",
+      "description": {
+        "fr": "Consultation locale des documents et wikis, navigation IA et export contrôlé avec provenance ; aucune autorité de publication ni de qualification.",
+        "en": "Local documentation and wiki browsing, AI navigation and controlled provenance-aware exports; no publication or qualification authority."
+      },
+      "repository": "https://github.com/Rejean-McCormick/kOA-Doc-Server",
+      "site": null
+    },
+    {
+      "id": "kOADiag",
+      "group": "diagnostics",
+      "scope": "companion",
+      "description": {
+        "fr": "Observation inter-dépôts, campagnes diagnostiques, contrats et preuves limitées à leur périmètre.",
+        "en": "Cross-repository observation, diagnostic campaigns, contracts and scoped evidence."
+      },
+      "repository": "https://github.com/Rejean-McCormick/kOADiag",
+      "site": null
+    },
+    {
+      "id": "kOA-Digital-Ecosystem-GitHub-Audit",
+      "group": "diagnostics",
+      "scope": "companion",
+      "description": {
+        "fr": "Cartographie, observations indépendantes et publications datées de l’ingénierie, sans autorité produit.",
+        "en": "Independent engineering observations, interactive graph and dated publications; no product authority."
+      },
+      "repository": "https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem-GitHub-Audit",
+      "site": "/go/graph"
+    },
+    {
+      "id": "Kor",
+      "group": "extensions",
+      "scope": "adjacent",
+      "description": {
+        "fr": "Interface mobile personnelle : accès orienté action aux contenus et tâches autorisés des Worlds Konnaxion et Orgo, avec attention, saisie et expérience locale. Les systèmes propriétaires conservent leur autorité.",
+        "en": "Personal mobile access to authorized Konnaxion and Orgo Worlds, with action-oriented delivery, attention, capture and local experience. Domain owners retain authority."
+      },
+      "repository": "https://github.com/Rejean-McCormick/Kor",
+      "site": null
+    },
+    {
+      "id": "KorDiag",
+      "group": "extensions",
+      "scope": "adjacent",
+      "description": {
+        "fr": "Diagnostic indépendant de Kor : campagnes et vérification de preuves, sans autorité produit ou de publication.",
+        "en": "Independent Kor diagnostic campaigns and evidence verification; no product or release authority."
+      },
+      "repository": "https://github.com/Rejean-McCormick/KorDiag",
+      "site": null
+    },
+    {
+      "id": "KeyFlow",
+      "group": "extensions",
+      "scope": "adjacent",
+      "description": {
+        "fr": "Formulaires multilingues à identifiants stables, blocs réutilisables, validation et prévisualisation web locale. Première implémentation, sans intégration qualifiée.",
+        "en": "Multilingual form blueprints with stable identifiers, reusable blocks, validation and local web preview. Initial implementation, not qualified integration."
+      },
+      "repository": "https://github.com/Rejean-McCormick/KeyFlow",
+      "site": null
+    },
+    {
+      "id": "KeyFlow-Diag",
+      "group": "extensions",
+      "scope": "adjacent",
+      "description": {
+        "fr": "Vérification indépendante du moteur KeyFlow et de ses interfaces locales.",
+        "en": "Independent diagnostic checks of the KeyFlow engine and local interfaces."
+      },
+      "repository": "https://github.com/Rejean-McCormick/KeyFlow-Diag",
+      "site": null
+    },
+    {
+      "id": "Katalyse",
+      "group": "extensions",
+      "scope": "adjacent",
+      "description": {
+        "fr": "Atelier de recherche, ingénierie et innovation récursives pour produire des résultats structurés et sourcés à partir d’un contexte autorisé. Keen Konnect reste le noyau collaboratif.",
+        "en": "Recursive research, engineering and innovation workbench producing structured, evidence-linked results from authorized context; Keen Konnect remains the collaborative core."
+      },
+      "repository": "https://github.com/Rejean-McCormick/Katalyse",
+      "site": null
+    },
+    {
+      "id": "Inkuisite",
+      "group": "extensions",
+      "scope": "adjacent",
+      "description": {
+        "fr": "Atelier local d’examens : compose les instruments, barèmes, tentatives et rétroactions. L’évaluation humaine reste distincte et les résultats ne valent pas une certification institutionnelle automatique.",
+        "en": "Local assessment workbench for exam instruments, rubrics, attempts and feedback. Human review remains separate; results are not automatic institutional certification."
+      },
+      "repository": "https://github.com/Rejean-McCormick/Inkuisite",
+      "site": null
+    },
+    {
+      "id": "Khorus",
+      "group": "extensions",
+      "scope": "adjacent",
+      "description": {
+        "fr": "Studio vocal local : pratique du chant, notes, rythme et répertoire. Prototype dont les parcours humains restent à qualifier.",
+        "en": "Local vocal studio for singing, pitch, rhythm and repertoire practice. Prototype with human-use validation pending."
+      },
+      "repository": "https://github.com/Rejean-McCormick/Khorus",
+      "site": null
+    },
+    {
+      "id": "Ekole-Kalendar",
+      "group": "extensions",
+      "scope": "initiative",
+      "description": {
+        "fr": "Calendrier familial et scolaire autonome, privé et imprimable, en complément d’Ékole.",
+        "en": "Standalone private printable calendar companion to Ekole"
+      },
+      "repository": "https://github.com/Rejean-McCormick/Ekole-Kalendar",
+      "site": null
+    },
+    {
+      "id": "Kin-City",
+      "group": "extensions",
+      "scope": "adjacent",
+      "description": {
+        "fr": "Environnement spatial éducatif expérimental dans Roblox. Les migrations et simulations sont distinctes d’une publication sur une Place réelle.",
+        "en": "Experimental spatial learning environment in Roblox. Test migrations and simulations are distinct from publication to a live Place."
+      },
+      "repository": "https://github.com/Rejean-McCormick/Kin-City",
+      "site": "/infrastructures/kin-city"
+    },
+    {
+      "id": "kOA-UI_Design-Definition",
+      "group": "extensions",
+      "scope": "adjacent",
+      "description": {
+        "fr": "Référence de design Facet et pratiques d’interface partagées ; aucune adoption universelle n’est attestée.",
+        "en": "Selected Facet design reference and shared UI implementation guidance, not universal adoption evidence"
+      },
+      "repository": "https://github.com/Rejean-McCormick/kOA-UI_Design-Definition",
+      "site": null
+    },
+    {
+      "id": "UCKK",
+      "group": "extensions",
+      "scope": "adjacent",
+      "description": {
+        "fr": "Initiative publique d’apprentissage et de formation civique Univers-Cité King Klown ; distincte d’Ékole et des Kristals.",
+        "en": "Univers-Cité King Klown public learning and civic initiative; distinct from Ekole and Kristal"
+      },
+      "repository": "https://github.com/Rejean-McCormick/UCKK",
+      "site": "https://uckk.org/"
+    },
+    {
+      "id": "LattiK",
+      "group": "specialized",
+      "scope": "adjacent",
+      "description": {
+        "fr": "Architecture proposée pour des cartes de connaissances récursives et multiniveaux, à couverture explicite. Ne remplace pas les Kristals canoniques.",
+        "en": "Proposed recursive multilevel knowledge maps with explicit coverage; not a replacement for canonical Kristals."
+      },
+      "repository": "https://github.com/Rejean-McCormick/LattiK",
+      "site": null
+    },
+    {
+      "id": "BoKristal",
+      "group": "specialized",
+      "scope": "adjacent",
+      "description": {
+        "fr": "Prototype de distribution et lecture de bibliothèques structurées, sur supports portables et hors ligne selon le lecteur.",
+        "en": "Prototype for distribution and reading of structured portable knowledge libraries, offline depending on the reader."
+      },
+      "repository": "https://github.com/Rejean-McCormick/BoKristal",
+      "site": null
+    },
+    {
+      "id": "Kristal-Kollection",
+      "group": "specialized",
+      "scope": "initiative",
+      "description": {
+        "fr": "Travaux de collection de connaissances structurées, distincts de l’autorité canonique du Framework.",
+        "en": "Structured knowledge collection work, distinct from the Framework’s canonical authority."
+      },
+      "repository": "https://github.com/Rejean-McCormick/Kristal-Kollection",
+      "site": null
+    },
+    {
+      "id": "KristalV10",
+      "group": "specialized",
+      "scope": "initiative",
+      "description": {
+        "fr": "Référence historique de standard v10 ; utiliser Kristal Framework pour les règles actuelles.",
+        "en": "Historical v10 standard reference; use Kristal Framework for current identity rules."
+      },
+      "repository": "https://github.com/Rejean-McCormick/KristalV10",
+      "site": null
+    },
+    {
+      "id": "Kristal_Thematic_Charter",
+      "group": "specialized",
+      "scope": "initiative",
+      "description": {
+        "fr": "Proposition de charte thématique pour l’organisation des connaissances.",
+        "en": "Proposed thematic charter for knowledge organization."
+      },
+      "repository": "https://github.com/Rejean-McCormick/Kristal_Thematic_Charter",
+      "site": null
+    },
+    {
+      "id": "Mediatheque-Catho",
+      "group": "specialized",
+      "scope": "initiative",
+      "description": {
+        "fr": "Collecte préparatoire et indexation thématique de sources catholiques pour une instance de médiathèque.",
+        "en": "Independent Catholic source acquisition staging and thematic indexing for a media-library instance"
+      },
+      "repository": "https://github.com/Rejean-McCormick/Mediatheque-Catho",
+      "site": null
+    },
+    {
+      "id": "MediKristal",
+      "group": "specialized",
+      "scope": "adjacent",
+      "description": {
+        "fr": "Ingénierie médicale indépendante et antérieure ; Klinik possède son propre périmètre. Aucun usage clinique autorisé n’est affirmé.",
+        "en": "Independent predecessor/related medical engineering; Klinik has its own scope"
+      },
+      "repository": "https://github.com/Rejean-McCormick/MediKristal",
+      "site": null
+    },
+    {
+      "id": "Omni-Wiki",
+      "group": "specialized",
+      "scope": "initiative",
+      "description": {
+        "fr": "Expériences de wiki et d’exploration indépendante des connaissances.",
+        "en": "Wiki experiments and independent knowledge exploration"
+      },
+      "repository": "https://github.com/Rejean-McCormick/Omni-Wiki",
+      "site": null
+    },
+    {
+      "id": "Grammatical-Framework-audit",
+      "group": "specialized",
+      "scope": "adjacent",
+      "description": {
+        "fr": "Outil indépendant d’analyse et de compilation de grammaires GF, distinguant heuristiques et échecs effectifs.",
+        "en": "Independent GF grammar analysis and compilation audit, distinguishing heuristic findings from actual build failures."
+      },
+      "repository": "https://github.com/Rejean-McCormick/Grammatical-Framework-audit",
+      "site": null
+    },
+    {
+      "id": "Grammatical-Framework-Albanian",
+      "group": "specialized",
+      "scope": "adjacent",
+      "description": {
+        "fr": "Ingénierie de la grammaire de ressources albanaise GF : morphologie, syntaxe, lexique et tests documentés. Aucune certification linguistique globale.",
+        "en": "Albanian GF resource grammar engineering: morphology, syntax, lexicon and documented tests; no blanket linguistic certification."
+      },
+      "repository": "https://github.com/Rejean-McCormick/Grammatical-Framework-Albanian",
+      "site": null
+    },
+    {
+      "id": "LevelUpDiag",
+      "group": "specialized",
+      "scope": "adjacent",
+      "description": {
+        "fr": "Dépôts de diagnostic indépendants, y compris le cadre LevelUpDiag et ses adaptations ; le périmètre dépend de la cible.",
+        "en": "Independent diagnostic repositories, including the LevelUpDiag framework/adaptations; inspect each target configuration"
+      },
+      "repository": "https://github.com/Rejean-McCormick/LevelUpDiag",
+      "site": null
+    },
+    {
+      "id": "LevelUpDiag-Kristal",
+      "group": "specialized",
+      "scope": "initiative",
+      "description": {
+        "fr": "Dépôts de diagnostic indépendants, y compris le cadre LevelUpDiag et ses adaptations ; le périmètre dépend de la cible.",
+        "en": "Independent diagnostic repositories, including the LevelUpDiag framework/adaptations; inspect each target configuration"
+      },
+      "repository": "https://github.com/Rejean-McCormick/LevelUpDiag-Kristal",
+      "site": null
+    },
+    {
+      "id": "Kristal-Farms",
+      "group": "research",
+      "scope": "initiative",
+      "description": {
+        "fr": "Recherche sur l’énergie, le calcul, la fibre, la chaleur utile et la résilience territoriale.",
+        "en": "Energy, compute, fibre, useful heat and territorial resilience research"
+      },
+      "repository": "https://github.com/Rejean-McCormick/Kristal-Farms",
+      "site": "/infrastructures/kristal-farms"
+    },
+    {
+      "id": "Construire-Efficacite-Quebec",
+      "group": "research",
+      "scope": "initiative",
+      "description": {
+        "fr": "Recherche sur l’efficacité institutionnelle au Québec et la responsabilité relative aux contrats publics et aux subventions.",
+        "en": "Québec collective-resource and institutional reform research; public-contract/subsidy accountability investigations"
+      },
+      "repository": "https://github.com/Rejean-McCormick/Construire-Efficacite-Quebec",
+      "site": null
+    },
+    {
+      "id": "public-contracts-subsidies-accountability",
+      "group": "research",
+      "scope": "initiative",
+      "description": {
+        "fr": "Recherche sur l’efficacité institutionnelle au Québec et la responsabilité relative aux contrats publics et aux subventions.",
+        "en": "Québec collective-resource and institutional reform research; public-contract/subsidy accountability investigations"
+      },
+      "repository": "https://github.com/Rejean-McCormick/public-contracts-subsidies-accountability",
+      "site": null
+    },
+    {
+      "id": "Power-Dynamics",
+      "group": "research",
+      "scope": "initiative",
+      "description": {
+        "fr": "Recherche sur les pouvoirs et contre-pouvoirs, le vote et des propositions de paix et de reconstruction.",
+        "en": "Power and counterpower, voting research, peace/reconstruction framework"
+      },
+      "repository": "https://github.com/Rejean-McCormick/Power-Dynamics",
+      "site": null
+    },
+    {
+      "id": "VotingMachine",
+      "group": "research",
+      "scope": "initiative",
+      "description": {
+        "fr": "Recherche sur les pouvoirs et contre-pouvoirs, le vote et des propositions de paix et de reconstruction.",
+        "en": "Power and counterpower, voting research, peace/reconstruction framework"
+      },
+      "repository": "https://github.com/Rejean-McCormick/VotingMachine",
+      "site": null
+    },
+    {
+      "id": "Freeze-Vote-Rebuild-Operational-Peace-Framework",
+      "group": "research",
+      "scope": "initiative",
+      "description": {
+        "fr": "Recherche sur les pouvoirs et contre-pouvoirs, le vote et des propositions de paix et de reconstruction.",
+        "en": "Power and counterpower, voting research, peace/reconstruction framework"
+      },
+      "repository": "https://github.com/Rejean-McCormick/Freeze-Vote-Rebuild-Operational-Peace-Framework",
+      "site": null
+    },
+    {
+      "id": "Pi-Theory",
+      "group": "research",
+      "scope": "initiative",
+      "description": {
+        "fr": "Spéculation mathématique, diffusion scientifique et recherche appliquée sur l’apprentissage et la réadaptation ; aucune validation clinique affirmée.",
+        "en": "Mathematical speculation, scientific diffusion and applied learning/rehabilitation research; not clinical claims"
+      },
+      "repository": "https://github.com/Rejean-McCormick/Pi-Theory",
+      "site": "/research/pi-theory"
+    },
+    {
+      "id": "Science-Silk-Road-Koali",
+      "group": "research",
+      "scope": "initiative",
+      "description": {
+        "fr": "Spéculation mathématique, diffusion scientifique et recherche appliquée sur l’apprentissage et la réadaptation ; aucune validation clinique affirmée.",
+        "en": "Mathematical speculation, scientific diffusion and applied learning/rehabilitation research; not clinical claims"
+      },
+      "repository": "https://github.com/Rejean-McCormick/Science-Silk-Road-Koali",
+      "site": null
+    },
+    {
+      "id": "Projet-ORPHEE-Walk-Straight",
+      "group": "research",
+      "scope": "initiative",
+      "description": {
+        "fr": "Spéculation mathématique, diffusion scientifique et recherche appliquée sur l’apprentissage et la réadaptation ; aucune validation clinique affirmée.",
+        "en": "Mathematical speculation, scientific diffusion and applied learning/rehabilitation research; not clinical claims"
+      },
+      "repository": "https://github.com/Rejean-McCormick/Projet-ORPHEE-Walk-Straight",
+      "site": null
+    },
+    {
+      "id": "OurAI",
+      "group": "research",
+      "scope": "initiative",
+      "description": {
+        "fr": "Recherche expérimentale sur l’IA et l’identité, en dehors de l’architecture normative des propriétaires.",
+        "en": "Experimental AI and identity research outside the authoritative owner architecture"
+      },
+      "repository": "https://github.com/Rejean-McCormick/OurAI",
+      "site": null
+    },
+    {
+      "id": "Ame-Artificielle",
+      "group": "research",
+      "scope": "initiative",
+      "description": {
+        "fr": "Recherche expérimentale sur l’IA et l’identité, en dehors de l’architecture normative des propriétaires.",
+        "en": "Experimental AI and identity research outside the authoritative owner architecture"
+      },
+      "repository": "https://github.com/Rejean-McCormick/Ame-Artificielle",
+      "site": "/technology/ame-artificielle"
+    },
+    {
+      "id": "Konnaxion-Ashoka-Systems-Change-Dossier",
+      "group": "research",
+      "scope": "initiative",
+      "description": {
+        "fr": "Dossiers indépendants de pertinence institutionnelle, de mise à l’épreuve et de présentation ; aucune affiliation ou approbation implicite.",
+        "en": "Independent fit, pressure-test and briefing material; no affiliation or endorsement implied"
+      },
+      "repository": "https://github.com/Rejean-McCormick/Konnaxion-Ashoka-Systems-Change-Dossier",
+      "site": null
+    },
+    {
+      "id": "Partners-for-Public-Good-Pressure-Test-Koali",
+      "group": "research",
+      "scope": "initiative",
+      "description": {
+        "fr": "Dossiers indépendants de pertinence institutionnelle, de mise à l’épreuve et de présentation ; aucune affiliation ou approbation implicite.",
+        "en": "Independent fit, pressure-test and briefing material; no affiliation or endorsement implied"
+      },
+      "repository": "https://github.com/Rejean-McCormick/Partners-for-Public-Good-Pressure-Test-Koali",
+      "site": null
+    },
+    {
+      "id": "kOA-Obama-Foundation-Briefing",
+      "group": "research",
+      "scope": "initiative",
+      "description": {
+        "fr": "Dossiers indépendants de pertinence institutionnelle, de mise à l’épreuve et de présentation ; aucune affiliation ou approbation implicite.",
+        "en": "Independent fit, pressure-test and briefing material; no affiliation or endorsement implied"
+      },
+      "repository": "https://github.com/Rejean-McCormick/kOA-Obama-Foundation-Briefing",
+      "site": null
+    },
+    {
+      "id": "King-Klown-Canon",
+      "group": "culture",
+      "scope": "initiative",
+      "description": {
+        "fr": "Canon narratif, mobilisation culturelle et documentation de l’univers King Klown.",
+        "en": "Narrative canon, cultural mobilisation and supporting wiki"
+      },
+      "repository": "https://github.com/Rejean-McCormick/King-Klown-Canon",
+      "site": null
+    },
+    {
+      "id": "HELLO-WORLD-Autopsie-d-un-Clown-Royal",
+      "group": "culture",
+      "scope": "initiative",
+      "description": {
+        "fr": "Canon narratif, mobilisation culturelle et documentation de l’univers King Klown.",
+        "en": "Narrative canon, cultural mobilisation and supporting wiki"
+      },
+      "repository": "https://github.com/Rejean-McCormick/HELLO-WORLD-Autopsie-d-un-Clown-Royal",
+      "site": null
+    },
+    {
+      "id": "Omni-Wiki-Rejean-King-Klown",
+      "group": "culture",
+      "scope": "initiative",
+      "description": {
+        "fr": "Canon narratif, mobilisation culturelle et documentation de l’univers King Klown.",
+        "en": "Narrative canon, cultural mobilisation and supporting wiki"
+      },
+      "repository": "https://github.com/Rejean-McCormick/Omni-Wiki-Rejean-King-Klown",
+      "site": null
+    },
+    {
+      "id": "Book-Civilizational-Coherence",
+      "group": "culture",
+      "scope": "initiative",
+      "description": {
+        "fr": "Travaux d’écriture et de recherche sur la cohérence civilisationnelle, Colin Row et le Conclave des Sept.",
+        "en": "Civilizational coherence, Colin Row and Conclave des Sept writing and research"
+      },
+      "repository": "https://github.com/Rejean-McCormick/Book-Civilizational-Coherence",
+      "site": null
+    },
+    {
+      "id": "Book-Colin-Row",
+      "group": "culture",
+      "scope": "initiative",
+      "description": {
+        "fr": "Travaux d’écriture et de recherche sur la cohérence civilisationnelle, Colin Row et le Conclave des Sept.",
+        "en": "Civilizational coherence, Colin Row and Conclave des Sept writing and research"
+      },
+      "repository": "https://github.com/Rejean-McCormick/Book-Colin-Row",
+      "site": null
+    },
+    {
+      "id": "Conclave_des_Sept",
+      "group": "culture",
+      "scope": "initiative",
+      "description": {
+        "fr": "Travaux d’écriture et de recherche sur la cohérence civilisationnelle, Colin Row et le Conclave des Sept.",
+        "en": "Civilizational coherence, Colin Row and Conclave des Sept writing and research"
+      },
+      "repository": "https://github.com/Rejean-McCormick/Conclave_des_Sept",
+      "site": null
+    },
+    {
+      "id": "Profondeur_Dossier_Artistique",
+      "group": "culture",
+      "scope": "initiative",
+      "description": {
+        "fr": "Projet artistique conceptuel explorant l’auteur, la langue et la signature.",
+        "en": "Conceptual artistic project exploring authorship, language and signature"
+      },
+      "repository": "https://github.com/Rejean-McCormick/Profondeur_Dossier_Artistique",
+      "site": null
+    },
+    {
+      "id": "Kristal-Reference",
+      "group": "history",
+      "scope": "historical",
+      "description": {
+        "fr": "Références historiques de navigation ; ne remplacent pas les propriétaires et vérificateurs actuels.",
+        "en": "Historical navigation only; not substitutes for the current owner and verifier repositories"
+      },
+      "repository": "https://github.com/Rejean-McCormick/Kristal-Reference",
+      "site": null
+    },
+    {
+      "id": "Konnaxion-LevelUpDiag",
+      "group": "history",
+      "scope": "historical",
+      "description": {
+        "fr": "Références historiques de navigation ; ne remplacent pas les propriétaires et vérificateurs actuels.",
+        "en": "Historical navigation only; not substitutes for the current owner and verifier repositories"
+      },
+      "repository": "https://github.com/Rejean-McCormick/Konnaxion-LevelUpDiag",
+      "site": null
+    },
+    {
+      "id": "Konnaxion-SecurityDiag",
+      "group": "history",
+      "scope": "historical",
+      "description": {
+        "fr": "Références historiques de navigation ; ne remplacent pas les propriétaires et vérificateurs actuels.",
+        "en": "Historical navigation only; not substitutes for the current owner and verifier repositories"
+      },
+      "repository": "https://github.com/Rejean-McCormick/Konnaxion-SecurityDiag",
+      "site": null
+    }
+  ]
+}

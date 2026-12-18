@@ -3,8 +3,8 @@
 > Canonical HTML: https://initkoa.org/ecosystem
 > Markdown mirror: https://initkoa.org/ecosystem/index.html.md
 > Route: /ecosystem
-> Source: app/ecosystem/page.tsx
-> Generated: 2026-12-13T12:33:26.473Z
+> Source: app\ecosystem\page.tsx
+> Generated: 2026-12-18T00:07:26.957Z
 
 [Open the HTML page](https://initkoa.org/ecosystem)
 
@@ -15,6 +15,10 @@ How the kOA Digital Ecosystem fits together
 The kOA Digital Ecosystem is a modular, multilingual, polycentric sociotechnical infrastructure designed to increase human collective capacity while preserving individual freedom and organizational autonomy. Apolitical in scope, it supports people and autonomous organizations in knowing, choosing, acting and remembering together. Its core is designed to operate without AI; local and offline capabilities are qualified per component and deployment profile.
 
 Governed composition of cumulative capabilities, and composition without implicit transfer of authority, unify the architecture. Increasing collective power without diminishing individual freedom.
+
+55 current owner roles
+
+Français
 
 Platforms
 
@@ -31,9 +35,9 @@ Public interactive atlas
 
 Explore the ecosystem through its documented paths
 
-The kOA Graph links applications, ownership boundaries, contracts and dated documentation. Its public repository inventory is different in scope from the 24 target functional chains below. A mapped relationship does not by itself establish a live production integration.
+The kOA Graph links applications, ownership boundaries, contracts and dated documentation. Its dated public reference inventory is distinct from the current C0 architecture of 55 roles and the 24 target functional chains below. A mapped relationship does not by itself establish a live production integration.
 
-Explore Ecosystem Connections →
+Explore 105 public projects → Explore dated Ecosystem Connections →
 
 Functional capabilities
 

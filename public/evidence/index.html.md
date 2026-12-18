@@ -3,14 +3,16 @@
 > Canonical HTML: https://initkoa.org/evidence
 > Markdown mirror: https://initkoa.org/evidence/index.html.md
 > Route: /evidence
-> Source: app/evidence/page.tsx
-> Generated: 2026-12-14T01:24:12.135Z
+> Source: app\evidence\page.tsx
+> Generated: 2026-12-18T00:07:26.957Z
 
 [Open the HTML page](https://initkoa.org/evidence)
 
 Evidence & Documentation
 
 Start with the claim you want to examine and choose the evidence that can answer it.
+
+Explore the 13 Worlds and their architectural references — synthetic editorial scenarios, separate from engineering qualifications.
 
 Engineering references
 

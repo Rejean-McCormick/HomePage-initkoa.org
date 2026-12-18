@@ -3,8 +3,8 @@
 > Canonical HTML: https://initkoa.org/platforms/konnaxion/konnected/kompendio
 > Markdown mirror: https://initkoa.org/platforms/konnaxion/konnected/kompendio/index.html.md
 > Route: /platforms/konnaxion/konnected/kompendio
-> Source: app/platforms/konnaxion/konnected/kompendio/page.mdx
-> Generated: 2026-12-13T12:33:26.473Z
+> Source: app\platforms\konnaxion\konnected\kompendio\page.mdx
+> Generated: 2026-12-18T00:07:26.957Z
 
 [Open the HTML page](https://initkoa.org/platforms/konnaxion/konnected/kompendio)
 

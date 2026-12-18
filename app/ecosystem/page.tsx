@@ -24,6 +24,8 @@ export default function EcosystemArchitecture() {
       </p>
       <p className="mt-4 leading-7 text-slate-700">Governed composition of cumulative capabilities, and composition without implicit transfer of authority, unify the architecture. Increasing collective power without diminishing individual freedom.</p>
       <ul className="mt-5 flex flex-wrap gap-x-5 gap-y-2 text-sm font-semibold text-[#1e6864]">
+        <li><Link href="/portfolio?scope=core">55 current owner roles</Link></li>
+        <li><Link href="/fr/ecosystem" lang="fr">Français</Link></li>
         <li><Link href="/platforms">Platforms</Link></li>
         <li><Link href="/learning-and-culture">Learning &amp; Culture</Link></li>
         <li><Link href="/research">Research &amp; partnerships</Link></li>
@@ -48,8 +50,8 @@ export default function EcosystemArchitecture() {
       <section className="mt-10 koa-crystal koa-context-panel" aria-labelledby="interactive-map-title">
         <p className="text-xs font-bold uppercase tracking-widest text-[#1e6864]">Public interactive atlas</p>
         <h2 id="interactive-map-title" className="mt-2 text-2xl font-semibold text-slate-900">Explore the ecosystem through its documented paths</h2>
-        <p className="mt-3 leading-7 text-slate-700">The kOA Graph links applications, ownership boundaries, contracts and dated documentation. Its public repository inventory is different in scope from the 24 target functional chains below. A mapped relationship does not by itself establish a live production integration.</p>
-        <p className="mt-4"><a href="/connections?type=architecture" className="koa-button koa-primary">Explore Ecosystem Connections →</a></p>
+        <p className="mt-3 leading-7 text-slate-700">The kOA Graph links applications, ownership boundaries, contracts and dated documentation. Its dated public reference inventory is distinct from the current C0 architecture of 55 roles and the 24 target functional chains below. A mapped relationship does not by itself establish a live production integration.</p>
+        <div className="mt-4 flex flex-wrap gap-3"><a href="/portfolio" className="koa-button koa-primary">Explore 105 public projects →</a><a href="/connections?type=architecture" className="koa-button">Explore dated Ecosystem Connections →</a></div>
       </section>
       <section className="mt-12" aria-labelledby="functional-groups">
         <div className="flex flex-wrap justify-between items-baseline gap-4">

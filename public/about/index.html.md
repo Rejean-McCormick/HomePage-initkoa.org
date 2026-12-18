@@ -3,8 +3,8 @@
 > Canonical HTML: https://initkoa.org/about
 > Markdown mirror: https://initkoa.org/about/index.html.md
 > Route: /about
-> Source: app/about/page.js
-> Generated: 2026-12-13T12:33:26.473Z
+> Source: app\about\page.js
+> Generated: 2026-12-18T00:07:26.957Z
 
 [Open the HTML page](https://initkoa.org/about)
 

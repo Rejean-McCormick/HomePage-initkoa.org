@@ -3,8 +3,8 @@
 > Canonical HTML: https://initkoa.org/technology/ame-artificielle/how-it-works
 > Markdown mirror: https://initkoa.org/technology/ame-artificielle/how-it-works/index.html.md
 > Route: /technology/ame-artificielle/how-it-works
-> Source: app/technology/ame-artificielle/how-it-works/page.mdx
-> Generated: 2026-12-13T12:33:26.473Z
+> Source: app\technology\ame-artificielle\how-it-works\page.mdx
+> Generated: 2026-12-18T00:07:26.957Z
 
 [Open the HTML page](https://initkoa.org/technology/ame-artificielle/how-it-works)
 

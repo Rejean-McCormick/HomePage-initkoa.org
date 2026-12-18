@@ -3,8 +3,8 @@
 > Canonical HTML: https://initkoa.org/connections
 > Markdown mirror: https://initkoa.org/connections/index.html.md
 > Route: /connections
-> Source: app/connections/page.tsx
-> Generated: 2026-12-13T12:33:26.473Z
+> Source: app\connections\page.tsx
+> Generated: 2026-12-18T00:07:26.957Z
 
 [Open the HTML page](https://initkoa.org/connections)
 
@@ -12,7 +12,11 @@ kOA Digital Ecosystem · kOA Graph
 
 Ecosystem Connections
 
-One directory to move between the Digital Ecosystem’s target architecture and the public audit’s dated application records. Search by system, functional chain, or journey, including documented exchanges with related projects.
+Français
+
+One directory to move between the Digital Ecosystem’s target architecture and the public audit’s dated application records. Search by World, system, functional chain or journey, including documented exchanges with related projects.
+
+The directory retains the 53 roles of the dated Mosaic/Graph reference. The updated atlas of 105 public projects includes the current 55 C0 roles.
 
 How to read this directory: a navigation connection is not evidence of a running integration. Target designs, reference inventories, proposed editorial mappings, and tested observations keep their original status.
 

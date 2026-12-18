@@ -1,13 +1,13 @@
 {
   "format": "koa.public-architecture.v1",
-  "as_of": "2026-11-09",
+  "as_of": "2026-12-03",
   "classification": "PUBLIC_DESIGN_METADATA_ONLY",
   "status": "TARGET_DESIGN_NOT_DEPLOYMENT_EVIDENCE",
   "source": "kOA-Digital-Ecosystem/docs/target",
-  "source_sha256": "d25789c3e10702e4a17902ae7f83da6a09648605033b5b4462248963520d83b4",
+  "source_sha256": "4c5f0ec700fb3a1f3c4cb51a682a70e2766cd73b941ac58fe7f30f743893475c",
   "scope": {
     "chain_count": 24,
-    "repository_count": 53,
+    "repository_count": 55,
     "boundary_count": 26
   },
   "chains": [
@@ -94,7 +94,7 @@
     {
       "id": "FC-11",
       "title": "Neutral education engine and institutional projections",
-      "owners": "Ekole / Ekole-Pastorale / UCKK-Assets / UCKK-Ops-Console",
+      "owners": "Ekole / Ekole-Pastorale / Ekole-Quebec / UCKK-Assets / UCKK-Ops-Console",
       "outcome": "Rebuildable learning experience and permissioned Moodle/institution receipt",
       "source_path": "docs/target/functional-chains/chains/FC-11-learning-delivery.md",
       "state": "target_design_not_qualified"
@@ -166,15 +166,15 @@
     {
       "id": "FC-20",
       "title": "Medical knowledge under separate safety governance",
-      "owners": "MediKristal / MediKristal-LevelUpDiag-",
-      "outcome": "Scoped informational or domain pathway feature subject to clinical/privacy policies",
+      "owners": "Klinik / MediKristal-LevelUpDiag- (legacy engineering verifier; Klinik qualification pending)",
+      "outcome": "An explainable, progressively narrowed set of diagnostic hypotheses subject to clinical/privacy policies",
       "source_path": "docs/target/functional-chains/chains/FC-20-medical-domain.md",
       "state": "target_design_not_qualified"
     },
     {
       "id": "FC-21",
       "title": "Licensed characters, palettes and educational media",
-      "owners": "Karacter / Kolor / UCKK-Assets",
+      "owners": "Karacter / Kolor / Iconik / UCKK-Assets",
       "outcome": "Versioned attributable media with reviewed rights and optional content-pack reference",
       "source_path": "docs/target/functional-chains/chains/FC-21-creative-assets.md",
       "state": "target_design_not_qualified"
@@ -236,6 +236,11 @@
       "role": "Independent pastoral content pack and learning material consumed by the neutral Ekole engine."
     },
     {
+      "repository": "Rejean-McCormick/Ekole-Quebec",
+      "family": "education",
+      "role": "Independent Québec primary education content pack for Ekole Core, with candidate courses, learning pathways, and Kristal authoring sources."
+    },
+    {
       "repository": "Rejean-McCormick/EncyKlopedia",
       "family": "knowledge_delivery",
       "role": "Read-only multilingual encyclopedia and public derived knowledge exploration; not a source acquirer."
@@ -244,6 +249,11 @@
       "repository": "Rejean-McCormick/HomePage-initkoa.org",
       "family": "public_presence",
       "role": "Public initiative website and editorial discovery routes; no normative authority over product software."
+    },
+    {
+      "repository": "Rejean-McCormick/Iconik",
+      "family": "creative_tooling",
+      "role": "Independent visual asset studio for project concept catalogs, art direction, editable compositions, image import and generation, review, approval and derived WebP exports; supports Konstellation, Ekole and generic Encyk workflows without owning canonical data or publication authority."
     },
     {
       "repository": "Rejean-McCormick/initkoa-docs",
@@ -259,6 +269,11 @@
       "repository": "Rejean-McCormick/Karacter",
       "family": "creative_tooling",
       "role": "Author-controlled fictional character design and narrative creative studio, not clinical or semantic canon."
+    },
+    {
+      "repository": "Rejean-McCormick/Klinik",
+      "family": "domain_application",
+      "role": "Clinical reasoning through cumulative private patient overlays, logical and probabilistic pruning, and Konstellation visualization; intended read-only consumption of Kristal Pathologie, subject to independent clinical authorization."
     },
     {
       "repository": "Rejean-McCormick/kOA-Digital-Ecosystem",
@@ -416,14 +431,9 @@
       "role": "Isolated source library instance template using the shared Mediatheque custody engine."
     },
     {
-      "repository": "Rejean-McCormick/MediKristal",
-      "family": "domain_application",
-      "role": "Medical-domain knowledge/pathways and local domain decisions; requires independent clinical authorization."
-    },
-    {
       "repository": "Rejean-McCormick/MediKristal-LevelUpDiag-",
       "family": "diagnostics",
-      "role": "Engineering verification of MediKristal domain software, not medical certification."
+      "role": "Independent engineering verification of legacy medical-domain software; Klinik compatibility requires separate qualification, not clinical certification."
     },
     {
       "repository": "Rejean-McCormick/Orgo",

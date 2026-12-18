@@ -3,8 +3,8 @@
 > Canonical HTML: https://initkoa.org/initiatives
 > Markdown mirror: https://initkoa.org/initiatives/index.html.md
 > Route: /initiatives
-> Source: app/initiatives/page.tsx
-> Generated: 2026-12-13T12:33:26.473Z
+> Source: app\initiatives\page.tsx
+> Generated: 2026-12-18T00:07:26.957Z
 
 [Open the HTML page](https://initkoa.org/initiatives)
 

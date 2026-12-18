@@ -3,8 +3,8 @@
 > Canonical HTML: https://initkoa.org/why
 > Markdown mirror: https://initkoa.org/why/index.html.md
 > Route: /why
-> Source: app/why/page.tsx
-> Generated: 2026-12-13T12:33:26.473Z
+> Source: app\why\page.tsx
+> Generated: 2026-12-18T00:07:26.957Z
 
 [Open the HTML page](https://initkoa.org/why)
 

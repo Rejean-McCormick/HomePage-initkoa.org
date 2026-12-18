@@ -12,6 +12,7 @@ export default function Evidence() {
     <main>
       <h1>Evidence &amp; Documentation</h1>
       <p>Start with the claim you want to examine and choose the evidence that can answer it.</p>
+      <p><SiteLink href="/connections?type=worlds">Explore the 13 Worlds and their architectural references</SiteLink> — synthetic editorial scenarios, separate from engineering qualifications.</p>
       <h2 id="engineering-references">Engineering references</h2>
       <p>Go directly to the public ecosystem cartography, engineering audit, diagnostic tools and technical documentation.</p>
       <ul>

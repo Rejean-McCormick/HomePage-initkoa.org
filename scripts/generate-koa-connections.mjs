@@ -4,6 +4,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { projectKSM } from "./project-ksm-worlds.mjs";
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const source = JSON.parse(fs.readFileSync(path.join(root, "data/koa-connections.registry.json"), "utf8"));
 const repositories = source.entities.repositories;
@@ -46,7 +47,7 @@ const publicRegistry = {
   aliases: aliases.map(a => pick(a, ["path","target","kind","entity_id"])),
   relation_counts: Object.fromEntries(Object.entries(source.relations).map(([key,list]) => [key,list.length])),
 };
-const output = JSON.stringify(publicRegistry, null, 2) + "\n";
+const output = JSON.stringify(projectKSM(root, publicRegistry), null, 2) + "\n";
 const destinations = fs.existsSync(path.join(root, "app"))
   ? ["lib/koa-connections-public.json", "public/data/koa-connections.json"]
   : ["docs/data/koa-connections.json"];

@@ -3,8 +3,8 @@
 > Canonical HTML: https://initkoa.org/principles/cosmic-etherism/practices
 > Markdown mirror: https://initkoa.org/principles/cosmic-etherism/practices/index.html.md
 > Route: /principles/cosmic-etherism/practices
-> Source: app/principles/cosmic-etherism/practices/page.js
-> Generated: 2026-12-13T12:33:26.473Z
+> Source: app\principles\cosmic-etherism\practices\page.js
+> Generated: 2026-12-18T00:07:26.957Z
 
 [Open the HTML page](https://initkoa.org/principles/cosmic-etherism/practices)
 

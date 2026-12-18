@@ -3,8 +3,8 @@
 > Canonical HTML: https://initkoa.org/infrastructures/kin-city/philosophy
 > Markdown mirror: https://initkoa.org/infrastructures/kin-city/philosophy/index.html.md
 > Route: /infrastructures/kin-city/philosophy
-> Source: app/infrastructures/kin-city/philosophy/page.tsx
-> Generated: 2026-12-13T12:33:26.473Z
+> Source: app\infrastructures\kin-city\philosophy\page.tsx
+> Generated: 2026-12-18T00:07:26.957Z
 
 [Open the HTML page](https://initkoa.org/infrastructures/kin-city/philosophy)
 

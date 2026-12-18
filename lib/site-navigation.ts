@@ -24,6 +24,7 @@ export const navigation = [
     { label: "Four capabilities", href: "/#capabilities", keywords: "knowledge learn create decide work capacity" },
     { label: "AI independence and offline operation", href: "/#autonomy", keywords: "no AI optional local-first offline autonomy" },
     { label: "Applications and contexts", href: "/#applications", keywords: "organizations institutions communities research education" },
+    { label: "Explore the 13 Worlds", href: "/connections?type=worlds", keywords: "scenarios worlds health public services education hôpital école" },
     { label: "Koali Scenario Mosaic", href: MOSAIC_URL, keywords: "scenarios examples webby" },
   ] },
   { label: "kOA Digital Ecosystem", href: "/ecosystem", links: [
@@ -31,6 +32,7 @@ export const navigation = [
     { label: "Ecosystem Connections", href: "/connections", keywords: "koa graph cartography bridge aliases relationships journeys audit applications evidence directory" },
     { label: "Functional chains", href: "/ecosystem/functional-chains", keywords: "target design contracts" },
     { label: "Platforms", href: "/platforms", keywords: "konnaxion orgo" },
+    { label: "Systems and projects atlas", href: "/portfolio", keywords: "105 projects public portfolio atlas role system application" },
     { label: "Technology catalog", href: "/technology", keywords: "kristal semantik language software" },
     { label: "Research programme", href: "/research", keywords: "research engineering partnerships" },
   ] },
@@ -57,6 +59,7 @@ export const navigation = [
     { label: "Evidence and status", href: "/evidence", keywords: "tests validation evidence webby" },
     { label: "Engineering audit", href: AUDIT_URL, keywords: "audit test reports evidence" },
     { label: "Reading library", href: "/reading", keywords: "reading articles documents research" },
+    { label: "Links and publications", href: "/links", keywords: "contact profiles channels publications links official mediatheque références liens" },
     { label: "Context Packs", href: "/technology/context-packs", keywords: "AI documentation resources" },
     { label: "About", href: "/about", keywords: "réjean mccormick founder contact" },
   ] },

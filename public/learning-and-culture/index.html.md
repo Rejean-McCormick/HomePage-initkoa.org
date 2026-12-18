@@ -3,8 +3,8 @@
 > Canonical HTML: https://initkoa.org/learning-and-culture
 > Markdown mirror: https://initkoa.org/learning-and-culture/index.html.md
 > Route: /learning-and-culture
-> Source: app/learning-and-culture/page.tsx
-> Generated: 2026-12-13T12:33:26.473Z
+> Source: app\learning-and-culture\page.tsx
+> Generated: 2026-12-18T00:07:26.957Z
 
 [Open the HTML page](https://initkoa.org/learning-and-culture)
 
@@ -20,7 +20,18 @@ In the kOA Digital Ecosystem, Ékole is a learning engine and KonnectED is the l
 
 Structured learning pathways, with reusable content packs including Québec and Pastorale. The engine is separate from curricular authority.
 
-Find Ékole in the catalog → Konnaxion and KonnectED →
+Find Ékole in the atlas → Konnaxion and KonnectED →
+
+Inkuisite
+
+A distinct assessment workbench for exam instruments, attempts, grading and feedback. Human evaluation and institutional decisions remain separate.
+
+Explore assessment →
+Kin City and Khorus
+
+Spatial education experiments and local vocal practice are distinct projects with their own qualification conditions.
+
+Explore Kin City → Explore Khorus →
 
 Publishing and language
 
@@ -30,7 +41,7 @@ Structured editions
 
 BoKristal is a prototype for portable local reading and distribution of authorized Kristal projections. It does not replace the canonical knowledge source.
 
-Browse published reading material → Explore publishing tools →
+Browse published reading material → Explore transmission tools →
 SemantiK Architect
 
 Research and engineering toward structured multilingual expression, preserving meaning, context and nuance. Language quality and integration must be qualified rather than assumed.

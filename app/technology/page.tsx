@@ -47,7 +47,8 @@ export default function TechnologyOverviewPage() {
             Each entry describes a role and links to its documentation.
           </p>
           <div className="mt-10 flex flex-wrap gap-3">
-            <a href="#catalogue" className="koa-button koa-primary">
+            <Link href="/portfolio" className="koa-button koa-primary">Explore the 105-project atlas <ArrowRight aria-hidden="true" className="h-4 w-4" /></Link>
+            <a href="#catalogue" className="koa-button">
               Explore the catalog <ArrowDown aria-hidden="true" className="h-4 w-4" />
             </a>
             <a href="https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/#apps" target="_blank" rel="noopener noreferrer" className="koa-button">
@@ -55,7 +56,7 @@ export default function TechnologyOverviewPage() {
             </a>
           </div>
           <div className="mt-16 grid gap-5 border-t border-[var(--koa-line)] pt-7 sm:grid-cols-3">
-            <div><strong className="block text-3xl font-semibold sm:text-4xl">{TECHNOLOGY_CATALOG.length}</strong><span className="mt-1 block text-sm text-[var(--koa-muted)]">projects listed</span></div>
+            <div><strong className="block text-3xl font-semibold sm:text-4xl">{TECHNOLOGY_CATALOG.length}</strong><span className="mt-1 block text-sm text-[var(--koa-muted)]">selected technology entries</span></div>
             <div><strong className="block text-3xl font-semibold sm:text-4xl">{TECHNOLOGY_CATEGORIES.length}</strong><span className="mt-1 block text-sm text-[var(--koa-muted)]">technology categories</span></div>
             <div><strong className="block text-base font-semibold text-[var(--koa-focus)] sm:text-lg">Sources and scope</strong><span className="mt-1 block text-sm text-[var(--koa-muted)]">project documentation and evidence</span></div>
           </div>

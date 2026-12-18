@@ -3,39 +3,141 @@
 > Canonical HTML: https://initkoa.org/fr
 > Markdown mirror: https://initkoa.org/fr/index.html.md
 > Route: /fr
-> Source: app/fr/page.tsx
-> Generated: 2026-12-13T12:33:26.473Z
+> Source: app\fr\page.tsx
+> Generated: 2026-12-18T00:07:26.957Z
 
 [Open the HTML page](https://initkoa.org/fr)
 
-Découvrir kOA en français
+L’initiative kOA La connaissance en commun.
 
-L’initiative kOA rassemble la recherche scientifique et technologique, des propositions politiques et institutionnelles, l’univers King Klown et d’autres projets.
+kOA Digital Ecosystem
 
-kOA Digital Ecosystem est une infrastructure sociotechnique apolitique, modulaire, multilingue et polycentrique, conçue pour accroître la capacité collective humaine tout en préservant la liberté individuelle et l’autonomie des organisations.
+Une infrastructure sociotechnique apolitique, modulaire, multilingue et polycentrique conçue pour accroître notre capacité collective tout en préservant la liberté individuelle et l’autonomie des organisations.
 
-Note linguistique : cette page est une introduction en français. La documentation complète n'est pas encore traduite et la plupart des pages liées sont en anglais.
+Explorer l’écosystème → Comment ça fonctionne ↓
 
-Par où commencer ?
+Ce n’est pas une IA. Le cœur est conçu pour fonctionner sans IA, avec des déploiements locaux, hors ligne selon les composants, et sous autorité humaine.
 
-Accueil et exemple concret : un jardin de quartier et les observations à confronter.
+Le cycle de la capacité collective De la compréhension à l’action.
 
-Kristal : la provenance et l'évolution des connaissances.
+Connaître. Expliciter les sources, le contexte et l’incertitude.
 
-Écosystème : rôles, frontières et responsabilités des composants.
+Choisir. Délibérer et décider selon des règles visibles.
 
-Preuves et limites : distinguer conception, vérifications et déploiement.
+Agir. Coordonner les responsabilités, les tâches et les résultats.
 
-L’initiative kOA : les différents domaines.
+Se souvenir. Conserver ce qui a été fait et ce qu’on a appris.
 
-Recherche et partenariats : dossiers scientifiques de décembre 2026.
+↺ Ce que nous apprenons éclaire le cycle suivant.
 
-Initiatives politiques .
+Quatre capacités complémentaires
 
-Univers King Klown .
+La mémoire les relie ; les infrastructures les soutiennent.
 
-Lectures : les documents publiés, avec la langue de chaque document.
+Structurer la connaissance
 
-Contact et canaux .
+Préserver les sources, les relations, les incertitudes et les corrections avec les connaissances, pour pouvoir les examiner et les réutiliser.
 
-Retour à la version principale (anglais)
+Kristal · Skope · Médiathèque · Konstellation
+
+Explorer les systèmes →
+Délibérer et choisir
+
+Faire émerger les expertises et confronter des perspectives selon des règles transparentes, sans remplacer la décision humaine légitime.
+
+Konnaxion · ethiKos · EkoH · SmartVote
+
+Décision collective →
+Organiser et agir
+
+Transformer les décisions en responsabilités et en tâches, suivre les résultats et gérer les imprévus sans effacer la mémoire du travail.
+
+Orgo · Interaction Kernel · Kor
+
+Coordination opérationnelle →
+Apprendre et transmettre
+
+Donner aux connaissances des formes accessibles pour apprendre, enseigner, créer et publier en plusieurs langues.
+
+Ékole · SemantiK Architect · Spek · BoKristal
+
+Systèmes de transmission →
+
+Autonomie et autorité humaine.
+
+Les modèles d’IA peuvent assister les personnes, mais ils ne sont pas la source de vérité ni l’autorité du système.
+
+Indépendance de l’IA
+
+Des structures et des règles utilisables sans modèle génératif.
+
+Local et hors ligne
+
+Capacité selon le composant, la version et le profil de déploiement.
+
+Autorité humaine
+
+Les permissions et les décisions restent sous la responsabilité de leurs propriétaires.
+
+Modulaire et portable
+
+Des interfaces partagées, des états séparés et des connaissances réutilisables.
+
+Consulter les observations et validations →
+
+Des contextes différents, des principes communs.
+
+Découvrir des scénarios concrets, sans confondre simulation et déploiement institutionnel.
+
+Communautés
+
+Agir autour d’objectifs communs et transmettre l’expérience.
+
+Organisations
+
+Coordonner les responsabilités et préserver l’expertise.
+
+Recherche et institutions
+
+Relier sources, décisions, résultats et mémoire.
+
+Éducation et culture
+
+Faciliter la participation, l’apprentissage et la création.
+
+Voir la mosaïque des 13 Worlds → Connexions
+
+Exemple : un jardin de quartier Des voisins comparent leurs observations du terrain et la proposition d’un jardin. Les relevés, leurs sources et la question de l’humidité en août restent consultables dans un Kristal. La décision et les tâches sont distinguées.
+
+L’initiative au-delà de la technologie
+
+Recherche, propositions institutionnelles, création et infrastructures.
+
+Écosystème numérique
+
+Architecture et responsabilités.
+
+Explorer →
+Initiatives politiques
+
+Gouvernance et propositions civiques.
+
+Documentation (EN) →
+Univers King Klown
+
+Récits, culture et création.
+
+Documentation (EN) →
+Infrastructures
+
+Calcul, territoire et énergie.
+
+Documentation (EN) →
+
+Vérifier plutôt que supposer.
+
+Des preuves datées, limitées à leur périmètre, et des documents attribués à leurs propriétaires.
+
+kOA Graph ↗ Atlas complet Bibliothèque de lecture
+
+Les pages et documents non encore traduits restent disponibles dans leur langue d’origine.

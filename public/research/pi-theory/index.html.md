@@ -3,8 +3,8 @@
 > Canonical HTML: https://initkoa.org/research/pi-theory
 > Markdown mirror: https://initkoa.org/research/pi-theory/index.html.md
 > Route: /research/pi-theory
-> Source: app/research/pi-theory/page.mdx
-> Generated: 2026-12-13T12:33:26.473Z
+> Source: app\research\pi-theory\page.mdx
+> Generated: 2026-12-18T00:07:26.957Z
 
 [Open the HTML page](https://initkoa.org/research/pi-theory)
 

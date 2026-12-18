@@ -3,8 +3,8 @@
 > Canonical HTML: https://initkoa.org/technology/ariane/theseus
 > Markdown mirror: https://initkoa.org/technology/ariane/theseus/index.html.md
 > Route: /technology/ariane/theseus
-> Source: app/technology/ariane/theseus/page.tsx
-> Generated: 2026-12-13T12:33:26.473Z
+> Source: app\technology\ariane\theseus\page.tsx
+> Generated: 2026-12-18T00:07:26.957Z
 
 [Open the HTML page](https://initkoa.org/technology/ariane/theseus)
 

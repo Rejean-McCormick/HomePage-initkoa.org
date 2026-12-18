@@ -3,8 +3,8 @@
 > Canonical HTML: https://initkoa.org/initiatives/ukraine-peace-plan
 > Markdown mirror: https://initkoa.org/initiatives/ukraine-peace-plan/index.html.md
 > Route: /initiatives/ukraine-peace-plan
-> Source: app/initiatives/ukraine-peace-plan/page.mdx
-> Generated: 2026-12-13T12:33:26.473Z
+> Source: app\initiatives\ukraine-peace-plan\page.mdx
+> Generated: 2026-12-18T00:07:26.957Z
 
 [Open the HTML page](https://initkoa.org/initiatives/ukraine-peace-plan)
 

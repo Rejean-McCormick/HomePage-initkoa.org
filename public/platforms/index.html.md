@@ -3,8 +3,8 @@
 > Canonical HTML: https://initkoa.org/platforms
 > Markdown mirror: https://initkoa.org/platforms/index.html.md
 > Route: /platforms
-> Source: app/platforms/page.tsx
-> Generated: 2026-12-13T12:33:26.473Z
+> Source: app\platforms\page.tsx
+> Generated: 2026-12-18T00:07:26.957Z
 
 [Open the HTML page](https://initkoa.org/platforms)
 
@@ -28,8 +28,13 @@ Learning engine and reusable educational pathways. Curricular authority remains 
 
 Explore learning →
 
+Kor — personal mobile access
+
+Authorized Konnaxion and Orgo Worlds projected for attention, capture and action. Kor owns the phone experience, not the decisions or operational state.
+
+Explore Kor →
 Shared foundations
 
 Kristal provides a structured knowledge substrate. Koali, Interaction Kernel and other supporting systems address hosting, lifecycle and interoperability. These are complementary responsibilities, not a single mandatory stack.
 
-Technology catalog Architecture Evidence and status
+Systems and projects atlas Architecture Evidence and status

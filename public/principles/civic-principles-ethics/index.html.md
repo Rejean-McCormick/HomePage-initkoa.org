@@ -3,8 +3,8 @@
 > Canonical HTML: https://initkoa.org/principles/civic-principles-ethics
 > Markdown mirror: https://initkoa.org/principles/civic-principles-ethics/index.html.md
 > Route: /principles/civic-principles-ethics
-> Source: app/principles/civic-principles-ethics/page.js
-> Generated: 2026-12-13T12:33:26.473Z
+> Source: app\principles\civic-principles-ethics\page.js
+> Generated: 2026-12-18T00:07:26.957Z
 
 [Open the HTML page](https://initkoa.org/principles/civic-principles-ethics)
 

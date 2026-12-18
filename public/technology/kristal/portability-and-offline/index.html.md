@@ -3,8 +3,8 @@
 > Canonical HTML: https://initkoa.org/technology/kristal/portability-and-offline
 > Markdown mirror: https://initkoa.org/technology/kristal/portability-and-offline/index.html.md
 > Route: /technology/kristal/portability-and-offline
-> Source: app/technology/kristal/portability-and-offline/page.mdx
-> Generated: 2026-12-13T12:33:26.473Z
+> Source: app\technology\kristal\portability-and-offline\page.mdx
+> Generated: 2026-12-18T00:07:26.957Z
 
 [Open the HTML page](https://initkoa.org/technology/kristal/portability-and-offline)
 

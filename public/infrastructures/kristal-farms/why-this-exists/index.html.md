@@ -3,8 +3,8 @@
 > Canonical HTML: https://initkoa.org/infrastructures/kristal-farms/why-this-exists
 > Markdown mirror: https://initkoa.org/infrastructures/kristal-farms/why-this-exists/index.html.md
 > Route: /infrastructures/kristal-farms/why-this-exists
-> Source: app/infrastructures/kristal-farms/why-this-exists/page.mdx
-> Generated: 2026-12-13T12:33:26.473Z
+> Source: app\infrastructures\kristal-farms\why-this-exists\page.mdx
+> Generated: 2026-12-18T00:07:26.957Z
 
 [Open the HTML page](https://initkoa.org/infrastructures/kristal-farms/why-this-exists)
 

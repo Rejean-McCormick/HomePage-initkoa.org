@@ -1,12 +1,14 @@
 import { FacetHero, FacetHeroCopy, FacetEyebrow, FacetTileIcon, FacetSurface } from "@/app/design/Facet";
 import SiteLink from "@/components/SiteLink";
+import KsmWorldHighlights from "@/components/KsmWorldHighlights";
+import GatewayPortfolio from "@/components/GatewayPortfolio";
 import { BookOpen, Network, Gem, Workflow, ShieldCheck, WifiOff, Users, Cpu, ArrowRight, GraduationCap, Building2, Library, Globe, Layers } from "lucide-react";
 import { MOSAIC_URL } from "@/lib/site-navigation";
 
 const title = "kOA — Knowledge in common";
 const description = "Explore the kOA Initiative: the kOA Digital Ecosystem, political and institutional proposals, the King Klown Universe and related projects.";
 export const metadata = {
-  title, description, alternates: { canonical: "/" },
+  title, description, alternates: { canonical: "/", languages: { en: "/", fr: "/fr" } },
   openGraph: { title, description, url: "/", locale: "en_CA", type: "website" },
 };
 
@@ -37,6 +39,9 @@ export default function HomePage() {
           <p className="gateway-loop-return"><span aria-hidden="true">↺</span> What we learn informs the next cycle.</p>
         </div>
       </FacetHero>
+
+      <KsmWorldHighlights locale="en" />
+      <GatewayPortfolio locale="en" />
 
       <section id="capabilities" className="koa-home-section" aria-labelledby="capabilities-title">
         <div className="gateway-heading"><FacetEyebrow>kOA Digital Ecosystem · Four complementary capabilities</FacetEyebrow><h2 id="capabilities-title">A system for more than knowledge.</h2><p>Four ways to build collective capacity. Memory connects them; infrastructure supports them.</p></div>

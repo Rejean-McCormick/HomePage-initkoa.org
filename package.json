@@ -14,7 +14,7 @@
     "reading:ai-index": "node scripts/generate-reading-ai-index.mjs",
     "reading:sync": "npm run reading:import && npm run reading:validate && npm run reading:ai-index",
     "context-packs:validate": "node scripts/validate-context-packs.mjs",
-    "architecture:validate": "node scripts/validate-final-system.mjs",
+    "architecture:validate": "node scripts/validate-final-system.mjs && node scripts/validate-portfolio.mjs",
     "connections:generate": "node scripts/generate-koa-connections.mjs",
     "design:check": "node scripts/check-ambient-ui.mjs"
   },

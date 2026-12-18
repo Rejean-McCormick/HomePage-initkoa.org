@@ -3,8 +3,8 @@
 > Canonical HTML: https://initkoa.org/initiatives/civic-governance/modules/justice/efficiency
 > Markdown mirror: https://initkoa.org/initiatives/civic-governance/modules/justice/efficiency/index.html.md
 > Route: /initiatives/civic-governance/modules/justice/efficiency
-> Source: app/initiatives/civic-governance/modules/justice/efficiency/page.mdx
-> Generated: 2026-12-13T12:33:26.473Z
+> Source: app\initiatives\civic-governance\modules\justice\efficiency\page.mdx
+> Generated: 2026-12-18T00:07:26.957Z
 
 [Open the HTML page](https://initkoa.org/initiatives/civic-governance/modules/justice/efficiency)
 
