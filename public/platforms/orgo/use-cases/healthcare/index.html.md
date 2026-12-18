@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/platforms/orgo/use-cases/healthcare/index.html.md
 > Route: /platforms/orgo/use-cases/healthcare
 > Source: app\platforms\orgo\use-cases\healthcare\page.mdx
-> Generated: 2026-12-18T00:07:26.957Z
+> Generated: 2026-12-18T18:06:17.035Z
 
 [Open the HTML page](https://initkoa.org/platforms/orgo/use-cases/healthcare)
 

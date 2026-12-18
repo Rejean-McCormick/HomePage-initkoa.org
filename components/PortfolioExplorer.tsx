@@ -1,7 +1,7 @@
 "use client";
 import { useMemo, useState, useEffect } from "react";
 import { ArrowUpRight, Search } from "lucide-react";
-import { portfolio, portfolioHref, scopeLabels, localizedSite } from "@/lib/koa-portfolio";
+import { portfolio, portfolioHref, scopeLabels, localizedSite, portfolioDisplayName } from "@/lib/koa-portfolio";
 import { directoryHref, worldsForApp, type Locale } from "@/lib/ksm-world-connections";
 const normalize=(s:string)=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
 export default function PortfolioExplorer({locale,initialQuery="",initialScope="",initialGroup=""}:{locale:Locale;initialQuery?:string;initialScope?:string;initialGroup?:string}){
@@ -33,7 +33,7 @@ export default function PortfolioExplorer({locale,initialQuery="",initialScope="
     const list=worldsForApp("Rejean-McCormick/"+e.id),site=localizedSite(e,locale);
     return <article className="koa-directory-card koa-reference-card" key={e.id}>
      <p className="koa-directory-type">{g[locale]}</p>
-     <h2>{e.id}</h2><p>{e.description[locale]}</p>
+     <h2>{portfolioDisplayName(e,locale)}</h2><p>{e.description[locale]}</p>
      <p className="koa-directory-status">{scopeLabels[e.scope][locale]}</p>
      <div className="kportfolio-links">{site&&<a className="koa-directory-link" href={site}>{fr?(site.startsWith("/")&&!site.startsWith("/fr")&&!site.startsWith("/go/")?"Explorer (EN)":"Explorer"):"Explore"} →</a>}<a className="koa-directory-link" href={e.repository} target="_blank" rel="noopener noreferrer">GitHub <ArrowUpRight size={16} aria-hidden="true"/></a></div>
      {list.length>0&&<a className="ksm-chain-count" href={directoryHref(locale,{type:"worlds",repo:"Rejean-McCormick/"+e.id})}>{list.length} {fr?"Worlds associés":"related Worlds"} →</a>}

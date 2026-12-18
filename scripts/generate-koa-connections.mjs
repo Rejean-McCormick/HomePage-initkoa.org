@@ -40,7 +40,10 @@ const publicRegistry = {
   language: "en", brand_color: "#1E6864", release_mode: "local_package_only",
   qualification_notice: "Navigation equivalences are not integration evidence. Target design, public audit records and proposed editorial crosswalks remain distinct.",
   source_snapshots: source.source_snapshots,
-  repositories: repositories.map(r => pick(r, ["id","repository","name","admission","in_target_design","in_audit_reference_inventory","target_family","target_role","audit_slug","audit_app_url"])),
+  repositories: repositories.map(r => ({
+    ...pick(r, ["id","repository","name","admission","in_target_design","in_audit_reference_inventory","target_family","target_role","audit_slug","audit_app_url"]),
+    legacy_reference: ["Rejean-McCormick/MediKristal","Rejean-McCormick/MediKristal-LevelUpDiag-"].includes(r.repository),
+  })),
   chains: chains.map(c => pick(c, ["id","title_en","outcome","status_raw","href"])),
   paths: paths.map(p => pick(p, ["id","title_en","summary_en","audit_url","spine_repositories"])),
   crosswalks: crosswalks.map(c => pick(c, ["id","from","to","relation","status","editorial_note"])),

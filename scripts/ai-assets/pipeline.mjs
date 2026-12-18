@@ -214,10 +214,17 @@ function publicExternalLinks(raw, route, config) {
 }
 
 function connectionsDirectoryForDiscovery(route, config) {
-  if (route !== "/connections") return "";
+  if (route !== "/connections" && route !== "/fr/connections") return "";
   const pathToPublicData = path.join(config.rootDir, "public/data/koa-connections.json");
   if (!fs.existsSync(pathToPublicData)) return "";
   const registry = JSON.parse(fs.readFileSync(pathToPublicData, "utf8"));
+  if (route === "/fr/connections") {
+    return [
+      "## Worlds synthétiques actuels",
+      "Scénarios éditoriaux ; ni preuve de déploiement ni qualification clinique. Les références d’audit conservent leur identité historique.",
+      ...registry.worlds.map(w => `- [${w.title.fr}](https://initkoa.org/go/world/${w.world_key}?lang=fr) — ${w.intent.fr} — ${[...w.apps.map(a => a.slug), ...w.unlinked_context_apps].join(", ")}`),
+    ].join("\n");
+  }
   const aliasByRepository = new Map(registry.aliases
     .filter(item => item.entity_id)
     .map(item => [item.entity_id, item.path]));
@@ -226,10 +233,12 @@ function connectionsDirectoryForDiscovery(route, config) {
     "This is navigation, not verification of running integration or repository qualification.",
     `Structured JSON: https://initkoa.org/data/koa-connections.json`,
     `${registry.repositories.length} repositories in target design; ${registry.repositories.filter(r => r.in_audit_reference_inventory).length} in audit reference inventory; ${registry.chains.length} target chains; ${registry.crosswalks.length} proposed editorial mappings.`,
+    "### Current synthetic Worlds",
+    ...registry.worlds.map(w => `- [${w.title.en}](https://initkoa.org/go/world/${w.world_key}?lang=en) / [${w.title.fr}](https://initkoa.org/go/world/${w.world_key}?lang=fr) — ${w.intent.en} — ${[...w.apps.map(a => a.slug), ...w.unlinked_context_apps].join(", ")} (scenario context; not deployment evidence)`),
     "### Public audit journeys",
     ...registry.paths.map(p => `- [${p.title_en}](${p.audit_url}) — ${p.summary_en}`),
     "### Application inventory",
-    ...registry.repositories.map(r => `- [${r.name}](https://initkoa.org${aliasByRepository.get(r.id) || "/connections"}) — ${r.in_audit_reference_inventory ? "audit reference" : "target design only"}; ${r.target_role}`),
+    ...registry.repositories.map(r => `- [${r.name}](https://initkoa.org${aliasByRepository.get(r.id) || "/connections"}) — ${r.legacy_reference ? "historical audit reference (not current scenario context)" : r.in_audit_reference_inventory ? "audit reference" : "target design only"}; ${r.target_role}`),
     "### Target functional chains",
     ...registry.chains.map(c => `- [${c.id.replace("chain:", "")} — ${c.title_en}](https://initkoa.org${c.href}) — target design, not qualified`),
     "### Proposed editorial crosswalks",

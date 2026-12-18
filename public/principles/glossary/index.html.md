@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/principles/glossary/index.html.md
 > Route: /principles/glossary
 > Source: app\principles\glossary\page.js
-> Generated: 2026-12-18T00:07:26.957Z
+> Generated: 2026-12-18T18:06:17.035Z
 
 [Open the HTML page](https://initkoa.org/principles/glossary)
 

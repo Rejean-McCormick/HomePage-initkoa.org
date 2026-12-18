@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/technology/ame-artificielle/charte-1-9-et-chakras/index.html.md
 > Route: /technology/ame-artificielle/charte-1-9-et-chakras
 > Source: app\technology\ame-artificielle\charte-1-9-et-chakras\page.mdx
-> Generated: 2026-12-18T00:07:26.957Z
+> Generated: 2026-12-18T18:06:17.035Z
 
 [Open the HTML page](https://initkoa.org/technology/ame-artificielle/charte-1-9-et-chakras)
 

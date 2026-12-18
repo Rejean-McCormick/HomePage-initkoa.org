@@ -42,8 +42,8 @@ function buildRecords(locale:Locale):RecordItem[]{
     }),
     ...registry.repositories.map(r=>{
       const relatedWorlds=worldsForApp(r.repository);
-      return {id:r.id,kind:"applications" as const,title:r.name,description:roleText(r.id,locale),
-        status:r.in_audit_reference_inventory?(fr?"Inventaire de référence Audit":"Audit reference inventory"):(fr?"Architecture cible uniquement":"Target design only · not admitted to the audit reference inventory"),
+      return {id:r.id,kind:"applications" as const,title:r.legacy_reference?r.name+(fr?" · référence historique":" · historical reference"):r.name,description:roleText(r.id,locale),
+        status:r.legacy_reference?(fr?"Référence historique de l’audit":"Historical audit reference"):r.in_audit_reference_inventory?(fr?"Inventaire de référence Audit":"Audit reference inventory"):(fr?"Architecture cible uniquement":"Target design only · not admitted to the audit reference inventory"),
         href:r.audit_app_url?withLocale(aliasFor(r.audit_app_url),locale):chainHref("",locale),external:Boolean(r.audit_app_url),
         tags:[r.repository,r.target_family,r.audit_slug||"",roleText(r.id,"fr"),roleText(r.id,"en"),worldTags(relatedWorlds)].join(" "),relatedWorlds,relatedHref:directoryHref(locale,{type:"worlds",repo:r.repository})};
     }),
@@ -121,7 +121,7 @@ export default function ConnectionsExplorer({locale="en"}:{locale?:Locale}){
         {r.world&&<>
           <a className="koa-directory-link" href={graphHref(r.world,locale)} target="_blank" rel="noopener noreferrer">kOA Graph <ArrowUpRight size={16} aria-hidden="true"/></a>
           <div className="koa-directory-related"><strong>{fr?"Chaînes proposées :":"Proposed functional chains:"}</strong>{r.world.chains.map(c=><a key={c} href={chainHref(c,locale)}>{c}</a>)}</div>
-          <details><summary>{fr?"Applications et responsabilités":"Applications and roles"} ({r.world.apps.length})</summary><div className="koa-directory-related">{r.world.apps.map(a=><div key={a.repo}><a href={"/go/repo/"+a.slug.toLowerCase()+"?lang="+locale+"&world="+r.world!.world_key}>{a.slug}</a><small> · {appScope(a.scope,fr)}</small></div>)}</div></details>
+          <details><summary>{fr?"Applications et responsabilités":"Applications and roles"} ({r.world.apps.length+r.world.unlinked_context_apps.length})</summary><div className="koa-directory-related">{r.world.apps.map(a=><div key={a.repo}><a href={a.reference==="current_portfolio"?(fr?"/fr/portfolio":"/portfolio")+"?q="+encodeURIComponent(a.slug):"/go/repo/"+a.slug.toLowerCase()+"?lang="+locale+"&world="+r.world!.world_key}>{a.slug}</a><small> · {appScope(a.scope,fr)}</small></div>)}{r.world.unlinked_context_apps.map(name=><div key={name}><span>{name}</span><small> · {appScope("scenario_context",fr)}</small></div>)}</div></details>
           <details><summary>{fr?"Relations précises dans kOA Graph":"Exact relations in kOA Graph"} ({r.world.relations.length})</summary><div className="koa-directory-related">{r.world.relations.map(rel=><a key={rel.path+":"+rel.kind+":"+rel.ref} href={graphRelationHref(r.world!,rel,locale)} target="_blank" rel="noopener noreferrer">{rel.label[locale]} ↗</a>)}</div></details>
         </>}
         {!!r.relatedWorlds?.length&&<a className="ksm-chain-count" href={r.relatedHref}>{r.relatedWorlds.length} {fr?"Worlds associés":"related Worlds"} →</a>}

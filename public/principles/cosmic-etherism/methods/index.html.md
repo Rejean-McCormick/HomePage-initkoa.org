@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/principles/cosmic-etherism/methods/index.html.md
 > Route: /principles/cosmic-etherism/methods
 > Source: app\principles\cosmic-etherism\methods\page.js
-> Generated: 2026-12-18T00:07:26.957Z
+> Generated: 2026-12-18T18:06:17.035Z
 
 [Open the HTML page](https://initkoa.org/principles/cosmic-etherism/methods)
 

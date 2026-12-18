@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/initiatives/ukraine-peace-plan/concepts/peace-framework/index.html.md
 > Route: /initiatives/ukraine-peace-plan/concepts/peace-framework
 > Source: app\initiatives\ukraine-peace-plan\concepts\peace-framework\page.mdx
-> Generated: 2026-12-18T00:07:26.957Z
+> Generated: 2026-12-18T18:06:17.035Z
 
 [Open the HTML page](https://initkoa.org/initiatives/ukraine-peace-plan/concepts/peace-framework)
 

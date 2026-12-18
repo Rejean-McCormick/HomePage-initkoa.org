@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/platforms/orgo/adoption/index.html.md
 > Route: /platforms/orgo/adoption
 > Source: app\platforms\orgo\adoption\page.mdx
-> Generated: 2026-12-18T00:07:26.957Z
+> Generated: 2026-12-18T18:06:17.035Z
 
 [Open the HTML page](https://initkoa.org/platforms/orgo/adoption)
 

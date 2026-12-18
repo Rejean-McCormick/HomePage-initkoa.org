@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/platforms/konnaxion/kollective-intelligence/smart-vote/index.html.md
 > Route: /platforms/konnaxion/kollective-intelligence/smart-vote
 > Source: app\platforms\konnaxion\kollective-intelligence\smart-vote\page.mdx
-> Generated: 2026-12-18T00:07:26.957Z
+> Generated: 2026-12-18T18:06:17.035Z
 
 [Open the HTML page](https://initkoa.org/platforms/konnaxion/kollective-intelligence/smart-vote)
 

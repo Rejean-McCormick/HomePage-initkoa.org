@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/infrastructures/kristal-farms/why-this-exists/index.html.md
 > Route: /infrastructures/kristal-farms/why-this-exists
 > Source: app\infrastructures\kristal-farms\why-this-exists\page.mdx
-> Generated: 2026-12-18T00:07:26.957Z
+> Generated: 2026-12-18T18:06:17.035Z
 
 [Open the HTML page](https://initkoa.org/infrastructures/kristal-farms/why-this-exists)
 

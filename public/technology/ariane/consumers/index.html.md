@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/technology/ariane/consumers/index.html.md
 > Route: /technology/ariane/consumers
 > Source: app\technology\ariane\consumers\page.tsx
-> Generated: 2026-12-18T00:07:26.957Z
+> Generated: 2026-12-18T18:06:17.035Z
 
 [Open the HTML page](https://initkoa.org/technology/ariane/consumers)
 

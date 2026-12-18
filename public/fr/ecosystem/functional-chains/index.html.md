@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/fr/ecosystem/functional-chains/index.html.md
 > Route: /fr/ecosystem/functional-chains
 > Source: app\fr\ecosystem\functional-chains\page.tsx
-> Generated: 2026-12-18T00:07:26.957Z
+> Generated: 2026-12-18T18:06:17.035Z
 
 [Open the HTML page](https://initkoa.org/fr/ecosystem/functional-chains)
 

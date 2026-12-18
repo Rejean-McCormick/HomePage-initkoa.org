@@ -1,7 +1,7 @@
 {
   "format": "koa.homepage.scenario-crosswalk.v1",
   "classification": "proposed_editorial_navigation_only",
-  "mosaic_alignment_sha256": "0953b35c3a18af0036d89901413a18f412c740b5bb75f5d6ea4b9ed59f8aabd2",
+  "mosaic_alignment_sha256": "e969d16c39a5d7d919a8cb665e5568fc0304e3937f57c4e421847ee89b89521a",
   "architecture_owner_sha256": "d25789c3e10702e4a17902ae7f83da6a09648605033b5b4462248963520d83b4",
   "featured": [
     "ksm-roadworks",
@@ -161,7 +161,12 @@
         "hospital",
         "language",
         "accommodation",
-        "patient"
+        "patient",
+        "Klinik",
+        "Pathos"
+      ],
+      "unlinked_context_apps": [
+        "Pathos"
       ]
     },
     {
@@ -184,7 +189,12 @@
         "diagnostic",
         "clinical",
         "medical",
-        "health"
+        "health",
+        "Klinik",
+        "Pathos"
+      ],
+      "unlinked_context_apps": [
+        "Pathos"
       ]
     },
     {

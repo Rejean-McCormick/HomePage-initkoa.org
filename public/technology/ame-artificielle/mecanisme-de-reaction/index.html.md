@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/technology/ame-artificielle/mecanisme-de-reaction/index.html.md
 > Route: /technology/ame-artificielle/mecanisme-de-reaction
 > Source: app\technology\ame-artificielle\mecanisme-de-reaction\page.mdx
-> Generated: 2026-12-18T00:07:26.957Z
+> Generated: 2026-12-18T18:06:17.035Z
 
 [Open the HTML page](https://initkoa.org/technology/ame-artificielle/mecanisme-de-reaction)
 

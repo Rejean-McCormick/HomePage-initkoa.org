@@ -31,6 +31,12 @@ export function projectKSM(root,registry){
   need(a.links.mosaic===sites.mosaic&&a.links.audit===sites.audit,"unknown destination");
   const worlds=new Map(a.worlds.map(w=>[w.world_key,w])), rows=new Map(c.worlds.map(w=>[w.world_key,w]));
   need(a.worlds.length===13&&c.worlds.length===13&&worlds.size===13&&rows.size===13&&[...worlds.keys()].every(k=>rows.has(k)),"World perimeter");
+  // Current scenario references may point to the verified public atlas without
+  // promoting them into the frozen 53-role graph or claiming audit admission.
+  const portfolio=read(root,"public/data/koa-portfolio.v1.json");
+  const klinik=portfolio.entries.find(e=>e.id==="Klinik"&&e.scope==="core"&&e.repository==="https://github.com/Rejean-McCormick/Klinik");
+  need(klinik,"current Klinik reference missing from the public atlas");
+  const currentRefs=new Set(["Rejean-McCormick/Klinik"]);
   const repos=new Set(registry.repositories.map(r=>r.repository)), chains=new Set(registry.chains.map(x=>x.id.replace("chain:",""))), paths=new Set(registry.paths.map(x=>x.id.replace("path:","")));
   need(chains.size===24&&arch.chains.every(x=>chains.has(x.id)),"chain perimeter");
   const unique=arr=>Array.isArray(arr)&&new Set(arr).size===arr.length;
@@ -38,13 +44,15 @@ export function projectKSM(root,registry){
     const r=rows.get(w.world_key);
     need(/^ksm-[a-z0-9-]+$/.test(w.world_key)&&localized(w.title)&&localized(w.intent)&&Number.isInteger(w.order),"invalid World identity");
     need(domains.includes(r.domain)&&unique(r.capabilities)&&r.capabilities.every(x=>caps.has(x))&&unique(r.chains)&&r.chains.every(x=>chains.has(x))&&Array.isArray(r.keywords)&&r.keywords.every(x=>typeof x==="string"),"invalid editorial crosswalk");
-    need(Array.isArray(w.apps)&&w.apps.every(x=>repos.has(x.repo)&&scope.has(x.scope)&&x.repo==="Rejean-McCormick/"+x.slug),"unknown repository association");
+    need(Array.isArray(w.apps)&&unique(w.apps.map(x=>x.repo))&&w.apps.every(x=>(repos.has(x.repo)||(currentRefs.has(x.repo)&&x.scope==="scenario_context"))&&scope.has(x.scope)&&x.repo==="Rejean-McCormick/"+x.slug),"unknown repository association");
+    const contextApps=r.unlinked_context_apps??[];
+    need(unique(contextApps)&&contextApps.every(x=>x==="Pathos")&&(!contextApps.length||(["ksm-hospital-ops","ksm-health-continuity"].includes(w.world_key)&&w.apps.some(x=>x.slug==="Klinik"))),"invalid unlinked scenario context");
     need(Array.isArray(w.relations)&&w.relations.every(x=>paths.has(x.path)&&refs.has(x.path+"|"+x.kind+"|"+x.ref)&&scope.has(x.scope))&&w.relations.some(x=>x.path===w.primary_path),"unknown graph association");
     const thumb="/images/ksm-worlds/"+w.world_key+".png";
     const b=fs.readFileSync(path.join(root,"public",thumb.slice(1)));
     need(b.length>=24&&b.subarray(0,8).equals(Buffer.from([137,80,78,71,13,10,26,10]))&&b.toString("ascii",12,16)==="IHDR"&&b.readUInt32BE(16)>0&&b.readUInt32BE(20)>0,"missing or invalid scenario illustration: "+w.world_key);
     return {id:"world:"+w.world_key,world_key:w.world_key,order:w.order,title:{en:w.title.en,fr:w.title.fr},intent:{en:w.intent.en,fr:w.intent.fr},domain:r.domain,capabilities:r.capabilities,keywords:r.keywords,
-      chains:r.chains,chain_scope:"proposed_editorial_navigation_only",apps:w.apps.map(x=>({repo:x.repo,slug:x.slug,scope:x.scope})),relations:w.relations.map(x=>({path:x.path,kind:x.kind,ref:x.ref,scope:x.scope,label:refs.get(x.path+"|"+x.kind+"|"+x.ref)})),primary_path:w.primary_path,image:thumb,
+      chains:r.chains,chain_scope:"proposed_editorial_navigation_only",apps:w.apps.map(x=>({repo:x.repo,slug:x.slug,scope:x.scope,reference:repos.has(x.repo)?"pinned_registry":"current_portfolio"})),unlinked_context_apps:contextApps,relations:w.relations.map(x=>({path:x.path,kind:x.kind,ref:x.ref,scope:x.scope,label:refs.get(x.path+"|"+x.kind+"|"+x.ref)})),primary_path:w.primary_path,image:thumb,
       mosaic_url:{en:sites.mosaic+"en/worlds/"+w.world_key+"/",fr:sites.mosaic+"fr/worlds/"+w.world_key+"/"},
       status:"synthetic_editorial_not_deployment_evidence"};
   });

@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/technology/ame-artificielle/validation/index.html.md
 > Route: /technology/ame-artificielle/validation
 > Source: app\technology\ame-artificielle\validation\page.mdx
-> Generated: 2026-12-18T00:07:26.957Z
+> Generated: 2026-12-18T18:06:17.035Z
 
 [Open the HTML page](https://initkoa.org/technology/ame-artificielle/validation)
 
