@@ -47,7 +47,7 @@ export default function TechnologyOverviewPage() {
             Each entry describes a role and links to its documentation.
           </p>
           <div className="mt-10 flex flex-wrap gap-3">
-            <Link href="/portfolio" className="koa-button koa-primary">Explore the 105-project atlas <ArrowRight aria-hidden="true" className="h-4 w-4" /></Link>
+            <Link href="/portfolio" className="koa-button koa-primary">Explore the 103-project atlas <ArrowRight aria-hidden="true" className="h-4 w-4" /></Link>
             <a href="#catalogue" className="koa-button">
               Explore the catalog <ArrowDown aria-hidden="true" className="h-4 w-4" />
             </a>

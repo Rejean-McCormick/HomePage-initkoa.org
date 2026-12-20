@@ -32,7 +32,7 @@ export const navigation = [
     { label: "Ecosystem Connections", href: "/connections", keywords: "koa graph cartography bridge aliases relationships journeys audit applications evidence directory" },
     { label: "Functional chains", href: "/ecosystem/functional-chains", keywords: "target design contracts" },
     { label: "Platforms", href: "/platforms", keywords: "konnaxion orgo" },
-    { label: "Systems and projects atlas", href: "/portfolio", keywords: "105 projects public portfolio atlas role system application" },
+    { label: "Systems and projects atlas", href: "/portfolio", keywords: "103 projects public portfolio atlas role system application" },
     { label: "Technology catalog", href: "/technology", keywords: "kristal semantik language software" },
     { label: "Research programme", href: "/research", keywords: "research engineering partnerships" },
   ] },

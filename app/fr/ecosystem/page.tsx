@@ -2,7 +2,7 @@ import SiteLink from "@/components/SiteLink";
 import { FacetSurface } from "@/app/design/Facet";
 import { finalArchitecture } from "@/lib/final-system";
 import { currentChainText } from "@/lib/koa-current-architecture";
-export const metadata={title:"Architecture de l’écosystème numérique kOA",description:"55 rôles propriétaires, 24 chaînes fonctionnelles et 26 frontières cibles.",alternates:{canonical:"/fr/ecosystem",languages:{fr:"/fr/ecosystem",en:"/ecosystem"}}};
+export const metadata={title:"Architecture de l’écosystème numérique kOA",description:"54 rôles propriétaires, 24 chaînes fonctionnelles et 26 frontières cibles.",alternates:{canonical:"/fr/ecosystem",languages:{fr:"/fr/ecosystem",en:"/ecosystem"}}};
 const groups=[
  {title:"Connaissance, sources et sémantique",ids:["FC-01","FC-02","FC-03","FC-04","FC-05","FC-06"]},
  {title:"Décision et travail",ids:["FC-07","FC-08","FC-09"]},

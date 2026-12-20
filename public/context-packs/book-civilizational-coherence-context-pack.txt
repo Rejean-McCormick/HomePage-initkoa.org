@@ -1,11 +1,13 @@
 # INITKOA CONTEXT PACK
 
 repository: Rejean-McCormick/Book-Civilizational_Coherence
-source_commit: 9c3f25ea6e1f74d6b4f66445a8a645a258f18cd5
-source_mode: git
-working_tree_markdown: clean
-working_tree_selected: clean
+source_commit: local-directory
+upstream_source_commit: 9c3f25ea6e1f74d6b4f66445a8a645a258f18cd5
+source_mode: directory
+working_tree_markdown: not-applicable
+working_tree_selected: not-applicable
 selection_mode: markdown
+editorial_projection: current Klinik and Pathos terminology; not exact upstream text
 wiki_source_commit: none
 wiki_working_tree_markdown: none
 policy_version: 2026-09-18.3
@@ -15,12 +17,13 @@ source_files: 144
 included_files: 139
 excluded_files: 5
 duplicate_files: 5
-content_bytes: 3594231
+content_bytes: 3594247
 authority_counts: {"reference":139}
 content_role_counts: {"knowledge":139}
-generated_at: 2026-09-18T18:41:13-04:00
+generated_at: 2026-12-20T11:55:32Z
+upstream_generated_at: 2026-09-18T18:41:13-04:00
 files: 139
-content_sha256: 59a4f6b4c545117e2da309281c9edd6160bd811fff1dbba7d0dda5a920944ad6
+content_sha256: a88628dc985de56199dbe766a8e6568aaad94ccb123d201f0b10034264789c41
 
 ================================================================================================
 FILE INDEX
@@ -32,7 +35,7 @@ FILE INDEX
 004. [reference] [knowledge] architecture/ECOSYSTEM_SOURCE_REGISTRY.md | bytes=5128 | sha256=2dbdbd7ae8385cb55b0fae474003713a0f9ff1bfc41ec64a330586b80e25c5af
 005. [reference] [knowledge] architecture/IMPLEMENTATION_SOURCE_POLICY.md | bytes=2395 | sha256=c1c2074fc8ee6387385e8528206b0c3707d900edc699f61630201a217f00524c
 006. [reference] [knowledge] architecture/KINTSUGI_ARTICULATION_MODEL.md | bytes=2175 | sha256=f32543c6ac934f16675775edeea594f867b67bf718ce4011de327366bb25f1cb
-007. [reference] [knowledge] architecture/MODULE_INDEX.md | bytes=3934 | sha256=5d59967a46e794d166040c50698e163d86ad4be9ac806735e14e0408e6ec7c45
+007. [reference] [knowledge] architecture/MODULE_INDEX.md | bytes=3950 | sha256=8cc1518573abe0ea32b96b5daf33f08c2aa933be6c21d45b863ba77f353094f4
 008. [reference] [knowledge] architecture/open-good/OPEN_GOOD.md | bytes=3120 | sha256=a9de21c80c95898519071f4843505b8f895dd025ce8fb9bc3fec52ecf47f23ae
 009. [reference] [knowledge] architecture/RIGHTS_AND_REPLICATION_MATRIX.md | bytes=2870 | sha256=3e470ec7f826e07c0ac9b2f2551710902d9db49fb26e3dc007d00b4d05ab576e
 010. [reference] [knowledge] book-definition/CHANGELOG_V2.md | bytes=3811 | sha256=b9518ba34f1c56472b43283efcda7bb3ae825730693626088e5958ba097a6090
@@ -122,7 +125,7 @@ FILE INDEX
 094. [reference] [knowledge] book-definition/parts/part_4.md | bytes=1543 | sha256=e859cb28cb2084e12ff314fed0bfa535c83cec3d547639ffe98442c86cf7a9c9
 095. [reference] [knowledge] book-definition/parts/part_5.md | bytes=1726 | sha256=fbd6b35cd390d9048f97395237b49a716ce27bb637b48a43be9d92eaef97527a
 096. [reference] [knowledge] book-definition/parts/part_6.md | bytes=1455 | sha256=48cd0a8c512805ae4120fe03cac97a7165f9819d2ff0728f2dd0d1a42070a390
-097. [reference] [knowledge] book-definition/README.md | bytes=4975 | sha256=972d42b5bdec49dbe3b8a5ad86d6499f8e92e2f409947b9e691c1d7d44fb21c9
+097. [reference] [knowledge] book-definition/README.md | bytes=22280 | sha256=cd0be7ac36f84bcddc0797c237374b0c639095716f671029d082ccaaee91fb72
 098. [reference] [knowledge] book-definition/series/00_COMPANION_BOOK_STRATEGY.md | bytes=1637 | sha256=0e7b3497e422a7de4058a73601d8c460fb2b6892b3613252af2a56618e8f20e8
 099. [reference] [knowledge] book-definition/VALIDATION_REPORT.md | bytes=4318 | sha256=def2f97c3886f1742e1ca1f0360429db3f86cbd0e4042412014a2cdb0d4ca103
 100. [reference] [knowledge] narrative/fiction/CIVCOHE_ALIGNMENT.md | bytes=8130 | sha256=dac9fc3bc9d905fb98312cdfbf447f1a17ac47abd6d8a0434ff22393f413b4e1
@@ -131,7 +134,7 @@ FILE INDEX
 103. [reference] [knowledge] narrative/fiction/FICTION_WORK_TEMPLATE.md | bytes=1067 | sha256=51325b940e2c68323c2671e8a5e983835e395e250795facb79488ff3b27b6f26
 104. [reference] [knowledge] narrative/fiction/HARMONIZATION_UPDATE_2026-08-17.md | bytes=1340 | sha256=b331983e97ff864d08a268a258382531ba21d80daa9a33cc9a5c946d85116b62
 105. [reference] [knowledge] narrative/fiction/INGEST_NOTES_2026-08-17.md | bytes=748 | sha256=2dfcae86a46eda99927efa10a21d4c688665687189101dbf04aa780108762fa2
-106. [reference] [knowledge] narrative/fiction/README.md | bytes=2652 | sha256=bde1148224b85af4d6477a430e0cb1a50e5a0b7de45ff2a893a115404092dc39
+106. [reference] [knowledge] narrative/fiction/README.md | bytes=22280 | sha256=cd0be7ac36f84bcddc0797c237374b0c639095716f671029d082ccaaee91fb72
 107. [reference] [knowledge] narrative/fiction/SOURCE_MANIFEST.md | bytes=13189 | sha256=df00fd748f8da4f2cecbfb85f230edb69bfbfc9834427b3034a044a2a736bb35
 108. [reference] [knowledge] narrative/fiction/sources/F0001_lile_revasseur/King Klown et l'asile v2 (7)(3).md | bytes=883296 | sha256=41bd05c6ac69806f212ed5b989a0c3d341e0362ec3d5bf1b4fde0f09d89341ba
 109. [reference] [knowledge] narrative/fiction/sources/F0002_king_klown_kronicles/King Klown Kronicles v3.docx.md | bytes=270545 | sha256=829a0a4a49cc76b454c0ba5cd713137f89261008f277dab676510a885b5c2001
@@ -142,13 +145,13 @@ FILE INDEX
 114. [reference] [knowledge] narrative/fiction/sources/F0016_hacking_reality/Hacking Reality_ practical guide for the next Christ_26-05-2026_17_15_42 (1)(2).md | bytes=101082 | sha256=1271f1c16bb0267326bd26828584d8c0acd47af27787fbe053f9c03cf33037da
 115. [reference] [knowledge] narrative/fiction/sources/F0017_plateforme_connaissance/Livre Plateforme de la connaissance v2.docx (1).md | bytes=132576 | sha256=9fc350810599604bca08bb5b5af50694f75a7f5190212c3c70acbe4d6a37a35e
 116. [reference] [knowledge] narrative/fiction/VALIDATION_REPORT.md | bytes=839 | sha256=cbc1fe123143572d0639cbe4bea777da68a6b18d67132c407aa9d8cd0b800c7b
-117. [reference] [knowledge] narrative/README.md | bytes=1095 | sha256=30d88a3b0a4858081e75e65dbea1f31e17ea76ea51771ef7ce9e493ac866c069
+117. [reference] [knowledge] narrative/README.md | bytes=22280 | sha256=cd0be7ac36f84bcddc0797c237374b0c639095716f671029d082ccaaee91fb72
 118. [reference] [knowledge] practice/CIVIC_RESILIENCE_DRILLS.md | bytes=2553 | sha256=ea0f5814e9c8b15f9c312141a37ad4a17eae4d6db22006787eddc61ee8542235
 119. [reference] [knowledge] practice/CORPUS_AUTONOMY.md | bytes=2038 | sha256=536a9c03a8f80f649ad5989177b41be57079a089642544b4a5ba203528d6d319
 120. [reference] [knowledge] practice/EPISTEMIC_RESILIENCE_DRILLS.md | bytes=2570 | sha256=ae7827faa814b19e827613caf3453b2050f2f107250fd7c4f1bf4571cb282a07
 121. [reference] [knowledge] practice/FOUNDER_FALLIBILITY.md | bytes=2089 | sha256=7bf2c356172b599897285a1a7e54940e030b2e4bbbc98b1e93bc0db79205cb0c
 122. [reference] [knowledge] practice/PATTERN_REGISTRY.md | bytes=1044 | sha256=8a82f7ad5bbffb9416e287a5cdb026757a63fe5d1fe372839d81967e39ef6fa6
-123. [reference] [knowledge] practice/README.md | bytes=1698 | sha256=310d069f70a3f7c71d017c5f3d2fa008645d66c3cd51f173868f3b5d59c9f88f
+123. [reference] [knowledge] practice/README.md | bytes=22280 | sha256=cd0be7ac36f84bcddc0797c237374b0c639095716f671029d082ccaaee91fb72
 124. [reference] [knowledge] README.md | bytes=22280 | sha256=cd0be7ac36f84bcddc0797c237374b0c639095716f671029d082ccaaee91fb72
 125. [reference] [knowledge] research/SOURCE_LEDGER.md | bytes=4021 | sha256=364046699e850c57b316a9fce089c5a8065095fe123e093bdea07156a50ac29d
 126. [reference] [knowledge] RIGHTS.md | bytes=1796 | sha256=96f2db8be74269b1c0d278b186f1b5dad4a5d6d7fb04b77b10ca84c52caad83a
@@ -414,6 +417,7 @@ RetrospectiveCorrespondence \neq DirectCausalDerivation
 \]
 
 
+
 ================================================================================================
 FILE: architecture/CENTRALITY_AND_ARTICULATION_HUB.md
 AUTHORITY: reference
@@ -528,6 +532,7 @@ CenterOfCommunion \neq CenterOfDomination
 \]
 
 The principle must remain valid with another symbol or no symbol at all.
+
 
 
 ================================================================================================
@@ -661,6 +666,7 @@ This document records a different question:
 The two histories should not be collapsed.
 
 
+
 ================================================================================================
 FILE: architecture/ECOSYSTEM_SOURCE_REGISTRY.md
 AUTHORITY: reference
@@ -766,6 +772,7 @@ Primary CivCohe-relevant documents include:
 - `ethiKos_Kintsugi_Update/16_TEST_AND_SMOKE_CONTRACT.md` — verification material.
 
 Treat these as **supplied architecture sources** until mapped to a live repository and reviewed commit.
+
 
 
 ================================================================================================
@@ -878,6 +885,7 @@ Documents describing how the architecture was conceived — including human–AI
 They do not verify implementation and do not count as independent evidence for theoretical or empirical claims.
 
 
+
 ================================================================================================
 FILE: architecture/KINTSUGI_ARTICULATION_MODEL.md
 AUTHORITY: reference
@@ -939,12 +947,13 @@ Kompendio records dependencies, standards, sidecars, pattern sources, integratio
 Kintsugi is a concrete architecture for Chapters 4, 8, 17 and 19. It can illustrate interface composition, anti-silo integration, replaceability, bounded ownership, coherent centrality, capability reuse and non-terminal dependency. It must not be used as proof that these goals have been achieved.
 
 
+
 ================================================================================================
 FILE: architecture/MODULE_INDEX.md
 AUTHORITY: reference
 CONTENT_ROLE: knowledge
-CONTENT_SHA256: 5d59967a46e794d166040c50698e163d86ad4be9ac806735e14e0408e6ec7c45
-CONTENT_BYTES: 3934
+CONTENT_SHA256: 8cc1518573abe0ea32b96b5daf33f08c2aa933be6c21d45b863ba77f353094f4
+CONTENT_BYTES: 3950
 ================================================================================================
 
 ---
@@ -976,7 +985,7 @@ This file is a **boundary map**, not a claim that every component is complete.
 | UCKK | creator-owned educational/publication channel and mastery-reproduction institution | all of kOA; mandatory global university; governance of derivative institutions |
 | Open Univers-City pattern | independently replicable/rethemeable educational institution pattern | requirement that UCKK remove its founder; central franchise control |
 | UCKK-Moodle | operational Moodle implementation of UCKK functions | entire UCKK canon; entire kOA Digital Ecosystem |
-| MediKristal | domain application/case for structured medical knowledge | validated clinical authority unless separately demonstrated |
+| Klinik / Pathos | private clinical reasoning application / medical knowledge reference | validated clinical authority unless separately demonstrated |
 
 ## Canonical boundaries
 
@@ -1035,6 +1044,7 @@ Generalization \neq ForcedUniformity
 \]
 
 This method is **author-reported project history / design discipline**, not implementation evidence.
+
 
 
 ================================================================================================
@@ -1165,6 +1175,7 @@ OpenGoodSuccess \rightarrow IndependentCapability
 \]
 
 
+
 ================================================================================================
 FILE: architecture/RIGHTS_AND_REPLICATION_MATRIX.md
 AUTHORITY: reference
@@ -1237,6 +1248,7 @@ This register deliberately does **not** claim that every current file already ca
 The legal documents should eventually be made congruent with the intended open-good model.
 
 
+
 ================================================================================================
 FILE: book-definition/CHANGELOG_V2.md
 AUTHORITY: reference
@@ -1306,6 +1318,7 @@ CONTENT_BYTES: 3811
 - updated claims, risks, traceability, relevant chapter briefs and writing controls.
 
 
+
 ================================================================================================
 FILE: book-definition/chapter_briefs/ch01.md
 AUTHORITY: reference
@@ -1369,6 +1382,7 @@ If potential exists but agency does not, what system property makes distributed 
 
 ## Manuscript rule
 Do not reproduce the detailed specification bullet-by-bullet. Convert it into 5–8 coherent movements. Use only formulas that survive the canonical formula protocol.
+
 
 
 ================================================================================================
@@ -1441,6 +1455,7 @@ If coherence is the missing property, where exactly does capacity disappear when
 Do not reproduce the detailed specification bullet-by-bullet. Convert it into 5–8 coherent movements. Use only formulas that survive the canonical formula protocol.
 
 
+
 ================================================================================================
 FILE: book-definition/chapter_briefs/ch03.md
 AUTHORITY: reference
@@ -1503,6 +1518,7 @@ Because losses cluster at transitions, the next unit of analysis is the interfac
 
 ## Manuscript rule
 Do not reproduce the detailed specification bullet-by-bullet. Convert it into 5–8 coherent movements. Use only formulas that survive the canonical formula protocol.
+
 
 
 ================================================================================================
@@ -1573,6 +1589,7 @@ If interfaces can be redesigned, why do inefficient arrangements reproduce thems
 Do not reproduce the detailed specification bullet-by-bullet. Convert it into 5–8 coherent movements. Use only formulas that survive the canonical formula protocol.
 
 
+
 ================================================================================================
 FILE: book-definition/chapter_briefs/ch05.md
 AUTHORITY: reference
@@ -1635,6 +1652,7 @@ Which infrastructures make competition or collaboration self-reproducing regimes
 
 ## Manuscript rule
 Do not reproduce the detailed specification bullet-by-bullet. Convert it into 5–8 coherent movements. Use only formulas that survive the canonical formula protocol.
+
 
 
 ================================================================================================
@@ -1701,6 +1719,7 @@ If collaboration depends on finding relevant competence, how should expertise be
 Do not reproduce the detailed specification bullet-by-bullet. Convert it into 5–8 coherent movements. Use only formulas that survive the canonical formula protocol.
 
 
+
 ================================================================================================
 FILE: book-definition/chapter_briefs/ch07.md
 AUTHORITY: reference
@@ -1764,6 +1783,7 @@ Whoever classifies expertise and credibility acquires power. How is that power c
 
 ## Manuscript rule
 Do not reproduce the detailed specification bullet-by-bullet. Convert it into 5–8 coherent movements. Use only formulas that survive the canonical formula protocol.
+
 
 
 ================================================================================================
@@ -1834,6 +1854,7 @@ Power over coordination is partly power over what the system remembers. What mak
 Do not reproduce the detailed specification bullet-by-bullet. Convert it into 5–8 coherent movements. Use only formulas that survive the canonical formula protocol.
 
 
+
 ================================================================================================
 FILE: book-definition/chapter_briefs/ch09.md
 AUTHORITY: reference
@@ -1898,6 +1919,7 @@ If memory is trapped in one platform, how cumulative is it really?
 
 ## Manuscript rule
 Do not reproduce the detailed specification bullet-by-bullet. Convert it into 5–8 coherent movements. Use only formulas that survive the canonical formula protocol.
+
 
 
 ================================================================================================
@@ -1966,6 +1988,7 @@ If anyone can copy and fork knowledge, how do we preserve plurality without trea
 Do not reproduce the detailed specification bullet-by-bullet. Convert it into 5–8 coherent movements. Use only formulas that survive the canonical formula protocol.
 
 
+
 ================================================================================================
 FILE: book-definition/chapter_briefs/ch11.md
 AUTHORITY: reference
@@ -2030,6 +2053,7 @@ Plural claims are comparable only if we can tell what their concepts mean across
 
 ## Manuscript rule
 Do not reproduce the detailed specification bullet-by-bullet. Convert it into 5–8 coherent movements. Use only formulas that survive the canonical formula protocol.
+
 
 
 ================================================================================================
@@ -2099,6 +2123,7 @@ Even comparable meanings can express different judgments. How should those judgm
 Do not reproduce the detailed specification bullet-by-bullet. Convert it into 5–8 coherent movements. Use only formulas that survive the canonical formula protocol.
 
 
+
 ================================================================================================
 FILE: book-definition/chapter_briefs/ch13.md
 AUTHORITY: reference
@@ -2164,6 +2189,7 @@ Once multiple good readings exist, which ones receive scarce attention?
 
 ## Manuscript rule
 Do not reproduce the detailed specification bullet-by-bullet. Convert it into 5–8 coherent movements. Use only formulas that survive the canonical formula protocol.
+
 
 
 ================================================================================================
@@ -2235,6 +2261,7 @@ Once good advice reaches the right people, who legitimately has the right to dec
 Do not reproduce the detailed specification bullet-by-bullet. Convert it into 5–8 coherent movements. Use only formulas that survive the canonical formula protocol.
 
 
+
 ================================================================================================
 FILE: book-definition/chapter_briefs/ch15.md
 AUTHORITY: reference
@@ -2298,6 +2325,7 @@ Even a legitimate, informed decision can remain symbolic. How does it become coo
 
 ## Manuscript rule
 Do not reproduce the detailed specification bullet-by-bullet. Convert it into 5–8 coherent movements. Use only formulas that survive the canonical formula protocol.
+
 
 
 ================================================================================================
@@ -2366,6 +2394,7 @@ If a local architecture can act, how can it spread without recreating a mandator
 Do not reproduce the detailed specification bullet-by-bullet. Convert it into 5–8 coherent movements. Use only formulas that survive the canonical formula protocol.
 
 
+
 ================================================================================================
 FILE: book-definition/chapter_briefs/ch17.md
 AUTHORITY: reference
@@ -2432,6 +2461,7 @@ Once independent replicas exist, they will diverge. When does divergence become 
 Do not reproduce the detailed specification bullet-by-bullet. Convert it into 5–8 coherent movements. Use only formulas that survive the canonical formula protocol.
 
 
+
 ================================================================================================
 FILE: book-definition/chapter_briefs/ch18.md
 AUTHORITY: reference
@@ -2496,6 +2526,7 @@ Branches and institutions exist at many scales. Which functions belong where?
 
 ## Manuscript rule
 Do not reproduce the detailed specification bullet-by-bullet. Convert it into 5–8 coherent movements. Use only formulas that survive the canonical formula protocol.
+
 
 
 ================================================================================================
@@ -2567,6 +2598,7 @@ Once scales interact, which data, knowledge and actions should actually cross?
 Do not reproduce the detailed specification bullet-by-bullet. Convert it into 5–8 coherent movements. Use only formulas that survive the canonical formula protocol.
 
 
+
 ================================================================================================
 FILE: book-definition/chapter_briefs/ch20.md
 AUTHORITY: reference
@@ -2629,6 +2661,7 @@ If local sovereignty is real, can the core still operate when network or AI serv
 
 ## Manuscript rule
 Do not reproduce the detailed specification bullet-by-bullet. Convert it into 5–8 coherent movements. Use only formulas that survive the canonical formula protocol.
+
 
 
 ================================================================================================
@@ -2696,6 +2729,7 @@ A resilient system can act repeatedly—but does repeated action leave greater c
 Do not reproduce the detailed specification bullet-by-bullet. Convert it into 5–8 coherent movements. Use only formulas that survive the canonical formula protocol.
 
 
+
 ================================================================================================
 FILE: book-definition/chapter_briefs/ch22.md
 AUTHORITY: reference
@@ -2759,6 +2793,7 @@ Even perfect artifacts are useless if nobody knows how to understand, maintain a
 
 ## Manuscript rule
 Do not reproduce the detailed specification bullet-by-bullet. Convert it into 5–8 coherent movements. Use only formulas that survive the canonical formula protocol.
+
 
 
 ================================================================================================
@@ -2826,6 +2861,7 @@ If the system claims to reproduce capability, how can improvement be measured wi
 Do not reproduce the detailed specification bullet-by-bullet. Convert it into 5–8 coherent movements. Use only formulas that survive the canonical formula protocol.
 
 
+
 ================================================================================================
 FILE: book-definition/chapter_briefs/ch24.md
 AUTHORITY: reference
@@ -2889,6 +2925,7 @@ Once claims are measurable, what observations would force us to narrow, revise o
 
 ## Manuscript rule
 Do not reproduce the detailed specification bullet-by-bullet. Convert it into 5–8 coherent movements. Use only formulas that survive the canonical formula protocol.
+
 
 
 ================================================================================================
@@ -2957,6 +2994,7 @@ The conclusion can now ask what it means for a civilization to become better at 
 
 ## Manuscript rule
 Do not reproduce the detailed specification bullet-by-bullet. Convert it into 5–8 coherent movements. Use only formulas that survive the canonical formula protocol.
+
 
 
 ================================================================================================
@@ -3936,6 +3974,7 @@ Ne pas développer ici :
 * fédération/forks → partie V.
 
 Cette discipline de portée est importante : **le chapitre 1 doit créer le problème avec suffisamment de force pour que les vingt-quatre chapitres suivants deviennent nécessaires, sans essayer de les résoudre prématurément.**
+
 
 
 ================================================================================================
@@ -5167,6 +5206,7 @@ Ne pas développer ici :
 * mesure empirique → **chapitre 24**.
 
 Le chapitre 2 doit donc accomplir une chose extrêmement précisément : **faire de “cohérence civilisationnelle” un concept suffisamment clair pour devenir la variable centrale du livre, sans encore prétendre avoir expliqué tous les mécanismes qui la produisent.**
+
 
 
 ================================================================================================
@@ -6557,6 +6597,7 @@ Ne pas développer ici :
 * mesure systématique → **chapitre 24**.
 
 Le chapitre 3 doit essentiellement faire apparaître une nouvelle façon de regarder les institutions : **non seulement par ce qu’elles possèdent ou produisent, mais par ce qu’elles perdent entre leurs capacités et leurs effets.**
+
 
 
 ================================================================================================
@@ -8217,6 +8258,7 @@ Ne pas développer ici :
 Le chapitre 4 doit fermer la première partie sur une idée très simple malgré toute la mécanique derrière :
 
 > **Une civilisation ne devient pas nécessairement plus capable parce que chacun de ses éléments devient meilleur. Elle peut aussi devenir beaucoup plus capable lorsque les éléments qu’elle possède déjà deviennent suffisamment compatibles pour travailler ensemble sans perdre leur autonomie.**
+
 
 
 ================================================================================================
@@ -9960,6 +10002,7 @@ Ne pas développer ici :
 * mesure et gaming détaillés → **chapitres 24–25**.
 
 Le chapitre 5 doit produire un changement mental simple : **les institutions ne sont pas seulement des structures qui existent; elles sont des processus qui recréent continuellement les conditions de leur propre existence.**
+
 
 
 ================================================================================================
@@ -11789,6 +11832,7 @@ Ne pas développer complètement ici :
 * validation empirique → **chapitres 24–25**.
 
 Le chapitre 6 doit laisser une idée très nette : **la collaboration devient civilisationnellement importante non lorsqu’un plus grand nombre de personnes accepte moralement de coopérer, mais lorsque les institutions permettent à une coopération réussie de laisser derrière elle des capacités qui rendent la suivante plus facile, plus utile et plus probable.**
+
 
 
 ================================================================================================
@@ -13884,6 +13928,7 @@ Ne pas développer complètement ici :
 Le chapitre 7 doit laisser une distinction particulièrement nette :
 
 > **Une société cohérente doit pouvoir reconnaître que certaines personnes savent davantage sur certaines questions sans transformer cette reconnaissance en hiérarchie générale des personnes.**
+
 
 
 ================================================================================================
@@ -16566,6 +16611,7 @@ Le chapitre 8 doit fermer la partie II avec une proposition fondamentale :
 > **Une infrastructure capable d’augmenter fortement la capacité collective ne peut pas être jugée seulement sur ce qu’elle permet de faire lorsqu’elle est bien gouvernée. Elle doit aussi être jugée sur ce qui reste possible lorsque ceux qui la gouvernent deviennent mauvais, partiaux, capturés ou simplement erronés.**
 
 
+
 ================================================================================================
 FILE: book-definition/chapters/ch09.md
 AUTHORITY: reference
@@ -18843,6 +18889,7 @@ Ne pas développer complètement ici :
 Le chapitre 9 doit laisser une idée extrêmement simple malgré toute la profondeur derrière :
 
 > **Une civilisation n’apprend pas parce qu’elle produit beaucoup d’information. Elle apprend lorsque ce qu’elle découvre aujourd’hui modifie réellement le point de départ de ceux qui agiront demain.**
+
 
 
 ================================================================================================
@@ -21376,6 +21423,7 @@ Ne pas développer complètement ici :
 Le chapitre 10 doit laisser une idée fondamentale très nette :
 
 > **La mémoire devient réellement souveraine lorsqu’elle peut quitter son contenant sans perdre ce qui la rend intelligible, vérifiable, modifiable et réutilisable.**
+
 
 
 ================================================================================================
@@ -24090,6 +24138,7 @@ Ne pas développer complètement ici :
 Le chapitre 11 doit laisser une distinction fondamentale :
 
 > **Une civilisation cohérente n’a pas besoin de supprimer ses désaccords pour partager une base de connaissance. Elle doit surtout être capable de distinguer clairement ce qui est affirmé, par qui, sur quelles preuves, avec quelle portée, sous quelle autorité et avec quel degré d’incertitude.**
+
 
 
 ================================================================================================
@@ -26899,6 +26948,7 @@ Ne pas développer complètement ici :
 Le chapitre 12 doit laisser une idée particulièrement nette :
 
 > **Connecter des communautés ne signifie pas qu’elles se comprennent. La cohérence sémantique commence lorsque le système peut préserver ce qui est réellement commun, signaler ce qui ne l’est pas et refuser de transformer la différence en équivalence artificielle.**
+
 
 
 ================================================================================================
@@ -29886,6 +29936,7 @@ Ne pas développer complètement ici :
 Le chapitre 13 doit laisser une idée particulièrement nette :
 
 > **Une société n’a pas besoin d’écraser ses contributions distribuées en une voix unique pour produire un jugement collectif utilisable. Elle peut conserver une base commune de faits et produire plusieurs lectures explicites qui révèlent plutôt qu’elles n’effacent la structure de son désaccord.**
+
 
 
 ================================================================================================
@@ -32928,6 +32979,7 @@ Ne pas développer complètement ici :
 Le chapitre 14 doit laisser une idée particulièrement nette :
 
 > **Dans une civilisation saturée d’information, la question décisive n’est plus seulement “que savons-nous?”, mais “qu’est-ce qui parvient à l’attention de ceux qui peuvent réellement en faire quelque chose?”**
+
 
 
 ================================================================================================
@@ -36620,6 +36672,7 @@ Ne pas développer complètement ici :
 Le chapitre 15 doit laisser une distinction très nette :
 
 > **Une démocratie cohérente n’est ni une démocratie qui ignore l’expertise, ni une démocratie où l’expertise possède le dernier mot. C’est une démocratie où ce que l’on sait, ce que les experts recommandent, ce que l’autorité choisit et ce qui arrive ensuite peuvent rester distincts — et néanmoins reliés assez solidement pour permettre la responsabilité et l’apprentissage.**
+
 
 
 ================================================================================================
@@ -41220,6 +41273,7 @@ Le chapitre 16 doit laisser une idée extrêmement nette :
 > **Une société n’acquiert pas de l’agence collective parce qu’elle sait délibérer ou décider. Elle acquiert de l’agence lorsque ses décisions peuvent être transformées en engagements attribuables, traverser leurs dépendances, produire des actions observables et recevoir suffisamment de feedback pour être corrigées.**
 
 
+
 ================================================================================================
 FILE: book-definition/chapters/ch17.md
 AUTHORITY: reference
@@ -45250,6 +45304,7 @@ Ne pas développer complètement ici :
 Le chapitre 17 doit laisser une idée particulièrement nette :
 
 > **Une architecture fédérée n’a pas besoin de commencer par connecter des systèmes étrangers les uns aux autres. Elle peut commencer par donner à chaque institution une copie souveraine d’une même capacité cohérente. La compatibilité vient alors d’abord de l’ascendance commune; la fédération devient ensuite le problème plus limité — et plus honnête — de gérer ce que des lignées réellement autonomes choisissent de partager à mesure qu’elles évoluent.**
+
 
 
 ================================================================================================
@@ -49694,6 +49749,7 @@ Ne pas développer complètement ici :
 Le chapitre 18 doit laisser une proposition extrêmement nette :
 
 > **Une architecture souveraine ne devrait pas chercher à empêcher ses descendants de diverger. Elle devrait chercher à faire en sorte que leurs divergences restent identifiables, comparables, réversibles lorsque nécessaire et suffisamment portables pour que les réussites d’une branche puissent augmenter la capacité des autres sans leur imposer son autorité.**
+
 
 
 ================================================================================================
@@ -54304,6 +54360,7 @@ Le chapitre 19 doit finalement laisser une idée extrêmement nette :
 > **Une civilisation cohérente n’a pas besoin d’une institution qui voit, possède et gouverne tout. Elle a besoin d’institutions capables d’agir à l’échelle appropriée, de conserver leur souveraineté dans leur mandat et de faire traverser les bonnes interfaces aux connaissances, ressources, décisions et feedbacks qui doivent réellement changer d’échelle.**
 
 
+
 ================================================================================================
 FILE: book-definition/chapters/ch20.md
 AUTHORITY: reference
@@ -58816,6 +58873,7 @@ Ne pas développer complètement ici :
 Le chapitre 20 doit laisser une idée extrêmement nette :
 
 > **Une infrastructure souveraine ne devient pas plus cohérente en abolissant ses frontières. Elle devient plus cohérente lorsque ses frontières deviennent intelligentes : suffisamment perméables pour laisser circuler les capacités qui doivent composer, mais suffisamment explicites et limitées pour empêcher qu’un échange utile ne se transforme silencieusement en exposition, dépendance ou transfert d’autorité.**
+
 
 
 ================================================================================================
@@ -64640,6 +64698,7 @@ Le chapitre 21 doit laisser une proposition particulièrement nette :
 > **Une infrastructure n’est pas souveraine simplement parce que son code peut être copié. Elle devient beaucoup plus difficile à capturer lorsque ses états canoniques sont locaux et reconstructibles, ses transformations essentielles reproductibles, ses mises à jour refusables, ses connaissances transportables, et ses outils d’intelligence les plus puissants — y compris l’IA — peuvent être remplacés ou retirés sans détruire la capacité accumulée.**
 
 
+
 ================================================================================================
 FILE: book-definition/chapters/ch22.md
 AUTHORITY: reference
@@ -70001,6 +70060,7 @@ Ne pas développer complètement ici :
 Le chapitre 22 doit laisser une idée particulièrement nette :
 
 > **Une civilisation devient plus capable non lorsqu’elle accomplit simplement davantage de choses, mais lorsque suffisamment de ce qu’elle apprend, construit et maîtrise au cours d’une action demeure disponible, intelligible et réutilisable pour que les actions suivantes ne recommencent pas depuis zéro.**
+
 
 
 ================================================================================================
@@ -75666,6 +75726,7 @@ Ne pas développer complètement ici :
 Le chapitre 23 doit finalement laisser une idée extrêmement nette :
 
 > **Une infrastructure n’est pas civilisationnellement cumulative simplement parce que ses connaissances et son code peuvent survivre à leurs créateurs. Elle le devient beaucoup plus profondément lorsque de nouvelles personnes peuvent apprendre à les comprendre, les utiliser, les réparer, les contester, les étendre et, à leur tour, transmettre cette capacité à d’autres.**
+
 
 
 ================================================================================================
@@ -82401,6 +82462,7 @@ Ces questions appartiennent directement au :
 Le chapitre 24 doit finalement laisser une idée extrêmement nette :
 
 > **La cohérence civilisationnelle ne devrait pas être défendue par un indicateur spectaculaire. Elle devrait être mise à l’épreuve par une constellation de mesures concrètes montrant si les capacités pertinentes sont réellement mieux découvertes, mieux composées, mieux converties en action, plus rapidement corrigées et plus durablement transformées en capacité future — tout en rendant visibles les coûts, les tradeoffs et les nouveaux risques créés par l’architecture elle-même.**
+
 
 
 ================================================================================================
@@ -91115,6 +91177,7 @@ Mais comme possibilité institutionnelle et sociotechnique à construire, mesure
 Ce qui ouvre directement :
 
 
+
 ================================================================================================
 FILE: book-definition/conclusion/00_CONCLUSION_SPEC.md
 AUTHORITY: reference
@@ -91317,6 +91380,7 @@ Conditional final proposition:
 ## Suggested last sentence
 
 > **A civilization becomes better at becoming better not when it finally stops failing, but when fewer of its failures have to be wasted.**
+
 
 
 ================================================================================================
@@ -91609,6 +91673,7 @@ Use `architecture/ARCHITECTURAL_GENESIS_AND_GENERALIZATION_METHOD.md` when descr
 ### Relational-symbolic guardrail
 
 When using religious or historical analogies for centrality, explicitly label them as analogies. Christ may illustrate a symbolic center associated with sharing, communion, service and common belonging, but must never be used as theological proof, sacred legitimation, founder identification or empirical evidence.
+
 
 
 ================================================================================================
@@ -92129,6 +92194,7 @@ If a detailed chapter contains an older or more expansive formulation, use it as
 Future book-level conceptual changes must update the canonical state first.
 
 
+
 ================================================================================================
 FILE: book-definition/core/01_BOOK_CHARTER.md
 AUTHORITY: reference
@@ -92310,6 +92376,7 @@ Its strongest proposition is:
 This leads to the conclusion:
 
 **A Civilization That Becomes Better at Becoming Better.**
+
 
 
 ================================================================================================
@@ -92577,6 +92644,7 @@ CenterOfCommunion \neq CenterOfDomination
 Religious analogies, including Christ as a symbol associated with sharing, service and communion, must be marked **INTERPRETIVE ANALOGY**. They are not theological claims, founder identities, proof of legitimacy or empirical support. The architecture must remain understandable and usable under different symbols or no symbol.
 
 
+
 ================================================================================================
 FILE: book-definition/core/03_EPISTEMIC_PROTOCOL.md
 AUTHORITY: reference
@@ -92778,6 +92846,7 @@ Treat `MaximumUsefulCentrality + MinimumTerminalDependency` as a **design princi
 Treat Konnaxion/Kintsugi descriptions as implementation/documentation claims that still require code/test verification before being written as demonstrated performance.
 
 
+
 ================================================================================================
 FILE: book-definition/core/04_STYLE_GUIDE.md
 AUTHORITY: reference
@@ -92943,6 +93012,7 @@ Do not instruct the reader to admire the project.
 Invite scrutiny.
 
 A reader may accept the diagnosis, accept some design principles and reject kOA. That is a legitimate outcome.
+
 
 
 ================================================================================================
@@ -93243,6 +93313,7 @@ Generalization \neq ForcedUniformity
 \]
 
 **Status:** accepted project design discipline / testable architectural hypothesis.
+
 
 
 ================================================================================================
@@ -93570,6 +93641,7 @@ MaximumUsefulCentrality + MinimumTerminalDependency
 **Meaning:** the project intentionally seeks a strong articulation hub, but does not want that hub to become the only possible source of truth, authority or continuation.
 
 **Status:** recurrent design heuristic; not a calibrated optimization equation and not necessarily one of the manuscript's headline formulas.
+
 
 
 ================================================================================================
@@ -93939,6 +94011,7 @@ A specialized branch may become a de facto standard if other instances voluntari
 Tamper-evident attestations and portable evidence are the preferred direction, but the exact technical registry mechanism remains unresolved.
 
 Blockchain-like approaches may be explored but are not canonical.
+
 
 
 ================================================================================================
@@ -94440,6 +94513,7 @@ The narrative engine provides a **perceptible and transmissible form**.
 They can reinforce one another only if they remain distinguishable, inspectable and replaceable.
 
 
+
 ================================================================================================
 FILE: book-definition/core/09_CASE_REGISTRY.md
 AUTHORITY: reference
@@ -94693,6 +94767,7 @@ Classify examples as:
 Never let a hypothetical stress test silently become evidence.
 
 
+
 ================================================================================================
 FILE: book-definition/core/10_CONTINUITY_MAP.md
 AUTHORITY: reference
@@ -94809,6 +94884,7 @@ When a thread returns:
 - Ch. 10 can introduce forkable artifacts, but Ch. 11 owns epistemic pluralism and Ch. 18 owns system divergence.
 - Ch. 14 can route expert attention, but Ch. 15 owns democratic authority.
 - Ch. 20 can mention offline boundaries, but Ch. 21 owns determinism/offline/AI.
+
 
 
 ================================================================================================
@@ -94936,6 +95012,7 @@ The manuscript should feel simpler than the system it describes without becoming
 \[
 RichStructure + SimpleInterface
 \]
+
 
 
 ================================================================================================
@@ -95117,6 +95194,7 @@ If chapter collapses, theory is underdeveloped.
 8. Next chapter necessary?
 
 
+
 ================================================================================================
 FILE: book-definition/core/13_NAMING_AND_TERMINOLOGY.md
 AUTHORITY: reference
@@ -95277,6 +95355,7 @@ Use **The Surreal** for the project's particular method.
 This keeps theory independent of one artistic implementation.
 
 
+
 ================================================================================================
 FILE: book-definition/core/14_SOURCE_AND_VERSION_POLICY.md
 AUTHORITY: reference
@@ -95388,6 +95467,7 @@ Narrative \neq Evidence
 For close reading or quotation, use the exact file/version recorded in `narrative/fiction/SOURCE_MANIFEST.md`. For F0018 *Colin Row*, use the external repo and its own canon hierarchy rather than creating a local duplicate. If multiple versions exist, do not silently merge them.
 
 Rights are independent of provenance. A stored or linked file does not automatically establish publication, reproduction, adaptation or third-party permissions.
+
 
 
 ================================================================================================
@@ -95529,6 +95609,7 @@ CONTENT_BYTES: 5126
 - [ ] Cross-domain reuse claims expose failure criteria and counterexamples.
 
 
+
 ================================================================================================
 FILE: book-definition/core/16_PROMPT_TEMPLATE_WRITE_CHAPTER.md
 AUTHORITY: reference
@@ -95586,6 +95667,7 @@ Before finalizing run:
 - repetition audit;
 - continuity audit;
 - narrative/structural-coherence audit where applicable.
+
 
 
 ================================================================================================
@@ -95803,6 +95885,7 @@ These distinctions are the conceptual constitution of the current book.
 If a manuscript sentence collapses either side of an invariant, the writer must justify that collapse explicitly or revise.
 
 
+
 ================================================================================================
 FILE: book-definition/core/18_DECISION_AND_IDEA_STATUS_REGISTRY.md
 AUTHORITY: reference
@@ -95897,6 +95980,7 @@ CONTENT_BYTES: 8449
 | Coherence studied through indicators | EMPIRICAL RESEARCH PROGRAM | Chapters 24–25 |
 
 
+
 ================================================================================================
 FILE: book-definition/core/19_TRACEABILITY_MATRIX.md
 AUTHORITY: reference
@@ -95938,6 +96022,7 @@ CONTENT_BYTES: 5879
 | Integrating mature tools recreates silos or dual truth | shared contracts + explicit Mimic/Annex boundaries | 4,8,17,19 | Kintsugi/Kompendio | replaceability; common identity/audit/artifact contracts | duplicated identities, records or incompatible workflows |
 | Relational center becomes domination | distinguish relational centrality from sovereignty | 2,8,14,19,23 | hub + symbolic/legibility layer | compare increased composition vs concentration of opaque control | loyalty/visibility/control accumulates faster than mutual capability |
 | Duplicate cross-domain mechanisms / over-generalization | extract common primitives while preserving domain constraints | 4,16,19,23,25 | shared core + scenario patterns + Kintsugi/Kompendio | scenario regression; domain-fit review; implementation complexity | abstraction either duplicates functions or erases necessary specialization |
+
 
 
 ================================================================================================
@@ -96001,6 +96086,7 @@ CONTENT_BYTES: 7010
 | C47 | Extracting genuinely shared primitives across domains can reduce duplicated coordination infrastructure while preserving domain-specific constraints | ARCHITECTURAL/DESIGN HYPOTHESIS | 4,16,19,23,25 | scenario regression; implementation complexity; domain-fit failures |
 
 
+
 ================================================================================================
 FILE: book-definition/core/21_RISK_REGISTER.md
 AUTHORITY: reference
@@ -96050,6 +96136,7 @@ CONTENT_BYTES: 6625
 | Symbolic communion becomes compulsory belief | narrative/power | shared center shifts from relational reference to ideological conformity | plural symbols, retheming, symbol≠belief, procedures over myth | 2,8,14,23 | participation or legitimacy becomes conditional on symbolic/religious identification |
 | Cross-domain generalization erases domain constraints | architecture/safety | reusable core becomes unsafe or meaningless in specialized contexts | domain contracts, counterexamples, scenario regression, permission to split abstractions | 4,12,16,19,25 | exceptions proliferate or regulated/safety constraints are bypassed |
 | Human–AI feedback loop amplifies internal assumptions | epistemic/method | recursive synthesis makes project coherence look like external validation | external sources, adversarial review, claim ledger, implementation tests | all, especially 25 | project documents cite one another as if independent evidence |
+
 
 
 ================================================================================================
@@ -96318,6 +96405,7 @@ Ask instead:
 - Does centrality improve composition or merely accumulate power?
 
 This distinction governs Chapters 2, 4, 8, 14 and 17–20 in particular.
+
 
 
 ================================================================================================
@@ -100367,6 +100455,7 @@ Et la thèse formelle complète, une fois le terrain préparé :
 > **Une civilisation gagne en cohérence lorsqu’elle réduit les pertes qui empêchent ses connaissances, compétences, jugements, institutions et initiatives distribués de devenir une agence collective cumulative.**
 
 
+
 ================================================================================================
 FILE: book-definition/intro/01_CURRENT_ALIGNMENT_PATCH.md
 AUTHORITY: reference
@@ -100445,6 +100534,7 @@ FunctionalCentrality \neq CentralizedSovereignty
 \]
 
 The question is not whether a center exists, but what it centralizes, what remains contestable or local, and whether the whole can be independently reproduced.
+
 
 
 ================================================================================================
@@ -100533,6 +100623,7 @@ Do not expand this into a second framework. It is enough to clarify that:
 - kOA is a laboratory;
 - narrative can make complexity legible;
 - human/institutional mastery determines whether anything survives practice.
+
 
 
 ================================================================================================
@@ -100669,6 +100760,7 @@ Total Markdown words: **230,281**
 - `core/22_CENTRALITY_AND_ARTICULATION_HUB.md` — strong articulation hub, recursive centrality, terminal-dependency distinction.
 
 
+
 ================================================================================================
 FILE: book-definition/meta/VALIDATION_REPORT_V1.md
 AUTHORITY: reference
@@ -100719,6 +100811,7 @@ The pack intentionally preserves the detailed research layer instead of forcing 
 - Decide final manuscript target within the recommended range after 2–3 pilot chapters are written.
 
 
+
 ================================================================================================
 FILE: book-definition/parts/part_1.md
 AUTHORITY: reference
@@ -100767,6 +100860,7 @@ Theory first. Existing responses second. kOA only after the functional requireme
 The detailed chapter specs are research stores. Preserve the transformation above rather than reproducing every stored edge case.
 
 
+
 ================================================================================================
 FILE: book-definition/parts/part_2.md
 AUTHORITY: reference
@@ -100811,6 +100905,7 @@ Theory first. Existing responses second. kOA only after the functional requireme
 
 ## Compression rule
 The detailed chapter specs are research stores. Preserve the transformation above rather than reproducing every stored edge case.
+
 
 
 ================================================================================================
@@ -100859,6 +100954,7 @@ Theory first. Existing responses second. kOA only after the functional requireme
 The detailed chapter specs are research stores. Preserve the transformation above rather than reproducing every stored edge case.
 
 
+
 ================================================================================================
 FILE: book-definition/parts/part_4.md
 AUTHORITY: reference
@@ -100903,6 +100999,7 @@ Theory first. Existing responses second. kOA only after the functional requireme
 
 ## Compression rule
 The detailed chapter specs are research stores. Preserve the transformation above rather than reproducing every stored edge case.
+
 
 
 ================================================================================================
@@ -100952,6 +101049,7 @@ Theory first. Existing responses second. kOA only after the functional requireme
 The detailed chapter specs are research stores. Preserve the transformation above rather than reproducing every stored edge case.
 
 
+
 ================================================================================================
 FILE: book-definition/parts/part_6.md
 AUTHORITY: reference
@@ -100996,6 +101094,7 @@ Theory first. Existing responses second. kOA only after the functional requireme
 
 ## Compression rule
 The detailed chapter specs are research stores. Preserve the transformation above rather than reproducing every stored edge case.
+
 
 
 ================================================================================================
@@ -101151,6 +101250,7 @@ V2 applies the book's own thesis to its documentation: the goal is not more stor
 `core/22_CENTRALITY_AND_ARTICULATION_HUB.md` records the distinction between useful functional centrality, centralized sovereignty and terminal dependency. It governs lower-level readings that might otherwise mistake federation/local sovereignty for a preference for centerless architecture.
 
 
+
 ================================================================================================
 FILE: book-definition/series/00_COMPANION_BOOK_STRATEGY.md
 AUTHORITY: reference
@@ -101214,6 +101314,7 @@ Possible domain volumes:
 ## Rule
 
 A companion should deepen a mechanism already established in the flagship. It should not contain a missing premise required for the flagship's core thesis.
+
 
 
 ================================================================================================
@@ -101321,6 +101422,7 @@ Validation scope added after the V2 pack:
 - architectural generalization method documented as author-reported project method;
 - human–AI development loop explicitly separated from empirical validation;
 - cross-domain reuse guardrails propagated into claims, risks, traceability and relevant chapter controls.
+
 
 
 ================================================================================================
@@ -101437,6 +101539,7 @@ When a narrative work is used in the nonfiction manuscript, identify the functio
 Then return to current architecture and evidence. No chapter should depend on accepting the fictional world as fact.
 
 
+
 ================================================================================================
 FILE: narrative/fiction/external/F0018_colin_row.md
 AUTHORITY: reference
@@ -101511,6 +101614,7 @@ FictionalGenesis \neq CurrentImplementationEvidence
 ## No embedded manuscript
 
 There is intentionally no `narrative/fiction/sources/F0018_colin_row/` directory. Do not create one unless the repository architecture is explicitly changed later.
+
 
 
 ================================================================================================
@@ -101834,6 +101938,7 @@ The external-world claim must be tested against a research source in the ordinar
 Possession of a project file does not by itself establish publication, reproduction, adaptation or third-party rights. Keep rights claims separate from source ingestion.
 
 
+
 ================================================================================================
 FILE: narrative/fiction/FICTION_WORK_TEMPLATE.md
 AUTHORITY: reference
@@ -101896,6 +102001,7 @@ Distinguish:
 Record exact file/version and precise locator. Keep quotation rights separate from analytical relevance.
 
 
+
 ================================================================================================
 FILE: narrative/fiction/HARMONIZATION_UPDATE_2026-08-17.md
 AUTHORITY: reference
@@ -101929,6 +102035,7 @@ This update applies the governed fiction corpus to the newer `Civilisational_Coh
 Older narrative works may contain earlier names, speculative architectures or mythic framings. They are preserved as written. Current implementation claims must come from current architecture sources, not from fiction.
 
 
+
 ================================================================================================
 FILE: narrative/fiction/INGEST_NOTES_2026-08-17.md
 AUTHORITY: reference
@@ -101949,6 +102056,7 @@ This rebuild started from the original `Civilisational_Coherence(3).zip` and add
 
 
 See `HARMONIZATION_UPDATE_2026-08-17.md` for the later CivCohe(5) integration.
+
 
 
 ================================================================================================
@@ -102016,6 +102124,7 @@ This is intentional: one Colin Row repo remains authoritative for Colin Row-spec
 ## Rights
 
 Source ingestion is not a rights determination. The repository records these as project-supplied documents, but copyright, licensing, quotation and adaptation permissions must be handled separately where publication requires them.
+
 
 
 ================================================================================================
@@ -102101,6 +102210,7 @@ Every row in the embedded-source table corresponds to a file physically present 
 | F0018 | Colin Row | `Colin_Row_Book_Repo_v3_optimized(1).zip` | 136044 | 54 | `71f790cd50e4870f37462641cbd13d9ef6ae763a0baea20bf5c3569b28e6f0eb` | `narrative/fiction/external/F0018_colin_row.md` |
 
 The external package is a provenance target, not a nested dependency. CivCohe should not create a copied `F0018_colin_row` source directory unless that non-duplication policy is explicitly changed.
+
 
 
 ================================================================================================
@@ -134176,6 +134286,7 @@ Seulement ce qui devait exister avant elle :
 une question assez forte pour empêcher une volonté de devenir un ordre.
 
 
+
 ================================================================================================
 FILE: narrative/fiction/sources/F0002_king_klown_kronicles/King Klown Kronicles v3.docx.md
 AUTHORITY: reference
@@ -140530,6 +140641,7 @@ And as the final images of the Ether Age faded, as the light of new civilization
 ### **The path remains open.**
 
 
+
 ================================================================================================
 FILE: narrative/fiction/sources/F0003_konvergence/Konvergence book v4.md
 AUTHORITY: reference
@@ -143325,6 +143437,7 @@ Réjean smirked, closing his eyes. "I know."
 The night stretched around them, the wind whistling between the gravestones. Above, the stars held their silence, indifferent and infinite, while two battered men laughed at the weight of it all.
 
 
+
 ================================================================================================
 FILE: narrative/fiction/sources/F0009_la_machine_a_rires/La Machine #U00e0 rires #U2014 Paroles compil#U00e9es.md
 AUTHORITY: reference
@@ -145430,6 +145543,7 @@ Il a ouvert
 un passage.
 
 
+
 ================================================================================================
 FILE: narrative/fiction/sources/F0009_la_machine_a_rires/La Machine #U00e0 rires #U2014 Pr#U00e9sentation compl#U00e8te de l#U2019album.md
 AUTHORITY: reference
@@ -145923,6 +146037,7 @@ C’est un album sur une infrastructure qui donne du pouvoir, et sur la nécessi
 
 **Le rire de la Machine n’est pas une blague.
 C’est le bruit d’un pouvoir collectif qui apprend enfin à s’organiser.**
+
 
 
 ================================================================================================
@@ -148779,6 +148894,7 @@ Again.
 Melancholic cosmic cabaret ballad, acoustic machine requiem, pre-asylum lullaby, solo acoustic guitar, low engine hum, sad accordion, distant human choir, metallic door sounds, minimal piano, fading electrical breath, fragile theatrical male vocal, intimate haunting finale, hidden apocalyptic gravity, no explicit religion, no EDM, no metal, no military march.
 
 
+
 ================================================================================================
 FILE: narrative/fiction/sources/F0016_hacking_reality/Hacking Reality_ practical guide for the next Christ_26-05-2026_17_15_42 (1)(2).md
 AUTHORITY: reference
@@ -150995,6 +151111,7 @@ Christ-like hacking is not a closed doctrine, nor a fixed method. \
  and open the spiral of an expanded, joyful, united, and inexhaustible reality.**
 
 
+
 ================================================================================================
 FILE: narrative/fiction/sources/F0017_plateforme_connaissance/Livre Plateforme de la connaissance v2.docx (1).md
 AUTHORITY: reference
@@ -152465,6 +152582,7 @@ Elle leva la main, et les fils qu’elle avait tissés s’étendirent à l’in
 ---
 
 
+
 ================================================================================================
 FILE: narrative/fiction/VALIDATION_REPORT.md
 AUTHORITY: reference
@@ -152496,6 +152614,7 @@ CONTENT_BYTES: 839
 ## Authority check
 
 The newer CivCohe authority structure is preserved. Fiction is contextual and cannot override `book-definition/core/00_CANONICAL_STATE.md` or current architecture sources.
+
 
 
 ================================================================================================
@@ -152532,6 +152651,7 @@ NarrativeCorpus \neq CanonicalBookSpecification
 The governed book specification remains authoritative for the nonfiction book. Narrative works can make the architecture perceptible, memorable and criticizable, but they do not override current architectural decisions or satisfy empirical evidence burdens.
 
 See `fiction/README.md`, `fiction/FICTION_REGISTRY.md` and `fiction/CIVCOHE_ALIGNMENT.md`.
+
 
 
 ================================================================================================
@@ -152629,6 +152749,7 @@ A drill succeeds when participants can:
 - turn the episode into reusable institutional memory.
 
 
+
 ================================================================================================
 FILE: practice/CORPUS_AUTONOMY.md
 AUTHORITY: reference
@@ -152703,6 +152824,7 @@ A strong test is whether a competent outsider who has never spoken with the foun
 7. teach the system to another person.
 
 See `README.md` → Independent Reproducibility.
+
 
 
 ================================================================================================
@@ -152794,6 +152916,7 @@ The architecture should preserve:
 - explicit divergence from other branches.
 
 
+
 ================================================================================================
 FILE: practice/FOUNDER_FALLIBILITY.md
 AUTHORITY: reference
@@ -152879,6 +153002,7 @@ See also:
 - `scenarios/governance/SCN-GOV-001-tattoo-policy-resistance-drill.md`
 
 
+
 ================================================================================================
 FILE: practice/PATTERN_REGISTRY.md
 AUTHORITY: reference
@@ -152918,6 +153042,7 @@ Permit a branch to alter axioms or interpretations while preserving lineage and 
 ## PR05 — Failure-to-Memory Conversion
 
 Do not merely correct an error. Preserve why it happened, how it was detected and which countermeasure worked.
+
 
 
 ================================================================================================
@@ -152991,6 +153116,7 @@ FreedomToFork \neq EqualEpistemicSupport
 \]
 
 A practice exercise is useful only if it produces better detection, correction, counterpower, memory or independent capability.
+
 
 
 ================================================================================================
@@ -153814,6 +153940,7 @@ Or, in the language of the conclusion:
 > **A civilization becomes better at becoming better not when it finally stops failing, but when fewer of its failures have to be wasted.**
 
 
+
 ================================================================================================
 FILE: research/SOURCE_LEDGER.md
 AUTHORITY: reference
@@ -153908,6 +154035,7 @@ They may support claims about the content, structure, symbols, fictional institu
 The provenance record is `narrative/fiction/SOURCE_MANIFEST.md`; the conceptual crosswalk is `narrative/fiction/CIVCOHE_ALIGNMENT.md`.
 
 
+
 ================================================================================================
 FILE: RIGHTS.md
 AUTHORITY: reference
@@ -153961,6 +154089,7 @@ The files under `narrative/fiction/sources/` are project-supplied source materia
 \[
 SourcePossession \neq RightsGrant
 \]
+
 
 
 ================================================================================================
@@ -154050,6 +154179,7 @@ Require role-based access, tactical secrecy, identity verification, need-to-know
 It does not prove authority adoption, operational security, improved hostage outcomes, manipulation resistance, or end-to-end implementation. It is a target-architecture stress test.
 
 
+
 ================================================================================================
 FILE: scenarios/culture/SCN-CULTURE-001-fictional-universe-remix.md
 AUTHORITY: reference
@@ -154123,6 +154253,7 @@ Real commercial universes such as Tolkien or Marvel introduce copyright and trad
 
 ## What this scenario does not prove
 It does not prove rights-holder permission, that expert weighting produces better art, or that structured deliberation resolves cultural conflict.
+
 
 
 ================================================================================================
@@ -154205,6 +154336,7 @@ If Nain, Labrador is named in the manuscript, independently verify the local lan
 
 ## What this scenario does not prove
 It does not prove complete Wikidata availability in every indigenous language, adoption by a real school, arbitrary prose support or elimination of educational inequality.
+
 
 
 ================================================================================================
@@ -154405,6 +154537,7 @@ It does not prove that a real population will respond as expected, that kOA mech
 It creates a testable practice hypothesis.
 
 
+
 ================================================================================================
 FILE: scenarios/healthcare/SCN-HEALTH-001-multilingual-hospital.md
 AUTHORITY: reference
@@ -154498,6 +154631,7 @@ Do not present this scenario as autonomous diagnosis, prescription or triage.
 It does not prove clinical efficacy, regulatory compliance, arbitrary dialogue support, universal language coverage or health-outcome improvement.
 
 
+
 ================================================================================================
 FILE: scenarios/INDEX.md
 AUTHORITY: reference
@@ -154533,6 +154667,7 @@ status: governed-working-library
 - knowledge: minority hypothesis, standards development, scientific correction, epistemic corruption drills;
 - organizations: incident, maintenance knowledge, staff turnover, postmortem-to-training;
 - culture: public-domain remix, cultural archive, endangered language corpus.
+
 
 
 ================================================================================================
@@ -154607,6 +154742,7 @@ Any manuscript link to Tim Berners-Lee or Semantic Web ideals must be separately
 
 ## What this scenario does not prove
 It does not prove UNESCO adoption, scientific-community acceptance, solved gatekeeping, or that provenance creates truth.
+
 
 
 ================================================================================================
@@ -154792,6 +154928,7 @@ Useful metrics include the ratio between apparent and causally independent sourc
 A successful Flat-Earth drill does not prove that subtle political, scientific or religious misinformation will be detected reliably. It provides a controlled case from which reusable detection and audit patterns can be developed.
 
 
+
 ================================================================================================
 FILE: scenarios/legacy/LEGACY_SCENARIO_MIGRATION.md
 AUTHORITY: reference
@@ -154854,6 +154991,7 @@ Therefore:
 8. **Generalize repeated domain stories into reusable patterns** rather than new mechanisms.
 
 The old files remain historical working material. This library is the current governed representation of their reusable ideas.
+
 
 
 ================================================================================================
@@ -155066,6 +155204,7 @@ ReusableCounterpower
 **Risks:** exercise becomes polarization, simulated abuse causes real harm, opposition becomes identity conflict rather than proposition-level contestation.
 
 
+
 ================================================================================================
 FILE: scenarios/README.md
 AUTHORITY: reference
@@ -155189,6 +155328,7 @@ ReusableLearning
 These cases must preserve explicit safety boundaries and must not be interpreted as endorsement of the simulated claim or policy.
 
 
+
 ================================================================================================
 FILE: scenarios/SCENARIO_SCHEMA.md
 AUTHORITY: reference
@@ -155267,6 +155407,7 @@ drill:
 For scenarios that intentionally introduce a known failure, use the optional `drill` block to record the failure condition, ground truth, safety boundaries and postmortem requirement.
 
 The drill metadata does not turn a simulated claim or policy into an endorsed position.
+
 
 
 ================================================================================================

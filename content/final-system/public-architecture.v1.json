@@ -7,7 +7,7 @@
   "source_sha256": "4c5f0ec700fb3a1f3c4cb51a682a70e2766cd73b941ac58fe7f30f743893475c",
   "scope": {
     "chain_count": 24,
-    "repository_count": 55,
+    "repository_count": 54,
     "boundary_count": 26
   },
   "chains": [
@@ -166,7 +166,7 @@
     {
       "id": "FC-20",
       "title": "Medical knowledge under separate safety governance",
-      "owners": "Klinik / MediKristal-LevelUpDiag- (legacy engineering verifier; Klinik qualification pending)",
+      "owners": "Klinik / Pathos (engineering qualification and clinical authorization remain separate)",
       "outcome": "An explainable, progressively narrowed set of diagnostic hypotheses subject to clinical/privacy policies",
       "source_path": "docs/target/functional-chains/chains/FC-20-medical-domain.md",
       "state": "target_design_not_qualified"
@@ -431,11 +431,6 @@
       "role": "Isolated source library instance template using the shared Mediatheque custody engine."
     },
     {
-      "repository": "Rejean-McCormick/MediKristal-LevelUpDiag-",
-      "family": "diagnostics",
-      "role": "Independent engineering verification of legacy medical-domain software; Klinik compatibility requires separate qualification, not clinical certification."
-    },
-    {
       "repository": "Rejean-McCormick/Orgo",
       "family": "operations",
       "role": "Durable operational Signals, Workflows, Cases, Tasks, outbox, real effects and terminal reconciliation."
@@ -664,5 +659,6 @@
       "consumer": "Rejean-McCormick/Spek",
       "state": "target_design_not_qualified"
     }
-  ]
+  ],
+  "projection_note": "Local editorial projection excluding retired repository roles; source_sha256 identifies the upstream input, not this projection."
 }

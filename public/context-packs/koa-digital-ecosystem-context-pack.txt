@@ -1,13 +1,15 @@
 # INITKOA CONTEXT PACK
 
 repository: Rejean-McCormick/kOA_Digital_Ecosystem
-source_commit: a1dea9a40d650353378154d2642e7400fab4b64f
-source_mode: git
-working_tree_markdown: clean
-working_tree_selected: clean
+source_commit: local-directory
+upstream_source_commit: a1dea9a40d650353378154d2642e7400fab4b64f
+source_mode: directory
+working_tree_markdown: not-applicable
+working_tree_selected: not-applicable
 selection_mode: markdown
+editorial_projection: current Klinik and Pathos terminology; not exact upstream text
 wiki_source_commit: b724098ea139fd540e6e2b87f88f90291cb78831
-wiki_working_tree_markdown: clean
+wiki_working_tree_markdown: not-applicable
 policy_version: 2026-09-18.3
 repo_files: 143
 wiki_files: 38
@@ -15,12 +17,13 @@ source_files: 181
 included_files: 157
 excluded_files: 24
 duplicate_files: 24
-content_bytes: 628868
+content_bytes: 629080
 authority_counts: {"reference":157}
 content_role_counts: {"knowledge":120,"navigation":37}
-generated_at: 2026-09-22T15:18:19-04:00
+generated_at: 2026-12-20T11:55:32Z
+upstream_generated_at: 2026-09-22T15:18:19-04:00
 files: 157
-content_sha256: 4199144a3b53b977acdfb317b5fb2a2658eaed56d08228fb14e4813e9f288a17
+content_sha256: 55b6beb90d2c1241ec93738929913fe71016240c475e153144d4b74d143ec30f
 
 ================================================================================================
 FILE INDEX
@@ -63,8 +66,8 @@ FILE INDEX
 035. [reference] [navigation] wiki/Status-2026-09-12.md | bytes=4244 | sha256=89a9ebfcd16ed0d7acede83cb948942a701c1c8b66ce8a76f81f811d648cd76d
 036. [reference] [navigation] wiki/Status-2026-09-16.md | bytes=5622 | sha256=860e38f6b4504eef1a63ef310946eb4610263eba12669298f3d16b18cb1611b7
 037. [reference] [navigation] wiki/Validation-UCKK-A014-2026-09-12.md | bytes=6824 | sha256=5642654c7866c9eff9c0bde485c6dd024c7c220c37367b9bbd7ced80b1570bfd
-038. [reference] [knowledge] ALIGNEMENT_HISTORICAL_2026-09-12.md | bytes=78593 | sha256=d048ddd211d43d864dbfab44d3dc4d32403481066a02384b9933de2af19ed0aa
-039. [reference] [knowledge] ALIGNEMENT_UPDATED_2026-09-12.md | bytes=78546 | sha256=e89562da40830b4a44b6a8f66ebb7ca60f537a1a15bfb6b58f4b15b65c6cf13d
+038. [reference] [knowledge] ALIGNEMENT_HISTORICAL_2026-09-12.md | bytes=78699 | sha256=fdcaba1376507eb30d728ba5bd5343a11168f77f78a523cf20d68c3491a351da
+039. [reference] [knowledge] ALIGNEMENT_UPDATED_2026-09-12.md | bytes=78652 | sha256=151be075666bee3b3cdbaa5ad7cd249c173a03cb6a332f9806c5ebc376e89593
 040. [reference] [knowledge] ALIGNEMENT_UPDATED_2026-09-16.md | bytes=6664 | sha256=13de30107d18150e27bb311468e46ff0cc3a7ba9e3c47952fc16367fa18508dc
 041. [reference] [knowledge] docs/1-Overview/Artifacts-Kristal.md | bytes=2498 | sha256=fc5c7db897092512d72a7c2ea0cb60da18b7456dd10e7bcc4bc325ba5de66324
 042. [reference] [knowledge] docs/1-Overview/Artifacts-Operational.md | bytes=2581 | sha256=91f1d7a0b1bfa8448983a5d694b3bc9932d94d167674d3acb568615302ec5a59
@@ -175,7 +178,7 @@ FILE INDEX
 147. [reference] [knowledge] docs/3-Layer-Model/layers/11_learning_interface.md | bytes=9346 | sha256=c682c6b0d51e95a4afc74245efde1865f0005de3c263ae216de6dd341c99b782
 148. [reference] [knowledge] docs/3-Layer-Model/layers/12_narrative_adoption.md | bytes=15266 | sha256=380ebde72252be27f271f61997f37e1b35e0416c6f3cd22cafd674d918574244
 149. [reference] [knowledge] docs/3-Layer-Model/layers/13_deployment_translation.md | bytes=14473 | sha256=eee30e8b41a0dab8397206ec38ebe05d47562a6dd50be6c57e1e2cf5f1a84ccc
-150. [reference] [knowledge] docs/3-Layer-Model/README.md | bytes=5103 | sha256=d88d47efcfcf6bae2fa9bdce65777a6fbe43e78a2c79fe67c84c858fd98ade3e
+150. [reference] [knowledge] docs/3-Layer-Model/README.md | bytes=7112 | sha256=75e0a0c284894b840362cbad364d5157b1b1c1e91ba3bf9c708f20a594ad225f
 151. [reference] [knowledge] docs/index.md | bytes=2580 | sha256=fc72e4ec7fb9b2e01d4a5592257f627c5a743aa602bc1a512827e1f4cc1f8b78
 152. [reference] [knowledge] docs/status/2026-09-12.md | bytes=2145 | sha256=0231465b70ef603656b66c946244eb4aab9bcee18339c31f6407705c8b6aab0e
 153. [reference] [knowledge] docs/status/2026-09-21-konnaxion-orgo-ik-e2e-qualification.md | bytes=5516 | sha256=5bbc6befbeb205cc035f4a66aa437bf6fd497d6c34e5162b5936b3ec1d077bac
@@ -230,6 +233,7 @@ kOA Digital Ecosystem documentation — aligned 2026-09-16
 Product/platform repositories remain authoritative for their internal contracts and implementation status. Kristal v5 owns Kristal semantics; kOA-Linux owns platform Release Set/release-channel contracts; `kristal_runtime` owns local Runtime Pack active state on kOA-Linux; Koali Spaces owns presentation/Space lifecycle. Interaction Kernel is the target cross-system Profile layer where explicitly adopted.
 
 
+
 ================================================================================================
 FILE: wiki/_Sidebar.md
 AUTHORITY: reference
@@ -281,6 +285,7 @@ CONTENT_BYTES: 1347
 * [FAQ](FAQ)
 
 
+
 ================================================================================================
 FILE: wiki/Artifacts-Kristal.md
 AUTHORITY: reference
@@ -307,6 +312,7 @@ The kOA ecosystem consumes Kristal v5 artifacts without collapsing their epistem
 Validation, recognition, publication and activation are separate transitions. A failed or incomplete validation does not universally mean that no Working Exchange may exist.
 
 For production deployment, the kOA Profile may impose stricter eligibility rules (for example recognized/reference material only). Those rules must be declared as kOA deployment policy rather than attributed to Kristal's universal compile semantics.
+
 
 
 ================================================================================================
@@ -348,6 +354,7 @@ kOA Node Agent may execute the narrow privileged host transition required by the
 Koali Space activation/rollback/deactivation belongs to Koali Spaces and is unrelated to Kristal Runtime Pack active state.
 
 
+
 ================================================================================================
 FILE: wiki/Artifacts.md
 AUTHORITY: reference
@@ -381,6 +388,7 @@ Digital Ecosystem uses the **kOA-Linux Release Set** as the platform release com
 Digital Ecosystem does **not** define a new authoritative Runtime Activation State for kOA-Linux. The active Runtime Pack state is owned by `kristal_runtime`; privileged node operations can be executed by kOA Node Agent where the active profile requires them.
 
 
+
 ================================================================================================
 FILE: wiki/Components-Architect.md
 AUTHORITY: reference
@@ -410,6 +418,7 @@ Architect must preserve visible epistemic distinctions such as source artifact s
 ## Boundary
 
 Architect may summarize, plan, render and propose. It must not create authority recognition or silently convert a hypothesis/disputed claim into a fact. New knowledge claims return through an appropriate governed knowledge path.
+
 
 
 ================================================================================================
@@ -532,6 +541,7 @@ Binah must refuse to emit a Blueprint if any of the following are true:
 - Components: Orgo, Chokmah, SenTient, Daat, Konnaxion
 - Artifacts: Mandate Bundle, Build Record, Release Record
 - Operations: Pipeline, Releases, Rollbacks
+
 
 
 ================================================================================================
@@ -690,6 +700,7 @@ Chokmah should emit:
 - Artifacts-Operational.md
 
 
+
 ================================================================================================
 FILE: wiki/Components-Koali-Spaces.md
 AUTHORITY: reference
@@ -733,6 +744,7 @@ Space activation changes presentation/application composition. Runtime Pack acti
 The supplied Koali snapshot contains historical baseline text that still says the first real Konnaxion owner application is pending, but its later maturity notice records a successful Konnaxion pilot. Digital Ecosystem records the later evidence and flags the stale Koali reference pages for product-side refresh instead of rewriting product authority here.
 
 
+
 ================================================================================================
 FILE: wiki/Components-Konnaxion-and-Malkuth.md
 AUTHORITY: reference
@@ -763,6 +775,7 @@ In the current kOA-Linux contracts:
 - Release Set/channel compatibility belongs to kOA-Linux platform contracts.
 
 Therefore the former Digital Ecosystem `Runtime Activation State` and `Konnaxion State` are compatibility-only.
+
 
 
 ================================================================================================
@@ -836,6 +849,7 @@ Da'at does not turn an Orgo or Konnaxion record into “truth” merely because 
 The current ecosystem baseline pins Kristal `5.0.0-rc.1`, tag `v5.0.0-rc.1`, commit `af703bf02ee04a69a5f2ad6694fa8b8e56ae2b19`, canonicalization profile `kristal.v5:jcs-rfc8785` version `1`.
 
 
+
 ================================================================================================
 FILE: wiki/Components-Orgo.md
 AUTHORITY: reference
@@ -889,6 +903,7 @@ Cross-system delivery is at-least-once with idempotent processing and reconcilia
 Orgo may request external actions, but the receiving system owns its own state transition. No integration grants Orgo direct writes into another system's database or authoritative state.
 
 
+
 ================================================================================================
 FILE: wiki/Components-SenTient.md
 AUTHORITY: reference
@@ -914,6 +929,7 @@ SenTient:
 - is optional when a source already emits a supported Kristal-native structured input.
 
 Claim-IR / Resolved Claim-IR remain valid compatibility and extractor profiles under Kristal v5, but kOA documentation must not present them as mandatory for every knowledge flow.
+
 
 
 ================================================================================================
@@ -943,6 +959,7 @@ New factual observations or claims produced during execution must return through
 - preserve audit/correlation metadata;
 - report outcomes back to the owning workflow/integration path;
 - obey local platform admission/privilege limits when running on kOA-Linux.
+
 
 
 ================================================================================================
@@ -978,6 +995,7 @@ No system automatically controls every ecosystem transition. Release-channel coo
 Konnaxion, Orgo, SemantiK Architect and Koali Spaces are subsystem/product boundaries relative to kOA-Linux. Native kOA-Linux components such as `kristal_runtime` and kOA Node Agent have distinct local contracts. Hosting a subsystem does not transfer its domain authority to kOA-Linux.
 
 
+
 ================================================================================================
 FILE: wiki/FAQ.md
 AUTHORITY: reference
@@ -1008,6 +1026,7 @@ No. Space activation changes presentation/application composition. Runtime Pack 
 
 ## Is Konnaxion's Koali pilot still pending?
 The supplied Koali maturity report contains a later notice recording a successful Konnaxion pilot, although two Koali current-state reference pages still contain older “pilot pending” language. Digital Ecosystem treats those pages as product-documentation drift awaiting refresh.
+
 
 
 ================================================================================================
@@ -1070,6 +1089,7 @@ Primary Kristal v5 structured epistemic representation.
 
 ## Working Exchange
 Deterministically compiled Kristal Exchange that may precede final validation/recognition.
+
 
 
 ================================================================================================
@@ -1146,6 +1166,7 @@ Koali Spaces is presentation infrastructure. Its Space/application activation is
 Target architecture and product implementation evidence are distinct. Current Koali evidence includes a later successful Konnaxion pilot, while some product reference pages still describe that pilot as pending. Interaction Kernel remains target cross-system architecture until explicit adoption/conformance is published by the owning systems/platform.
 
 
+
 ================================================================================================
 FILE: wiki/Integration-External-systems.md
 AUTHORITY: reference
@@ -1173,6 +1194,7 @@ When an external artifact is adopted by kOA-Linux, use the registered artifact c
 ## Koali
 
 External/product applications may contribute presentation surfaces to Koali Spaces through its admission/registration contracts. Presentation registration or Space activation does not grant product, policy or host authority.
+
 
 
 ================================================================================================
@@ -1220,6 +1242,7 @@ Planned/mapped Profiles include:
 A product/platform may claim IK conformance only when its owning contracts and evidence identify the Profile/version and required behavior. General build/runtime qualification is not IK conformance evidence.
 
 
+
 ================================================================================================
 FILE: wiki/Integration-Koali-Spaces.md
 AUTHORITY: reference
@@ -1257,6 +1280,7 @@ A Koali view of Kristal/Runtime Pack material must preserve relevant status, cer
 The supplied Koali maturity report is a historical 2026-09-06 baseline with a later notice documenting a successful real Konnaxion pilot on 2026-09-08. Two current Koali reference pages still describe first Konnaxion onboarding as pending. Digital Ecosystem records this as a product-documentation drift to be corrected in Koali Spaces, not as evidence that every ecosystem integration is production-complete.
 
 
+
 ================================================================================================
 FILE: wiki/Integration-Kristal-v4.md
 AUTHORITY: reference
@@ -1270,6 +1294,7 @@ CONTENT_BYTES: 253
 **Status:** Superseded by [Kristal v5](Integration-Kristal-v5).
 
 Retained only for historical links. The active ecosystem baseline is Kristal v5; no new implementation should use this page as a normative source.
+
 
 
 ================================================================================================
@@ -1324,6 +1349,7 @@ Reader Policy and Query Contract determine how eligible content is exposed; they
 kOA may apply stricter deployment policies. For example, a production/reference channel may require reference-derived packs before publication or activation. Such a restriction is a kOA/kOA-Linux policy, not a Kristal core rule.
 
 
+
 ================================================================================================
 FILE: wiki/Integration-Orgo-Konnaxion.md
 AUTHORITY: reference
@@ -1359,6 +1385,7 @@ Historical Orgo→Konnaxion bridge evidence exists, but current Konnaxion canoni
 See [Interaction Kernel](Integration-Interaction-Kernel) and [Status](Status).
 
 
+
 ================================================================================================
 FILE: wiki/Integration.md
 AUTHORITY: reference
@@ -1387,6 +1414,7 @@ Release Set                 ≠ Kristal validation/recognition
 Space activation            ≠ Runtime Pack activation
 kOA Node Agent operation    ≠ active Runtime Pack ownership
 ```
+
 
 
 ================================================================================================
@@ -1466,6 +1494,7 @@ Space definition
 Koali Space activation is presentation lifecycle state and is not Runtime Pack activation.
 
 
+
 ================================================================================================
 FILE: wiki/Non-goals.md
 AUTHORITY: reference
@@ -1522,6 +1551,7 @@ This page defines what kOA (and this wiki) intentionally does **not** try to be.
 - **Operational safety rules:** see **Operations → Incident response**.
 
 
+
 ================================================================================================
 FILE: wiki/Operations-Builds.md
 AUTHORITY: reference
@@ -1567,6 +1597,7 @@ A production kOA policy can require validated/recognized Reference material befo
 Record exact dependency pins, input refs/digests, deterministic tool/profile versions, Working/Reference output refs, Validation Reports, Authority Recognition refs, Runtime Pack refs and reason codes.
 
 
+
 ================================================================================================
 FILE: wiki/Operations-Incident-response.md
 AUTHORITY: reference
@@ -1597,6 +1628,7 @@ Inspect `kristal_runtime` owner records first. If the failure is in the privileg
 A Space/surface readiness failure is not a Runtime Pack activation failure unless the underlying runtime owner actually reports one.
 
 
+
 ================================================================================================
 FILE: wiki/Operations-Observability.md
 AUTHORITY: reference
@@ -1624,6 +1656,7 @@ Observe Space activation, runtime registration, readiness and presentation state
 ## Cross-system protocol
 
 Where Interaction Kernel Profiles are adopted, observe delivery/retry/idempotency/reconciliation independently from target-domain completion. Until product/platform adoption is explicit, do not label all kOA-Linux internal interactions as IK traffic.
+
 
 
 ================================================================================================
@@ -1674,6 +1707,7 @@ For kOA-Linux:
 5. receipts/evidence are emitted by the owning contracts.
 
 
+
 ================================================================================================
 FILE: wiki/Operations-Rollbacks.md
 AUTHORITY: reference
@@ -1695,6 +1729,7 @@ If the transition requires privileged node-local work, kOA Node Agent performs o
 ## Koali Space rollback
 
 Koali Space rollback restores presentation/Space configuration and is a separate lifecycle. It must not be represented as a Runtime Pack rollback.
+
 
 
 ================================================================================================
@@ -1736,6 +1771,7 @@ Konnaxion <---- Interaction Kernel ----> Orgo
 Current product snapshots do not yet prove full IK adapter/conformance coverage. Runbooks must identify whether they describe implemented behavior or target migration behavior.
 
 
+
 ================================================================================================
 FILE: wiki/Principles-and-invariants.md
 AUTHORITY: reference
@@ -1761,6 +1797,7 @@ CONTENT_BYTES: 1942
 13. **Idempotency survives retry/redrive.** Same logical key with different semantic content is a conflict.
 14. **IK adoption is explicit.** Interaction Kernel is the target cross-system Profile layer, but it does not silently replace kOA-Linux internal/component contracts.
 15. **No forced Kristal hop.** Konnaxion↔Orgo remains direct unless an adopted Profile explicitly requires Kristal.
+
 
 
 ================================================================================================
@@ -1894,6 +1931,7 @@ The exact Konnaxion decision identifier is intentionally not invented in this st
 See [Integration — Orgo ↔ Konnaxion](Integration-Orgo-Konnaxion) and [UCKK A014 validation snapshot — 2026-09-12](Validation-UCKK-A014-2026-09-12).
 
 
+
 ================================================================================================
 FILE: wiki/Status-2026-09-16.md
 AUTHORITY: reference
@@ -1984,6 +2022,7 @@ The following are retained only for compatibility/history:
 3. **Konnaxion + Orgo:** publish explicit IK Profile adoption/conformance for the intended handoff/publication paths.
 4. **Da’at:** publish verified Kristal v5 mapping/conformance against the pinned release.
 5. **Digital Ecosystem:** future updates should reference owner contracts rather than introduce new authority records when a product/platform already owns the state.
+
 
 
 ================================================================================================
@@ -2213,12 +2252,13 @@ See also:
 - [Integration — Orgo ↔ Konnaxion](Integration-Orgo-Konnaxion)
 
 
+
 ================================================================================================
 FILE: ALIGNEMENT_HISTORICAL_2026-09-12.md
 AUTHORITY: reference
 CONTENT_ROLE: knowledge
-CONTENT_SHA256: d048ddd211d43d864dbfab44d3dc4d32403481066a02384b9933de2af19ed0aa
-CONTENT_BYTES: 78593
+CONTENT_SHA256: fdcaba1376507eb30d728ba5bd5343a11168f77f78a523cf20d68c3491a351da
+CONTENT_BYTES: 78699
 ================================================================================================
 
 > **HISTORICAL — superseded by `ALIGNEMENT_UPDATED_2026-09-16.md`.** This file is retained only for change history.
@@ -4197,9 +4237,9 @@ XKaliber measures competency
 
 Chaque étape conserve ses propres décisions et evidence.
 
-## 14.5 MediKristal
+## 14.5 Klinik et Pathos
 
-MediKristal est un consumer/domain specialization de knowledge semantics médicales.
+Klinik est le consommateur clinique privé ; Pathos est la référence de connaissances et de preuves médicales. Le raisonnement clinique et la référence documentaire sont séparés.
 
 Il ne doit pas créer un second core Kristal incompatible pour :
 
@@ -4967,12 +5007,13 @@ No model fusion by convenience.
 ```
 
 
+
 ================================================================================================
 FILE: ALIGNEMENT_UPDATED_2026-09-12.md
 AUTHORITY: reference
 CONTENT_ROLE: knowledge
-CONTENT_SHA256: e89562da40830b4a44b6a8f66ebb7ca60f537a1a15bfb6b58f4b15b65c6cf13d
-CONTENT_BYTES: 78546
+CONTENT_SHA256: 151be075666bee3b3cdbaa5ad7cd249c173a03cb6a332f9806c5ebc376e89593
+CONTENT_BYTES: 78652
 ================================================================================================
 
 > **HISTORICAL — superseded by `ALIGNEMENT_UPDATED_2026-09-16.md`.**
@@ -6951,9 +6992,9 @@ XKaliber measures competency
 
 Chaque étape conserve ses propres décisions et evidence.
 
-## 14.5 MediKristal
+## 14.5 Klinik et Pathos
 
-MediKristal est un consumer/domain specialization de knowledge semantics médicales.
+Klinik est le consommateur clinique privé ; Pathos est la référence de connaissances et de preuves médicales. Le raisonnement clinique et la référence documentaire sont séparés.
 
 Il ne doit pas créer un second core Kristal incompatible pour :
 
@@ -7721,6 +7762,7 @@ No model fusion by convenience.
 ```
 
 
+
 ================================================================================================
 FILE: ALIGNEMENT_UPDATED_2026-09-16.md
 AUTHORITY: reference
@@ -7835,6 +7877,7 @@ The following are retained only for compatibility/history:
 5. **Digital Ecosystem:** future updates should reference owner contracts rather than introduce new authority records when a product/platform already owns the state.
 
 
+
 ================================================================================================
 FILE: docs/1-Overview/Artifacts-Kristal.md
 AUTHORITY: reference
@@ -7876,6 +7919,7 @@ A Runtime Pack may contain deterministic structures optimized for local reading/
 - they must be rebuildable deterministically from the referenced Kristal artifact and declared build inputs.
 
 For production deployment, the kOA Profile may impose stricter eligibility rules (for example recognized/reference material only). Those rules must be declared as kOA deployment policy rather than attributed to Kristal's universal compile semantics.
+
 
 
 ================================================================================================
@@ -7927,6 +7971,7 @@ kOA Node Agent may execute the narrow privileged host transition required by the
 ## Koali Space state
 
 Koali Space activation/rollback/deactivation belongs to Koali Spaces and is unrelated to Kristal Runtime Pack active state.
+
 
 
 ================================================================================================
@@ -7986,6 +8031,7 @@ Digital Ecosystem uses the **kOA-Linux Release Set** as the platform release com
 ## Runtime Pack activation state
 
 Digital Ecosystem does **not** define a new authoritative Runtime Activation State for kOA-Linux. The active Runtime Pack state is owned by `kristal_runtime`; privileged node operations can be executed by kOA Node Agent where the active profile requires them.
+
 
 
 ================================================================================================
@@ -8076,6 +8122,7 @@ Da'at does not turn an Orgo or Konnaxion record into “truth” merely because 
 The current ecosystem baseline pins Kristal `5.0.0-rc.1`, tag `v5.0.0-rc.1`, commit `af703bf02ee04a69a5f2ad6694fa8b8e56ae2b19`, canonicalization profile `kristal.v5:jcs-rfc8785` version `1`.
 
 
+
 ================================================================================================
 FILE: docs/1-Overview/index.md
 AUTHORITY: reference
@@ -8154,6 +8201,7 @@ Koali Spaces is presentation infrastructure. Its Space/application activation is
 See the current [maturity map](../status/current.md). Target architecture and product implementation evidence are distinct. Current Koali evidence includes a later successful Konnaxion pilot, while some product reference pages still describe that pilot as pending. Interaction Kernel adoption is selective: Konnaxion↔Orgo is qualified for two Profile/version pairs, while every other boundary still requires explicit owner adoption/conformance evidence.
 
 
+
 ================================================================================================
 FILE: docs/1-Overview/Integration-Interaction-Kernel.md
 AUTHORITY: reference
@@ -8206,6 +8254,7 @@ Still planned/mapped rather than qualified by this evidence:
 A product/platform may claim IK conformance only when its owning contracts and evidence identify the Profile/version and required behavior. The 2026-09-21 Konnaxion↔Orgo result satisfies that requirement for the two Profile/version pairs listed above only. General build/runtime qualification is not IK conformance evidence.
 
 
+
 ================================================================================================
 FILE: docs/1-Overview/Integration-Kristal-v4.md
 AUTHORITY: reference
@@ -8221,6 +8270,7 @@ CONTENT_BYTES: 485
 This page is retained only so historical links continue to resolve. It is not an active integration contract.
 
 The active ecosystem baseline uses Kristal `5.0.0-rc.1`, Structured Epistemic State, Working/Reference Exchange separation, scoped validation/recognition and Reader Policy. See the v5 integration page and technical `40-integration/kristal-v5/` section.
+
 
 
 ================================================================================================
@@ -8279,6 +8329,7 @@ Orgo, Konnaxion and other products keep their mutable operational state in their
 kOA may apply stricter deployment policies. For example, a production/reference channel may require reference-derived packs before publication or activation. Such a restriction is a kOA/kOA-Linux policy, not a Kristal core rule.
 
 
+
 ================================================================================================
 FILE: docs/1-Overview/Principles-and-invariants.md
 AUTHORITY: reference
@@ -8310,6 +8361,7 @@ CONTENT_BYTES: 2829
 19. **No bidirectional authority synchronization.** Product state may produce knowledge and consume ArtifactRefs/projections, but the product database, Kristal Exchange and Runtime Pack do not form peer writable sources of truth.
 
 
+
 ================================================================================================
 FILE: docs/2-Technical-Reference/00-overview/faq.md
 AUTHORITY: reference
@@ -8334,6 +8386,7 @@ No. It is the target cross-system protocol/Profile layer. kOA-Linux has its own 
 
 ## Is Koali Space activation a knowledge activation?
 No. Koali Space activation is presentation/application composition.
+
 
 
 ================================================================================================
@@ -8361,6 +8414,7 @@ CONTENT_BYTES: 1100
 **Space activation** — Koali presentation/application-composition lifecycle; not Runtime Pack activation.
 
 **Working Exchange / Reference Exchange / Reader Policy / Authority Recognition** — Kristal v5 concepts defined by the pinned Kristal specification.
+
 
 
 ================================================================================================
@@ -8396,6 +8450,7 @@ It does not redefine:
 - SemantiK Architect internal NLG contracts.
 
 
+
 ================================================================================================
 FILE: docs/2-Technical-Reference/00-overview/system-at-a-glance.md
 AUTHORITY: reference
@@ -8428,6 +8483,7 @@ Runtime Pack active          ≠ Koali Space active
 kOA Node Agent receipt       ≠ active Runtime Pack ownership
 IK target architecture       ≠ current kOA-Linux internal contract unless adopted
 ```
+
 
 
 ================================================================================================
@@ -8504,6 +8560,7 @@ Koali Spaces sits above admitted applications as optional presentation infrastru
 ## Interaction Kernel placement
 
 IK is a target system-of-systems protocol/Profile layer for selected cross-product boundaries. kOA-Linux already has canonical internal/component communication contracts; Digital Ecosystem must not claim those have been replaced by IK until explicit adoption/mapping is published.
+
 
 
 ================================================================================================
@@ -8583,6 +8640,7 @@ No step in the flow silently transfers ownership of the upstream source state.
 - [`../40-integration/identity-oidc/local-authorization.md`](../40-integration/identity-oidc/local-authorization.md)
 
 
+
 ================================================================================================
 FILE: docs/2-Technical-Reference/10-system/components.md
 AUTHORITY: reference
@@ -8624,6 +8682,7 @@ Anti-corruption/mapping boundary between ecosystem-facing Kristal requests and K
 Retain their own candidate-resolution and NLG responsibilities without acquiring downstream authority.
 
 
+
 ================================================================================================
 FILE: docs/2-Technical-Reference/10-system/determinism.md
 AUTHORITY: reference
@@ -8657,6 +8716,7 @@ A deterministic compile can produce a **Working Exchange**. Validation/review an
 A build/release record should contain enough immutable references to reproduce or explain the result: exact Kristal pin, schema-set/canonicalization identity, source refs/digests, Profile/policy refs, output refs and reason codes.
 
 
+
 ================================================================================================
 FILE: docs/2-Technical-Reference/10-system/failure-modes.md
 AUTHORITY: reference
@@ -8685,6 +8745,7 @@ If a privileged node-local transition fails, kOA Node Agent reports that operati
 
 ## Koali Spaces
 Space admission/readiness/rendering failures degrade presentation/application composition only. They must not be reported as Runtime Pack activation failures unless the underlying owner runtime actually failed.
+
 
 
 ================================================================================================
@@ -8756,6 +8817,7 @@ This is presentation/application composition and must not be merged with the Run
 Where IK is adopted, command/query/event delivery status remains separate from target-domain status. Existing kOA-Linux internal/component interactions remain governed by their canonical platform contracts until mapped/adopted explicitly.
 
 
+
 ================================================================================================
 FILE: docs/2-Technical-Reference/10-system/trust-boundaries.md
 AUTHORITY: reference
@@ -8788,6 +8850,7 @@ kOA Node Agent executes only narrow authorized node-local transitions. Successfu
 
 ## Koali boundary
 Presentation registration, rendering, readiness and Space activation do not grant product authorization, Kristal authority or host privilege.
+
 
 
 ================================================================================================
@@ -8893,6 +8956,7 @@ Binah must refuse to emit a Blueprint if any of the following are true:
 * **Binah → Orgo:** approvals and remediation work items
 
 
+
 ================================================================================================
 FILE: docs/2-Technical-Reference/20-nodes/chesed-konnaxion.md
 AUTHORITY: reference
@@ -8932,6 +8996,7 @@ Konnaxion may consume or distribute Kristal artifacts under explicit use cases. 
 ## Runtime Pack activation
 
 Konnaxion may own desired/application selection or product distribution intent. For kOA-Linux deployments, authoritative local Runtime Pack verification/active-state/activation+rollback receipts belong to `kristal_runtime`; kOA Node Agent performs a narrow privileged host transition only where required.
+
 
 
 ================================================================================================
@@ -9114,6 +9179,7 @@ Chokmah SHOULD emit:
 - `docs/2-Technical-Reference/40-integration/kristal-v5/contract-pointers.md`
 
 
+
 ================================================================================================
 FILE: docs/2-Technical-Reference/20-nodes/daat-kristal-bridge.md
 AUTHORITY: reference
@@ -9162,6 +9228,7 @@ Da’at does not:
 - treat an optional Runtime Pack query database/index as authoritative state.
 
 
+
 ================================================================================================
 FILE: docs/2-Technical-Reference/20-nodes/gevurah-orgo.md
 AUTHORITY: reference
@@ -9205,6 +9272,7 @@ accepted            ≠ succeeded
 ```
 
 
+
 ================================================================================================
 FILE: docs/2-Technical-Reference/20-nodes/hod-architect-render.md
 AUTHORITY: reference
@@ -9226,6 +9294,7 @@ Architect-Render produces human-facing representations from material allowed by 
 - do not equate rendering with authority recognition.
 
 The historical “validated inputs only” rule is replaced by explicit Reader Policy eligibility. Production surfaces may still choose `reference_only` or another strict policy.
+
 
 
 ================================================================================================
@@ -9257,6 +9326,7 @@ Key pages:
 - `tiferet-sentient.md` — optional candidate extraction/resolution
 - `yesod-compiler.md` — compilation coordination without universal validation gating
 - `malkuth-runtime.md` — runtime query/serve boundary; activation is owned elsewhere
+
 
 
 ================================================================================================
@@ -9374,6 +9444,7 @@ Keter MUST emit:
 ---
 
 
+
 ================================================================================================
 FILE: docs/2-Technical-Reference/20-nodes/malkuth-runtime.md
 AUTHORITY: reference
@@ -9398,6 +9469,7 @@ Malkuth is a conceptual runtime-consumption role, not an ownership grant.
 On kOA-Linux, `kristal_runtime` owns the active Runtime Pack record and runtime health. If a privileged host transition is needed, kOA Node Agent performs that narrow operation. Malkuth-like consumers observe/use the active selection; they do not create another activation authority.
 
 
+
 ================================================================================================
 FILE: docs/2-Technical-Reference/20-nodes/netzach-architect-strategy.md
 AUTHORITY: reference
@@ -9413,6 +9485,7 @@ Architect-Strategy turns **Reader-Policy-eligible knowledge plus operating conte
 Inputs may reference Working or Reference material when the active Reader Policy/Profile permits. Strategy must preserve epistemic labels and must not create validation, certainty or authority recognition by presentation.
 
 Outputs are proposals/plans for an owning operational system (for example Orgo), not direct mutations of Konnaxion, Kristal or kOA-Linux state.
+
 
 
 ================================================================================================
@@ -9449,6 +9522,7 @@ It may produce:
 Outputs must preserve provenance, alternatives, uncertainty and method identity. They remain candidate/non-authoritative until admitted through the appropriate Kristal/workflow process.
 
 SenTient cannot grant authority recognition, activate a Runtime Pack, or directly mutate another system's authoritative store.
+
 
 
 ================================================================================================
@@ -9488,6 +9562,7 @@ A deployment/profile may instead gate specific later transitions, for example:
 - Reader Policy visibility.
 
 Build evidence must record the actual status of each transition separately.
+
 
 
 ================================================================================================
@@ -9554,6 +9629,7 @@ Build Record v1 encoded a `PASS|FAIL` validation gate and a single `exchange_ref
 Schema: `schemas/build-record.schema.json`.
 
 
+
 ================================================================================================
 FILE: docs/2-Technical-Reference/30-artifacts/index.md
 AUTHORITY: reference
@@ -9585,6 +9661,7 @@ Kristal artifacts are referenced according to the pinned Kristal v5 contracts an
 Runtime Pack tables/indexes/columnar data/read-only database representations, when present under an adopted profile, are **derived query materializations** rather than new authoritative artifacts. They must remain tied to the source Kristal artifact and be rebuildable without changing authoritative knowledge state.
 
 
+
 ================================================================================================
 FILE: docs/2-Technical-Reference/30-artifacts/konnaxion-state.md
 AUTHORITY: reference
@@ -9607,6 +9684,7 @@ For kOA-Linux deployments:
 - Release Set/channel compatibility belongs to kOA-Linux platform contracts.
 
 Do not emit new Konnaxion State records as authoritative Runtime Pack activation state.
+
 
 
 ================================================================================================
@@ -9647,6 +9725,7 @@ This page references the current kOA-Linux `kristal_runtime` component contract.
 When activation requires node-local privileged mutation, kOA Node Agent executes the narrow authorized transition. The owner of active Runtime Pack state remains `kristal_runtime`.
 
 
+
 ================================================================================================
 FILE: docs/2-Technical-Reference/30-artifacts/mandate-bundle.md
 AUTHORITY: reference
@@ -9667,6 +9746,7 @@ Mandate Bundle is a kOA-owned governance/policy-context artifact where applicabl
 - kOA Node Agent executes privileged node operations only with the required authorization references.
 
 For Runtime Pack activation on kOA-Linux, authoritative verification/active-state records remain with `kristal_runtime`; the mandate does not create a separate activation state.
+
 
 
 ================================================================================================
@@ -9825,6 +9905,7 @@ The JSON schema for Orgo Case lives at:
 - `docs/2-Technical-Reference/30-artifacts/schemas/orgo-case.schema.json`
 
 This doc is normative; the schema is the executable contract.
+
 
 
 ================================================================================================
@@ -10071,6 +10152,7 @@ Orgo Task commonly references:
 ```
 
 
+
 ================================================================================================
 FILE: docs/2-Technical-Reference/30-artifacts/release-record.md
 AUTHORITY: reference
@@ -10096,6 +10178,7 @@ If a legacy Release Record is retained for analytics, audit or migration, it MUS
 - preserve the independent status of Kristal compile/validation/recognition and platform activation.
 
 The former `schemas/release-record.schema.json` remains compatibility-only and should not be used for new authoritative writes.
+
 
 
 ================================================================================================
@@ -10135,6 +10218,7 @@ Release Set compatible
 ```
 
 
+
 ================================================================================================
 FILE: docs/2-Technical-Reference/30-artifacts/runtime-activation-state.md
 AUTHORITY: reference
@@ -10162,6 +10246,7 @@ kOA Node Agent may execute the narrow privileged node-local transition when requ
 For standalone deployments outside kOA-Linux, the deployment may define another owner, but that owner remains deployment-specific rather than a universal Digital Ecosystem artifact.
 
 The former `schemas/runtime-activation-state.schema.json` is retained only for migration readers.
+
 
 
 ================================================================================================
@@ -10246,6 +10331,7 @@ qualification is boundary-specific
 - [`../10-system/authority-map.md`](../10-system/authority-map.md)
 
 
+
 ================================================================================================
 FILE: docs/2-Technical-Reference/40-integration/identity-oidc/application-profiles.md
 AUTHORITY: reference
@@ -10293,6 +10379,7 @@ Identity federation does not transfer UCKK-local academic/publication permission
 ## 4) Service integrations
 
 Konnaxion/eThikos→Orgo decision handoff, Orgo→Konnaxion impact/publication, workers, and callbacks use dedicated machine credentials/scopes rather than human SSO sessions. Optional UCKK publication/distribution integrations use their own service identity when needed.
+
 
 
 ================================================================================================
@@ -10358,6 +10445,7 @@ issuer B / subject 123
 ## 5) Service identities
 
 Machine-to-machine integrations MUST use service identities or scoped credentials separate from human SSO identities.
+
 
 
 ================================================================================================
@@ -10435,6 +10523,7 @@ Email, display name, Orgo UUID, Konnaxion user ID, and Moodle user ID are attrib
 See `../../90-reference/adr/adr-0006-common-identity-oidc.md`.
 
 
+
 ================================================================================================
 FILE: docs/2-Technical-Reference/40-integration/identity-oidc/local-authorization.md
 AUTHORITY: reference
@@ -10470,6 +10559,7 @@ Moodle teacher == Orgo supervisor == Konnaxion moderator
 ```
 
 Mappings MAY be configured locally, but remain application policy rather than identity truth.
+
 
 
 ================================================================================================
@@ -10526,6 +10616,7 @@ A token issued for one application MUST NOT automatically be accepted by another
 Human SSO tokens MUST NOT be reused as business-bridge or service credentials.
 
 
+
 ================================================================================================
 FILE: docs/2-Technical-Reference/40-integration/identity-oidc/principles.md
 AUTHORITY: reference
@@ -10570,6 +10661,7 @@ OIDC is an additional authentication path. A deployment MAY require federation f
 ## 6) Personas and actors
 
 A domain actor or synthetic persona is not automatically an authenticatable account. Demo fixtures MUST default to `create_login = false` unless account creation is explicitly requested and authorized.
+
 
 
 ================================================================================================
@@ -10624,6 +10716,7 @@ IdP deactivation blocks future federated authentication; whether local login rem
 Identity lifecycle changes MUST preserve required business and audit history. Deletion, anonymization, and retention are governed by application and legal policy rather than federation alone.
 
 
+
 ================================================================================================
 FILE: docs/2-Technical-Reference/40-integration/identity-oidc/security-conformance.md
 AUTHORITY: reference
@@ -10661,6 +10754,7 @@ Passwords, access tokens, refresh tokens, client secrets, and recovery credentia
 ## 4) Privacy
 
 Federation is not permission to join all user data across applications. Cross-system data sharing remains subject to purpose limitation, local ownership, minimization, and explicit integration contracts.
+
 
 
 ================================================================================================
@@ -10703,6 +10797,7 @@ A tenant MAY require SSO for ordinary users. This is tenant policy and does not 
 ## 5) Resilience alignment
 
 This profile extends kOA's Resilience / Autonomy principle: shared convenience must not erase local operational independence.
+
 
 
 ================================================================================================
@@ -10786,6 +10881,7 @@ The migration plan defines these steps:
 8. deprecate bespoke paths only after conformance and redrive validation.
 
 
+
 ================================================================================================
 FILE: docs/2-Technical-Reference/40-integration/interaction-kernel/status.md
 AUTHORITY: reference
@@ -10838,6 +10934,7 @@ For any additional product/platform boundary that wants to claim IK conformance:
 5. do not infer ecosystem-wide IK adoption from the Konnaxion↔Orgo qualification.
 
 
+
 ================================================================================================
 FILE: docs/2-Technical-Reference/40-integration/koali-spaces/index.md
 AUTHORITY: reference
@@ -10862,6 +10959,7 @@ Koali Spaces is an optional presentation/composition subsystem. The owning Koali
 ## Current evidence caveat
 
 The historical Koali maturity report contains a later notice recording a successful Konnaxion pilot. Some current Koali reference pages still say first owner onboarding is pending. Treat the later evidence as current pilot evidence and the stale pages as owner-repository documentation drift pending correction.
+
 
 
 ================================================================================================
@@ -11029,6 +11127,7 @@ kOA SHOULD maintain a kOA-native **conformance report** per release:
 ---
 
 
+
 ================================================================================================
 FILE: docs/2-Technical-Reference/40-integration/kristal-v4/contract-pointers.md
 AUTHORITY: reference
@@ -11191,6 +11290,7 @@ See:
 - Reference the pinned Kristal dependency (`vendor/kristal/...`) and link to the exact schema/spec path.
 
 
+
 ================================================================================================
 FILE: docs/2-Technical-Reference/40-integration/kristal-v4/index.md
 AUTHORITY: reference
@@ -11247,6 +11347,7 @@ kOA MUST:
 3. Apply the kOA profile defaults (see `koa-profile.md`).  
 4. Run conformance suite (see `conformance.md`).  
 5. Configure legacy acceptance window if migrating from older artifacts (see `legacy-compat.md`).
+
 
 
 ================================================================================================
@@ -11415,6 +11516,7 @@ kOA deployments MUST gate releases on:
 - render determinism + no-new-facts + trace coverage enforcement for user-facing outputs
 
 
+
 ================================================================================================
 FILE: docs/2-Technical-Reference/40-integration/kristal-v4/legacy-compat.md
 AUTHORITY: reference
@@ -11536,6 +11638,7 @@ Legacy acceptance expands the input surface. Therefore:
 - Compatibility level defaults and environment policy must be recorded in `koa-profile.md`.
 
 
+
 ================================================================================================
 FILE: docs/2-Technical-Reference/40-integration/kristal-v4/pinned-dependency.md
 AUTHORITY: reference
@@ -11621,6 +11724,7 @@ kOA SHOULD add a CI check that fails if:
 - unpinned Kristal references appear in build scripts or docs
 
 
+
 ================================================================================================
 FILE: docs/2-Technical-Reference/40-integration/kristal-v5/conformance.md
 AUTHORITY: reference
@@ -11647,6 +11751,7 @@ A kOA integration claiming Kristal v5 alignment must demonstrate at least:
 12. no kOA extension silently changes Kristal identity or epistemic semantics.
 
 A stricter kOA production profile may block reference publication or activation after failed/insufficient validation. Such a gate must be identified as a profile/deployment policy, not a Kristal core rule.
+
 
 
 ================================================================================================
@@ -11700,6 +11805,7 @@ The normative Kristal v5 corpus is under `docs/Technical-Reference/kristal-docs-
 - `08-ops/release-strategies.md`
 
 
+
 ================================================================================================
 FILE: docs/2-Technical-Reference/40-integration/kristal-v5/index.md
 AUTHORITY: reference
@@ -11728,6 +11834,7 @@ kOA does not duplicate Kristal schemas. It pins and references the Kristal relea
 - Runtime/query materializations may optimize consumption but remain derived and non-authoritative.
 
 See `pinned-dependency.md`, `contract-pointers.md`, `koa-profile.md`, `conformance.md` and `legacy-compat.md`.
+
 
 
 ================================================================================================
@@ -11782,6 +11889,7 @@ Reader Policy is part of the consumption contract. Consumers preserve labels nee
 Ecosystem/IK-facing Kristal requests route through Da’at or another explicitly adopted anti-corruption/mapping boundary. Da’at verifies the pinned dependency, applies versioned mappings and preserves Kristal-owned semantics.
 
 
+
 ================================================================================================
 FILE: docs/2-Technical-Reference/40-integration/kristal-v5/legacy-compat.md
 AUTHORITY: reference
@@ -11810,6 +11918,7 @@ The previous kOA documentation encoded several older assumptions that are now co
 Legacy parsers may accept documented aliases, but newly emitted v5 records should use v5 field names and semantics.
 
 
+
 ================================================================================================
 FILE: docs/2-Technical-Reference/40-integration/kristal-v5/pinned-dependency.md
 AUTHORITY: reference
@@ -11834,6 +11943,7 @@ schema_set_digest        sha256:7a94a1e8a91d5c5267b73b7f1e98977faa548324bc937bb4
 Integrations must not use floating references such as `main`, `latest` or `5.x` for conformance claims.
 
 The pin is independent of kOA release numbering and should be recorded in Build/Release evidence whenever Kristal artifacts are produced or consumed.
+
 
 
 ================================================================================================
@@ -12162,6 +12272,7 @@ UCKK remains optional to the qualified direct Konnaxion→Orgo path.
 - Architecture decision: `../../90-reference/adr/adr-0007-konnaxion-ethikos-decision-authority.md`
 
 
+
 ================================================================================================
 FILE: docs/2-Technical-Reference/40-integration/orgo-konnaxion/uckk-a014-validation-2026-09-12.md
 AUTHORITY: reference
@@ -12393,6 +12504,7 @@ exactly one Konnaxion provider-owned Impact exists
 The second condition is now validated for the historical J30 fixture. The first condition remains the principal open architecture/integration task.
 
 
+
 ================================================================================================
 FILE: docs/2-Technical-Reference/50-operations/incident-response.md
 AUTHORITY: reference
@@ -12415,6 +12527,7 @@ Identify the owner of the failed state first.
 - Interaction Kernel: Profile/protocol conformance where adopted.
 
 Do not repair another system's authoritative state with direct database writes or by creating a duplicate integration-layer state record.
+
 
 
 ================================================================================================
@@ -12578,6 +12691,7 @@ Key compromise response SHOULD:
 - `docs/2-Technical-Reference/90-reference/adr/adr-0009-runtime-pack-activation-owner.md`
 
 
+
 ================================================================================================
 FILE: docs/2-Technical-Reference/50-operations/pipeline.md
 AUTHORITY: reference
@@ -12628,6 +12742,7 @@ Use Build Record v2 and record:
 - publication and activation status separately.
 
 
+
 ================================================================================================
 FILE: docs/2-Technical-Reference/50-operations/releases.md
 AUTHORITY: reference
@@ -12658,6 +12773,7 @@ For a kOA-Linux Runtime Pack:
 The deprecated Digital Ecosystem Release Record and Runtime Activation State are not authorities.
 
 
+
 ================================================================================================
 FILE: docs/2-Technical-Reference/50-operations/rollback.md
 AUTHORITY: reference
@@ -12673,6 +12789,7 @@ For kOA-Linux, `kristal_runtime` owns the last-valid/current Runtime Pack state 
 Rollback verifies that the target is valid/compatible/allowed and atomically restores the declared last valid runtime state. If a privileged host mutation is necessary, kOA Node Agent executes that narrow authorized transition.
 
 Record the rollback through the owner component's receipt/evidence paths. Do not create a parallel Digital Ecosystem Runtime Activation State.
+
 
 
 ================================================================================================
@@ -12712,6 +12829,7 @@ Emit Structured Epistemic State or explicitly supported Kristal-native inputs. N
 Provide one authoritative activation state, atomic activation, deterministic rollback, revocation/downgrade checks and complete evidence.
 
 
+
 ================================================================================================
 FILE: docs/2-Technical-Reference/60-guides/integrators.md
 AUTHORITY: reference
@@ -12741,6 +12859,7 @@ Reference Release Set/channel compatibility. For Runtime Packs, use `kristal_run
 ## Koali
 
 Treat Space/application activation as presentation composition. Never map it to Runtime Pack activation or product business authority.
+
 
 
 ================================================================================================
@@ -12790,6 +12909,7 @@ Conformance testing should cover the actual boundaries rather than a single end-
 - offline serving of an already verified active pack where profile permits.
 
 
+
 ================================================================================================
 FILE: docs/2-Technical-Reference/60-guides/tooling.md
 AUTHORITY: reference
@@ -12814,6 +12934,7 @@ Expected tooling capabilities include:
 - redrive durable cross-system operations without changing logical idempotency identity.
 
 Do not create new Digital Ecosystem Release Record or Runtime Activation State authorities when owner contracts already exist.
+
 
 
 ================================================================================================
@@ -12844,6 +12965,7 @@ The retained historical assumptions that are no longer normative include:
 - universal “no compile on fail”;
 - a single “canonical truth” status;
 - treating validation, reference status and publication as one boundary.
+
 
 
 ================================================================================================
@@ -12880,6 +13002,7 @@ For Kristal:
 The earlier formulation “compile must not run unless validation PASS” is superseded by ADR-0008. Historical records remain interpretable, but new implementations and docs use stage-specific eligibility gates.
 
 
+
 ================================================================================================
 FILE: docs/2-Technical-Reference/90-reference/adr/adr-0003-konnaxion-activation-rollback.md
 AUTHORITY: reference
@@ -12905,6 +13028,7 @@ The current kOA-Linux mapping is more precise:
 See `adr-0009-runtime-pack-activation-owner.md`.
 
 
+
 ================================================================================================
 FILE: docs/2-Technical-Reference/90-reference/adr/adr-0004-architect-split.md
 AUTHORITY: reference
@@ -12926,6 +13050,7 @@ Neither role may assign Kristal validation or authority recognition, mutate a Re
 ## v5 amendment
 
 The earlier assumption that Architect consumes only “canonical truth after validation + compilation” is superseded. Kristal v5 permits Reader Policies that expose Working, disputed or lower-certainty material with labels. Strict production surfaces can still choose reference-only policies.
+
 
 
 ================================================================================================
@@ -13045,6 +13170,7 @@ Any tolerance for legacy spellings of Kristal-related fields must follow:
 - Document supported versions per environment in ops runbooks.
 
 
+
 ================================================================================================
 FILE: docs/2-Technical-Reference/90-reference/adr/adr-0006-common-identity-oidc.md
 AUTHORITY: reference
@@ -13117,6 +13243,7 @@ Rejected because it breaks standalone operation and confuses product authority w
 
 ### Universal ecosystem role table
 Rejected because equivalent human identity does not imply equivalent permissions across applications.
+
 
 
 ================================================================================================
@@ -13209,6 +13336,7 @@ for the Konnaxion/eThikos decision flow covered by this ADR.
 - `../../../3-Layer-Model/layers/08_execution.md`
 
 
+
 ================================================================================================
 FILE: docs/2-Technical-Reference/90-reference/adr/adr-0008-kristal-v5-epistemic-lifecycle.md
 AUTHORITY: reference
@@ -13242,6 +13370,7 @@ The former kOA model treated Kristal as a single truth boundary and required val
 ## Consequences
 
 The terms “canonical truth”, “truth plane”, “truth boundary” and universal “no compile on fail” are removed from active normative kOA documentation when they refer to Kristal v5 status.
+
 
 
 ================================================================================================
@@ -13281,6 +13410,7 @@ Standalone deployments may assign a different explicit owner, but still require 
 `Runtime Activation State` and `Konnaxion State` in Digital Ecosystem are compatibility-only. New documentation references the owner-component records and receipts.
 
 
+
 ================================================================================================
 FILE: docs/2-Technical-Reference/90-reference/adr/adr-0010-interaction-kernel-boundary.md
 AUTHORITY: reference
@@ -13312,6 +13442,7 @@ However:
 - Da’at maps IK/ecosystem interactions to Kristal-native contracts.
 - Source-owned artifacts remain source-owned.
 - Durable interactions preserve idempotency and reconciliation.
+
 
 
 ================================================================================================
@@ -13374,6 +13505,7 @@ Runtime Pack / query materialization
 - Schemas do not need to change merely to document this boundary; a concrete SQLite/profile contract would require its own later specification/adoption.
 
 
+
 ================================================================================================
 FILE: docs/2-Technical-Reference/90-reference/adr/index.md
 AUTHORITY: reference
@@ -13400,6 +13532,7 @@ CONTENT_BYTES: 918
 
 - `adr-0001-truth-boundary.md` — superseded by ADR-0008
 - `adr-0003-konnaxion-activation-rollback.md` — superseded by ADR-0009
+
 
 
 ================================================================================================
@@ -13437,6 +13570,7 @@ CONTENT_BYTES: 1467
 ## Kristal v5
 
 Use Structured Epistemic State, Working Exchange, Validation Report, Authority Recognition, Reference Exchange, Reader Policy and Runtime Pack. Avoid old “canonical truth/truth plane” terminology as active normative status.
+
 
 
 ================================================================================================
@@ -13480,6 +13614,7 @@ Kristal `5.0.0-rc.1`, tag `v5.0.0-rc.1`, commit `af703bf02ee04a69a5f2ad6694fa8b8
 - `40-integration/kristal-v5/index.md`
 - `40-integration/koali-spaces/index.md`
 - `40-integration/orgo-konnaxion/index.md`
+
 
 
 ================================================================================================
@@ -13788,6 +13923,7 @@ When a new layer is added, renamed, merged, or removed:
 4. verify that no technical contract in the Digital Ecosystem docs is duplicated or contradicted.
 
 Layer documentation must explain the architecture without redefining technical schemas, artifact formats, or normative Kristal contracts.
+
 
 
 ================================================================================================
@@ -14709,6 +14845,7 @@ In short:
 > kOA is an architecture of passages: from meaning to knowledge, from knowledge to decision, from decision to action, from action to memory, and from memory to future collective capacity.
 
 
+
 ================================================================================================
 FILE: docs/3-Layer-Model/LAYER_TEMPLATE.md
 AUTHORITY: reference
@@ -15212,6 +15349,7 @@ This layer does not:
 ````
 
 
+
 ================================================================================================
 FILE: docs/3-Layer-Model/layers/00_separation_of_functions.md
 AUTHORITY: reference
@@ -15485,6 +15623,7 @@ The safeguard does not become sovereign authority.
 Separation of Functions is the layer that keeps kOA’s movement, school, infrastructure, narrative, safeguards, legitimacy, and memory distinct so the whole system remains governable, criticizable, transmissible, and resistant to capture.
 
 
+
 ================================================================================================
 FILE: docs/3-Layer-Model/layers/01_orientation_mandate.md
 AUTHORITY: reference
@@ -15706,6 +15845,7 @@ Its role is to define the policy surface that downstream layers must respect.
 ## 10. One-sentence definition
 
 **Orientation / Mandate is the layer where kOA defines the mission, scope, constraints, policies, and governing intent that bind all downstream knowledge, decision, execution, and memory processes.**
+
 
 
 ================================================================================================
@@ -16208,6 +16348,7 @@ A semantic process is minimally valid when it can answer:
 The Semantics / Meaning layer is where kOA makes terms, concepts, relationships, ambiguities, and contextual meanings explicit before they become structured knowledge, decisions, or actions.
 
 
+
 ================================================================================================
 FILE: docs/3-Layer-Model/layers/03_provenance_ingestion.md
 AUTHORITY: reference
@@ -16553,6 +16694,7 @@ Useful signals:
 Provenance / Ingestion preserves exactly what kOA received, where it came from, and under what conditions, so downstream knowledge, decisions, actions, and memory remain auditable and reproducible.
 
 
+
 ================================================================================================
 FILE: docs/3-Layer-Model/layers/04_structured_knowledge.md
 AUTHORITY: reference
@@ -16607,6 +16749,7 @@ A Working Exchange may be produced before final validation/recognition where pol
 - do not equate signature/integrity with epistemic validity;
 - do not present Working material as Reference material;
 - downstream readers obey their Reader Policy.
+
 
 
 ================================================================================================
@@ -16673,6 +16816,7 @@ Those requirements are explicit policy gates.
 A failed/rejected/unfinished validation can make an artifact ineligible for reference publication while leaving a Working Exchange available for diagnosis, research or review under an eligible Reader Policy.
 
 Feedback creates new governed work or new versions; it does not mutate published reference artifacts in place.
+
 
 
 ================================================================================================
@@ -17223,6 +17367,7 @@ It protects the passage from knowledge to decision.
 Without it, kOA would risk becoming either a knowledge repository with no public reasoning, or a decision system without visible deliberation.
 
 
+
 ================================================================================================
 FILE: docs/3-Layer-Model/layers/07_decision_legitimacy.md
 AUTHORITY: reference
@@ -17723,6 +17868,7 @@ In short:
 > kOA does not ask communities to trust a black box. It shows the readings, the rules, the evidence, the disagreements, and the handoff to action.
 
 
+
 ================================================================================================
 FILE: docs/3-Layer-Model/layers/08_execution.md
 AUTHORITY: reference
@@ -17749,6 +17895,7 @@ Execution turns authorized decisions or operational intent into work while prese
 - Koali Spaces owns presentation/Space lifecycle only.
 
 `accepted` delivery is not equivalent to business success.
+
 
 
 ================================================================================================
@@ -18081,6 +18228,7 @@ For technical partners:
 * Which indicators show that memory is improving future action?
 
 
+
 ================================================================================================
 FILE: docs/3-Layer-Model/layers/10_resilience_autonomy.md
 AUTHORITY: reference
@@ -18109,6 +18257,7 @@ Preserve safe local operation under connectivity/infrastructure constraints thro
 | Build evidence | reproducibility/correlation, non-authoritative |
 
 Fail-closed behavior applies to the transition being protected. Failed activation verification blocks unsafe activation; it does not imply every Working Exchange was forbidden from being compiled.
+
 
 
 ================================================================================================
@@ -18469,6 +18618,7 @@ Integrity requirements:
 ## 13. One-sentence definition
 
 **Learning / Interface is the layer where kOA becomes teachable and usable: it turns the architecture into courses, guides, interfaces, exercises, portfolios, and learning pathways that help people understand systems, practice collective capacity, and transmit the method.**
+
 
 
 ================================================================================================
@@ -19143,6 +19293,7 @@ A narrative/adoption artifact is minimally valid when it can answer:
 The Narrative / Adoption layer is where kOA turns complex architecture into public-facing stories, scenes, challenges, symbols, and interfaces that attract attention, support learning, activate participation, and return people to evidence, action, and memory.
 
 
+
 ================================================================================================
 FILE: docs/3-Layer-Model/layers/13_deployment_translation.md
 AUTHORITY: reference
@@ -19661,6 +19812,7 @@ Technical implementer
 Deployment / Translation opens the correct door into kOA for each audience, so the system can be understood, tested, adopted and scaled without being distorted.
 
 
+
 ================================================================================================
 FILE: docs/3-Layer-Model/README.md
 AUTHORITY: reference
@@ -19921,6 +20073,7 @@ They should remain distinct.
 kOA is a layered architecture that transforms meaning into knowledge, knowledge into decision, decision into action, action into memory, and memory into future collective capacity.
 
 
+
 ================================================================================================
 FILE: docs/index.md
 AUTHORITY: reference
@@ -19980,6 +20133,7 @@ compile                         ≠ validate ≠ recognize ≠ publish ≠ activ
 - [Interaction Kernel integration](1-Overview/Integration-Interaction-Kernel.md)
 - [Current maturity map](status/current.md)
 - [Detailed alignment status](status/index.md)
+
 
 
 ================================================================================================
@@ -20072,6 +20226,7 @@ Only after that is proven should later follow-up/reconsideration checkpoints be 
 ## Security note
 
 No passwords, bearer tokens or full credential-bearing database URLs are recorded in this status snapshot.
+
 
 
 ================================================================================================
@@ -20234,6 +20389,7 @@ This Digital Ecosystem document is the canonical **cross-product qualification r
 - `../2-Technical-Reference/90-reference/adr/adr-0010-interaction-kernel-boundary.md`
 
 
+
 ================================================================================================
 FILE: docs/status/current.md
 AUTHORITY: reference
@@ -20316,6 +20472,7 @@ Do not infer `production-proven` from documentation completeness, local test suc
 - [Authority map](../2-Technical-Reference/10-system/authority-map.md)
 - [Contract map](../2-Technical-Reference/40-integration/contract-map.md)
 - [Detailed alignment status](./index.md)
+
 
 
 ================================================================================================
@@ -20412,6 +20569,7 @@ The following are retained only for compatibility/history:
 3. **Konnaxion + Orgo:** keep the qualified IK Profile implementations and owner-repository tests aligned, and preserve the 2026-09-21 E2E scenario as a regression gate.
 4. **Da’at:** publish verified Kristal v5 mapping/conformance against the pinned release.
 5. **Digital Ecosystem:** future updates should reference owner contracts rather than introduce new authority records when a product/platform already owns the state.
+
 
 
 ================================================================================================
@@ -20529,6 +20687,7 @@ This is presentation state, not Kristal Runtime Pack activation.
 The architecture and documentation are aligned, but product/platform maturity remains non-uniform. Koali Spaces has later evidence for a real Konnaxion pilot, while some owner reference pages still describe that pilot as pending and therefore need product-side refresh. Interaction Kernel is selectively adopted: the Konnaxion↔Orgo boundary is qualified for `governance.decision.execute/1.0.0` and `accountability.impact.publish/1.0.0`; other boundaries still require explicit owner adoption and evidence.
 
 See the current maturity dashboard at [`docs/status/current.md`](docs/status/current.md) and the detailed alignment ledger at [`docs/status/index.md`](docs/status/index.md).
+
 
 
 ================================================================================================

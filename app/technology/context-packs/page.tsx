@@ -159,11 +159,6 @@ const PRESENTATION: Record<string, PackPresentation> = {
     scope: 'Omni-Wiki knowledge corpus',
     description: 'Reference bundle for the Omni-Wiki corpus covering Rejean, King Klown, Konnaxion, Orgo, SenTient, and related knowledge structures.',
   },
-  medikristal: {
-    title: 'MediKristal Context Pack (historical reference)',
-    scope: 'Semantic medical knowledge',
-    description: 'Historical source bundle, retained with original provenance; it is not documentation of the current Klinik and Pathos scenario.',
-  },
   'kristal-farms': {
     title: 'Kristal Farms Context Pack',
     scope: 'Northern infrastructure',

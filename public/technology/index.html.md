@@ -15,7 +15,7 @@ Technology and applications
 Find the applications, foundations and research behind the kOA Digital Ecosystem, alongside related initiative projects.
 Each entry describes a role and links to its documentation.
 
-Explore the 105-project atlas
+Explore the 103-project atlas
 
 Explore the catalog
 

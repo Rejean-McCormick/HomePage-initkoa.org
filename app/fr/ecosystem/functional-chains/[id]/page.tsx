@@ -13,7 +13,7 @@ const ownerCopy:Record<string,string>={
   "FC-17":"Koali-Spaces / responsables des interfaces des produits",
   "FC-18":"KristalDiag / KonnaxionDiag / outils LevelUpDiag / kOA C0",
   "FC-19":"Kontainer / Konstellation-Light / responsables de la création",
-  "FC-20":"Klinik / MediKristal-LevelUpDiag- (vérificateur d’ingénierie historique ; qualification de Klinik en attente)",
+  "FC-20":"Klinik / Pathos (qualification indépendante et autorisation clinique distinctes)",
   "FC-23":"Interaction-Kernel / Daat / les deux produits propriétaires concernés",
   "FC-24":"Chaque propriétaire de produit / hébergeur de plateforme / diagnostics indépendants",
 };

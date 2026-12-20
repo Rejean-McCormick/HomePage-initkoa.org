@@ -15,7 +15,7 @@ export default function ConnectionsPage() {
         <h1>Ecosystem Connections</h1>
         <p><a href="/fr/connections" lang="fr">Français</a></p>
         <p>One directory to move between the Digital Ecosystem’s target architecture and the public audit’s dated application records. Search by World, system, functional chain or journey, including documented exchanges with related projects.</p>
-        <p>The directory retains the 53 roles of the dated Mosaic/Graph reference. The <a href="/portfolio">updated atlas of 105 public projects</a> includes the current 55 C0 roles.</p>
+        <p>The directory presents 51 selected roles from the dated Mosaic/Graph reference. The <a href="/portfolio">updated atlas of 103 public projects</a> includes the current 54 C0 roles.</p>
         <p className="koa-connections-note"><strong>How to read this directory:</strong> a navigation connection is not evidence of a running integration. Target designs, reference inventories, proposed editorial mappings, and tested observations keep their original status.</p>
       </header>
       <ConnectionsExplorer />

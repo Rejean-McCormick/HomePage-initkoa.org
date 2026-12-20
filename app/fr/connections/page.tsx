@@ -10,7 +10,7 @@ export default function FrenchConnections(){
   return <main className="koa-connections-page not-prose" id="connections-top" lang="fr">
     <header className="koa-connections-intro">
       <h1>Connexions de l’écosystème</h1>
-      <p>Explorer les 13 Worlds, les applications et les parcours de kOA Graph. Ce répertoire conserve les 53 rôles de la référence d’alignement figée. Pour les 55 rôles C0 actuels et les autres projets publics, consulte <a href="/fr/portfolio">l’atlas complet des 105 projets</a>. Les relations éditoriales ne démontrent pas un déploiement.</p>
+      <p>Explorer les 13 Worlds, les applications et les parcours de kOA Graph. Ce répertoire présente 51 rôles sélectionnés de la référence d’alignement figée. Pour les 54 rôles C0 actuels et les autres projets publics, consulte <a href="/fr/portfolio">l’atlas complet des 103 projets</a>. Les relations éditoriales ne démontrent pas un déploiement.</p>
       <p><a href="/connections" lang="en">English</a> · <a href="/fr">Accueil</a> · <a href="/go/graph?lang=fr">kOA Graph ↗</a></p>
     </header>
     <ConnectionsExplorer locale="fr"/>

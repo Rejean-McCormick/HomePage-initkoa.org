@@ -10,7 +10,7 @@
 
 Connexions de l’écosystème
 
-Explorer les 13 Worlds, les applications et les parcours de kOA Graph. Ce répertoire conserve les 53 rôles de la référence d’alignement figée. Pour les 55 rôles C0 actuels et les autres projets publics, consulte l’atlas complet des 105 projets . Les relations éditoriales ne démontrent pas un déploiement.
+Explorer les 13 Worlds, les applications et les parcours de kOA Graph. Ce répertoire conserve les 51 rôles de la référence d’alignement figée. Pour les 54 rôles C0 actuels et les autres projets publics, consulte l’atlas complet des 103 projets . Les relations éditoriales ne démontrent pas un déploiement.
 
 English · Accueil · kOA Graph ↗
 

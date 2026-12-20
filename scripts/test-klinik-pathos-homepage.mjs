@@ -14,8 +14,8 @@ const g=read("lib/koa-connections-public.json");
 assert.deepEqual(g,read("public/data/koa-connections.json"));
 assert.equal(sha("data/ksm-scenario-alignment.v1.json"),c.mosaic_alignment_sha256);
 assert.equal(g.world_alignment.source_sha256,c.mosaic_alignment_sha256);
-assert.equal(g.repositories.length,53);
-assert.equal(g.repositories.filter(r=>r.in_audit_reference_inventory).length,49);
+assert.equal(g.repositories.length,51);
+assert.equal(g.repositories.filter(r=>r.in_audit_reference_inventory).length,47);
 assert.equal(g.chains.length,24);
 assert.equal(g.worlds.length,13);
 assert.deepEqual(g.world_alignment.architecture,a.architecture);
@@ -27,7 +27,6 @@ for(const w of g.worlds){
  assert.deepEqual(w.title,{en:source.title.en,fr:source.title.fr});
  assert.deepEqual(w.apps.map(({repo,slug,scope})=>({repo,slug,scope})),source.apps);
  assert.deepEqual(w.relations.map(({path,kind,ref,scope})=>({path,kind,ref,scope})),source.relations);
- assert.ok(!/medikristal/i.test(JSON.stringify(w)));
  assert.ok(g.aliases.some(x=>x.path==="/go/world/"+w.world_key));
  if(keys.includes(w.world_key)){
   const klinik=w.apps.find(x=>x.slug==="Klinik");
@@ -40,18 +39,14 @@ const health=g.worlds.find(w=>w.world_key==="ksm-health-continuity");
 assert.equal(health.title.fr,"Klinik et Pathos — une médecine augmentée par la connaissance");
 assert.equal(health.title.en,"Klinik and Pathos — knowledge-supported medicine");
 assert.equal(health.relations.length,12);
-const old=g.repositories.filter(r=>/medikristal/i.test(r.repository));
-assert.equal(old.length,2);
-assert.ok(old.every(r=>r.legacy_reference&&r.in_audit_reference_inventory));
-assert.ok(g.aliases.some(a=>a.path==="/go/repo/medikristal"));
+assert.ok(g.repositories.every(r=>!r.legacy_reference));
 assert.ok(!g.aliases.some(a=>a.path==="/go/repo/pathos"));
 const portfolio=read("public/data/koa-portfolio.v1.json");
 assert.ok(portfolio.entries.some(e=>e.id==="Klinik"&&e.scope==="core"));
-assert.equal(portfolio.entries.length,105);
+assert.equal(portfolio.entries.length,103);
 assert.deepEqual(read("public/data/koa-connections-localization.v1.json"),read("lib/koa-connections-localization.v1.json"));
 for(const f of ["public/connections/index.html.md","public/fr/connections/index.html.md","public/llms-full.txt"]){
  const t=bytes(f).toString("utf8");
  assert.ok(t.includes(health.title.fr),f);
- assert.ok(!/MediKristal\s+—\s+(une médecine|knowledge-supported medicine)/i.test(t),f);
 }
-console.log("PASS: 13 Worlds, 2 updated medical contexts, FR/EN, public JSON mirrors, discovery mirrors, 53/49 pinned roles, 105 projects, historical audit identities and existing redirects.");
+console.log("PASS: 13 Worlds, 2 updated medical contexts, FR/EN, public JSON mirrors, discovery mirrors, 51/47 filtered roles, 103 projects and valid redirects.");

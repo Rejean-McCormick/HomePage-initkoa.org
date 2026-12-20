@@ -2,7 +2,7 @@
   "format": "koa.public-portfolio.v1",
   "as_of": "2026-12-16",
   "architecture_as_of": "2026-12-03",
-  "architecture_blob_sha": "2b54e629dd36f29ea523b0545fa9b5663413e083",
+  "architecture_blob_sha": "bdb917fae39138a53b9455a43954e11c2a3efe50",
   "source": {
     "profile": "https://github.com/Rejean-McCormick/Rejean-McCormick",
     "architecture": "https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem/blob/main/docs/target/public-architecture.v1.json"
@@ -656,17 +656,6 @@
       "site": null
     },
     {
-      "id": "MediKristal-LevelUpDiag-",
-      "group": "diagnostics",
-      "scope": "core",
-      "description": {
-        "fr": "Vérificateur d’ingénierie historique ; ni qualification de Klinik ou Pathos, ni homologation clinique.",
-        "en": "Historical engineering verifier; no qualification of Klinik or Pathos and no clinical certification."
-      },
-      "repository": "https://github.com/Rejean-McCormick/MediKristal-LevelUpDiag-",
-      "site": null
-    },
-    {
       "id": "kOA-Doc-Server",
       "group": "diagnostics",
       "scope": "companion",
@@ -884,17 +873,6 @@
         "en": "Independent Catholic source acquisition staging and thematic indexing for a media-library instance"
       },
       "repository": "https://github.com/Rejean-McCormick/Mediatheque-Catho",
-      "site": null
-    },
-    {
-      "id": "MediKristal",
-      "group": "specialized",
-      "scope": "adjacent",
-      "description": {
-        "fr": "Référence historique d’ingénierie médicale, distincte du scénario actuel Klinik et Pathos. Aucun usage clinique autorisé n’est affirmé.",
-        "en": "Historical medical engineering reference, distinct from the current Klinik and Pathos scenario. No authorized clinical use is asserted."
-      },
-      "repository": "https://github.com/Rejean-McCormick/MediKristal",
       "site": null
     },
     {
@@ -1216,5 +1194,6 @@
       "repository": "https://github.com/Rejean-McCormick/Konnaxion-SecurityDiag",
       "site": null
     }
-  ]
+  ],
+  "architecture_projection": "Local editorial projection, not a new upstream Git commit."
 }

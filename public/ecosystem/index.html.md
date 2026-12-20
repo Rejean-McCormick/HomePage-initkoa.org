@@ -16,7 +16,7 @@ The kOA Digital Ecosystem is a modular, multilingual, polycentric sociotechnical
 
 Governed composition of cumulative capabilities, and composition without implicit transfer of authority, unify the architecture. Increasing collective power without diminishing individual freedom.
 
-55 current owner roles
+54 current owner roles
 
 Français
 
@@ -35,9 +35,9 @@ Public interactive atlas
 
 Explore the ecosystem through its documented paths
 
-The kOA Graph links applications, ownership boundaries, contracts and dated documentation. Its dated public reference inventory is distinct from the current C0 architecture of 55 roles and the 24 target functional chains below. A mapped relationship does not by itself establish a live production integration.
+The kOA Graph links applications, ownership boundaries, contracts and dated documentation. Its dated public reference inventory is distinct from the current C0 architecture of 54 roles and the 24 target functional chains below. A mapped relationship does not by itself establish a live production integration.
 
-Explore 105 public projects → Explore dated Ecosystem Connections →
+Explore 103 public projects → Explore dated Ecosystem Connections →
 
 Functional capabilities
 

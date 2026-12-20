@@ -16,7 +16,7 @@ Français
 
 One directory to move between the Digital Ecosystem’s target architecture and the public audit’s dated application records. Search by World, system, functional chain or journey, including documented exchanges with related projects.
 
-The directory retains the 53 roles of the dated Mosaic/Graph reference. The updated atlas of 105 public projects includes the current 55 C0 roles.
+The directory retains the 51 roles from the dated Mosaic/Graph reference. The updated atlas of 103 public projects includes the current 54 C0 roles.
 
 How to read this directory: a navigation connection is not evidence of a running integration. Target designs, reference inventories, proposed editorial mappings, and tested observations keep their original status.
 
@@ -85,8 +85,6 @@ Structured JSON: https://initkoa.org/data/koa-connections.json
 - [LevelUpDiag-Orgo](https://initkoa.org/go/repo/levelupdiag-orgo) — audit reference; Independent tests and diagnostics of Orgo operational effects and task lifecycles.
 - [LevelUpDiag-kOA-Linux](https://initkoa.org/go/repo/levelupdiag-koa-linux) — audit reference; Independent platform profile and release-readiness diagnostics; no permission to deploy.
 - [LevelUpDiag_SemantiK-Architect](https://initkoa.org/go/repo/levelupdiag_semantik-architect) — audit reference; Independent tests and language-runtime qualification for SemantiK Architect profiles.
-- [MediKristal](https://initkoa.org/go/repo/medikristal) — historical audit reference (not current scenario context); Medical-domain knowledge/pathways and local domain decisions; requires independent clinical authorization.
-- [MediKristal-LevelUpDiag-](https://initkoa.org/go/repo/medikristal-levelupdiag-) — historical audit reference (not current scenario context); Engineering verification of MediKristal domain software, not medical certification.
 - [Mediatheque](https://initkoa.org/go/repo/mediatheque) — audit reference; Durable source, snapshot, representation and file custody with instance-scoped source receipts.
 - [Mediatheque-blank](https://initkoa.org/go/repo/mediatheque-blank) — audit reference; Isolated source library instance template using the shared Mediatheque custody engine.
 - [Orgo](https://initkoa.org/go/repo/orgo) — audit reference; Durable operational Signals, Workflows, Cases, Tasks, outbox, real effects and terminal reconciliation.

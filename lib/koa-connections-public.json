@@ -11,7 +11,8 @@
       "as_of": "2026-11-09",
       "classification": "PUBLIC_DESIGN_METADATA_ONLY",
       "status": "TARGET_DESIGN_NOT_DEPLOYMENT_EVIDENCE",
-      "source_sha256": "d25789c3e10702e4a17902ae7f83da6a09648605033b5b4462248963520d83b4"
+      "source_sha256": "d25789c3e10702e4a17902ae7f83da6a09648605033b5b4462248963520d83b4",
+      "projection_note": "Local editorial projection; upstream source fingerprint preserved as provenance, not a claim of exact projected bytes."
     },
     "audit": {
       "archive": "znapshot_kOA-D-E-GitHub-Audit_11161842.zip",
@@ -481,32 +482,6 @@
       "audit_slug": "LevelUpDiag_SemantiK-Architect",
       "audit_app_url": "https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/?lang=en&app=LevelUpDiag_SemantiK-Architect#apps",
       "legacy_reference": false
-    },
-    {
-      "id": "repo:Rejean-McCormick/MediKristal",
-      "repository": "Rejean-McCormick/MediKristal",
-      "name": "MediKristal",
-      "admission": "reference",
-      "in_target_design": true,
-      "in_audit_reference_inventory": true,
-      "target_family": "domain_application",
-      "target_role": "Medical-domain knowledge/pathways and local domain decisions; requires independent clinical authorization.",
-      "audit_slug": "MediKristal",
-      "audit_app_url": "https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/?lang=en&app=MediKristal#apps",
-      "legacy_reference": true
-    },
-    {
-      "id": "repo:Rejean-McCormick/MediKristal-LevelUpDiag-",
-      "repository": "Rejean-McCormick/MediKristal-LevelUpDiag-",
-      "name": "MediKristal-LevelUpDiag-",
-      "admission": "reference",
-      "in_target_design": true,
-      "in_audit_reference_inventory": true,
-      "target_family": "diagnostics",
-      "target_role": "Engineering verification of MediKristal domain software, not medical certification.",
-      "audit_slug": "MediKristal-LevelUpDiag-",
-      "audit_app_url": "https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/?lang=en&app=MediKristal-LevelUpDiag-#apps",
-      "legacy_reference": true
     },
     {
       "id": "repo:Rejean-McCormick/Mediatheque",
@@ -1314,18 +1289,6 @@
       "target": "https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/?lang=en&app=LevelUpDiag_SemantiK-Architect#apps",
       "kind": "external_public",
       "entity_id": "repo:Rejean-McCormick/LevelUpDiag_SemantiK-Architect"
-    },
-    {
-      "path": "/go/repo/medikristal",
-      "target": "https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/?lang=en&app=MediKristal#apps",
-      "kind": "external_public",
-      "entity_id": "repo:Rejean-McCormick/MediKristal"
-    },
-    {
-      "path": "/go/repo/medikristal-levelupdiag-",
-      "target": "https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/?lang=en&app=MediKristal-LevelUpDiag-#apps",
-      "kind": "external_public",
-      "entity_id": "repo:Rejean-McCormick/MediKristal-LevelUpDiag-"
     },
     {
       "path": "/go/repo/mediatheque",

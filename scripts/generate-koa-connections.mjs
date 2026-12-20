@@ -12,7 +12,7 @@ const chains = source.entities.chains;
 const paths = source.entities.focus_paths;
 const crosswalks = source.relations.editorial_crosswalk_proposals;
 const aliases = source.aliases_proposed;
-if (repositories.length !== 53 || chains.length !== 24 || paths.length !== 4) {
+if (repositories.length !== 51 || chains.length !== 24 || paths.length !== 4) {
   throw new Error("Unexpected source counts; review changes before release");
 }
 const chainIds = new Set(chains.map(c => c.id));
@@ -42,7 +42,7 @@ const publicRegistry = {
   source_snapshots: source.source_snapshots,
   repositories: repositories.map(r => ({
     ...pick(r, ["id","repository","name","admission","in_target_design","in_audit_reference_inventory","target_family","target_role","audit_slug","audit_app_url"]),
-    legacy_reference: ["Rejean-McCormick/MediKristal","Rejean-McCormick/MediKristal-LevelUpDiag-"].includes(r.repository),
+    legacy_reference: false,
   })),
   chains: chains.map(c => pick(c, ["id","title_en","outcome","status_raw","href"])),
   paths: paths.map(p => pick(p, ["id","title_en","summary_en","audit_url","spine_repositories"])),

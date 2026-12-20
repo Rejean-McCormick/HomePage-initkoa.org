@@ -8,14 +8,14 @@ const read=p=>JSON.parse(readFileSync(resolve(root,p),'utf8'));
 const d=read('public/data/koa-portfolio.v1.json'),a=read('content/final-system/public-architecture.v1.json'),pin=read('content/final-system/public-architecture.pinned-connections.v1.json'),shared=read('data/koa-connections.registry.json');
 assert.equal(d.format,'koa.public-portfolio.v1');
 assert.equal(d.classification,'editorial_public_navigation_not_deployment_evidence');
-assert.equal(d.entries.length,105);assert.equal(new Set(d.entries.map(x=>x.id)).size,105);
+assert.equal(d.entries.length,103);assert.equal(new Set(d.entries.map(x=>x.id)).size,103);
 const counts=Object.fromEntries(['core','companion','adjacent','initiative','historical'].map(k=>[k,d.entries.filter(e=>e.scope===k).length]));
-assert.deepEqual(counts,{core:55,companion:3,adjacent:16,initiative:28,historical:3});
+assert.deepEqual(counts,{core:54,companion:3,adjacent:15,initiative:28,historical:3});
 assert.deepEqual(d.entries.filter(x=>x.scope==='core').map(x=>'Rejean-McCormick/'+x.id).sort(),a.repositories.map(x=>x.repository).sort());
 const b=Buffer.from(readFileSync(resolve(root,'content/final-system/public-architecture.v1.json'),'utf8').replace(/\r\n/g,'\n'),'utf8');
 const sha=createHash('sha1').update('blob '+b.length+'\0').update(b).digest('hex');
 assert.equal(sha,d.architecture_blob_sha);assert.equal(d.architecture_as_of,a.as_of);
-assert.equal(pin.scope.repository_count,53);assert.equal(pin.source_sha256,shared.source_snapshots.site.source_sha256);
+assert.equal(pin.scope.repository_count,51);assert.equal(pin.source_sha256,shared.source_snapshots.site.source_sha256);
 const groups=new Set(d.groups.map(g=>g.id));
 for(const e of d.entries){
  assert.deepEqual(Object.keys(e).sort(),['description','group','id','repository','scope','site']);
@@ -27,4 +27,4 @@ for(const e of d.entries){
 }
 for(const key of ['local_root','git_head','snapshot_member','credentials','password','private_evidence']) assert.ok(!JSON.stringify(d).includes('"'+key+'"'));
 assert.ok(!JSON.stringify(d).includes('C:\\mycode\\'));
-console.log('PASS 105 public atlas entries / 55 current C0 roles / 3 companions; exact C0 public blob; frozen 53-role directory pin retained.');
+console.log('PASS 103 public atlas entries / 54 current C0 roles / 3 companions; local editorial C0 blob; 51-role filtered reference.');

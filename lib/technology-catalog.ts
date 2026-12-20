@@ -76,7 +76,7 @@ export const TECHNOLOGY_CATALOG: TechnologyEntry[] = [
   { name: 'Kontainer', category: 'knowledge', kind: 'Tool', description: 'Portable, verifiable containers with encryption options for Kristal files.', repository: GH + 'Kontainer' },
   { name: 'KristalDiag', category: 'knowledge', kind: 'Tool', description: 'Independent conformance checks for Kristal artifacts and lifecycle steps.', repository: GH + 'KristalDiag' },
   { name: 'Klinik', category: 'knowledge', kind: 'Research', description: 'Clinical reasoning engineering prototype with cumulative hypothesis pruning; not clinically validated or authorized for patient care.', repository: GH + 'Klinik' },
-  { name: 'MediKristal (historical reference)', category: 'knowledge', kind: 'Research', description: 'Independent medical engineering predecessor and related work; distinct from Klinik and not clinical validation.', repository: GH + 'MediKristal' },
+  { name: 'Pathos', category: 'knowledge', kind: 'System', description: 'Medical knowledge and evidence reference; separate from private clinical reasoning and clinical authorization.' },
   { name: 'LattiK', category: 'knowledge', kind: 'Research', description: 'Proposed recursive and multilevel maps of knowledge; derived navigation, not canonical knowledge.', repository: GH + 'LattiK' },
 
   // Pédagogie et transmission : contenu, orchestration et validation sont distincts.

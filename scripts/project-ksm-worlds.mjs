@@ -14,7 +14,7 @@ const localized=v=>v&&typeof v.en==="string"&&typeof v.fr==="string"&&v.en.lengt
 export function projectKSM(root,registry){
   const bytes=fs.readFileSync(path.join(root,"data/ksm-scenario-alignment.v1.json"));
   const a=JSON.parse(bytes), c=read(root,"data/ksm-world-crosswalk.v1.json");
-  // The shared Mosaic/Audit directory retains the exact pre-existing architecture pin.
+  // The shared Mosaic/Audit directory uses the editorially filtered projection of the pre-existing architecture pin.
   const arch=read(root,"content/final-system/public-architecture.pinned-connections.v1.json");
   const fb=fs.readFileSync(path.join(root,"data/ksm-audit-focus.v1.json")), f=JSON.parse(fb);
   need(c.focus_reference_sha256===hash(fb)&&["owner_repository","owner_commit","source_sha256"].every(k=>f[k]===a.architecture[k]),"focus reference hash/pin");
@@ -32,7 +32,7 @@ export function projectKSM(root,registry){
   const worlds=new Map(a.worlds.map(w=>[w.world_key,w])), rows=new Map(c.worlds.map(w=>[w.world_key,w]));
   need(a.worlds.length===13&&c.worlds.length===13&&worlds.size===13&&rows.size===13&&[...worlds.keys()].every(k=>rows.has(k)),"World perimeter");
   // Current scenario references may point to the verified public atlas without
-  // promoting them into the frozen 53-role graph or claiming audit admission.
+  // promoting them into the filtered 51-role graph or claiming audit admission.
   const portfolio=read(root,"public/data/koa-portfolio.v1.json");
   const klinik=portfolio.entries.find(e=>e.id==="Klinik"&&e.scope==="core"&&e.repository==="https://github.com/Rejean-McCormick/Klinik");
   need(klinik,"current Klinik reference missing from the public atlas");
