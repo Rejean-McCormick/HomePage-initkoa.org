@@ -81,16 +81,17 @@ export default function Header() {
         }
       }}>
         <div className="koa-header-inner">
-          <SiteLink href={fr?"/fr":"/"} className="koa-brand" aria-label={fr?"L’initiative kOA — accueil":"The kOA Initiative — home"}>
-            <span className="koa-brand-mark" aria-hidden="true">
+          <div className="koa-brand">
+            <a className="koa-brand-mark" href="http://127.0.0.1:47653/" target="_blank" rel="noopener noreferrer"
+              aria-label={fr?"Ouvrir Wormhole":"Open Wormhole"} title={fr?"Ouvrir Wormhole":"Open Wormhole"}>
               <img className="koa-logo koa-logo--light" src="/koa-mark.svg" alt="" width={82} height={36} />
               <img className="koa-logo koa-logo--dark" src="/koa-mark-dark.svg" alt="" width={82} height={36} />
-            </span>
-            <span className="koa-brand-copy">
+            </a>
+            <SiteLink href={fr?"/fr":"/"} className="koa-brand-copy" aria-label={fr?"L’initiative kOA — accueil":"The kOA Initiative — home"}>
               <strong>The kOA</strong>
               <small>INITIATIVE</small>
-            </span>
-          </SiteLink>
+            </SiteLink>
+          </div>
           <div className="koa-header-tools">
             <SiteLink className="koa-icon kportfolio-language" href={otherLanguageHref(pathname||"/",locale)} lang={fr?"en":"fr"} aria-label={fr?"English":"Français"}>{fr?"EN":"FR"}</SiteLink>
             <div className="koa-theme-control">
@@ -115,6 +116,9 @@ export default function Header() {
             onBlur={(event) => {
               if (!event.currentTarget.contains(event.relatedTarget)) setActive(null);
             }}>
+            <SiteLink className="koa-mobile-home" href={fr?"/fr":"/"} onClick={() => setMobileOpen(false)}>
+              {fr?"Accueil":"Home"}
+            </SiteLink>
             {navigation.map((group, index) => (
               <div className="koa-nav-group" key={group.label}>
                 <SiteLink href={group.href} data-language-note={group.fallback?true:undefined} onClick={() => { setActive(null); setMobileOpen(false); }}

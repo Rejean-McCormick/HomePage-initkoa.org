@@ -42,6 +42,10 @@ body.koa-ui { margin:0; }
 .koa-ui .site-shell :where(input:not([type=checkbox]):not([type=radio]):not([type=range]),select,textarea) { border-color:var(--koa-control-line); }
 .koa-ui .site-shell :where(.rounded-xl,.rounded-2xl) { border-radius:var(--koa-radius-panel); }
 @media(max-width:52rem) { .koa-ui .koa-home-intro { grid-template-columns:minmax(0,1fr); } }
+.koa-ui .koa-nav .koa-mobile-home { display:none; }
+@media(max-width:28rem) {
+  .koa-ui .koa-nav .koa-mobile-home { display:block; padding:.75rem 1rem; }
+}
 @media(max-width:28rem) { .koa-ui .koa-header-inner { gap:var(--koa-space1); padding-inline:var(--koa-space2); } .koa-ui .koa-brand-copy { display:none; } .koa-ui .koa-theme-control { padding-inline:var(--koa-space1); } }
 @media(prefers-reduced-motion:reduce) { .koa-ui .site-shell :is(a,button,input,select,textarea) { transition:none; } }
 
