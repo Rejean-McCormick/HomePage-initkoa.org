@@ -17,7 +17,7 @@ export default function Evidence() {
       <p>Go directly to the public ecosystem cartography, engineering audit, diagnostic tools and technical documentation.</p>
       <ul>
         <li><SiteLink href="https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/#cartographie">Ecosystem cartography</SiteLink> — Explore systems and their relationships.</li>
-        <li><SiteLink href="https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem-GitHub-Audit/wiki">Engineering audit wiki</SiteLink> — Consult audit documentation and evidence records.</li>
+        <li><SiteLink href="https://github.com/Rejean-McCormick/kOA-Audit/wiki">Engineering audit wiki</SiteLink> — Consult audit documentation and evidence records.</li>
         <li><SiteLink href="https://github.com/Rejean-McCormick/kOADiag">kOADiag</SiteLink> — Access the diagnostic tools repository.</li>
         <li><SiteLink href="https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem/wiki">kOA Digital Ecosystem wiki</SiteLink> — Consult technical and architectural documentation.</li>
       </ul>
