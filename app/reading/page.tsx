@@ -1,3 +1,4 @@
+import Link from "next/link";
 // app/reading/page.tsx
 
 import type { Metadata } from "next";
@@ -32,7 +33,7 @@ type ReadingSearchParams = {
 };
 
 type ReadingPageProps = {
-  searchParams?: ReadingSearchParams;
+  searchParams?: Promise<ReadingSearchParams>;
 };
 
 function getParam(value: string | string[] | undefined): string | undefined {
@@ -84,8 +85,9 @@ function normalizeFilterOptions(
 }
 
 export default async function ReadingIndexPage({
-  searchParams,
+  searchParams: searchParamsPromise,
 }: ReadingPageProps) {
+  const searchParams = await searchParamsPromise;
   const query = getParam(searchParams?.q)?.trim() || "";
   const source = getParam(searchParams?.source)?.trim() || "";
   const topic = getParam(searchParams?.topic)?.trim() || "";
@@ -149,12 +151,12 @@ export default async function ReadingIndexPage({
         </p>
 
         {hasFilters ? (
-          <a
+          <Link
             href="/reading"
             className="font-medium text-[#1e6864] underline-offset-4 hover:underline"
           >
             Clear filters
-          </a>
+          </Link>
         ) : null}
       </div>
 

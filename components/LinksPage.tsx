@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { ArrowUpRight, Mail, Search } from "lucide-react";
 import published from "@/public/data/initkoa-links.v1.json";
 import { FacetSurface } from "@/app/design/Facet";
@@ -28,7 +29,7 @@ export function LinksPage({locale,filters}:{locale:Locale;filters?:Filters}){
     <a className="facet-destination" href={local("/connections")}><strong>{fr?"Connexions":"Connections"}</strong><span>{fr?"13 Worlds et architecture":"13 Worlds and architecture"} →</span></a>
     <a className="facet-destination" href={"/go/graph?lang="+locale}><strong>kOA Graph</strong><span>{fr?"Parcours et preuves":"Workflows and evidence"} ↗</span></a>
     <a className="facet-destination" href="/play"><strong>{fr?"Médias (EN)":"Media"}</strong><span>{fr?"Voir et écouter":"Watch and listen"} →</span></a>
-    <a className="facet-destination" href="/reading"><strong>{fr?"Bibliothèque (EN)":"Reading library"}</strong><span>{fr?"Textes et documents":"Texts and documents"} →</span></a>
+    <Link className="facet-destination" href="/reading"><strong>{fr?"Bibliothèque (EN)":"Reading library"}</strong><span>{fr?"Textes et documents":"Texts and documents"} →</span></Link>
   </nav>
   <FacetSurface className="klinks-catalogue">
    <form method="get" action={route} className="klinks-filters">

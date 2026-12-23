@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/infrastructures/kristal-farms/index.html.md
 > Route: /infrastructures/kristal-farms
 > Source: app\infrastructures\kristal-farms\page.tsx
-> Generated: 2026-12-18T18:06:17.035Z
+> Generated: 2026-12-22T19:12:35.876Z
 
 [Open the HTML page](https://initkoa.org/infrastructures/kristal-farms)
 

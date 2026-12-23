@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/platforms/konnaxion/kreative/index.html.md
 > Route: /platforms/konnaxion/kreative
 > Source: app\platforms\konnaxion\kreative\page.tsx
-> Generated: 2026-12-18T18:06:17.035Z
+> Generated: 2026-12-22T19:12:35.876Z
 
 [Open the HTML page](https://initkoa.org/platforms/konnaxion/kreative)
 

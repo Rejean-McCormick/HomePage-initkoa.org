@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/platforms/orgo/security-audit/index.html.md
 > Route: /platforms/orgo/security-audit
 > Source: app\platforms\orgo\security-audit\page.mdx
-> Generated: 2026-12-18T18:06:17.035Z
+> Generated: 2026-12-22T19:12:35.876Z
 
 [Open the HTML page](https://initkoa.org/platforms/orgo/security-audit)
 

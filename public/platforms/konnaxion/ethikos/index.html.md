@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/platforms/konnaxion/ethikos/index.html.md
 > Route: /platforms/konnaxion/ethikos
 > Source: app\platforms\konnaxion\ethikos\page.tsx
-> Generated: 2026-12-18T18:06:17.035Z
+> Generated: 2026-12-22T19:12:35.876Z
 
 [Open the HTML page](https://initkoa.org/platforms/konnaxion/ethikos)
 

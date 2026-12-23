@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/technology/kristal/distribution-and-versioning/index.html.md
 > Route: /technology/kristal/distribution-and-versioning
 > Source: app\technology\kristal\distribution-and-versioning\page.mdx
-> Generated: 2026-12-18T18:06:17.035Z
+> Generated: 2026-12-22T19:12:35.876Z
 
 [Open the HTML page](https://initkoa.org/technology/kristal/distribution-and-versioning)
 

@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/technology/ame-artificielle/faq/index.html.md
 > Route: /technology/ame-artificielle/faq
 > Source: app\technology\ame-artificielle\faq\page.mdx
-> Generated: 2026-12-18T18:06:17.035Z
+> Generated: 2026-12-22T19:12:35.876Z
 
 [Open the HTML page](https://initkoa.org/technology/ame-artificielle/faq)
 

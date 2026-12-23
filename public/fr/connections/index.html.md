@@ -4,13 +4,13 @@
 > Markdown mirror: https://initkoa.org/fr/connections/index.html.md
 > Route: /fr/connections
 > Source: app\fr\connections\page.tsx
-> Generated: 2026-12-18T18:06:17.035Z
+> Generated: 2026-12-22T19:12:35.876Z
 
 [Open the HTML page](https://initkoa.org/fr/connections)
 
 Connexions de l’écosystème
 
-Explorer les 13 Worlds, les applications et les parcours de kOA Graph. Ce répertoire conserve les 51 rôles de la référence d’alignement figée. Pour les 54 rôles C0 actuels et les autres projets publics, consulte l’atlas complet des 103 projets . Les relations éditoriales ne démontrent pas un déploiement.
+Explorer les 13 Worlds, les applications et les parcours de kOA Graph. Ce répertoire présente 51 rôles sélectionnés de la référence d’alignement figée. Pour les 54 rôles C0 actuels et les autres projets publics, consulte l’atlas complet des 103 projets . Les relations éditoriales ne démontrent pas un déploiement.
 
 English · Accueil · kOA Graph ↗
 

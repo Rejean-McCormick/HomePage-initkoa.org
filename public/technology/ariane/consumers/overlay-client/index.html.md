@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/technology/ariane/consumers/overlay-client/index.html.md
 > Route: /technology/ariane/consumers/overlay-client
 > Source: app\technology\ariane\consumers\overlay-client\page.mdx
-> Generated: 2026-12-18T18:06:17.035Z
+> Generated: 2026-12-22T19:12:35.876Z
 
 [Open the HTML page](https://initkoa.org/technology/ariane/consumers/overlay-client)
 

@@ -7,13 +7,13 @@ export function generateStaticParams() {
   return finalArchitecture.chains.map((c) => ({ id: c.id }));
 }
 
-export function generateMetadata({ params }: { params: { id: string } }) {
-  const chain = getFunctionalChain(params.id);
+export async function generateMetadata({ params }: { params: Promise<{ id: string }> }) {
+  const chain = getFunctionalChain((await params).id);
   return { title: chain ? `${chain.id}: ${chain.title} — kOA Digital Ecosystem` : 'Functional chain not found — kOA Digital Ecosystem' };
 }
 
-export default function ChainDetail({ params }: { params: { id: string } }) {
-  const chain = getFunctionalChain(params.id);
+export default async function ChainDetail({ params }: { params: Promise<{ id: string }> }) {
+  const chain = getFunctionalChain((await params).id);
   if (!chain) notFound();
   const sourcePath = chain.source_path.replace(/^docs\/target\//, "final-system/").replace(/\.md$/, "/");
   const documentationUrl = `https://docs.initkoa.org/${sourcePath}`;

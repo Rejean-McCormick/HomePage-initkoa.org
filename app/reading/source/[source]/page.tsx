@@ -27,15 +27,15 @@ const VALID_SOURCES: DocumentSource[] = [
 type SearchParamsValue = string | string[] | undefined;
 
 type ReadingSourcePageProps = {
-  params: {
+  params: Promise<{
     source: string;
-  };
-  searchParams?: {
+  }>;
+  searchParams?: Promise<{
     q?: SearchParamsValue;
     topic?: SearchParamsValue;
     language?: SearchParamsValue;
     page?: SearchParamsValue;
-  };
+  }>;
 };
 
 function getParam(value: SearchParamsValue): string | undefined {
@@ -83,7 +83,7 @@ function parsePage(value: SearchParamsValue) {
 export async function generateMetadata({
   params,
 }: ReadingSourcePageProps): Promise<Metadata> {
-  const source = normalizeSourceParam(params.source);
+  const source = normalizeSourceParam((await params).source);
 
   if (!isValidSource(source)) {
     return {
@@ -102,9 +102,10 @@ export async function generateMetadata({
 
 export default async function ReadingSourcePage({
   params,
-  searchParams,
+  searchParams: searchParamsPromise,
 }: ReadingSourcePageProps) {
-  const source = normalizeSourceParam(params.source);
+  const searchParams = await searchParamsPromise;
+  const source = normalizeSourceParam((await params).source);
 
   if (!isValidSource(source)) {
     notFound();

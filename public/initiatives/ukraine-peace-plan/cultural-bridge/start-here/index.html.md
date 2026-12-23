@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/initiatives/ukraine-peace-plan/cultural-bridge/start-here/index.html.md
 > Route: /initiatives/ukraine-peace-plan/cultural-bridge/start-here
 > Source: app\initiatives\ukraine-peace-plan\cultural-bridge\start-here\page.mdx
-> Generated: 2026-12-18T18:06:17.035Z
+> Generated: 2026-12-22T19:12:35.876Z
 
 [Open the HTML page](https://initkoa.org/initiatives/ukraine-peace-plan/cultural-bridge/start-here)
 

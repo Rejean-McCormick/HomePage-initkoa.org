@@ -10,8 +10,8 @@ const allowedHosts = new Set([
 const destinations = new Map(registry.aliases.map((entry) => [entry.path, entry.target]));
 
 // Resolved exclusively against a versioned local allowlist: never redirect to a user-provided URL.
-export function GET(request: NextRequest, { params }: { params: { slug: string[] } }) {
-  const key = `/go/${(params.slug || []).join("/")}`;
+export async function GET(request: NextRequest, { params }: { params: Promise<{ slug: string[] }> }) {
+  const key = `/go/${((await params).slug || []).join("/")}`;
   const lang = request.nextUrl.searchParams.get("lang") === "fr" ? "fr" : "en";
   const worldAlias = registry.worlds.find(w => key === "/go/world/" + w.world_key);
   const destination = worldAlias ? worldAlias.mosaic_url[lang] : destinations.get(key);

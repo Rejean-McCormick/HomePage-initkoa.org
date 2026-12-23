@@ -12,9 +12,9 @@ import { renderMarkdownToHtml, normalizeMarkdown } from "@/lib/reading/markdown"
 import { extractTocFromMarkdown } from "@/lib/reading/toc";
 
 type ReadingDocumentPageProps = {
-params: {
+params: Promise<{
 slug: string;
-};
+}>;
 };
 
 type ExtractedTocItem = ReturnType<typeof extractTocFromMarkdown>[number];
@@ -37,7 +37,7 @@ export const revalidate = 3600;
 export async function generateMetadata({
 params,
 }: ReadingDocumentPageProps): Promise<Metadata> {
-const document = await getPublishedReadingDocumentBySlug(params.slug);
+const document = await getPublishedReadingDocumentBySlug((await params).slug);
 
 if (!document) {
 return {
@@ -73,7 +73,7 @@ canonical: document.canonicalUrl,
 export default async function ReadingDocumentPage({
 params,
 }: ReadingDocumentPageProps) {
-const document = await getPublishedReadingDocumentBySlug(params.slug);
+const document = await getPublishedReadingDocumentBySlug((await params).slug);
 
 if (!document) {
 notFound();

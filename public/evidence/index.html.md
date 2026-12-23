@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/evidence/index.html.md
 > Route: /evidence
 > Source: app\evidence\page.tsx
-> Generated: 2026-12-18T18:06:17.035Z
+> Generated: 2026-12-22T19:12:35.876Z
 
 [Open the HTML page](https://initkoa.org/evidence)
 
@@ -67,7 +67,7 @@ Browse the reading library and its sources .
 External links
 
 - [Ecosystem cartography](https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/#cartographie)
-- [Engineering audit wiki](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem-GitHub-Audit/wiki)
+- [Engineering audit wiki](https://github.com/Rejean-McCormick/kOA-Audit/wiki)
 - [kOADiag](https://github.com/Rejean-McCormick/kOADiag)
 - [kOA Digital Ecosystem wiki](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem/wiki)
 - [Explore scenario examples](https://koaliscenariomosaic.netlify.app/)

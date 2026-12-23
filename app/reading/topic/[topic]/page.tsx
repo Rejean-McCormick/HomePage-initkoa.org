@@ -13,15 +13,15 @@ import {
 const PAGE_SIZE = 20;
 
 type TopicPageProps = {
-  params: {
+  params: Promise<{
     topic: string;
-  };
-  searchParams?: {
+  }>;
+  searchParams?: Promise<{
     q?: string;
     source?: string;
     language?: string;
     page?: string;
-  };
+  }>;
 };
 
 function normalizeTopicParam(topic: string) {
@@ -47,7 +47,7 @@ function parsePage(value?: string) {
 export async function generateMetadata({
   params,
 }: TopicPageProps): Promise<Metadata> {
-  const topic = normalizeTopicParam(params.topic);
+  const topic = normalizeTopicParam((await params).topic);
   const label = formatTopicLabel(topic);
 
   return {
@@ -59,9 +59,10 @@ export async function generateMetadata({
 
 export default async function ReadingTopicPage({
   params,
-  searchParams,
+  searchParams: searchParamsPromise,
 }: TopicPageProps) {
-  const topic = normalizeTopicParam(params.topic);
+  const searchParams = await searchParamsPromise;
+  const topic = normalizeTopicParam((await params).topic);
   const topicLabel = formatTopicLabel(topic);
 
   const query = searchParams?.q?.trim() || "";

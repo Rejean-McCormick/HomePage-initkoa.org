@@ -18,12 +18,12 @@ const ownerCopy:Record<string,string>={
   "FC-24":"Chaque propriétaire de produit / hébergeur de plateforme / diagnostics indépendants",
 };
 export function generateStaticParams(){return finalArchitecture.chains.map(c=>({id:c.id}));}
-export function generateMetadata({params}:{params:{id:string}}){
-  const chain=getFunctionalChain(params.id);
+export async function generateMetadata({params}:{params:Promise<{id:string}>}){
+  const chain=getFunctionalChain((await params).id);
   return {title:chain?chain.id+" : "+currentChainText(chain.id,"fr").title+" — kOA":"Chaîne fonctionnelle introuvable — kOA"};
 }
-export default function ChainDetailFR({params}:{params:{id:string}}){
-  const chain=getFunctionalChain(params.id);
+export default async function ChainDetailFR({params}:{params:Promise<{id:string}>}){
+  const chain=getFunctionalChain((await params).id);
   if(!chain)notFound();
   const copy=currentChainText(chain.id,"fr");
   const sourcePath=chain.source_path.replace(/^docs\/target\//,"final-system/").replace(/\.md$/,"/");

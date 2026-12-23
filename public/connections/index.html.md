@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/connections/index.html.md
 > Route: /connections
 > Source: app\connections\page.tsx
-> Generated: 2026-12-18T18:06:17.035Z
+> Generated: 2026-12-22T19:12:35.876Z
 
 [Open the HTML page](https://initkoa.org/connections)
 
@@ -16,7 +16,7 @@ Français
 
 One directory to move between the Digital Ecosystem’s target architecture and the public audit’s dated application records. Search by World, system, functional chain or journey, including documented exchanges with related projects.
 
-The directory retains the 51 roles from the dated Mosaic/Graph reference. The updated atlas of 103 public projects includes the current 54 C0 roles.
+The directory presents 51 selected roles from the dated Mosaic/Graph reference. The updated atlas of 103 public projects includes the current 54 C0 roles.
 
 How to read this directory: a navigation connection is not evidence of a running integration. Target designs, reference inventories, proposed editorial mappings, and tested observations keep their original status.
 
@@ -29,7 +29,7 @@ Public navigation registry (JSON)
 ## Shared navigation registry (snapshot only)
 This is navigation, not verification of running integration or repository qualification.
 Structured JSON: https://initkoa.org/data/koa-connections.json
-53 repositories in target design; 49 in audit reference inventory; 24 target chains; 14 proposed editorial mappings.
+51 repositories in target design; 47 in audit reference inventory; 24 target chains; 14 proposed editorial mappings.
 ### Current synthetic Worlds
 - [The adaptive roadworks site](https://initkoa.org/go/world/ksm-roadworks?lang=en) / [Le chantier routier adaptatif](https://initkoa.org/go/world/ksm-roadworks?lang=fr) — Coordinate work around field constraints. — Koali-Scenario-Mosaic, Konnaxion, Interaction-Kernel, Orgo, Konnaxion-Worlds, Orgo-Worlds, Kristal-Framework (scenario context; not deployment evidence)
 - [Primary school — everyone can participate](https://initkoa.org/go/world/ksm-ekole?lang=en) / [École primaire — une enfance sans exclusion](https://initkoa.org/go/world/ksm-ekole?lang=fr) — Adapt primary learning and make participation accessible. — Koali-Scenario-Mosaic, Konnaxion, Interaction-Kernel, Orgo, Konnaxion-Worlds, Orgo-Worlds, Kristal-Framework, Ekole, Akor (scenario context; not deployment evidence)

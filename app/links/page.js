@@ -4,6 +4,6 @@ export const metadata = {
   description: "Official profiles, channels, publications and reference links of the kOA Initiative.",
   alternates: {canonical: "/links", languages: {en: "/links", fr: "/fr/links"}}
 };
-export default function Page({searchParams}) {
-  return <LinksPage locale="en" filters={searchParams}/>;
+export default async function Page({searchParams}) {
+  return <LinksPage locale="en" filters={await searchParams}/>;
 }

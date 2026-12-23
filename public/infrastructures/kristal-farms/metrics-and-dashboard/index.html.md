@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/infrastructures/kristal-farms/metrics-and-dashboard/index.html.md
 > Route: /infrastructures/kristal-farms/metrics-and-dashboard
 > Source: app\infrastructures\kristal-farms\metrics-and-dashboard\page.mdx
-> Generated: 2026-12-18T18:06:17.035Z
+> Generated: 2026-12-22T19:12:35.876Z
 
 [Open the HTML page](https://initkoa.org/infrastructures/kristal-farms/metrics-and-dashboard)
 
