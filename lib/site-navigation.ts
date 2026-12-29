@@ -21,6 +21,8 @@ export const capabilities = [
 
 export const navigation = [
   { label: "Explore", href: "/#capabilities", links: [
+    { label: "The kOA Multiplier", href: "/impact", keywords: "human potential collective capacity cumulative civilizational impact multiplier recognition coordination expertise adoption learning governance multilingual local-first potentiel humain capacité collective civilisation expertise" },
+    { label: "Explore by question", href: "/topics", keywords: "questions themes topics research governance knowledge languages resilience" },
     { label: "Four capabilities", href: "/#capabilities", keywords: "knowledge learn create decide work capacity" },
     { label: "AI independence and offline operation", href: "/#autonomy", keywords: "no AI optional local-first offline autonomy" },
     { label: "Applications and contexts", href: "/#applications", keywords: "organizations institutions communities research education" },

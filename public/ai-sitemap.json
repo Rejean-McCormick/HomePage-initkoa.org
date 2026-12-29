@@ -10,11 +10,11 @@
   },
   {
     "route": "/about",
-    "title": "/about",
+    "title": "Réjean McCormick",
     "url": "https://initkoa.org/about",
     "markdown_url": "https://initkoa.org/about/index.html.md",
     "markdown_path": "/about/index.html.md",
-    "summary": "Réjean McCormick Socio-technical architect building civic utilities : shared infrastructure that helps people learn, coordinate, and govern together—without depending on fragile pl…",
+    "summary": "Réjean McCormick Socio-technical architect, independent researcher and creator. My work explores how people and institutions can build lasting collective capacity without giving up…",
     "source": "app\\about\\page.js"
   },
   {
@@ -46,12 +46,228 @@
   },
   {
     "route": "/ecosystem/functional-chains",
-    "title": "/ecosystem/functional-chains",
+    "title": "24 functional chains — kOA Digital Ecosystem target system",
     "url": "https://initkoa.org/ecosystem/functional-chains",
     "markdown_url": "https://initkoa.org/ecosystem/functional-chains/index.html.md",
     "markdown_path": "/ecosystem/functional-chains/index.html.md",
-    "summary": "← Final-system overview Functional chains Français Each chain describes an independent capability, its owner and its intended result. The chains compose only through explicitly ado…",
-    "source": "app\\ecosystem\\functional-chains\\page.tsx"
+    "summary": "Each chain describes an independent capability, its owner and its intended result. The chains compose only through explicitly adopted and tested contracts. Target design as of: 202…",
+    "source": "content/final-system/public-architecture.v1.json"
+  },
+  {
+    "route": "/ecosystem/functional-chains/FC-01",
+    "title": "FC-01 — Bounded research and noncanonical acquisition",
+    "url": "https://initkoa.org/ecosystem/functional-chains/FC-01",
+    "markdown_url": "https://initkoa.org/ecosystem/functional-chains/FC-01/index.html.md",
+    "markdown_path": "/ecosystem/functional-chains/FC-01/index.html.md",
+    "summary": "[All functional chains](https://initkoa.org/ecosystem/functional-chains) [Français](https://initkoa.org/fr/ecosystem/functional-chains/FC-01) Target design as of: 2026-12-03. Targe…",
+    "source": "content/final-system/public-architecture.v1.json"
+  },
+  {
+    "route": "/ecosystem/functional-chains/FC-02",
+    "title": "FC-02 — Durable source, snapshot and representation custody",
+    "url": "https://initkoa.org/ecosystem/functional-chains/FC-02",
+    "markdown_url": "https://initkoa.org/ecosystem/functional-chains/FC-02/index.html.md",
+    "markdown_path": "/ecosystem/functional-chains/FC-02/index.html.md",
+    "summary": "[All functional chains](https://initkoa.org/ecosystem/functional-chains) [Français](https://initkoa.org/fr/ecosystem/functional-chains/FC-02) Target design as of: 2026-12-03. Targe…",
+    "source": "content/final-system/public-architecture.v1.json"
+  },
+  {
+    "route": "/ecosystem/functional-chains/FC-03",
+    "title": "FC-03 — Mapping, reviewed external alignment and lexicon",
+    "url": "https://initkoa.org/ecosystem/functional-chains/FC-03",
+    "markdown_url": "https://initkoa.org/ecosystem/functional-chains/FC-03/index.html.md",
+    "markdown_path": "/ecosystem/functional-chains/FC-03/index.html.md",
+    "summary": "[All functional chains](https://initkoa.org/ecosystem/functional-chains) [Français](https://initkoa.org/fr/ecosystem/functional-chains/FC-03) Target design as of: 2026-12-03. Targe…",
+    "source": "content/final-system/public-architecture.v1.json"
+  },
+  {
+    "route": "/ecosystem/functional-chains/FC-04",
+    "title": "FC-04 — Canonical Kristal authoring and conformance",
+    "url": "https://initkoa.org/ecosystem/functional-chains/FC-04",
+    "markdown_url": "https://initkoa.org/ecosystem/functional-chains/FC-04/index.html.md",
+    "markdown_path": "/ecosystem/functional-chains/FC-04/index.html.md",
+    "summary": "[All functional chains](https://initkoa.org/ecosystem/functional-chains) [Français](https://initkoa.org/fr/ecosystem/functional-chains/FC-04) Target design as of: 2026-12-03. Targe…",
+    "source": "content/final-system/public-architecture.v1.json"
+  },
+  {
+    "route": "/ecosystem/functional-chains/FC-05",
+    "title": "FC-05 — Independent qualification and immutable knowledge publication",
+    "url": "https://initkoa.org/ecosystem/functional-chains/FC-05",
+    "markdown_url": "https://initkoa.org/ecosystem/functional-chains/FC-05/index.html.md",
+    "markdown_path": "/ecosystem/functional-chains/FC-05/index.html.md",
+    "summary": "[All functional chains](https://initkoa.org/ecosystem/functional-chains) [Français](https://initkoa.org/fr/ecosystem/functional-chains/FC-05) Target design as of: 2026-12-03. Targe…",
+    "source": "content/final-system/public-architecture.v1.json"
+  },
+  {
+    "route": "/ecosystem/functional-chains/FC-06",
+    "title": "FC-06 — Read-only knowledge consumers and context views",
+    "url": "https://initkoa.org/ecosystem/functional-chains/FC-06",
+    "markdown_url": "https://initkoa.org/ecosystem/functional-chains/FC-06/index.html.md",
+    "markdown_path": "/ecosystem/functional-chains/FC-06/index.html.md",
+    "summary": "[All functional chains](https://initkoa.org/ecosystem/functional-chains) [Français](https://initkoa.org/fr/ecosystem/functional-chains/FC-06) Target design as of: 2026-12-03. Targe…",
+    "source": "content/final-system/public-architecture.v1.json"
+  },
+  {
+    "route": "/ecosystem/functional-chains/FC-07",
+    "title": "FC-07 — Civic participation and finalized decisions",
+    "url": "https://initkoa.org/ecosystem/functional-chains/FC-07",
+    "markdown_url": "https://initkoa.org/ecosystem/functional-chains/FC-07/index.html.md",
+    "markdown_path": "/ecosystem/functional-chains/FC-07/index.html.md",
+    "summary": "[All functional chains](https://initkoa.org/ecosystem/functional-chains) [Français](https://initkoa.org/fr/ecosystem/functional-chains/FC-07) Target design as of: 2026-12-03. Targe…",
+    "source": "content/final-system/public-architecture.v1.json"
+  },
+  {
+    "route": "/ecosystem/functional-chains/FC-08",
+    "title": "FC-08 — Durable operational execution and accountability",
+    "url": "https://initkoa.org/ecosystem/functional-chains/FC-08",
+    "markdown_url": "https://initkoa.org/ecosystem/functional-chains/FC-08/index.html.md",
+    "markdown_path": "/ecosystem/functional-chains/FC-08/index.html.md",
+    "summary": "[All functional chains](https://initkoa.org/ecosystem/functional-chains) [Français](https://initkoa.org/fr/ecosystem/functional-chains/FC-08) Target design as of: 2026-12-03. Targe…",
+    "source": "content/final-system/public-architecture.v1.json"
+  },
+  {
+    "route": "/ecosystem/functional-chains/FC-09",
+    "title": "FC-09 — World and Universe context releases",
+    "url": "https://initkoa.org/ecosystem/functional-chains/FC-09",
+    "markdown_url": "https://initkoa.org/ecosystem/functional-chains/FC-09/index.html.md",
+    "markdown_path": "/ecosystem/functional-chains/FC-09/index.html.md",
+    "summary": "[All functional chains](https://initkoa.org/ecosystem/functional-chains) [Français](https://initkoa.org/fr/ecosystem/functional-chains/FC-09) Target design as of: 2026-12-03. Targe…",
+    "source": "content/final-system/public-architecture.v1.json"
+  },
+  {
+    "route": "/ecosystem/functional-chains/FC-10",
+    "title": "FC-10 — Pedagogical situations, plans and supervised missions",
+    "url": "https://initkoa.org/ecosystem/functional-chains/FC-10",
+    "markdown_url": "https://initkoa.org/ecosystem/functional-chains/FC-10/index.html.md",
+    "markdown_path": "/ecosystem/functional-chains/FC-10/index.html.md",
+    "summary": "[All functional chains](https://initkoa.org/ecosystem/functional-chains) [Français](https://initkoa.org/fr/ecosystem/functional-chains/FC-10) Target design as of: 2026-12-03. Targe…",
+    "source": "content/final-system/public-architecture.v1.json"
+  },
+  {
+    "route": "/ecosystem/functional-chains/FC-11",
+    "title": "FC-11 — Neutral education engine and institutional projections",
+    "url": "https://initkoa.org/ecosystem/functional-chains/FC-11",
+    "markdown_url": "https://initkoa.org/ecosystem/functional-chains/FC-11/index.html.md",
+    "markdown_path": "/ecosystem/functional-chains/FC-11/index.html.md",
+    "summary": "[All functional chains](https://initkoa.org/ecosystem/functional-chains) [Français](https://initkoa.org/fr/ecosystem/functional-chains/FC-11) Target design as of: 2026-12-03. Targe…",
+    "source": "content/final-system/public-architecture.v1.json"
+  },
+  {
+    "route": "/ecosystem/functional-chains/FC-12",
+    "title": "FC-12 — Faithful multilingual realization and grammar runtime",
+    "url": "https://initkoa.org/ecosystem/functional-chains/FC-12",
+    "markdown_url": "https://initkoa.org/ecosystem/functional-chains/FC-12/index.html.md",
+    "markdown_path": "/ecosystem/functional-chains/FC-12/index.html.md",
+    "summary": "[All functional chains](https://initkoa.org/ecosystem/functional-chains) [Français](https://initkoa.org/fr/ecosystem/functional-chains/FC-12) Target design as of: 2026-12-03. Targe…",
+    "source": "content/final-system/public-architecture.v1.json"
+  },
+  {
+    "route": "/ecosystem/functional-chains/FC-13",
+    "title": "FC-13 — Editorial documents and reviewed multilingual publication",
+    "url": "https://initkoa.org/ecosystem/functional-chains/FC-13",
+    "markdown_url": "https://initkoa.org/ecosystem/functional-chains/FC-13/index.html.md",
+    "markdown_path": "/ecosystem/functional-chains/FC-13/index.html.md",
+    "summary": "[All functional chains](https://initkoa.org/ecosystem/functional-chains) [Français](https://initkoa.org/fr/ecosystem/functional-chains/FC-13) Target design as of: 2026-12-03. Targe…",
+    "source": "content/final-system/public-architecture.v1.json"
+  },
+  {
+    "route": "/ecosystem/functional-chains/FC-14",
+    "title": "FC-14 — Scoped identity, policy and actual enforcement",
+    "url": "https://initkoa.org/ecosystem/functional-chains/FC-14",
+    "markdown_url": "https://initkoa.org/ecosystem/functional-chains/FC-14/index.html.md",
+    "markdown_path": "/ecosystem/functional-chains/FC-14/index.html.md",
+    "summary": "[All functional chains](https://initkoa.org/ecosystem/functional-chains) [Français](https://initkoa.org/fr/ecosystem/functional-chains/FC-14) Target design as of: 2026-12-03. Targe…",
+    "source": "content/final-system/public-architecture.v1.json"
+  },
+  {
+    "route": "/ecosystem/functional-chains/FC-15",
+    "title": "FC-15 — Bounded agentic planning and approved owner effects",
+    "url": "https://initkoa.org/ecosystem/functional-chains/FC-15",
+    "markdown_url": "https://initkoa.org/ecosystem/functional-chains/FC-15/index.html.md",
+    "markdown_path": "/ecosystem/functional-chains/FC-15/index.html.md",
+    "summary": "[All functional chains](https://initkoa.org/ecosystem/functional-chains) [Français](https://initkoa.org/fr/ecosystem/functional-chains/FC-15) Target design as of: 2026-12-03. Targe…",
+    "source": "content/final-system/public-architecture.v1.json"
+  },
+  {
+    "route": "/ecosystem/functional-chains/FC-16",
+    "title": "FC-16 — Build, runtime admission, deploy and rollback",
+    "url": "https://initkoa.org/ecosystem/functional-chains/FC-16",
+    "markdown_url": "https://initkoa.org/ecosystem/functional-chains/FC-16/index.html.md",
+    "markdown_path": "/ecosystem/functional-chains/FC-16/index.html.md",
+    "summary": "[All functional chains](https://initkoa.org/ecosystem/functional-chains) [Français](https://initkoa.org/fr/ecosystem/functional-chains/FC-16) Target design as of: 2026-12-03. Targe…",
+    "source": "content/final-system/public-architecture.v1.json"
+  },
+  {
+    "route": "/ecosystem/functional-chains/FC-17",
+    "title": "FC-17 — Optional Koali Space app navigation",
+    "url": "https://initkoa.org/ecosystem/functional-chains/FC-17",
+    "markdown_url": "https://initkoa.org/ecosystem/functional-chains/FC-17/index.html.md",
+    "markdown_path": "/ecosystem/functional-chains/FC-17/index.html.md",
+    "summary": "[All functional chains](https://initkoa.org/ecosystem/functional-chains) [Français](https://initkoa.org/fr/ecosystem/functional-chains/FC-17) Target design as of: 2026-12-03. Targe…",
+    "source": "content/final-system/public-architecture.v1.json"
+  },
+  {
+    "route": "/ecosystem/functional-chains/FC-18",
+    "title": "FC-18 — Independent diagnostics and time-scoped evidence",
+    "url": "https://initkoa.org/ecosystem/functional-chains/FC-18",
+    "markdown_url": "https://initkoa.org/ecosystem/functional-chains/FC-18/index.html.md",
+    "markdown_path": "/ecosystem/functional-chains/FC-18/index.html.md",
+    "summary": "[All functional chains](https://initkoa.org/ecosystem/functional-chains) [Français](https://initkoa.org/fr/ecosystem/functional-chains/FC-18) Target design as of: 2026-12-03. Targe…",
+    "source": "content/final-system/public-architecture.v1.json"
+  },
+  {
+    "route": "/ecosystem/functional-chains/FC-19",
+    "title": "FC-19 — Portable integrity packages and static reading",
+    "url": "https://initkoa.org/ecosystem/functional-chains/FC-19",
+    "markdown_url": "https://initkoa.org/ecosystem/functional-chains/FC-19/index.html.md",
+    "markdown_path": "/ecosystem/functional-chains/FC-19/index.html.md",
+    "summary": "[All functional chains](https://initkoa.org/ecosystem/functional-chains) [Français](https://initkoa.org/fr/ecosystem/functional-chains/FC-19) Target design as of: 2026-12-03. Targe…",
+    "source": "content/final-system/public-architecture.v1.json"
+  },
+  {
+    "route": "/ecosystem/functional-chains/FC-20",
+    "title": "FC-20 — Medical knowledge under separate safety governance",
+    "url": "https://initkoa.org/ecosystem/functional-chains/FC-20",
+    "markdown_url": "https://initkoa.org/ecosystem/functional-chains/FC-20/index.html.md",
+    "markdown_path": "/ecosystem/functional-chains/FC-20/index.html.md",
+    "summary": "[All functional chains](https://initkoa.org/ecosystem/functional-chains) [Français](https://initkoa.org/fr/ecosystem/functional-chains/FC-20) Target design as of: 2026-12-03. Targe…",
+    "source": "content/final-system/public-architecture.v1.json"
+  },
+  {
+    "route": "/ecosystem/functional-chains/FC-21",
+    "title": "FC-21 — Licensed characters, palettes and educational media",
+    "url": "https://initkoa.org/ecosystem/functional-chains/FC-21",
+    "markdown_url": "https://initkoa.org/ecosystem/functional-chains/FC-21/index.html.md",
+    "markdown_path": "/ecosystem/functional-chains/FC-21/index.html.md",
+    "summary": "[All functional chains](https://initkoa.org/ecosystem/functional-chains) [Français](https://initkoa.org/fr/ecosystem/functional-chains/FC-21) Target design as of: 2026-12-03. Targe…",
+    "source": "content/final-system/public-architecture.v1.json"
+  },
+  {
+    "route": "/ecosystem/functional-chains/FC-22",
+    "title": "FC-22 — Public discovery, docs portal and explanatory scenarios",
+    "url": "https://initkoa.org/ecosystem/functional-chains/FC-22",
+    "markdown_url": "https://initkoa.org/ecosystem/functional-chains/FC-22/index.html.md",
+    "markdown_path": "/ecosystem/functional-chains/FC-22/index.html.md",
+    "summary": "[All functional chains](https://initkoa.org/ecosystem/functional-chains) [Français](https://initkoa.org/fr/ecosystem/functional-chains/FC-22) Target design as of: 2026-12-03. Targe…",
+    "source": "content/final-system/public-architecture.v1.json"
+  },
+  {
+    "route": "/ecosystem/functional-chains/FC-23",
+    "title": "FC-23 — Typed owner-to-owner and third-party exchange",
+    "url": "https://initkoa.org/ecosystem/functional-chains/FC-23",
+    "markdown_url": "https://initkoa.org/ecosystem/functional-chains/FC-23/index.html.md",
+    "markdown_path": "/ecosystem/functional-chains/FC-23/index.html.md",
+    "summary": "[All functional chains](https://initkoa.org/ecosystem/functional-chains) [Français](https://initkoa.org/fr/ecosystem/functional-chains/FC-23) Target design as of: 2026-12-03. Targe…",
+    "source": "content/final-system/public-architecture.v1.json"
+  },
+  {
+    "route": "/ecosystem/functional-chains/FC-24",
+    "title": "FC-24 — Observability, incident containment and owner recovery",
+    "url": "https://initkoa.org/ecosystem/functional-chains/FC-24",
+    "markdown_url": "https://initkoa.org/ecosystem/functional-chains/FC-24/index.html.md",
+    "markdown_path": "/ecosystem/functional-chains/FC-24/index.html.md",
+    "summary": "[All functional chains](https://initkoa.org/ecosystem/functional-chains) [Français](https://initkoa.org/fr/ecosystem/functional-chains/FC-24) Target design as of: 2026-12-03. Targe…",
+    "source": "content/final-system/public-architecture.v1.json"
   },
   {
     "route": "/evidence",
@@ -70,6 +286,15 @@
     "markdown_path": "/fr/index.html.md",
     "summary": "L’initiative kOA La connaissance en commun. kOA Digital Ecosystem Une infrastructure sociotechnique apolitique, modulaire, multilingue et polycentrique conçue pour accroître notre…",
     "source": "app\\fr\\page.tsx"
+  },
+  {
+    "route": "/fr/about",
+    "title": "Réjean McCormick",
+    "url": "https://initkoa.org/fr/about",
+    "markdown_url": "https://initkoa.org/fr/about/index.html.md",
+    "markdown_path": "/fr/about/index.html.md",
+    "summary": "Réjean McCormick Architecte sociotechnique, chercheur indépendant et créateur. Mes travaux explorent comment les personnes et les institutions peuvent accroître durablement leur ca…",
+    "source": "app\\fr\\about\\page.js"
   },
   {
     "route": "/fr/connections",
@@ -91,12 +316,327 @@
   },
   {
     "route": "/fr/ecosystem/functional-chains",
-    "title": "/fr/ecosystem/functional-chains",
+    "title": "24 chaînes fonctionnelles — Écosystème numérique kOA",
     "url": "https://initkoa.org/fr/ecosystem/functional-chains",
     "markdown_url": "https://initkoa.org/fr/ecosystem/functional-chains/index.html.md",
     "markdown_path": "/fr/ecosystem/functional-chains/index.html.md",
-    "summary": "← Connexions de l’écosystème Chaînes fonctionnelles English Chaque chaîne décrit une capacité indépendante, ses responsables et le résultat visé. Les chaînes se composent au moyen…",
-    "source": "app\\fr\\ecosystem\\functional-chains\\page.tsx"
+    "summary": "Chaque chaîne décrit une capacité indépendante, ses responsables et le résultat visé. Les chaînes se composent au moyen de contrats explicitement adoptés et testés. Architecture ci…",
+    "source": "content/final-system/public-architecture.v1.json"
+  },
+  {
+    "route": "/fr/ecosystem/functional-chains/FC-01",
+    "title": "FC-01 — Recherche à portée définie et acquisition non canonique",
+    "url": "https://initkoa.org/fr/ecosystem/functional-chains/FC-01",
+    "markdown_url": "https://initkoa.org/fr/ecosystem/functional-chains/FC-01/index.html.md",
+    "markdown_path": "/fr/ecosystem/functional-chains/FC-01/index.html.md",
+    "summary": "[Toutes les chaînes fonctionnelles](https://initkoa.org/fr/ecosystem/functional-chains) [English](https://initkoa.org/ecosystem/functional-chains/FC-01) Architecture cible de référ…",
+    "source": "content/final-system/public-architecture.v1.json"
+  },
+  {
+    "route": "/fr/ecosystem/functional-chains/FC-02",
+    "title": "FC-02 — Conservation durable des sources, instantanés et représentations",
+    "url": "https://initkoa.org/fr/ecosystem/functional-chains/FC-02",
+    "markdown_url": "https://initkoa.org/fr/ecosystem/functional-chains/FC-02/index.html.md",
+    "markdown_path": "/fr/ecosystem/functional-chains/FC-02/index.html.md",
+    "summary": "[Toutes les chaînes fonctionnelles](https://initkoa.org/fr/ecosystem/functional-chains) [English](https://initkoa.org/ecosystem/functional-chains/FC-02) Architecture cible de référ…",
+    "source": "content/final-system/public-architecture.v1.json"
+  },
+  {
+    "route": "/fr/ecosystem/functional-chains/FC-03",
+    "title": "FC-03 — Correspondances, alignement externe révisé et lexique",
+    "url": "https://initkoa.org/fr/ecosystem/functional-chains/FC-03",
+    "markdown_url": "https://initkoa.org/fr/ecosystem/functional-chains/FC-03/index.html.md",
+    "markdown_path": "/fr/ecosystem/functional-chains/FC-03/index.html.md",
+    "summary": "[Toutes les chaînes fonctionnelles](https://initkoa.org/fr/ecosystem/functional-chains) [English](https://initkoa.org/ecosystem/functional-chains/FC-03) Architecture cible de référ…",
+    "source": "content/final-system/public-architecture.v1.json"
+  },
+  {
+    "route": "/fr/ecosystem/functional-chains/FC-04",
+    "title": "FC-04 — Création canonique de Kristals et conformité",
+    "url": "https://initkoa.org/fr/ecosystem/functional-chains/FC-04",
+    "markdown_url": "https://initkoa.org/fr/ecosystem/functional-chains/FC-04/index.html.md",
+    "markdown_path": "/fr/ecosystem/functional-chains/FC-04/index.html.md",
+    "summary": "[Toutes les chaînes fonctionnelles](https://initkoa.org/fr/ecosystem/functional-chains) [English](https://initkoa.org/ecosystem/functional-chains/FC-04) Architecture cible de référ…",
+    "source": "content/final-system/public-architecture.v1.json"
+  },
+  {
+    "route": "/fr/ecosystem/functional-chains/FC-05",
+    "title": "FC-05 — Qualification indépendante et publication immuable de connaissances",
+    "url": "https://initkoa.org/fr/ecosystem/functional-chains/FC-05",
+    "markdown_url": "https://initkoa.org/fr/ecosystem/functional-chains/FC-05/index.html.md",
+    "markdown_path": "/fr/ecosystem/functional-chains/FC-05/index.html.md",
+    "summary": "[Toutes les chaînes fonctionnelles](https://initkoa.org/fr/ecosystem/functional-chains) [English](https://initkoa.org/ecosystem/functional-chains/FC-05) Architecture cible de référ…",
+    "source": "content/final-system/public-architecture.v1.json"
+  },
+  {
+    "route": "/fr/ecosystem/functional-chains/FC-06",
+    "title": "FC-06 — Consommation en lecture seule des connaissances et vues de contexte",
+    "url": "https://initkoa.org/fr/ecosystem/functional-chains/FC-06",
+    "markdown_url": "https://initkoa.org/fr/ecosystem/functional-chains/FC-06/index.html.md",
+    "markdown_path": "/fr/ecosystem/functional-chains/FC-06/index.html.md",
+    "summary": "[Toutes les chaînes fonctionnelles](https://initkoa.org/fr/ecosystem/functional-chains) [English](https://initkoa.org/ecosystem/functional-chains/FC-06) Architecture cible de référ…",
+    "source": "content/final-system/public-architecture.v1.json"
+  },
+  {
+    "route": "/fr/ecosystem/functional-chains/FC-07",
+    "title": "FC-07 — Participation civique et décisions finalisées",
+    "url": "https://initkoa.org/fr/ecosystem/functional-chains/FC-07",
+    "markdown_url": "https://initkoa.org/fr/ecosystem/functional-chains/FC-07/index.html.md",
+    "markdown_path": "/fr/ecosystem/functional-chains/FC-07/index.html.md",
+    "summary": "[Toutes les chaînes fonctionnelles](https://initkoa.org/fr/ecosystem/functional-chains) [English](https://initkoa.org/ecosystem/functional-chains/FC-07) Architecture cible de référ…",
+    "source": "content/final-system/public-architecture.v1.json"
+  },
+  {
+    "route": "/fr/ecosystem/functional-chains/FC-08",
+    "title": "FC-08 — Exécution opérationnelle durable et reddition de comptes",
+    "url": "https://initkoa.org/fr/ecosystem/functional-chains/FC-08",
+    "markdown_url": "https://initkoa.org/fr/ecosystem/functional-chains/FC-08/index.html.md",
+    "markdown_path": "/fr/ecosystem/functional-chains/FC-08/index.html.md",
+    "summary": "[Toutes les chaînes fonctionnelles](https://initkoa.org/fr/ecosystem/functional-chains) [English](https://initkoa.org/ecosystem/functional-chains/FC-08) Architecture cible de référ…",
+    "source": "content/final-system/public-architecture.v1.json"
+  },
+  {
+    "route": "/fr/ecosystem/functional-chains/FC-09",
+    "title": "FC-09 — Versions des contextes Worlds et Universes",
+    "url": "https://initkoa.org/fr/ecosystem/functional-chains/FC-09",
+    "markdown_url": "https://initkoa.org/fr/ecosystem/functional-chains/FC-09/index.html.md",
+    "markdown_path": "/fr/ecosystem/functional-chains/FC-09/index.html.md",
+    "summary": "[Toutes les chaînes fonctionnelles](https://initkoa.org/fr/ecosystem/functional-chains) [English](https://initkoa.org/ecosystem/functional-chains/FC-09) Architecture cible de référ…",
+    "source": "content/final-system/public-architecture.v1.json"
+  },
+  {
+    "route": "/fr/ecosystem/functional-chains/FC-10",
+    "title": "FC-10 — Situations pédagogiques, plans et missions supervisées",
+    "url": "https://initkoa.org/fr/ecosystem/functional-chains/FC-10",
+    "markdown_url": "https://initkoa.org/fr/ecosystem/functional-chains/FC-10/index.html.md",
+    "markdown_path": "/fr/ecosystem/functional-chains/FC-10/index.html.md",
+    "summary": "[Toutes les chaînes fonctionnelles](https://initkoa.org/fr/ecosystem/functional-chains) [English](https://initkoa.org/ecosystem/functional-chains/FC-10) Architecture cible de référ…",
+    "source": "content/final-system/public-architecture.v1.json"
+  },
+  {
+    "route": "/fr/ecosystem/functional-chains/FC-11",
+    "title": "FC-11 — Moteur éducatif neutre et projections institutionnelles",
+    "url": "https://initkoa.org/fr/ecosystem/functional-chains/FC-11",
+    "markdown_url": "https://initkoa.org/fr/ecosystem/functional-chains/FC-11/index.html.md",
+    "markdown_path": "/fr/ecosystem/functional-chains/FC-11/index.html.md",
+    "summary": "[Toutes les chaînes fonctionnelles](https://initkoa.org/fr/ecosystem/functional-chains) [English](https://initkoa.org/ecosystem/functional-chains/FC-11) Architecture cible de référ…",
+    "source": "content/final-system/public-architecture.v1.json"
+  },
+  {
+    "route": "/fr/ecosystem/functional-chains/FC-12",
+    "title": "FC-12 — Réalisation multilingue fidèle et environnement grammatical",
+    "url": "https://initkoa.org/fr/ecosystem/functional-chains/FC-12",
+    "markdown_url": "https://initkoa.org/fr/ecosystem/functional-chains/FC-12/index.html.md",
+    "markdown_path": "/fr/ecosystem/functional-chains/FC-12/index.html.md",
+    "summary": "[Toutes les chaînes fonctionnelles](https://initkoa.org/fr/ecosystem/functional-chains) [English](https://initkoa.org/ecosystem/functional-chains/FC-12) Architecture cible de référ…",
+    "source": "content/final-system/public-architecture.v1.json"
+  },
+  {
+    "route": "/fr/ecosystem/functional-chains/FC-13",
+    "title": "FC-13 — Documents éditoriaux et publication multilingue révisée",
+    "url": "https://initkoa.org/fr/ecosystem/functional-chains/FC-13",
+    "markdown_url": "https://initkoa.org/fr/ecosystem/functional-chains/FC-13/index.html.md",
+    "markdown_path": "/fr/ecosystem/functional-chains/FC-13/index.html.md",
+    "summary": "[Toutes les chaînes fonctionnelles](https://initkoa.org/fr/ecosystem/functional-chains) [English](https://initkoa.org/ecosystem/functional-chains/FC-13) Architecture cible de référ…",
+    "source": "content/final-system/public-architecture.v1.json"
+  },
+  {
+    "route": "/fr/ecosystem/functional-chains/FC-14",
+    "title": "FC-14 — Identité à portée définie, politiques et application effective",
+    "url": "https://initkoa.org/fr/ecosystem/functional-chains/FC-14",
+    "markdown_url": "https://initkoa.org/fr/ecosystem/functional-chains/FC-14/index.html.md",
+    "markdown_path": "/fr/ecosystem/functional-chains/FC-14/index.html.md",
+    "summary": "[Toutes les chaînes fonctionnelles](https://initkoa.org/fr/ecosystem/functional-chains) [English](https://initkoa.org/ecosystem/functional-chains/FC-14) Architecture cible de référ…",
+    "source": "content/final-system/public-architecture.v1.json"
+  },
+  {
+    "route": "/fr/ecosystem/functional-chains/FC-15",
+    "title": "FC-15 — Planification d’agents encadrée et effets propriétaires approuvés",
+    "url": "https://initkoa.org/fr/ecosystem/functional-chains/FC-15",
+    "markdown_url": "https://initkoa.org/fr/ecosystem/functional-chains/FC-15/index.html.md",
+    "markdown_path": "/fr/ecosystem/functional-chains/FC-15/index.html.md",
+    "summary": "[Toutes les chaînes fonctionnelles](https://initkoa.org/fr/ecosystem/functional-chains) [English](https://initkoa.org/ecosystem/functional-chains/FC-15) Architecture cible de référ…",
+    "source": "content/final-system/public-architecture.v1.json"
+  },
+  {
+    "route": "/fr/ecosystem/functional-chains/FC-16",
+    "title": "FC-16 — Construction, admission à l’exécution, déploiement et retour arrière",
+    "url": "https://initkoa.org/fr/ecosystem/functional-chains/FC-16",
+    "markdown_url": "https://initkoa.org/fr/ecosystem/functional-chains/FC-16/index.html.md",
+    "markdown_path": "/fr/ecosystem/functional-chains/FC-16/index.html.md",
+    "summary": "[Toutes les chaînes fonctionnelles](https://initkoa.org/fr/ecosystem/functional-chains) [English](https://initkoa.org/ecosystem/functional-chains/FC-16) Architecture cible de référ…",
+    "source": "content/final-system/public-architecture.v1.json"
+  },
+  {
+    "route": "/fr/ecosystem/functional-chains/FC-17",
+    "title": "FC-17 — Navigation facultative des applications dans Koali Spaces",
+    "url": "https://initkoa.org/fr/ecosystem/functional-chains/FC-17",
+    "markdown_url": "https://initkoa.org/fr/ecosystem/functional-chains/FC-17/index.html.md",
+    "markdown_path": "/fr/ecosystem/functional-chains/FC-17/index.html.md",
+    "summary": "[Toutes les chaînes fonctionnelles](https://initkoa.org/fr/ecosystem/functional-chains) [English](https://initkoa.org/ecosystem/functional-chains/FC-17) Architecture cible de référ…",
+    "source": "content/final-system/public-architecture.v1.json"
+  },
+  {
+    "route": "/fr/ecosystem/functional-chains/FC-18",
+    "title": "FC-18 — Diagnostics indépendants et preuves à portée temporelle",
+    "url": "https://initkoa.org/fr/ecosystem/functional-chains/FC-18",
+    "markdown_url": "https://initkoa.org/fr/ecosystem/functional-chains/FC-18/index.html.md",
+    "markdown_path": "/fr/ecosystem/functional-chains/FC-18/index.html.md",
+    "summary": "[Toutes les chaînes fonctionnelles](https://initkoa.org/fr/ecosystem/functional-chains) [English](https://initkoa.org/ecosystem/functional-chains/FC-18) Architecture cible de référ…",
+    "source": "content/final-system/public-architecture.v1.json"
+  },
+  {
+    "route": "/fr/ecosystem/functional-chains/FC-19",
+    "title": "FC-19 — Paquets portables à intégrité vérifiée et lecture statique",
+    "url": "https://initkoa.org/fr/ecosystem/functional-chains/FC-19",
+    "markdown_url": "https://initkoa.org/fr/ecosystem/functional-chains/FC-19/index.html.md",
+    "markdown_path": "/fr/ecosystem/functional-chains/FC-19/index.html.md",
+    "summary": "[Toutes les chaînes fonctionnelles](https://initkoa.org/fr/ecosystem/functional-chains) [English](https://initkoa.org/ecosystem/functional-chains/FC-19) Architecture cible de référ…",
+    "source": "content/final-system/public-architecture.v1.json"
+  },
+  {
+    "route": "/fr/ecosystem/functional-chains/FC-20",
+    "title": "FC-20 — Connaissance médicale sous gouvernance de sécurité distincte",
+    "url": "https://initkoa.org/fr/ecosystem/functional-chains/FC-20",
+    "markdown_url": "https://initkoa.org/fr/ecosystem/functional-chains/FC-20/index.html.md",
+    "markdown_path": "/fr/ecosystem/functional-chains/FC-20/index.html.md",
+    "summary": "[Toutes les chaînes fonctionnelles](https://initkoa.org/fr/ecosystem/functional-chains) [English](https://initkoa.org/ecosystem/functional-chains/FC-20) Architecture cible de référ…",
+    "source": "content/final-system/public-architecture.v1.json"
+  },
+  {
+    "route": "/fr/ecosystem/functional-chains/FC-21",
+    "title": "FC-21 — Personnages, palettes et médias pédagogiques sous licence",
+    "url": "https://initkoa.org/fr/ecosystem/functional-chains/FC-21",
+    "markdown_url": "https://initkoa.org/fr/ecosystem/functional-chains/FC-21/index.html.md",
+    "markdown_path": "/fr/ecosystem/functional-chains/FC-21/index.html.md",
+    "summary": "[Toutes les chaînes fonctionnelles](https://initkoa.org/fr/ecosystem/functional-chains) [English](https://initkoa.org/ecosystem/functional-chains/FC-21) Architecture cible de référ…",
+    "source": "content/final-system/public-architecture.v1.json"
+  },
+  {
+    "route": "/fr/ecosystem/functional-chains/FC-22",
+    "title": "FC-22 — Découverte publique, portail documentaire et scénarios explicatifs",
+    "url": "https://initkoa.org/fr/ecosystem/functional-chains/FC-22",
+    "markdown_url": "https://initkoa.org/fr/ecosystem/functional-chains/FC-22/index.html.md",
+    "markdown_path": "/fr/ecosystem/functional-chains/FC-22/index.html.md",
+    "summary": "[Toutes les chaînes fonctionnelles](https://initkoa.org/fr/ecosystem/functional-chains) [English](https://initkoa.org/ecosystem/functional-chains/FC-22) Architecture cible de référ…",
+    "source": "content/final-system/public-architecture.v1.json"
+  },
+  {
+    "route": "/fr/ecosystem/functional-chains/FC-23",
+    "title": "FC-23 — Échanges typés entre propriétaires et avec des tiers",
+    "url": "https://initkoa.org/fr/ecosystem/functional-chains/FC-23",
+    "markdown_url": "https://initkoa.org/fr/ecosystem/functional-chains/FC-23/index.html.md",
+    "markdown_path": "/fr/ecosystem/functional-chains/FC-23/index.html.md",
+    "summary": "[Toutes les chaînes fonctionnelles](https://initkoa.org/fr/ecosystem/functional-chains) [English](https://initkoa.org/ecosystem/functional-chains/FC-23) Architecture cible de référ…",
+    "source": "content/final-system/public-architecture.v1.json"
+  },
+  {
+    "route": "/fr/ecosystem/functional-chains/FC-24",
+    "title": "FC-24 — Observabilité, confinement des incidents et récupération par le propriétaire",
+    "url": "https://initkoa.org/fr/ecosystem/functional-chains/FC-24",
+    "markdown_url": "https://initkoa.org/fr/ecosystem/functional-chains/FC-24/index.html.md",
+    "markdown_path": "/fr/ecosystem/functional-chains/FC-24/index.html.md",
+    "summary": "[Toutes les chaînes fonctionnelles](https://initkoa.org/fr/ecosystem/functional-chains) [English](https://initkoa.org/ecosystem/functional-chains/FC-24) Architecture cible de référ…",
+    "source": "content/final-system/public-architecture.v1.json"
+  },
+  {
+    "route": "/fr/impact",
+    "title": "L’effet multiplicateur de kOA",
+    "url": "https://initkoa.org/fr/impact",
+    "markdown_url": "https://initkoa.org/fr/impact/index.html.md",
+    "markdown_path": "/fr/impact/index.html.md",
+    "summary": "Accueil · English L’effet multiplicateur de kOA Du potentiel humain à la capacité civilisationnelle L’humanité possède déjà une immense intelligence, une expérience et une créativi…",
+    "source": "app\\fr\\impact\\page.tsx"
+  },
+  {
+    "route": "/fr/topics",
+    "title": "Explorer kOA par question",
+    "url": "https://initkoa.org/fr/topics",
+    "markdown_url": "https://initkoa.org/fr/topics/index.html.md",
+    "markdown_path": "/fr/topics/index.html.md",
+    "summary": "Partez d’un problème que vous souhaitez comprendre, puis suivez les mécanismes, les exemples illustratifs, l’état des travaux et les références vers les contributions existantes de…",
+    "source": "content/discovery-themes.v1.json"
+  },
+  {
+    "route": "/fr/topics/decision-to-action",
+    "title": "De la connaissance à l’action responsable et à la mémoire institutionnelle",
+    "url": "https://initkoa.org/fr/topics/decision-to-action",
+    "markdown_url": "https://initkoa.org/fr/topics/decision-to-action/index.html.md",
+    "markdown_path": "/fr/topics/decision-to-action/index.html.md",
+    "summary": "Comment faire en sorte qu’une décision collective produise des résultats vérifiables plutôt que de s’arrêter à une discussion ou à un transfert sans suivi? Une source consultée, un…",
+    "source": "content/discovery-themes.v1.json"
+  },
+  {
+    "route": "/fr/topics/democratic-expertise",
+    "title": "Expertise et légitimité démocratique",
+    "url": "https://initkoa.org/fr/topics/democratic-expertise",
+    "markdown_url": "https://initkoa.org/fr/topics/democratic-expertise/index.html.md",
+    "markdown_path": "/fr/topics/democratic-expertise/index.html.md",
+    "summary": "Comment consulter l’expertise pertinente sans accorder davantage de pouvoir démocratique aux experts ? Les décisions démocratiques mobilisent à la fois des intérêts vécus et des co…",
+    "source": "content/discovery-themes.v1.json"
+  },
+  {
+    "route": "/fr/topics/digital-autonomy",
+    "title": "Autonomie numérique et continuité des opérations",
+    "url": "https://initkoa.org/fr/topics/digital-autonomy",
+    "markdown_url": "https://initkoa.org/fr/topics/digital-autonomy/index.html.md",
+    "markdown_path": "/fr/topics/digital-autonomy/index.html.md",
+    "summary": "Comment maintenir les opérations essentielles et l’accès aux connaissances lorsque les réseaux deviennent indisponibles ? Lorsqu’un réseau devient indisponible, une organisation do…",
+    "source": "content/discovery-themes.v1.json"
+  },
+  {
+    "route": "/fr/topics/institutional-non-domination",
+    "title": "Autonomie institutionnelle et droit de sortie",
+    "url": "https://initkoa.org/fr/topics/institutional-non-domination",
+    "markdown_url": "https://initkoa.org/fr/topics/institutional-non-domination/index.html.md",
+    "markdown_path": "/fr/topics/institutional-non-domination/index.html.md",
+    "summary": "Comment les règles institutionnelles et l’infrastructure partagée permettent-elles de contester une décision ou de quitter une relation abusive ? La liberté formelle de partir perd…",
+    "source": "content/discovery-themes.v1.json"
+  },
+  {
+    "route": "/fr/topics/learning-cultural-transmission",
+    "title": "Apprentissage, compétences démontrées et transmission culturelle",
+    "url": "https://initkoa.org/fr/topics/learning-cultural-transmission",
+    "markdown_url": "https://initkoa.org/fr/topics/learning-cultural-transmission/index.html.md",
+    "markdown_path": "/fr/topics/learning-cultural-transmission/index.html.md",
+    "summary": "Comment transmettre des apprentissages vérifiables entre contextes tout en préservant leur provenance et leur sens culturel ? Les apprentissages gagnent en utilité lorsqu’ils peuve…",
+    "source": "content/discovery-themes.v1.json"
+  },
+  {
+    "route": "/fr/topics/multilingual-knowledge",
+    "title": "Connaissances multilingues sans dérive sémantique",
+    "url": "https://initkoa.org/fr/topics/multilingual-knowledge",
+    "markdown_url": "https://initkoa.org/fr/topics/multilingual-knowledge/index.html.md",
+    "markdown_path": "/fr/topics/multilingual-knowledge/index.html.md",
+    "summary": "Comment exprimer une connaissance structurée dans plusieurs langues sans en modifier les faits ? La traduction ne relève pas seulement de la langue lorsque les informations portent…",
+    "source": "content/discovery-themes.v1.json"
+  },
+  {
+    "route": "/fr/topics/renewable-computing",
+    "title": "Calcul renouvelable et utilité publique locale",
+    "url": "https://initkoa.org/fr/topics/renewable-computing",
+    "markdown_url": "https://initkoa.org/fr/topics/renewable-computing/index.html.md",
+    "markdown_path": "/fr/topics/renewable-computing/index.html.md",
+    "summary": "Comment associer infrastructure informatique, électricité renouvelable et utilité publique locale mesurable ? Kristal Farms étudie la possibilité d’implanter le calcul flexible prè…",
+    "source": "content/discovery-themes.v1.json"
+  },
+  {
+    "route": "/fr/topics/semantic-sovereignty",
+    "title": "Souveraineté sémantique et connaissance vérifiable",
+    "url": "https://initkoa.org/fr/topics/semantic-sovereignty",
+    "markdown_url": "https://initkoa.org/fr/topics/semantic-sovereignty/index.html.md",
+    "markdown_path": "/fr/topics/semantic-sovereignty/index.html.md",
+    "summary": "Comment les organisations peuvent-elles partager leurs connaissances sans en perdre le sens, la provenance ni les conditions de validité? Une assertion peut circuler d’un rapport à…",
+    "source": "content/discovery-themes.v1.json"
+  },
+  {
+    "route": "/impact",
+    "title": "The kOA Multiplier",
+    "url": "https://initkoa.org/impact",
+    "markdown_url": "https://initkoa.org/impact/index.html.md",
+    "markdown_path": "/impact/index.html.md",
+    "summary": "Home · Français The kOA Multiplier From Human Potential to Civilizational Capacity Humanity already possesses immense intelligence, experience and creativity. Much of that potentia…",
+    "source": "app\\impact\\page.tsx"
   },
   {
     "route": "/infrastructures",
@@ -1468,11 +2008,11 @@
   },
   {
     "route": "/technology/kristal",
-    "title": "/technology/kristal",
+    "title": "Kristal",
     "url": "https://initkoa.org/technology/kristal",
     "markdown_url": "https://initkoa.org/technology/kristal/index.html.md",
     "markdown_path": "/technology/kristal/index.html.md",
-    "summary": "Technology / Kristal Kristal A Kristal is a portable, verifiable epistemic artifact. It lets knowledge travel across systems while keeping provenance, assertion status, certainty,…",
+    "summary": "The C0 public architecture snapshot dated 2026-12-03 is target design, not qualification or deployment evidence. These pages explain the Kristal artifact concept and intended uses.…",
     "source": "app\\technology\\kristal\\page.tsx"
   },
   {
@@ -1481,7 +2021,7 @@
     "url": "https://initkoa.org/technology/kristal/distribution-and-versioning",
     "markdown_url": "https://initkoa.org/technology/kristal/distribution-and-versioning/index.html.md",
     "markdown_path": "/technology/kristal/distribution-and-versioning/index.html.md",
-    "summary": "\"How Kristals are published, updated, activated, rolled back, and distributed safely, including offline and federated use.\", A Kristal is meant to travel: between devices, communit…",
+    "summary": "A Kristal is meant to travel: between devices, communities, institutions, environments, and time. This page explains **the historical v5 model for releasing, updating, activating,…",
     "source": "app\\technology\\kristal\\distribution-and-versioning\\page.mdx"
   },
   {
@@ -1490,16 +2030,16 @@
     "url": "https://initkoa.org/technology/kristal/integrations",
     "markdown_url": "https://initkoa.org/technology/kristal/integrations/index.html.md",
     "markdown_path": "/technology/kristal/integrations/index.html.md",
-    "summary": "\"How Kristals plug into the kOA Digital Ecosystem as portable epistemic artifacts with explicit provenance, scope, certainty, authority, validation, and reader-policy labels.\", Kri…",
+    "summary": "Kristals are not a product feature. They are **shared epistemic substrate**: portable, verifiable knowledge artifacts that other parts of the ecosystem can reference, query, render…",
     "source": "app\\technology\\kristal\\integrations\\page.mdx"
   },
   {
     "route": "/technology/kristal/overview",
-    "title": "What a Kristal does",
+    "title": "Kristal (Overview)",
     "url": "https://initkoa.org/technology/kristal/overview",
     "markdown_url": "https://initkoa.org/technology/kristal/overview/index.html.md",
     "markdown_path": "/technology/kristal/overview/index.html.md",
-    "summary": "\"Kristal is the portable, verifiable epistemic artifact layer of the kOA Digital Ecosystem: a way to publish, audit, distribute, query, and read structured knowledge with explicit…",
+    "summary": "A **Kristal** is the core epistemic artifact of the kOA Digital Ecosystem. It is designed to make structured knowledge **portable**, **verifiable**, **traceable**, and **usable und…",
     "source": "app\\technology\\kristal\\overview\\page.mdx"
   },
   {
@@ -1508,7 +2048,7 @@
     "url": "https://initkoa.org/technology/kristal/portability-and-offline",
     "markdown_url": "https://initkoa.org/technology/kristal/portability-and-offline/index.html.md",
     "markdown_path": "/technology/kristal/portability-and-offline/index.html.md",
-    "summary": "'How Kristals stay usable under weak networks: portable epistemic artifacts, offline runtime packs, verifiable provenance, integrity checks, and explicit reader-policy labels.', A…",
+    "summary": "A Kristal is designed to **travel**, to remain **verifiable**, and to keep working under degraded conditions. That means two things: 1. **Portability:** the artifact can move betwe…",
     "source": "app\\technology\\kristal\\portability-and-offline\\page.mdx"
   },
   {
@@ -1517,7 +2057,7 @@
     "url": "https://initkoa.org/technology/kristal/trust-and-provenance",
     "markdown_url": "https://initkoa.org/technology/kristal/trust-and-provenance/index.html.md",
     "markdown_path": "/technology/kristal/trust-and-provenance/index.html.md",
-    "summary": "\"How Kristals stay verifiable and accountable: provenance, evidence, signatures, scoped validation, authority channels, reader policies, and preserved disagreement.\", A Kristal is…",
+    "summary": "A Kristal is designed to be **verifiable without asking you to trust a platform**. It is not “true because a website says so.” It is useful because it carries the information neede…",
     "source": "app\\technology\\kristal\\trust-and-provenance\\page.mdx"
   },
   {
@@ -1526,7 +2066,7 @@
     "url": "https://initkoa.org/technology/kristal/what-it-does",
     "markdown_url": "https://initkoa.org/technology/kristal/what-it-does/index.html.md",
     "markdown_path": "/technology/kristal/what-it-does/index.html.md",
-    "summary": "\"Kristal turns structured epistemic work into portable, verifiable artifacts that preserve provenance, certainty, authority, scope, and reader-policy labels across the kOA Digital…",
+    "summary": "Kristal is a **portable epistemic artifact system**: a way to package structured knowledge, provenance, certainty, authority, and reader-policy metadata into reusable artifacts. It…",
     "source": "app\\technology\\kristal\\what-it-does\\page.mdx"
   },
   {
@@ -1537,6 +2077,87 @@
     "markdown_path": "/technology/sentient/index.html.md",
     "summary": "**Version:** Draft architecture note **Status:** Conceptual / experimental — not production-ready > SenTient is an architectural direction and working specification, not a released…",
     "source": "app\\technology\\sentient\\page.mdx"
+  },
+  {
+    "route": "/topics",
+    "title": "Explore kOA by question",
+    "url": "https://initkoa.org/topics",
+    "markdown_url": "https://initkoa.org/topics/index.html.md",
+    "markdown_path": "/topics/index.html.md",
+    "summary": "Start with a problem you want to understand, then follow mechanisms, illustrative examples, current status and references into the existing work of Réjean McCormick and the kOA Ini…",
+    "source": "content/discovery-themes.v1.json"
+  },
+  {
+    "route": "/topics/decision-to-action",
+    "title": "From knowledge to accountable action and institutional memory",
+    "url": "https://initkoa.org/topics/decision-to-action",
+    "markdown_url": "https://initkoa.org/topics/decision-to-action/index.html.md",
+    "markdown_path": "/topics/decision-to-action/index.html.md",
+    "summary": "How can a collective decision lead to verifiable results rather than end in a discussion or an untracked handoff? Having a source, a discussion and a decision is not sufficient to…",
+    "source": "content/discovery-themes.v1.json"
+  },
+  {
+    "route": "/topics/democratic-expertise",
+    "title": "Expertise and democratic legitimacy",
+    "url": "https://initkoa.org/topics/democratic-expertise",
+    "markdown_url": "https://initkoa.org/topics/democratic-expertise/index.html.md",
+    "markdown_path": "/topics/democratic-expertise/index.html.md",
+    "summary": "How can a community consult relevant expertise without granting experts greater democratic authority? Democratic decisions involve both lived interests and specialized knowledge. R…",
+    "source": "content/discovery-themes.v1.json"
+  },
+  {
+    "route": "/topics/digital-autonomy",
+    "title": "Digital autonomy and operational continuity",
+    "url": "https://initkoa.org/topics/digital-autonomy",
+    "markdown_url": "https://initkoa.org/topics/digital-autonomy/index.html.md",
+    "markdown_path": "/topics/digital-autonomy/index.html.md",
+    "summary": "How can an organization keep essential work and knowledge usable when connectivity fails? When connectivity disappears, an organization still needs to know the current state of its…",
+    "source": "content/discovery-themes.v1.json"
+  },
+  {
+    "route": "/topics/institutional-non-domination",
+    "title": "Institutional autonomy and the right to exit",
+    "url": "https://initkoa.org/topics/institutional-non-domination",
+    "markdown_url": "https://initkoa.org/topics/institutional-non-domination/index.html.md",
+    "markdown_path": "/topics/institutional-non-domination/index.html.md",
+    "summary": "How can institutional rules and shared infrastructure make it practical to contest a decision or leave an abusive arrangement? Formal freedom to leave means little if a person cann…",
+    "source": "content/discovery-themes.v1.json"
+  },
+  {
+    "route": "/topics/learning-cultural-transmission",
+    "title": "Learning, demonstrated competence and cultural transmission",
+    "url": "https://initkoa.org/topics/learning-cultural-transmission",
+    "markdown_url": "https://initkoa.org/topics/learning-cultural-transmission/index.html.md",
+    "markdown_path": "/topics/learning-cultural-transmission/index.html.md",
+    "summary": "How can people carry verifiable learning across contexts while preserving the provenance and cultural meaning of what is transmitted? Learning is more useful when it can be demonst…",
+    "source": "content/discovery-themes.v1.json"
+  },
+  {
+    "route": "/topics/multilingual-knowledge",
+    "title": "Multilingual knowledge without semantic drift",
+    "url": "https://initkoa.org/topics/multilingual-knowledge",
+    "markdown_url": "https://initkoa.org/topics/multilingual-knowledge/index.html.md",
+    "markdown_path": "/topics/multilingual-knowledge/index.html.md",
+    "summary": "How can one structured meaning be expressed in different languages without silently changing the facts? Translation is not only a linguistic problem when information carries proven…",
+    "source": "content/discovery-themes.v1.json"
+  },
+  {
+    "route": "/topics/renewable-computing",
+    "title": "Renewable computing and local public value",
+    "url": "https://initkoa.org/topics/renewable-computing",
+    "markdown_url": "https://initkoa.org/topics/renewable-computing/index.html.md",
+    "markdown_path": "/topics/renewable-computing/index.html.md",
+    "summary": "How could computing infrastructure turn renewable electricity into measurable local public value? Kristal Farms studies how flexible computing could be placed near renewable electr…",
+    "source": "content/discovery-themes.v1.json"
+  },
+  {
+    "route": "/topics/semantic-sovereignty",
+    "title": "Semantic sovereignty and verifiable knowledge",
+    "url": "https://initkoa.org/topics/semantic-sovereignty",
+    "markdown_url": "https://initkoa.org/topics/semantic-sovereignty/index.html.md",
+    "markdown_path": "/topics/semantic-sovereignty/index.html.md",
+    "summary": "How can organizations share knowledge without losing its meaning, provenance or conditions of validity? An assertion can travel from a report to a database, a translation or an AI-…",
+    "source": "content/discovery-themes.v1.json"
   },
   {
     "route": "/why",

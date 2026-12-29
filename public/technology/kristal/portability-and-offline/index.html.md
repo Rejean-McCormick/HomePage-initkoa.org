@@ -4,13 +4,13 @@
 > Markdown mirror: https://initkoa.org/technology/kristal/portability-and-offline/index.html.md
 > Route: /technology/kristal/portability-and-offline
 > Source: app\technology\kristal\portability-and-offline\page.mdx
-> Generated: 2026-12-22T19:12:35.876Z
+> Generated: 2026-12-29T16:20:33.163Z
 
 [Open the HTML page](https://initkoa.org/technology/kristal/portability-and-offline)
 
-'How Kristals stay usable under weak networks: portable epistemic artifacts, offline runtime packs, verifiable provenance, integrity checks, and explicit reader-policy labels.',
-
 # Portability & Offline
+
+**Scope:** This is a public explanation of the Kristal concept and the historical v5 reference, not a current implementation or deployment report. The C0 public architecture snapshot dated 2026-12-03 describes target design, not qualification or deployment evidence. Consult the Kristal-Framework owner repository (https://github.com/Rejean-McCormick/Kristal-Framework) for the applicable version and profile; the 2026-09-22 context pack (/context-packs/kristal-framework-context-pack.txt) is a dated reference, not proof of current release or integration. Relevant target chains: FC-05 — independent qualification and authorized publication (/ecosystem/functional-chains/FC-05), FC-06 — derived read-only consumption (/ecosystem/functional-chains/FC-06). FC-22 — public discovery and documentation (/ecosystem/functional-chains/FC-22) explains the public editorial role; it does not confer qualification or publication approval.
 
 A Kristal is designed to **travel**, to remain **verifiable**, and to keep working under degraded conditions.
 
@@ -46,9 +46,9 @@ A Kristal may carry:
 
 This is what makes the artifact portable without flattening everything into a single “truth” label.
 
-## Offline capability: what users actually get
+## Intended offline capability
 
-Offline does not mean “no functionality.” It means the core functions continue to work without network dependency.
+Offline use in this design means that specified local functions should work without network dependency, when the applicable runtime, policy and packaged material support them.
 
 <li><strong>Browse and search</strong> packaged knowledge locally.</li>
 <li><strong>Inspect provenance and evidence</strong> that are included with the artifact or Runtime Pack.</li>
@@ -112,7 +112,7 @@ compatibility can be checked before activation.
 Updates can travel through local mirrors, removable media, air-gapped transfer, peer distribution, or normal online
 synchronization.
 
-## Typical scenarios
+## Illustrative scenarios (not observed deployments)
 
 ### 1) Field or crisis conditions
 

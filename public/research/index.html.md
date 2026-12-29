@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/research/index.html.md
 > Route: /research
 > Source: app\research\page.js
-> Generated: 2026-12-22T19:12:35.876Z
+> Generated: 2026-12-29T16:20:33.163Z
 
 [Open the HTML page](https://initkoa.org/research)
 
@@ -15,6 +15,10 @@ Cumulative Human Capacity Research Programme
 Research and engineering for modular, multilingual and polycentric sociotechnical infrastructure that increases human collective capacity while preserving individual freedom and organizational autonomy.
 
 Two principles unify the programme: governed composition of cumulative capabilities, and composition without implicit transfer of authority.
+
+The kOA Multiplier — the potential impact of cumulative human capacity
+
+Explore the research and related proposals by question
 
 Institutional and Technological Overview
 

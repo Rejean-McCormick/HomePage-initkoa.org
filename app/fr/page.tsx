@@ -2,6 +2,7 @@ import { FacetHero, FacetHeroCopy, FacetEyebrow, FacetTileIcon, FacetSurface } f
 import SiteLink from "@/components/SiteLink";
 import KsmWorldHighlights from "@/components/KsmWorldHighlights";
 import GatewayPortfolio from "@/components/GatewayPortfolio";
+import impactStyles from "@/components/HomeImpactTeaser.module.css";
 import { BookOpen, Gem, Workflow, ShieldCheck, WifiOff, Users, Cpu, GraduationCap, Building2, Globe, Layers } from "lucide-react";
 
 export const metadata={
@@ -20,6 +21,20 @@ export default function FrenchOverview(){
      <li><FacetTileIcon><BookOpen size={23} aria-hidden="true"/></FacetTileIcon><div><strong>Se souvenir.</strong><p>Conserver ce qui a été fait et ce qu’on a appris.</p></div></li>
     </ol><p className="gateway-loop-return">↺ Ce que nous apprenons éclaire le cycle suivant.</p></div>
   </FacetHero>
+  <FacetSurface id="multiplier" className="gateway-applications" lang="fr" aria-labelledby="multiplier-title">
+   <div className="gateway-heading">
+    <h2 id="multiplier-title">L’effet multiplicateur de kOA</h2>
+    <p>L’expertise humaine est déjà répartie entre les organisations et les communautés. kOA est conçu pour la rendre accessible, combiner des contributions complémentaires et réutiliser les acquis, afin que chaque cycle renforce le suivant. À grande échelle, cette dynamique pourrait multiplier la capacité collective de l’humanité.</p>
+   </div>
+   <ol className={impactStyles.stages} role="list">
+    <li className="gateway-channel"><h3>Activer</h3><p>Mobiliser les compétences pertinentes, souvent méconnues, là où elles peuvent faire une différence.</p></li>
+    <li className="gateway-channel"><h3>Composer</h3><p>Relier les connaissances et les contributions de personnes et d’organisations, par-delà les langues, sans centraliser l’autorité.</p></li>
+    <li className="gateway-channel"><h3>Accumuler</h3><p>Préserver les résultats, leur statut de validation et les enseignements pour que les efforts futurs bénéficient des acquis.</p></li>
+   </ol>
+   <div className="facet-actions">
+    <SiteLink className="facet-action" data-primary href="/fr/impact">Explorer son impact potentiel <span aria-hidden="true">→</span></SiteLink>
+   </div>
+  </FacetSurface>
   <KsmWorldHighlights locale="fr"/>
   <GatewayPortfolio locale="fr"/>
   <section id="capabilities" className="koa-home-section" aria-labelledby="capabilities-title">

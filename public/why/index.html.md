@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/why/index.html.md
 > Route: /why
 > Source: app\why\page.tsx
-> Generated: 2026-12-22T19:12:35.876Z
+> Generated: 2026-12-29T16:20:33.163Z
 
 [Open the HTML page](https://initkoa.org/why)
 
@@ -15,6 +15,8 @@ Why this exists
 We live in a paradox: information is abundant , yet our ability to turn it into
 coordinated action stays weak. The ecosystem is an attempt to close the loop:
 knowledge → deliberation → decisions → execution → institutional memory —with explicit design requirements for auditability, offline capability and resistance to capture. These requirements need qualification in each deployment.
+
+The kOA Multiplier — what changes when human capacity can accumulate →
 
 Explore the ecosystem →
 

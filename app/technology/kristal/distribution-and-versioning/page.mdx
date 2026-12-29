@@ -6,15 +6,17 @@ description:
 
 # Distribution & versioning
 
+**Scope:** This is a public explanation of the Kristal concept and the historical v5 reference, not a current implementation or deployment report. The C0 public architecture snapshot dated 2026-12-03 describes target design, not qualification or deployment evidence. Consult the [Kristal-Framework owner repository](https://github.com/Rejean-McCormick/Kristal-Framework) for the applicable version and profile; the [2026-09-22 context pack](/context-packs/kristal-framework-context-pack.txt) is a dated reference, not proof of current release or integration. Relevant target chains: [FC-05 — independent qualification and authorized publication](/ecosystem/functional-chains/FC-05), [FC-06 — derived read-only consumption](/ecosystem/functional-chains/FC-06). [FC-22 — public discovery and documentation](/ecosystem/functional-chains/FC-22) explains the public editorial role; it does not confer qualification or publication approval.
+
 A Kristal is meant to travel: between devices, communities, institutions, environments, and time.
 
-This page explains **how Kristals are released, updated, activated, and distributed** while preserving the core promise:
+This page explains **the historical v5 model for releasing, updating, activating, and distributing Kristals** while preserving the core promise:
 
 **portable epistemic artifacts, verifiable integrity, offline-capable use, and reader-policy-aware activation.**
 
 ---
 
-## The rule that makes updates safe
+## The intended release rule
 
 ### Releases never overwrite
 
@@ -46,7 +48,7 @@ It may be:
 
 An Exchange is what you cite, verify, federate, validate, or use as the source for derived runtime artifacts.
 
-A Reference Exchange does not mean universal truth. It means the artifact is recognized under explicit authority, validation, certainty, and scope constraints.
+A Reference Exchange does not mean universal truth. In this model, the artifact is recognized under explicit authority, validation, certainty, and scope constraints; reference recognition is not independent qualification or publication approval.
 
 ### 2) Runtime Pack
 
@@ -187,7 +189,7 @@ Required verification may include:
 * reader policy checks;
 * downgrade prevention checks.
 
-This prevents partial installs, quiet corruption, and accidental exposure of material outside the active policy.
+These requirements aim to prevent partial installs, quiet corruption, and accidental exposure of material outside the active policy; actual behavior requires evidence for the applicable runtime.
 
 ---
 
@@ -195,7 +197,7 @@ This prevents partial installs, quiet corruption, and accidental exposure of mat
 
 Two things must be true simultaneously.
 
-### 1) You can roll back fast
+### 1) Rollback should be controlled and fast
 
 If a new release behaves badly, you need a deterministic rollback mechanism:
 
@@ -271,7 +273,7 @@ The invariant is:
 
 ## Domain shards and federation
 
-Kristal v5 supports versioning without forcing every domain to move together.
+The historical v5 model is designed to support versioning without forcing every domain to move together.
 
 If you use domain sharding:
 

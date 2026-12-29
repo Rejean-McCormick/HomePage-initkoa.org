@@ -1,12 +1,54 @@
-# /technology/kristal
+# Kristal
 
 > Canonical HTML: https://initkoa.org/technology/kristal
 > Markdown mirror: https://initkoa.org/technology/kristal/index.html.md
 > Route: /technology/kristal
 > Source: app\technology\kristal\page.tsx
-> Generated: 2026-12-22T19:12:35.876Z
+> Generated: 2026-12-29T16:20:33.163Z
 
 [Open the HTML page](https://initkoa.org/technology/kristal)
+
+## Scope and authoritative sources
+
+The C0 public architecture snapshot dated 2026-12-03 is target design, not qualification or deployment evidence. These pages explain the Kristal artifact concept and intended uses. Kristal-Framework owns canonical semantic identity and conformance rules; authoring, independent qualification and authorized publication, and derived read-only consumption remain separate. FC-22 is the public discovery and explanatory documentation chain, not the authority for artifact identity or publication approval.
+
+The pinned Kristal-Framework reference (2026-09-22) documents the v5.0.0-rc.2 candidate: a report dated 2026-09-17 records local framework/reference-implementation conformance PASS, with end-to-end ecosystem qualification addressed in a separate planned campaign. These dated records do not establish a current release, an accepted integration or a deployed service. Consult the owner for the applicable version, profile and evidence.
+
+- [Kristal-Framework — canonical owner repository](https://github.com/Rejean-McCormick/Kristal-Framework)
+
+- [Kristal-Framework context pack — historical reference, 2026-09-22](https://initkoa.org/context-packs/kristal-framework-context-pack.txt)
+
+- [FC-04 — canonical authoring and conformance (target design)](https://initkoa.org/ecosystem/functional-chains/FC-04)
+
+- [FC-05 — qualification and authorized publication (target design)](https://initkoa.org/ecosystem/functional-chains/FC-05)
+
+- [FC-06 — derived read-only consumption (target design)](https://initkoa.org/ecosystem/functional-chains/FC-06)
+
+- [FC-22 — public discovery and documentation (target design)](https://initkoa.org/ecosystem/functional-chains/FC-22)
+
+## What it is designed to do
+
+- **Makes knowledge portable**: A Kristal can be copied, mirrored, archived, and shared across organizations or communities without losing its declared structure, provenance, or integrity signals.
+
+- **Makes status visible**: A Kristal separates artifact integrity from assertion validity, certainty, validation status, authority recognition, and reader visibility.
+
+- **Supports scoped validation**: Assertions can be validated under a declared authority channel, scope, certainty level, and validation policy without being presented as universal agreement.
+
+- **Supports offline operation by design**: Kristals can ship with Runtime Packs so people can query, browse, and reason with structured knowledge without relying on always-on networks.
+
+## Explore Kristal
+
+- [Overview](https://initkoa.org/technology/kristal/overview) — The simplest explanation of what a Kristal is, who it’s for, and what it enables.
+
+- [What it does](https://initkoa.org/technology/kristal/what-it-does) — Portability, verification, scoped validation, reader policy, and durability expressed as civic outcomes.
+
+- [Trust & provenance](https://initkoa.org/technology/kristal/trust-and-provenance) — How Kristals preserve source lineage, authority channels, validation status, certainty, and scope.
+
+- [Portability & offline](https://initkoa.org/technology/kristal/portability-and-offline) — How Kristals can be used under degraded conditions while keeping integrity and reader-policy labels available.
+
+- [Distribution & versioning](https://initkoa.org/technology/kristal/distribution-and-versioning) — How Kristals move through the ecosystem over time without erasing history, lineage, or disagreement.
+
+- [Integrations](https://initkoa.org/technology/kristal/integrations) — How the reference architecture positions Kristal-related integration with SenTient, Architect, Konnaxion, and Orgo.
 
 Technology / Kristal
 
@@ -25,15 +67,11 @@ Plural authority
 
 Back to Technology
 
-See where Kristals are used
-
-What it does
+Explore the Konnaxion design
 
 Where it fits in the ecosystem
 
-Kristals are the memory objects that flow through kOA Digital Ecosystem. They stabilize knowledge so
-deliberation, learning, decision-making, publishing, and runtime systems can work from
-artifacts people can inspect, filter, validate, contest, and preserve.
+Kristals are designed as portable memory objects for deliberation, learning, decision-making, publishing, and runtime systems. The following model is an illustration of the v5 reference, not an observed end-to-end integration.
 
 1
 
@@ -52,8 +90,7 @@ shards, or policies for declared scopes.
 
 4
 
-Distribute: Reference Artifacts and Runtime Packs move through
-Konnaxion, Orgo, Architect, and other ecosystem systems under explicit reader policies.
+Distribute and consume: where publication is separately authorized, Reference Artifacts and Runtime Packs may be used through intended reader surfaces under explicit reader policies, subject to the applicable owner contracts.
 
 The core principle
 
@@ -73,6 +110,4 @@ one flattened answer.
 
 Explore Kristal
 
-These pages stay focused on public meaning, outcomes, and guarantees. Deep technical
-details such as JSON Schemas, canonicalization profiles, runtime manifests, and validation
-reports belong in the technical reference docs.
+These pages explain public meaning, intended outcomes, and design requirements. Deep technical details such as JSON Schemas, canonicalization profiles, runtime manifests, and validation reports belong in the applicable owner documentation.

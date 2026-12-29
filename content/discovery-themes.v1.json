@@ -1,0 +1,804 @@
+{
+  "format": "koa.public-discovery-themes.v1",
+  "classification": "editorial_public_navigation_not_deployment_evidence",
+  "index": {
+    "en": {
+      "title": "Explore kOA by question",
+      "description": "Explore eight questions addressed by Réjean McCormick’s public research, engineering, institutional proposals and cultural work.",
+      "intro": "Start with a problem you want to understand, then follow mechanisms, illustrative examples, current status and references into the existing work of Réjean McCormick and the kOA Initiative. These pathways are thematic orientations, not a second catalogue of projects.",
+      "navigationLabel": "Discover related work",
+      "indexLink": "All questions",
+      "aboutLink": "About Réjean McCormick",
+      "switchLanguage": "Français",
+      "mechanismsTitle": "Mechanisms and contributions",
+      "exampleTitle": "Illustrative scenario (not an observed deployment)",
+      "statusTitle": "Status and limits",
+      "sourcesTitle": "Public source documents and project pages",
+      "scopeNote": "These editorial pathways guide discovery. Consult the linked owner documents and dated evidence for authoritative detail and current qualification; a proposal or example is not proof of deployment."
+    },
+    "fr": {
+      "title": "Explorer kOA par question",
+      "description": "Huit questions abordées par les travaux publics de Réjean McCormick : recherche, ingénierie, propositions institutionnelles et transmission culturelle.",
+      "intro": "Partez d’un problème que vous souhaitez comprendre, puis suivez les mécanismes, les exemples illustratifs, l’état des travaux et les références vers les contributions existantes de Réjean McCormick et de l’initiative kOA. Ces parcours sont des orientations thématiques, pas un deuxième catalogue de projets.",
+      "navigationLabel": "Découvrir les travaux associés",
+      "indexLink": "Toutes les questions",
+      "aboutLink": "À propos de Réjean McCormick",
+      "switchLanguage": "English",
+      "mechanismsTitle": "Mécanismes et contributions",
+      "exampleTitle": "Scénario illustratif (pas un déploiement observé)",
+      "statusTitle": "État des travaux et limites",
+      "sourcesTitle": "Documents sources et pages publiques des projets",
+      "scopeNote": "Ces parcours éditoriaux orientent la découverte. Les documents des responsables et les preuves datées font référence pour les détails et l’état de qualification ; une proposition ou un exemple ne prouve pas un déploiement."
+    }
+  },
+  "topics": [
+    {
+      "slug": "semantic-sovereignty",
+      "en": {
+        "title": "Semantic sovereignty and verifiable knowledge",
+        "description": "How knowledge can retain its meaning, evidence and authority across systems, languages and offline environments, without turning a single platform into a universal judge of truth.",
+        "question": "How can organizations share knowledge without losing its meaning, provenance or conditions of validity?",
+        "intro": "An assertion can travel from a report to a database, a translation or an AI-assisted interface. Does its meaning survive that journey? Can another organization recover the source and evaluate the assertion under its own legitimate rules? The kOA research programme addresses this question by separating semantic identity, source custody, scoped validation and the representation shown to a reader.",
+        "mechanisms": [
+          {
+            "title": "Trace knowledge back to its sources",
+            "body": "Médiathèque provides the source-custody role, distinct from Kristal authoring. A portable epistemic artifact is designed to retain source and lineage references as well as assertion status. Verifying an artifact's identity and integrity is not the same as proving all its assertions true."
+          },
+          {
+            "title": "Preserve uncertainty and legitimate disagreement",
+            "body": "Validation records specify the authority, policy, certainty and scope of a claim. Several authorities may coexist. Reader policies make the criteria for consultation explicit: a reference view and a research view may present different material without silently replacing or merging their underlying assertions."
+          },
+          {
+            "title": "Separate authoring, publication and use",
+            "body": "The target architecture distinguishes canonical authoring from independent qualification and consent to publish. Read-only consumers and local runtime packs are intended to preserve provenance and status when knowledge is distributed, interpreted or used without a permanent network connection."
+          }
+        ],
+        "example": "Consider two communities examining the same environmental study. Both can retain a common source reference while declaring different validation scopes and presenting the material in their own language. They can compare those positions without pretending that either community's recognition automatically binds the other.",
+        "status": "Research question and target design. The linked functional chains describe intended responsibilities; they are not proof of a fully deployed or universally qualified knowledge infrastructure. The illustration is hypothetical, not an observed deployment.",
+        "sources": [
+          {
+            "label": "Research programme — Knowledge as Infrastructure (dossier C)",
+            "href": "/research"
+          },
+          {
+            "label": "Kristal — trust, provenance and authority",
+            "href": "/technology/kristal/trust-and-provenance"
+          },
+          {
+            "label": "Kristal — portability and offline use",
+            "href": "/technology/kristal/portability-and-offline"
+          },
+          {
+            "label": "FC-02 — source custody",
+            "href": "/ecosystem/functional-chains/FC-02"
+          },
+          {
+            "label": "FC-05 — independent qualification and publication",
+            "href": "/ecosystem/functional-chains/FC-05"
+          },
+          {
+            "label": "FC-06 — read-only knowledge consumers",
+            "href": "/ecosystem/functional-chains/FC-06"
+          }
+        ]
+      },
+      "fr": {
+        "title": "Souveraineté sémantique et connaissance vérifiable",
+        "description": "Comment préserver le sens, la provenance et les conditions de validité d’une connaissance entre systèmes, langues et environnements hors ligne, sans ériger une plateforme en arbitre universel de la vérité.",
+        "question": "Comment les organisations peuvent-elles partager leurs connaissances sans en perdre le sens, la provenance ni les conditions de validité?",
+        "intro": "Une assertion peut circuler d’un rapport à une base de données, à une traduction ou à une interface assistée par l’IA. Son sens survit-il à ce passage? Une autre organisation peut-elle retrouver sa source et l’évaluer selon ses propres règles légitimes? Le programme de recherche kOA aborde cette question en distinguant l’identité sémantique, la préservation des sources, la validation dans un périmètre défini et la représentation présentée au lecteur.",
+        "mechanisms": [
+          {
+            "title": "Remonter aux sources de la connaissance",
+            "body": "Médiathèque assure le rôle de préservation des sources, distinct de la composition des Kristals. Un artefact épistémique portable est conçu pour conserver les références de source et de filiation ainsi que le statut des assertions. Vérifier son identité et son intégrité ne revient pas à prouver la véracité de toutes ses assertions."
+          },
+          {
+            "title": "Préserver l’incertitude et le désaccord légitime",
+            "body": "La validation précise l’autorité, la politique, le degré de certitude et le périmètre d’une assertion. Plusieurs autorités peuvent coexister. Les politiques de lecture rendent les critères de consultation explicites : une vue de référence et une vue de recherche peuvent exposer des éléments différents sans remplacer ni fusionner silencieusement les assertions sous-jacentes."
+          },
+          {
+            "title": "Distinguer la composition, la publication et l’utilisation",
+            "body": "L’architecture cible distingue la composition canonique de la qualification indépendante et du consentement à la publication. Les outils de consultation en lecture seule et les paquets d’exécution locaux visent à préserver la provenance et les statuts lorsque les connaissances sont distribuées, interprétées ou utilisées sans connexion permanente."
+          }
+        ],
+        "example": "Imaginons deux collectivités qui examinent une même étude environnementale. Elles pourraient conserver une référence de source commune tout en déclarant des périmètres de validation différents et en présentant le contenu dans leur langue. Elles pourraient comparer ces positions sans présumer que la reconnaissance accordée par l’une lie automatiquement l’autre.",
+        "status": "Question de recherche et architecture cible. Les chaînes fonctionnelles référencées décrivent des responsabilités prévues; elles ne prouvent pas un déploiement complet ni une qualification universelle de l’infrastructure de connaissances. L’exemple est fictif, non un déploiement observé.",
+        "sources": [
+          {
+            "label": "Programme de recherche — la connaissance comme infrastructure (dossier C, EN)",
+            "href": "/research"
+          },
+          {
+            "label": "Kristal — confiance, provenance et autorité (EN)",
+            "href": "/technology/kristal/trust-and-provenance"
+          },
+          {
+            "label": "Kristal — portabilité et fonctionnement hors ligne (EN)",
+            "href": "/technology/kristal/portability-and-offline"
+          },
+          {
+            "label": "FC-02 — préservation des sources",
+            "href": "/fr/ecosystem/functional-chains/FC-02"
+          },
+          {
+            "label": "FC-05 — qualification indépendante et publication",
+            "href": "/fr/ecosystem/functional-chains/FC-05"
+          },
+          {
+            "label": "FC-06 — outils de consultation en lecture seule",
+            "href": "/fr/ecosystem/functional-chains/FC-06"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "multilingual-knowledge",
+      "en": {
+        "title": "Multilingual knowledge without semantic drift",
+        "description": "Explore SemantiK Architect, traceable language realization, semantic identity and reviewed publication without introducing unsupported claims.",
+        "question": "How can one structured meaning be expressed in different languages without silently changing the facts?",
+        "intro": "Translation is not only a linguistic problem when information carries provenance, uncertainty and an authority boundary. SemantiK Architect explores the separation between structured meaning and its human-language realization, so different expressions need not create incompatible claims.",
+        "mechanisms": [
+          {
+            "title": "Separate meaning from expression",
+            "body": "The documented approach uses semantic frames, grammatical and lexical resources and explicit render profiles. It aims to preserve facts and relevant status labels from selected inputs rather than add unsupported factual assertions."
+          },
+          {
+            "title": "Bind realization to an explicit runtime",
+            "body": "The target functional chain FC-12 calls for faithful output with RuntimeSet and locale trace, or an explicit missing-language verdict. Language coverage and quality become questions for scoped qualification rather than assumptions about every language."
+          },
+          {
+            "title": "Keep language, validation and publication distinct",
+            "body": "Linguistic realization does not determine which claims are true. FC-13 distinguishes reviewed editorial artifacts and publication consent from language realization; an authorized knowledge selection or translation does not by itself authorize publication."
+          }
+        ],
+        "example": "Illustrative case: an approved decision record has a known source, scope and status. A faithful French and English explanation would express the same structured information and preserve those labels. If a required linguistic profile is unavailable, the target runtime would report the limitation rather than fabricate a successful realization.",
+        "status": "Independent experimental language architecture and engineering research, not an official Wikimedia component. FC-12 and FC-13 describe target chains, not blanket integration or production qualification. Language support and quality must be evaluated for the actual profile and version.",
+        "sources": [
+          {
+            "label": "SemantiK Architect: documented architecture",
+            "href": "/technology/architect"
+          },
+          {
+            "label": "Language and publishing in kOA",
+            "href": "/learning-and-culture#publishing"
+          },
+          {
+            "label": "FC-12: multilingual realization and grammar runtime",
+            "href": "/ecosystem/functional-chains/FC-12"
+          },
+          {
+            "label": "FC-13: reviewed multilingual publication",
+            "href": "/ecosystem/functional-chains/FC-13"
+          },
+          {
+            "label": "Research programme: knowledge as infrastructure",
+            "href": "/research"
+          },
+          {
+            "label": "Evidence and scope",
+            "href": "/evidence"
+          }
+        ]
+      },
+      "fr": {
+        "title": "Connaissances multilingues sans dérive sémantique",
+        "description": "Explorer SemantiK Architect, la réalisation linguistique traçable, l’identité sémantique et la publication révisée sans ajouter d’affirmations non fondées.",
+        "question": "Comment exprimer une connaissance structurée dans plusieurs langues sans en modifier les faits ?",
+        "intro": "La traduction ne relève pas seulement de la langue lorsque les informations portent une provenance, une incertitude et un périmètre d’autorité. SemantiK Architect explore la séparation entre le sens structuré et sa réalisation dans une langue humaine : plusieurs expressions ne doivent pas devenir des affirmations incompatibles.",
+        "mechanisms": [
+          {
+            "title": "Distinguer le sens de son expression",
+            "body": "L’approche documentée utilise des cadres sémantiques, des ressources grammaticales et lexicales et des profils de rendu explicites. Elle vise à préserver les faits et les statuts pertinents des entrées sélectionnées plutôt qu’à ajouter des affirmations factuelles non fondées."
+          },
+          {
+            "title": "Lier la réalisation à un environnement explicite",
+            "body": "La chaîne fonctionnelle cible FC-12 vise une réalisation fidèle avec trace du RuntimeSet et de la langue, ou un verdict explicite d’indisponibilité. La couverture et la qualité linguistiques deviennent des questions de qualification délimitée plutôt que des présomptions pour toutes les langues."
+          },
+          {
+            "title": "Séparer langue, validation et publication",
+            "body": "La réalisation linguistique n’établit pas quelles affirmations sont vraies. FC-13 distingue les documents éditoriaux révisés et le consentement à la publication de la réalisation linguistique ; une sélection de connaissances autorisée ou une traduction ne confère pas à elle seule le droit de publier."
+          }
+        ],
+        "example": "Cas illustratif : une décision approuvée possède une source connue, un périmètre et un statut. Une explication fidèle en français et en anglais exprimerait les mêmes informations structurées en préservant ces statuts. Si un profil linguistique requis est indisponible, le système cible signalerait cette limite plutôt que de présenter une réalisation comme réussie.",
+        "status": "Architecture linguistique expérimentale indépendante et recherche en ingénierie, non un composant officiel de Wikimedia. FC-12 et FC-13 décrivent des chaînes cibles ; elles ne prouvent pas une qualification générale de l’intégration ou de la production. La couverture et la qualité linguistiques doivent être évaluées pour le profil et la version considérés.",
+        "sources": [
+          {
+            "label": "SemantiK Architect : architecture documentée (EN)",
+            "href": "/technology/architect"
+          },
+          {
+            "label": "Langue et publication dans kOA (EN)",
+            "href": "/learning-and-culture#publishing"
+          },
+          {
+            "label": "FC-12 : réalisation multilingue et grammaire",
+            "href": "/fr/ecosystem/functional-chains/FC-12"
+          },
+          {
+            "label": "FC-13 : publication multilingue révisée",
+            "href": "/fr/ecosystem/functional-chains/FC-13"
+          },
+          {
+            "label": "Programme de recherche : connaissance comme infrastructure (EN)",
+            "href": "/research"
+          },
+          {
+            "label": "Preuves et portée (EN)",
+            "href": "/evidence"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "democratic-expertise",
+      "en": {
+        "title": "Expertise and democratic legitimacy",
+        "description": "Explore EkoH and Smart Vote: domain-specific expertise, transparent ballot readings, revocable delegation and contestable democratic decisions.",
+        "question": "How can a community consult relevant expertise without granting experts greater democratic authority?",
+        "intro": "Democratic decisions involve both lived interests and specialized knowledge. Réjean McCormick’s EkoH proposal distinguishes the legitimacy of an equal baseline vote from the informational value of competence signals within specific domains. Its aim is to make disagreement between those perspectives visible rather than silently replace the equal vote.",
+        "mechanisms": [
+          {
+            "title": "Competence is contextual",
+            "body": "A public works specialist may understand structural constraints without possessing greater authority over every other issue. EkoH proposes domain-bounded signals and explicitly governed relevance mappings, rather than a universal ranking of citizens. The evidence used to assess competence and its relevance to a decision must remain open to scrutiny."
+          },
+          {
+            "title": "Compare readings of the same decision",
+            "body": "The Smart Vote specification describes reproducible readings of the same ballots, using declared voting modalities and snapshots of relevant data. The equal baseline remains visible alongside advisory competence readings. Differences between readings can inform further discussion; they are not a silent transfer of decision authority."
+          },
+          {
+            "title": "Delegation and recourse",
+            "body": "The proposal also describes optional, topic-based delegation that can be revoked. Its delegation reading remains distinct from the equal baseline. Rules, mappings and outcomes are intended to be traceable and contestable, so a community can challenge errors and reconsider its governance settings."
+          }
+        ],
+        "example": "Illustrative case: when debating municipal infrastructure standards, residents and relevant specialists all participate in the equal baseline. If an advisory reading highlights a technical constraint that the broader result did not reflect, the divergence becomes a reason to review the evidence and discuss alternatives, not a reason to secretly override the baseline.",
+        "status": "EkoH is presented here as a governance proposal and Smart Vote as a documented technical specification. These materials are not evidence of an independently validated electoral system, adoption by a public institution, or unrestricted production readiness.",
+        "sources": [
+          {
+            "label": "EkoH: competence signals and decision readings",
+            "href": "/initiatives/civic-governance/constitution/ekoh"
+          },
+          {
+            "label": "Smart Vote technical specification",
+            "href": "/platforms/konnaxion/kollective-intelligence/smart-vote"
+          },
+          {
+            "label": "Civic Constitution",
+            "href": "/initiatives/civic-governance/constitution"
+          },
+          {
+            "label": "Human collective capacity research programme",
+            "href": "/research"
+          },
+          {
+            "label": "Evidence and qualification",
+            "href": "/evidence"
+          }
+        ]
+      },
+      "fr": {
+        "title": "Expertise et légitimité démocratique",
+        "description": "Explorer EkoH et Smart Vote : expertise par domaine, lectures transparentes du vote, délégation révocable et contestabilité démocratique.",
+        "question": "Comment consulter l’expertise pertinente sans accorder davantage de pouvoir démocratique aux experts ?",
+        "intro": "Les décisions démocratiques mobilisent à la fois des intérêts vécus et des connaissances spécialisées. Dans la proposition EkoH de Réjean McCormick, la légitimité d’un vote de référence égalitaire est distincte de la valeur informative des signaux de compétence propres à certains domaines. L’objectif consiste à rendre visibles les divergences entre ces perspectives sans remplacer silencieusement le vote égalitaire.",
+        "mechanisms": [
+          {
+            "title": "Une compétence contextualisée",
+            "body": "Un spécialiste des travaux publics peut comprendre des contraintes structurelles sans disposer d’une autorité supérieure sur toutes les autres questions. EkoH propose des signaux limités à un domaine et des correspondances de pertinence définies par des règles explicites, plutôt qu’un classement universel des citoyens. Les preuves de compétence et les critères de pertinence doivent rester examinables."
+          },
+          {
+            "title": "Comparer les lectures d’une même décision",
+            "body": "La spécification Smart Vote décrit des lectures reproductibles des mêmes bulletins, à partir de modalités de vote déclarées et d’instantanés des données pertinentes. Le résultat de référence égalitaire reste visible aux côtés des lectures consultatives de compétence. Les divergences peuvent éclairer la discussion sans transférer implicitement l’autorité de décision."
+          },
+          {
+            "title": "Délégation et recours",
+            "body": "La proposition décrit également une délégation facultative, par sujet, qui peut être révoquée. Sa lecture demeure distincte du résultat égalitaire. Les règles, correspondances et résultats ont vocation à être traçables et contestables, afin de permettre à une collectivité de signaler des erreurs et de revoir ses paramètres de gouvernance."
+          }
+        ],
+        "example": "Cas illustratif : lors d’une discussion sur des normes d’infrastructure municipale, les habitants et les spécialistes concernés participent au même vote de référence. Si une lecture consultative fait ressortir une contrainte technique peu reflétée dans le résultat global, cette divergence invite à examiner les preuves et les possibilités, sans écarter clandestinement le résultat de référence.",
+        "status": "EkoH est présenté ici comme une proposition de gouvernance et Smart Vote comme une spécification technique documentée. Ces ressources ne démontrent ni la validation indépendante d’un système électoral, ni son adoption par une institution publique, ni son aptitude générale à la production.",
+        "sources": [
+          {
+            "label": "EkoH : signaux de compétence et lectures du vote (EN)",
+            "href": "/initiatives/civic-governance/constitution/ekoh"
+          },
+          {
+            "label": "Spécification technique Smart Vote (EN)",
+            "href": "/platforms/konnaxion/kollective-intelligence/smart-vote"
+          },
+          {
+            "label": "Constitution civique (EN)",
+            "href": "/initiatives/civic-governance/constitution"
+          },
+          {
+            "label": "Programme de recherche sur la capacité collective humaine (EN)",
+            "href": "/research"
+          },
+          {
+            "label": "Preuves et qualification (EN)",
+            "href": "/evidence"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "decision-to-action",
+      "en": {
+        "title": "From knowledge to accountable action and institutional memory",
+        "description": "How collective decisions can become accountable work, verifiable outcomes and durable organizational learning without confusing deliberation, execution and oversight.",
+        "question": "How can a collective decision lead to verifiable results rather than end in a discussion or an untracked handoff?",
+        "intro": "Having a source, a discussion and a decision is not sufficient to establish what was carried out. Information overload and institutional turnover can break the connection between the decision, the responsible work and the evidence of its effects. The kOA approach distinguishes the authority to decide from the authority to execute, and aims to connect them without transferring ownership implicitly.",
+        "mechanisms": [
+          {
+            "title": "Keep the decision and its mandate explicit",
+            "body": "Konnaxion owns the civic participation process and finalized DecisionRecord in the target architecture. The decision should remain attributable to its owner and legitimate follow-up should reference that decision, rather than treating a discussion thread or received message as authorization."
+          },
+          {
+            "title": "Make the execution accountable",
+            "body": "Orgo owns operational Cases and Tasks. Work is intended to have a responsible function, response window, escalation and explicit outcome. A contract can connect a decision to such work while preserving the distinct authority of each owner. Delivery of a request does not establish that a real-world effect has occurred."
+          },
+          {
+            "title": "Use outcomes for accountability and learning",
+            "body": "Returning an operational outcome to the decision owner supports accountability. An attributable event trail and review cycles can help identify recurring problems and preserve the reasoning and evidence that future work needs, rather than forcing every team to reconstruct it from disconnected messages."
+          }
+        ],
+        "example": "Imagine a municipal group approving a repair project. Its decision is recorded with the responsible civic authority. The operations team handles a Case and its Tasks, reports the resolution and any follow-up, and the decision owner can review that outcome. Acknowledging the request alone would not be enough to mark the repair complete.",
+        "status": "Target design and reported scoped engineering evidence. The public research programme reports local qualification of the Konnaxion–Orgo decision-to-action and operational-impact return path on 21 September 2026. This does not establish full-system production qualification or actual use by a municipality; the example is hypothetical.",
+        "sources": [
+          {
+            "label": "Why kOA — the problem of collective capacity",
+            "href": "/why"
+          },
+          {
+            "label": "FC-07 — civic participation and finalized decisions",
+            "href": "/ecosystem/functional-chains/FC-07"
+          },
+          {
+            "label": "FC-08 — durable execution and accountability",
+            "href": "/ecosystem/functional-chains/FC-08"
+          },
+          {
+            "label": "Orgo — workflow from signal to closure",
+            "href": "/platforms/orgo/workflow"
+          },
+          {
+            "label": "Orgo — security and auditability",
+            "href": "/platforms/orgo/security-audit"
+          },
+          {
+            "label": "Research programme — selected engineering evidence",
+            "href": "/research"
+          }
+        ]
+      },
+      "fr": {
+        "title": "De la connaissance à l’action responsable et à la mémoire institutionnelle",
+        "description": "Comment transformer les décisions collectives en travail attribuable, résultats vérifiables et apprentissage durable, sans confondre délibération, exécution et reddition de comptes.",
+        "question": "Comment faire en sorte qu’une décision collective produise des résultats vérifiables plutôt que de s’arrêter à une discussion ou à un transfert sans suivi?",
+        "intro": "Une source consultée, une discussion et une décision ne suffisent pas à établir ce qui a réellement été exécuté. L’abondance des informations et le renouvellement des équipes peuvent rompre le lien entre la décision, le travail confié et la preuve de ses effets. L’approche kOA distingue l’autorité de décider de celle d’exécuter, afin de les relier sans transférer implicitement leurs responsabilités.",
+        "mechanisms": [
+          {
+            "title": "Garder explicites la décision et son mandat",
+            "body": "Dans l’architecture cible, Konnaxion possède le processus de participation civique et l’enregistrement de la décision finalisée (DecisionRecord). La décision doit rester attribuable à son responsable légitime; le suivi doit y être relié, au lieu de traiter un fil de discussion ou un message reçu comme une autorisation."
+          },
+          {
+            "title": "Rendre l’exécution imputable",
+            "body": "Orgo possède les dossiers (Cases) et les tâches opérationnelles (Tasks). Le travail est conçu pour avoir une fonction responsable, un délai de réponse, une escalade et un résultat explicite. Un contrat peut relier une décision à ce travail tout en préservant l’autorité distincte de chaque responsable. La remise d’une requête ne prouve pas qu’un effet réel a eu lieu."
+          },
+          {
+            "title": "Réutiliser les résultats pour rendre des comptes et apprendre",
+            "body": "Restituer le résultat opérationnel au responsable de la décision permet sa reddition de comptes. Des traces d’événements attribuables et des revues régulières peuvent faire apparaître les problèmes récurrents et conserver les raisons et les preuves utiles aux travaux futurs, au lieu d’obliger chaque équipe à les reconstituer à partir de messages dispersés."
+          }
+        ],
+        "example": "Imaginons un groupe municipal qui approuve un projet de réparation. Sa décision est enregistrée auprès de l’autorité civique responsable. L’équipe opérationnelle traite un dossier et les tâches associées, rend compte de la résolution et des suivis, puis le responsable de la décision peut examiner le résultat. Un simple accusé de réception ne suffirait pas à certifier l’achèvement des réparations.",
+        "status": "Architecture cible et résultats d’ingénierie rapportés dans un périmètre défini. Le programme de recherche public rapporte une qualification locale le 21 septembre 2026 du parcours Konnaxion–Orgo reliant la décision à l’action et le retour d’impact opérationnel. Elle n’établit ni la qualification en production du système complet ni son utilisation effective en milieu municipal; l’exemple est hypothétique.",
+        "sources": [
+          {
+            "label": "Pourquoi kOA — le problème de capacité collective (EN)",
+            "href": "/why"
+          },
+          {
+            "label": "FC-07 — participation civique et décisions finalisées",
+            "href": "/fr/ecosystem/functional-chains/FC-07"
+          },
+          {
+            "label": "FC-08 — exécution durable et reddition de comptes",
+            "href": "/fr/ecosystem/functional-chains/FC-08"
+          },
+          {
+            "label": "Orgo — du signal à la clôture (EN)",
+            "href": "/platforms/orgo/workflow"
+          },
+          {
+            "label": "Orgo — sécurité et auditabilité (EN)",
+            "href": "/platforms/orgo/security-audit"
+          },
+          {
+            "label": "Programme de recherche — résultats d’ingénierie sélectionnés (EN)",
+            "href": "/research"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "institutional-non-domination",
+      "en": {
+        "title": "Institutional autonomy and the right to exit",
+        "description": "Explore non-domination, accountable institutions, data portability, contestation and the proposed economy of circulation.",
+        "question": "How can institutional rules and shared infrastructure make it practical to contest a decision or leave an abusive arrangement?",
+        "intro": "Formal freedom to leave means little if a person cannot take essential records with them, challenge an opaque decision or afford alternatives. Réjean McCormick’s civic governance and economy of circulation proposals approach non-domination from complementary institutional and economic perspectives: rules that bind power, and practical capacity to refuse dependency.",
+        "mechanisms": [
+          {
+            "title": "Privacy for people, accountability for institutions",
+            "body": "The proposed Civic Bill of Rights privileges purpose-limited access to personal information while making public decisions, spending and responsibilities traceable, subject to legitimate privacy limits. Explainability, objections, counter-evidence and review pathways are treated as design constraints rather than optional assurances."
+          },
+          {
+            "title": "Portability and the right to exit",
+            "body": "The proposal aims to let participants carry their records and verifiable participation history into new contexts. It also describes forkability as a potential response to institutional capture: communities should be able to reorganize open infrastructure without losing the continuity of their verifiable records."
+          },
+          {
+            "title": "Economic capacity as exit power",
+            "body": "The Economy of Circulation proposal asks how essential goods, services and local capacity might become more accessible through shared workshops, cost-plus-reinvestment civic pricing, and coordinated logistics. It aims to reduce dependence on extractive intermediaries and coordination costs, while making resource and decision responsibilities visible."
+          }
+        ],
+        "example": "Illustrative case: a community workshop could make its purchasing decisions reviewable, allow participants to take their records elsewhere, and offer repairs priced to cover costs and reinvestment. These design choices address different sources of dependency; whether the model is sustainable would require operational and economic evaluation.",
+        "status": "These are political, institutional and economic proposals. Their design goals are not statements of existing legal rights, guarantees of cost reduction, or evidence of deployment or adoption.",
+        "sources": [
+          {
+            "label": "Civic Governance Proposal",
+            "href": "/initiatives/civic-governance"
+          },
+          {
+            "label": "Civic Bill of Rights: privacy, audit, recourse and exit",
+            "href": "/initiatives/civic-governance/constitution/rights"
+          },
+          {
+            "label": "Economy of Circulation proposal",
+            "href": "/initiatives/civic-governance/modules/economy"
+          },
+          {
+            "label": "Solidarity Network blueprint",
+            "href": "/initiatives/civic-governance/modules/economy/solidarity"
+          },
+          {
+            "label": "Cumulative Human Capacity research programme",
+            "href": "/research"
+          }
+        ]
+      },
+      "fr": {
+        "title": "Autonomie institutionnelle et droit de sortie",
+        "description": "Explorer la non-domination, la responsabilité institutionnelle, la portabilité, les recours et la proposition d’économie de circulation.",
+        "question": "Comment les règles institutionnelles et l’infrastructure partagée permettent-elles de contester une décision ou de quitter une relation abusive ?",
+        "intro": "La liberté formelle de partir perd son sens si une personne ne peut pas emporter ses dossiers essentiels, contester une décision opaque ou accéder à des solutions de rechange. Les propositions de gouvernance civique et d’économie de circulation de Réjean McCormick abordent la non-domination sous deux angles complémentaires : les règles qui encadrent le pouvoir et la capacité concrète de refuser une dépendance.",
+        "mechanisms": [
+          {
+            "title": "Vie privée des personnes, responsabilité des institutions",
+            "body": "La charte civique des droits proposée privilégie un accès aux renseignements personnels limité à une finalité légitime, parallèlement à la traçabilité des décisions publiques, des dépenses et des responsabilités, sous réserve des limites de confidentialité justifiées. L’explicabilité, les objections, les contre-preuves et les voies de recours y sont des contraintes de conception plutôt que de simples assurances."
+          },
+          {
+            "title": "Portabilité et droit de sortie",
+            "body": "La proposition vise à permettre aux participants de transférer leurs dossiers et leur historique de participation vérifiable. Elle envisage également la possibilité de réorganiser une infrastructure ouverte en cas de captation institutionnelle : une collectivité devrait pouvoir changer ses règles sans perdre la continuité de ses dossiers vérifiables."
+          },
+          {
+            "title": "Capacité économique et pouvoir de sortie",
+            "body": "La proposition d’économie de circulation examine comment rendre les biens et services essentiels et les capacités locales plus accessibles au moyen d’ateliers partagés, d’un prix civique couvrant les coûts et le réinvestissement, et d’une logistique coordonnée. Elle vise à réduire les dépendances envers les intermédiaires extractifs et les coûts de coordination, tout en rendant visibles les responsabilités sur les ressources et les décisions."
+          }
+        ],
+        "example": "Cas illustratif : un atelier communautaire pourrait rendre ses décisions d’achat examinables, permettre aux participants de transférer leurs dossiers et proposer des réparations facturées au coût augmenté d’une contribution au réinvestissement. Ces choix correspondent à des sources distinctes de dépendance; la viabilité du modèle nécessiterait une évaluation opérationnelle et économique.",
+        "status": "Il s’agit de propositions politiques, institutionnelles et économiques. Leurs objectifs de conception ne constituent ni des droits légaux déjà établis, ni des garanties de réduction des coûts, ni des preuves de déploiement ou d’adoption.",
+        "sources": [
+          {
+            "label": "Proposition de gouvernance civique (EN)",
+            "href": "/initiatives/civic-governance"
+          },
+          {
+            "label": "Charte civique des droits : confidentialité, audit, recours et sortie (EN)",
+            "href": "/initiatives/civic-governance/constitution/rights"
+          },
+          {
+            "label": "Proposition d’économie de circulation (EN)",
+            "href": "/initiatives/civic-governance/modules/economy"
+          },
+          {
+            "label": "Projet de réseau solidaire (EN)",
+            "href": "/initiatives/civic-governance/modules/economy/solidarity"
+          },
+          {
+            "label": "Programme de recherche sur la capacité humaine cumulative (EN)",
+            "href": "/research"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "digital-autonomy",
+      "en": {
+        "title": "Digital autonomy and operational continuity",
+        "description": "Explore local-first operational continuity, portable knowledge, controlled synchronization and organizational autonomy in kOA.",
+        "question": "How can an organization keep essential work and knowledge usable when connectivity fails?",
+        "intro": "When connectivity disappears, an organization still needs to know the current state of its work, who is responsible and which decisions are authorized. kOA approaches digital autonomy as the ability to maintain essential capacities under governed local control, not as permanent isolation from other organizations.",
+        "mechanisms": [
+          {
+            "title": "Continue operational work locally",
+            "body": "Orgo's documented deployment design distinguishes connected, degraded and closed-loop modes. Local records, assignment of responsibilities, routing and controlled synchronization address continuity of work without requiring permanent internet access."
+          },
+          {
+            "title": "Carry knowledge with its context",
+            "body": "Portable Kristal artifacts are designed to retain identity, provenance, version and status. Local readers can inspect available material and distinguish stale or unverified content rather than silently trusting it. External updates and publication can remain deferred until their conditions are met."
+          },
+          {
+            "title": "Keep authority and recovery explicit",
+            "body": "Local processing does not override reader policies, authorization or publication boundaries. The architecture separates owner responsibilities, host lifecycle and read-only portability; it does not make AI a necessary part of the core."
+          }
+        ],
+        "example": "Illustrative test: a municipal coordination team could cut public internet access in a controlled exercise, check whether the qualified local configuration preserves pending cases and responsibility records, inspect the version of its knowledge package, and verify synchronization on reconnection. A failure would be a documented qualification gap, not proof of readiness.",
+        "status": "Design and engineering research. Offline properties, isolation, synchronization and recovery must be qualified for each component, runtime and deployment profile. FC-19 documents a target functional chain; it is not evidence of whole-system production qualification.",
+        "sources": [
+          {
+            "label": "Digital Ecosystem: authority and autonomy",
+            "href": "/ecosystem"
+          },
+          {
+            "label": "Orgo: offline and sovereignty",
+            "href": "/platforms/orgo/offline-sovereignty"
+          },
+          {
+            "label": "Kristal: portability and offline use",
+            "href": "/technology/kristal/portability-and-offline"
+          },
+          {
+            "label": "FC-19: portable integrity packages",
+            "href": "/ecosystem/functional-chains/FC-19"
+          },
+          {
+            "label": "Research programme and evidence limitations",
+            "href": "/research"
+          },
+          {
+            "label": "Engineering evidence and documentation",
+            "href": "/evidence"
+          }
+        ]
+      },
+      "fr": {
+        "title": "Autonomie numérique et continuité des opérations",
+        "description": "Explorer la continuité locale des opérations, les connaissances portables, la synchronisation contrôlée et l’autonomie organisationnelle dans kOA.",
+        "question": "Comment maintenir les opérations essentielles et l’accès aux connaissances lorsque les réseaux deviennent indisponibles ?",
+        "intro": "Lorsqu’un réseau devient indisponible, une organisation doit encore connaître l’état du travail, les responsabilités attribuées et les décisions qu’elle est habilitée à prendre. L’autonomie numérique désigne ici le maintien de capacités essentielles sous contrôle local et gouverné, non l’isolement permanent des organisations.",
+        "mechanisms": [
+          {
+            "title": "Poursuivre le travail opérationnel localement",
+            "body": "La conception documentée d’Orgo distingue les modes connecté, dégradé et hermétique. Les dossiers locaux, l’attribution des responsabilités, le routage et la synchronisation contrôlée visent la continuité du travail sans dépendre d’un accès permanent à Internet."
+          },
+          {
+            "title": "Transporter les connaissances avec leur contexte",
+            "body": "Les artefacts Kristal portables sont conçus pour conserver leur identité, leur provenance, leur version et leur statut. Les lecteurs locaux peuvent inspecter le contenu disponible et distinguer les éléments périmés ou non vérifiés. Les mises à jour externes et la publication peuvent être différées jusqu’à ce que leurs conditions soient remplies."
+          },
+          {
+            "title": "Expliciter l’autorité et les conditions de reprise",
+            "body": "Le traitement local ne remplace ni les politiques de lecture, ni les règles d’autorisation, ni les frontières de publication. L’architecture distingue les responsabilités des propriétaires, le cycle de vie de l’hôte et la portabilité en lecture seule ; elle ne rend pas l’IA indispensable au noyau."
+          }
+        ],
+        "example": "Test illustratif : une équipe de coordination municipale pourrait couper l’accès à Internet pendant un exercice contrôlé, vérifier si sa configuration locale qualifiée préserve les dossiers en cours et les responsabilités, inspecter la version de son paquet de connaissances, puis tester la synchronisation à la reconnexion. Un échec serait une lacune de qualification à documenter, non une preuve de maturité.",
+        "status": "Conception et recherche en ingénierie. Les propriétés hors ligne, l’isolation, la synchronisation et la reprise doivent être qualifiées par composant, environnement d’exécution et profil de déploiement. FC-19 documente une chaîne fonctionnelle cible ; elle ne prouve pas la qualification de l’ensemble en production.",
+        "sources": [
+          {
+            "label": "Écosystème numérique : autorité et autonomie",
+            "href": "/fr/ecosystem"
+          },
+          {
+            "label": "Orgo : fonctionnement hors ligne et souveraineté (EN)",
+            "href": "/platforms/orgo/offline-sovereignty"
+          },
+          {
+            "label": "Kristal : portabilité et fonctionnement hors ligne (EN)",
+            "href": "/technology/kristal/portability-and-offline"
+          },
+          {
+            "label": "FC-19 : paquets portables et intégrité",
+            "href": "/fr/ecosystem/functional-chains/FC-19"
+          },
+          {
+            "label": "Programme de recherche et limites de qualification (EN)",
+            "href": "/research"
+          },
+          {
+            "label": "Preuves et documentation d’ingénierie (EN)",
+            "href": "/evidence"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "learning-cultural-transmission",
+      "en": {
+        "title": "Learning, demonstrated competence and cultural transmission",
+        "description": "Explore portable learning evidence, distinct educational assessment, multilingual publishing and provenance-aware cultural preservation.",
+        "question": "How can people carry verifiable learning across contexts while preserving the provenance and cultural meaning of what is transmitted?",
+        "intro": "Learning is more useful when it can be demonstrated, reused and taught without being locked to a single institution or platform. Réjean McCormick’s education and cultural transmission work links portable competence, learning infrastructure, faithful multilingual expression and preservation of the sources and rights of creative material.",
+        "mechanisms": [
+          {
+            "title": "Evidence of mastery instead of a single credential",
+            "body": "The civic education proposal describes modular competence units backed by demonstrations, projects and appropriately reviewed evidence. Rather than a one-time institutional stamp, it envisages portfolios that can record demonstrated learning across contexts with explicit validation rules."
+          },
+          {
+            "title": "Separate the learning engine from assessment authority",
+            "body": "Ékole is described as a learning engine distinct from curricular authority, with reusable content packs. Inkuisite addresses assessment instruments, attempts and feedback separately. Human evaluation and institutional decisions retain their own responsibilities; course completion does not by itself confer a qualification or an authority to act."
+          },
+          {
+            "title": "Transmit meaning and preserve cultural provenance",
+            "body": "The Learning and Culture pathway connects structured publishing and multilingual expression with preservation of source meaning. The Konservation design specification separately describes cultural archives, curated exhibitions and documentation of creators, provenance and rights."
+          }
+        ],
+        "example": "Illustrative case: an educational workshop on local heritage could collect evidence of a learner’s completed activities in a portable portfolio while separately documenting the origin, authorship and rights of historical photographs used in the workshop. Learning assessment and permission to publish the photographs would remain separate decisions.",
+        "status": "The educational model is a proposal; the learning, assessment and cultural tools have distinct development and qualification conditions. The sources do not confer accreditation, verify a universal credentialing system or establish production readiness of all described tools.",
+        "sources": [
+          {
+            "label": "Education proposal: modular competence and validation",
+            "href": "/initiatives/civic-governance/modules/education"
+          },
+          {
+            "label": "Learning environments: Ékole and Inkuisite",
+            "href": "/learning-and-culture#learning"
+          },
+          {
+            "label": "Publishing and language",
+            "href": "/learning-and-culture#publishing"
+          },
+          {
+            "label": "Konservation cultural archive specification",
+            "href": "/platforms/konnaxion/kreative/konservation"
+          },
+          {
+            "label": "Evidence and qualification",
+            "href": "/evidence"
+          }
+        ]
+      },
+      "fr": {
+        "title": "Apprentissage, compétences démontrées et transmission culturelle",
+        "description": "Explorer les preuves d’apprentissage portables, l’évaluation distincte, la publication multilingue et la conservation culturelle attentive à la provenance.",
+        "question": "Comment transmettre des apprentissages vérifiables entre contextes tout en préservant leur provenance et leur sens culturel ?",
+        "intro": "Les apprentissages gagnent en utilité lorsqu’ils peuvent être démontrés, réutilisés et enseignés sans être enfermés dans une seule institution ou plateforme. Les travaux de Réjean McCormick sur l’éducation et la transmission culturelle relient les compétences portables, l’infrastructure d’apprentissage, l’expression fidèle en plusieurs langues et la préservation des sources et des droits des créations.",
+        "mechanisms": [
+          {
+            "title": "Des preuves de maîtrise plutôt qu’un titre unique",
+            "body": "La proposition d’éducation civique décrit des unités modulaires de compétence appuyées par des démonstrations, des projets et des preuves examinées selon des modalités appropriées. Plutôt qu’une attestation institutionnelle ponctuelle, elle envisage des portfolios de compétences démontrées dans différents contextes, avec des règles explicites de validation."
+          },
+          {
+            "title": "Distinguer moteur d’apprentissage et autorité d’évaluation",
+            "body": "Ékole est décrit comme un moteur d’apprentissage distinct de l’autorité curriculaire, avec des ensembles de contenus réutilisables. Inkuisite traite séparément des instruments d’évaluation, des tentatives et de la rétroaction. L’évaluation humaine et les décisions institutionnelles conservent leurs propres responsabilités; terminer un cours ne confère pas automatiquement une qualification ni une autorité d’agir."
+          },
+          {
+            "title": "Transmettre le sens et préserver la provenance culturelle",
+            "body": "Le parcours Apprentissage et culture associe publication structurée et expression multilingue à la préservation du sens des sources. La spécification Konservation décrit séparément les archives culturelles, les expositions organisées et la documentation des créateurs, de la provenance et des droits."
+          }
+        ],
+        "example": "Cas illustratif : un atelier pédagogique sur le patrimoine local pourrait recueillir les preuves des activités accomplies par une personne dans un portfolio portable, tout en documentant séparément l’origine, les créateurs et les droits des photographies historiques utilisées durant l’atelier. Évaluer l’apprentissage et autoriser la publication des photographies resteraient deux décisions distinctes.",
+        "status": "Le modèle éducatif est une proposition; les outils d’apprentissage, d’évaluation et de transmission culturelle ont des conditions distinctes de développement et de qualification. Les ressources ne confèrent aucune accréditation, ne valident pas un système universel de reconnaissance des compétences et ne démontrent pas une aptitude générale à la production.",
+        "sources": [
+          {
+            "label": "Proposition éducative : compétences modulaires et validation (EN)",
+            "href": "/initiatives/civic-governance/modules/education"
+          },
+          {
+            "label": "Environnements d’apprentissage : Ékole et Inkuisite (EN)",
+            "href": "/learning-and-culture#learning"
+          },
+          {
+            "label": "Publication et langues (EN)",
+            "href": "/learning-and-culture#publishing"
+          },
+          {
+            "label": "Spécification des archives culturelles Konservation (EN)",
+            "href": "/platforms/konnaxion/kreative/konservation"
+          },
+          {
+            "label": "Preuves et qualification (EN)",
+            "href": "/evidence"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "renewable-computing",
+      "en": {
+        "title": "Renewable computing and local public value",
+        "description": "Explore Kristal Farms research into flexible computing near renewable energy, useful heat recovery, community benefit and site feasibility.",
+        "question": "How could computing infrastructure turn renewable electricity into measurable local public value?",
+        "intro": "Kristal Farms studies how flexible computing could be placed near renewable electricity and real community demand, instead of treating energy, computing and heat disposal as separate optimization problems. It is a physical infrastructure research programme, distinct from the Kristal knowledge artifact standard.",
+        "mechanisms": [
+          {
+            "title": "Match workloads to local constraints",
+            "body": "A connected computing site would evaluate electricity, cooling, fiber connectivity and logistics together. Some flexible batch workloads could tolerate intermittent connectivity; their suitability must be examined in a specific design."
+          },
+          {
+            "title": "Use heat before rejecting it",
+            "body": "The heat-first design proposes using recoverable heat for local needs, storing what cannot yet be used, and rejecting heat safely only when needed. This makes seasonal demand and environmental safeguards design criteria, not afterthoughts."
+          },
+          {
+            "title": "Make community benefit testable",
+            "body": "The proposed governance, tenant boundaries and go/no-go criteria treat consent, local priorities, safety and measurable performance as prerequisites. Metrics such as useful heat delivered and environmental compliance can help assess whether the proposed benefits are actually produced."
+          }
+        ],
+        "example": "Illustrative feasibility study: a cold-climate community with an identified building or greenhouse heat demand could compare electricity availability, seasonal demand, potential heat recovery, network needs and environmental limits. If the commissioning evidence or community agreements are inadequate, the concept should be revised or deferred rather than described as operational.",
+        "status": "Research and design only. Individual site selection, engineering, community consent, authorizations, costs, measured performance and thermal and energy balances require site-specific validation. These pages do not establish a site’s capacity, financial savings, heat-reuse yield or authorization.",
+        "sources": [
+          {
+            "label": "Kristal Farms: research status and feasibility",
+            "href": "/infrastructures/kristal-farms"
+          },
+          {
+            "label": "Heat-first design",
+            "href": "/infrastructures/kristal-farms/heat-first-design"
+          },
+          {
+            "label": "Governance proposals",
+            "href": "/infrastructures/kristal-farms/governance"
+          },
+          {
+            "label": "Metrics and dashboard design",
+            "href": "/infrastructures/kristal-farms/metrics-and-dashboard"
+          },
+          {
+            "label": "Go/no-go commissioning criteria",
+            "href": "/infrastructures/kristal-farms/go-no-go"
+          },
+          {
+            "label": "Evidence guide",
+            "href": "/evidence"
+          }
+        ]
+      },
+      "fr": {
+        "title": "Calcul renouvelable et utilité publique locale",
+        "description": "Explorer la recherche Kristal Farms sur le calcul flexible près des énergies renouvelables, la récupération de chaleur, le bénéfice collectif et la faisabilité locale.",
+        "question": "Comment associer infrastructure informatique, électricité renouvelable et utilité publique locale mesurable ?",
+        "intro": "Kristal Farms étudie la possibilité d’implanter le calcul flexible près d’une source d’électricité renouvelable et de besoins locaux réels, plutôt que d’optimiser séparément énergie, informatique et rejet thermique. Il s’agit d’un programme de recherche en infrastructure physique, distinct du standard d’artefacts de connaissances Kristal.",
+        "mechanisms": [
+          {
+            "title": "Adapter les charges aux contraintes locales",
+            "body": "Un site de calcul connecté devrait évaluer ensemble l’électricité, le refroidissement, la connectivité par fibre et la logistique. Certains traitements flexibles par lots pourraient tolérer une connectivité intermittente ; leur pertinence doit être examinée pour une conception précise."
+          },
+          {
+            "title": "Valoriser la chaleur avant de la rejeter",
+            "body": "Le principe chaleur d’abord propose d’utiliser la chaleur récupérable pour les besoins locaux, de stocker ce qui ne peut pas encore être utilisé, puis de rejeter la chaleur de manière sûre lorsque nécessaire. La demande saisonnière et les protections environnementales deviennent des critères de conception."
+          },
+          {
+            "title": "Rendre le bénéfice collectif vérifiable",
+            "body": "Les propositions de gouvernance, les limites du rôle des locataires et les critères de mise en service considèrent le consentement, les priorités locales, la sécurité et les performances mesurables comme des prérequis. Des indicateurs tels que la chaleur utile livrée et la conformité environnementale peuvent aider à vérifier les bénéfices réellement produits."
+          }
+        ],
+        "example": "Étude illustrative : une communauté en climat froid ayant identifié un besoin de chaleur pour des bâtiments ou une serre pourrait comparer la disponibilité de l’électricité, la demande saisonnière, le potentiel de récupération thermique, les besoins de connectivité et les limites environnementales. Si les preuves de mise en service ou les accords communautaires sont insuffisants, le concept devrait être révisé ou différé plutôt que présenté comme opérationnel.",
+        "status": "Recherche et conception uniquement. Le choix d’un site, l’ingénierie, le consentement communautaire, les autorisations, les coûts, les mesures réelles et les bilans énergétique et thermique requièrent une validation propre à chaque site. Ces pages n’établissent ni capacité, ni économies financières, ni rendement de récupération de chaleur, ni autorisation pour un site donné.",
+        "sources": [
+          {
+            "label": "Kristal Farms : état de recherche et faisabilité (EN)",
+            "href": "/infrastructures/kristal-farms"
+          },
+          {
+            "label": "Conception chaleur d’abord (EN)",
+            "href": "/infrastructures/kristal-farms/heat-first-design"
+          },
+          {
+            "label": "Propositions de gouvernance (EN)",
+            "href": "/infrastructures/kristal-farms/governance"
+          },
+          {
+            "label": "Indicateurs et conception du tableau de bord (EN)",
+            "href": "/infrastructures/kristal-farms/metrics-and-dashboard"
+          },
+          {
+            "label": "Critères de mise en service (EN)",
+            "href": "/infrastructures/kristal-farms/go-no-go"
+          },
+          {
+            "label": "Guide des preuves (EN)",
+            "href": "/evidence"
+          }
+        ]
+      }
+    }
+  ]
+}

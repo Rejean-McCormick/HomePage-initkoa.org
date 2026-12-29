@@ -24,6 +24,7 @@ export default function WhyPage() {
           <strong>knowledge → deliberation → decisions → execution → institutional memory</strong>—with explicit design requirements for auditability, offline capability and resistance to capture. These requirements need qualification in each deployment.
         </p>
 
+        <p className="mt-5"><Link className="gateway-link" href="/impact">The kOA Multiplier — what changes when human capacity can accumulate →</Link></p>
         <div className="mt-7 flex flex-wrap gap-3 not-prose">
           <Link
             href="/ecosystem"

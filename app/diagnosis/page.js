@@ -143,6 +143,7 @@ export default function DiagnosisPage() {
             the same time—without requiring blind trust in black boxes.
           </p>
 
+          <p>Read <Link href="/impact" className="underline underline-offset-4">The kOA Multiplier</Link> to explore the potential of these designs to activate, compose and accumulate human capabilities across organizations.</p>
           <h3 className="text-white">Three non-negotiable design requirements</h3>
           <ul>
             <li>

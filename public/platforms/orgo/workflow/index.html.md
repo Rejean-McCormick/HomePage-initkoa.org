@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/platforms/orgo/workflow/index.html.md
 > Route: /platforms/orgo/workflow
 > Source: app\platforms\orgo\workflow\page.mdx
-> Generated: 2026-12-22T19:12:35.876Z
+> Generated: 2026-12-29T16:20:33.163Z
 
 [Open the HTML page](https://initkoa.org/platforms/orgo/workflow)
 

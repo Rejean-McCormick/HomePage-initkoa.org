@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { topicPath } from "@/lib/discovery-themes";
+import { readingThemeForTag } from "@/lib/reading/discovery-links";
 
 import { ReadingCard } from "@/components/reading/ReadingCard";
 import { ReadingEmptyState } from "@/components/reading/ReadingEmptyState";
@@ -48,7 +50,19 @@ export async function generateMetadata({
   params,
 }: TopicPageProps): Promise<Metadata> {
   const topic = normalizeTopicParam((await params).topic);
-  const label = formatTopicLabel(topic);
+  const theme = readingThemeForTag(topic);
+  const label = theme?.en.title ?? formatTopicLabel(topic);
+
+  if (theme) {
+    // This existing route remains usable, but the index filter is the
+    // preferred navigation target for editorial theme assignments.
+    return {
+      title: `${label} | Reading | kOA`,
+      description: `Published reading documents explicitly assigned to ${label}.`,
+      robots: { index: false, follow: true },
+      alternates: { canonical: "/reading" },
+    };
+  }
 
   return {
     title: `${label} | Reading | kOA`,
@@ -63,7 +77,8 @@ export default async function ReadingTopicPage({
 }: TopicPageProps) {
   const searchParams = await searchParamsPromise;
   const topic = normalizeTopicParam((await params).topic);
-  const topicLabel = formatTopicLabel(topic);
+  const theme = readingThemeForTag(topic);
+  const topicLabel = theme?.en.title ?? formatTopicLabel(topic);
 
   const query = searchParams?.q?.trim() || "";
   const source = searchParams?.source?.trim() || "";
@@ -113,9 +128,25 @@ export default async function ReadingTopicPage({
           </h1>
 
           <p className="max-w-2xl text-base leading-7 text-slate-600">
-            Published reading documents assigned to the{" "}
-            <span className="font-medium text-slate-900">{topic}</span> topic.
+            {theme ? (
+              <>Published reading documents explicitly assigned to this editorial theme.</>
+            ) : (
+              <>
+                Published reading documents assigned to the{" "}
+                <span className="font-medium text-slate-900">{topic}</span> topic.
+              </>
+            )}
           </p>
+          {theme ? (
+            <p className="flex flex-wrap gap-x-4 gap-y-2 text-sm">
+              <Link href={topicPath("en", theme.slug)} className="font-medium text-[#1e6864] underline-offset-4 hover:underline">
+                Explore the theme
+              </Link>
+              <Link href={topicPath("fr", theme.slug)} lang="fr" className="font-medium text-[#1e6864] underline-offset-4 hover:underline">
+                Explorer la thématique
+              </Link>
+            </p>
+          ) : null}
         </div>
       </header>
 

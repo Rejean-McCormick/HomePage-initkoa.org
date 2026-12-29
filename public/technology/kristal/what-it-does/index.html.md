@@ -4,13 +4,13 @@
 > Markdown mirror: https://initkoa.org/technology/kristal/what-it-does/index.html.md
 > Route: /technology/kristal/what-it-does
 > Source: app\technology\kristal\what-it-does\page.mdx
-> Generated: 2026-12-22T19:12:35.876Z
+> Generated: 2026-12-29T16:20:33.163Z
 
 [Open the HTML page](https://initkoa.org/technology/kristal/what-it-does)
 
-"Kristal turns structured epistemic work into portable, verifiable artifacts that preserve provenance, certainty, authority, scope, and reader-policy labels across the kOA Digital Ecosystem.",
-
 # Kristal — What it does
+
+**Scope:** This is a public explanation of the Kristal concept and the historical v5 reference, not a current implementation or deployment report. The C0 public architecture snapshot dated 2026-12-03 describes target design, not qualification or deployment evidence. Consult the Kristal-Framework owner repository (https://github.com/Rejean-McCormick/Kristal-Framework) for the applicable version and profile; the 2026-09-22 context pack (/context-packs/kristal-framework-context-pack.txt) is a dated reference, not proof of current release or integration. Relevant target chains: FC-04 — canonical authoring and conformance (/ecosystem/functional-chains/FC-04), FC-05 — independent qualification and authorized publication (/ecosystem/functional-chains/FC-05), FC-06 — derived read-only consumption (/ecosystem/functional-chains/FC-06). FC-22 — public discovery and documentation (/ecosystem/functional-chains/FC-22) explains the public editorial role; it does not confer qualification or publication approval.
 
 Kristal is a **portable epistemic artifact system**: a way to package structured knowledge, provenance, certainty, authority, and reader-policy metadata into reusable artifacts.
 
@@ -31,7 +31,7 @@ A Kristal helps you:
 * **Operate offline** when needed, while keeping the same labels and constraints.
 * **Audit decisions** that relied on it: what was known, what was assumed, what was validated, what was disputed, and what changed.
 
-## What you get, in human terms
+## Intended outcomes, in human terms
 
 ### 1) A portable knowledge artifact
 
@@ -101,13 +101,13 @@ A Kristal separates:
 * **authority recognition** from **reader visibility**;
 * **reader visibility** from **runtime activation**.
 
-This is the core of Kristal v5.
+These distinctions are central to the historical Kristal v5 reference.
 
 A Kristal may be signed, content-addressed, queryable, and portable while still containing assertions that are hypothetical, disputed, fictional, mythological, low-certainty, rejected by one authority channel, recognized by another, or hidden by a reader policy.
 
-## Where Kristals appear in kOA Digital Ecosystem
+## Potential Kristal use in kOA Digital Ecosystem
 
-Kristals are a shared substrate beneath multiple layers.
+Kristals are designed as a shared substrate beneath multiple layers.
 
 ### Konnaxion
 
@@ -121,7 +121,7 @@ Konnaxion can use Kristals for:
 * offline-accessible community knowledge;
 * reader-policy-selected views.
 
-Konnaxion is where Kristals can be distributed, activated, cached, queried, and rendered for people.
+Konnaxion is intended to support eligible reader surfaces that reference authorized Kristals. Distribution and activation remain separate owner-controlled responsibilities.
 
 ### Orgo
 
@@ -173,9 +173,9 @@ A vote, consultation, policy decision, or public commitment can point to:
 * the assertions exposed;
 * the validation and authority labels active at the time.
 
-## Core guarantees, non-technical
+## Design goals, non-technical
 
-Kristal is meant to support these guarantees.
+Kristal is meant to support these guarantees; their realization requires evidence for the applicable implementation and profile.
 
 ### Portability
 
@@ -183,7 +183,7 @@ A Kristal can move between machines, institutions, communities, and environments
 
 ### Integrity
 
-You can verify that what you received is what was published.
+Successful applicable checks can establish whether received content matches the identified published artifact.
 
 ### Provenance
 
@@ -219,7 +219,7 @@ Core access can work without always-on infrastructure.
 
 Older Kristals and Runtime Packs can remain usable when the ecosystem evolves, provided their schemas, policies, and runtime constraints are understood.
 
-## Common use cases
+## Illustrative use cases (not observed deployments)
 
 ### Knowledge preservation
 

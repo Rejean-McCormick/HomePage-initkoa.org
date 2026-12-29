@@ -8,6 +8,7 @@ import {
   SKIP_DIR_NAMES,
 } from "./constants.mjs";
 import { normalizeRoute } from "./route-utils.mjs";
+import { isFunctionalChainTemplate, staticFunctionalChainCandidates } from "./functional-chains.mjs";
 
 /**
  * Candidate page discovered in app/
@@ -111,6 +112,7 @@ export function walkRoutes(config) {
 
     if (pageFiles.length > 0) {
       const route = normalizeRoute(`/${segments.join("/")}`);
+      if (isFunctionalChainTemplate(route)) return;
       const pickedPageFile = pickPageFile(pageFiles);
 
       if (pageFiles.length > 1 && pickedPageFile) {
@@ -149,6 +151,7 @@ export function walkRoutes(config) {
   }
 
   walk(config.appDir, []);
+  candidates.push(...staticFunctionalChainCandidates(config));
 
   candidates.sort((a, b) => {
     if (a.route !== b.route) return a.route.localeCompare(b.route);

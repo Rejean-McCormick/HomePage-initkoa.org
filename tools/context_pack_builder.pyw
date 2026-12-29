@@ -1,6 +1,10 @@
 from __future__ import annotations
 
 import atexit
+import argparse
+import logging
+from logging.handlers import TimedRotatingFileHandler
+from contextlib import contextmanager
 import hashlib
 import json
 import os
@@ -41,32 +45,51 @@ AI_ARTIFACT_RELATIVE_PATHS = (
     "public/md-sitemap.xml",
 )
 
+# Roots reconciled against kOA Digital Ecosystem, docs/inventory/repositories.md
+# (snapshot 2026-12-29). Public URLs remain independent of local Git remote renames.
 REPOS = [
     ("Konnaxion", MYCODE / "Konnaxion" / "Konnaxion"),
     ("kOA-Linux", MYCODE / "kOA-Linux" / "koa-linux"),
     ("UCKK-Moodle", MYCODE / "UCKK" / "uckk-moodle"),
     ("SemantiK_Architect", MYCODE / "SemantiK_Architect" / "SemantiK_Architect"),
-    ("science-silk-road-koali", MYCODE / "Science_Silk_Road" / "science_silk_road"),
-    ("partners-for-public-good", MYCODE / "PPG"),
-    ("Projet_ORPHEE-Walk_Straight", MYCODE / "Orphee" / "orphee-walk-straight"),
+    ("science-silk-road-koali", MYCODE / "01-Text_Based_Git" / "Science_Silk_Road" / "science_silk_road"),
+    ("partners-for-public-good", MYCODE / "01-Text_Based_Git" / "PPG"),
+    ("Projet_ORPHEE-Walk_Straight", MYCODE / "01-Text_Based_Git" / "Orphee(Prison)" / "orphee-walk-straight"),
     ("Orgo", MYCODE / "Orgo" / "Orgo"),
     ("Omni-Wiki-Rejean-King-Klown", MYCODE / "OmniWiki" / "Omni-Wiki-Rejean-King-Klown"),
-    ("Ame-Artificielle", MYCODE / "AmeArtificielle" / "Ame-Artificielle"),
-    ("king-clown-canon", MYCODE / "King_Klown" / "king-clown-canon"),
-    ("Kristal_Farms", MYCODE / "Kristal_Farms" / "kristal-farms"),
-    ("kristal-framework", MYCODE / "Kristal" / "kristal-framework"),
+    ("Ame-Artificielle", MYCODE / "02-Experimental" / "AmeArtificielle" / "Ame-Artificielle"),
+    ("king-clown-canon", MYCODE / "01-Text_Based_Git" / "King_Klown" / "king-clown-canon"),
+    ("Kristal_Farms", MYCODE / "01-Text_Based_Git" / "Kristal_Farms" / "kristal-farms"),
+    ("kristal-framework", MYCODE / "Kristal" / "Kristal-Framework"),
     ("Konnaxion_Capsule_Manager", MYCODE / "Konnaxion" / "Konnaxion_Capsule_Manager"),
     ("Konductor", MYCODE / "Konductor" / "Konductor"),
     ("LevelUpDiag-Koa-Linux", MYCODE / "kOA-Linux" / "LevelUpDiag-Koali"),
-    ("Freeze-Vote-Rebuild_Operational-Peace-Framework", MYCODE / "FreezeVoteRebuild" / "Freeze-Vote-Rebuild_Operational-Peace-Framework"),
-    ("Book-Civilizational_Coherence", MYCODE / "Books" / "Civilisational_Coherence"),
-    ("konnaxion-ashoka-systems-change", MYCODE / "Ashoka"),
+    ("Freeze-Vote-Rebuild_Operational-Peace-Framework", MYCODE / "01-Text_Based_Git" / "FreezeVoteRebuild" / "Freeze-Vote-Rebuild_Operational-Peace-Framework"),
+    ("Book-Civilizational_Coherence", MYCODE / "01-Text_Based_Git" / "Civilisational_Coherence"),
+    ("konnaxion-ashoka-systems-change", MYCODE / "01-Text_Based_Git" / "Ashoka"),
     ("UCKK_Assets", MYCODE / "UCKK" / "UCKK_Assets"),
-    ("kOA_Digital_Ecosystem", MYCODE / "kOA" / "kOA_Digital_Ecosystem"),
+    ("kOA_Digital_Ecosystem", MYCODE / "kOA_Digital_Ecosystem" / "kOA_Digital_Ecosystem"),
     ("SenTient", MYCODE / "SenTient" / "SenTient"),
-    ("VotingMachine", MYCODE / "VotingMachine" / "VotingMachine"),
-    ("Power_Dynamics", MYCODE / "Power_Dynamics"),
+    ("VotingMachine", MYCODE / "02-Experimental" / "VotingMachine" / "VotingMachine"),
+    ("Power_Dynamics", MYCODE / "01-Text_Based_Git" / "Power_Dynamics" / "power_dynamics"),
 ]
+
+# Preserve existing public filenames even if a checkout is absent or its origin
+# is renamed. Other configured labels already slugify to their published name.
+PACK_SLUG_OVERRIDES = {
+    "king-clown-canon": "king-klown-canon",
+    "partners-for-public-good": "partners-for-public-good-pressure-test-koali",
+    "konnaxion-ashoka-systems-change": "konnaxion-ashoka-systems-change-dossier",
+}
+
+# Known alternative remote identities (current ecosystem inventory / previous names).
+PACK_REMOTE_ALIASES = {
+    "koa-linux": {"koa-linux-koali"},
+    "uckk-moodle": {"uckk"},
+    "king-clown-canon": {"king-clown-canon", "king-klown-canon"},
+    "partners-for-public-good": {"partners-for-public-good"},
+    "konnaxion-ashoka-systems-change": {"konnaxion-ashoka-systems-change"},
+}
 
 COMMIT_MESSAGE = "Update context packs"
 BUILDER_VERSION = "2026-09-18.3"
@@ -93,6 +116,72 @@ REQUIRED_PATH_ALIASES = {
 }
 
 CREATE_NO_WINDOW = getattr(subprocess, "CREATE_NO_WINDOW", 0)
+
+OPERATION_LOCK_PATH = Path(tempfile.gettempdir()) / "initkoa-context-pack-operation.lock"
+UNATTENDED = False
+
+
+class BuilderBusy(RuntimeError):
+    pass
+
+
+@contextmanager
+def operation_lock():
+    """Serialize GUI and unattended operations without killing processes."""
+    OPERATION_LOCK_PATH.parent.mkdir(parents=True, exist_ok=True)
+    with OPERATION_LOCK_PATH.open("a+b") as handle:
+        handle.seek(0, os.SEEK_END)
+        if handle.tell() == 0:
+            handle.write(b"0")
+            handle.flush()
+        handle.seek(0)
+        if os.name == "nt":
+            import msvcrt
+            try:
+                msvcrt.locking(handle.fileno(), msvcrt.LK_NBLCK, 1)
+            except OSError as exc:
+                raise BuilderBusy("Une génération Context Packs est déjà en cours.") from exc
+            try:
+                yield
+            finally:
+                handle.seek(0)
+                msvcrt.locking(handle.fileno(), msvcrt.LK_UNLCK, 1)
+        else:
+            import fcntl
+            try:
+                fcntl.flock(handle.fileno(), fcntl.LOCK_EX | fcntl.LOCK_NB)
+            except OSError as exc:
+                raise BuilderBusy("Une génération Context Packs est déjà en cours.") from exc
+            try:
+                yield
+            finally:
+                fcntl.flock(handle.fileno(), fcntl.LOCK_UN)
+
+
+@contextmanager
+def isolated_site_paths(repo: Path):
+    """Temporarily route existing builder functions into a disposable checkout."""
+    global UNATTENDED
+    relative_paths = {
+        "INITKOA_REPO": "",
+        "OUTPUT_DIR": "public/context-packs",
+        "MANIFEST_PATH": "public/context-packs/index.json",
+        "SITEMAP_PATH": "public/context-packs/sitemap.xml",
+        "TOOL_TARGET": "tools/context_pack_builder.pyw",
+        "POLICY_TARGET": "tools/context_pack_policy.json",
+        "AI_GENERATOR_SCRIPT": "scripts/generate-ai-assets.mjs",
+        "GENERATED_MD_STATE_PATH": "public/.generated-md-mirrors.json",
+    }
+    saved = {key: globals()[key] for key in relative_paths}
+    previous = UNATTENDED
+    try:
+        for key, rel in relative_paths.items():
+            globals()[key] = repo / rel
+        UNATTENDED = True
+        yield
+    finally:
+        globals().update(saved)
+        UNATTENDED = previous
 
 # Single-instance state. A newly launched builder may terminate only the PID
 # explicitly registered by the previous instance of this exact script path.
@@ -213,13 +302,13 @@ EXCLUDED_GITHUB_OWNERS = {"ma-gustave"}
 # These are hints/fallbacks only: Sync Wikis still probes GitHub online with git ls-remote,
 # so a newly-created or removed wiki is handled correctly at runtime.
 VERIFIED_WIKI_REMOTES = {
-    str(MYCODE / "AmeArtificielle" / "Ame-Artificielle").casefold(): "https://github.com/Rejean-McCormick/Ame-Artificielle.wiki.git",
-    str(MYCODE / "kOA" / "kOA_Digital_Ecosystem").casefold(): "https://github.com/Rejean-McCormick/kOA_Digital_Ecosystem.wiki.git",
+    str(MYCODE / "02-Experimental" / "AmeArtificielle" / "Ame-Artificielle").casefold(): "https://github.com/Rejean-McCormick/Ame-Artificielle.wiki.git",
+    str(MYCODE / "kOA_Digital_Ecosystem" / "kOA_Digital_Ecosystem").casefold(): "https://github.com/Rejean-McCormick/kOA_Digital_Ecosystem.wiki.git",
     str(MYCODE / "kOA-Linux" / "koa-linux").casefold(): "https://github.com/Rejean-McCormick/kOA-Linux.wiki.git",
     str(MYCODE / "Konnaxion" / "Konnaxion").casefold(): "https://github.com/Rejean-McCormick/Konnaxion.wiki.git",
-    str(MYCODE / "Kristal_Farms" / "kristal-farms").casefold(): "https://github.com/Rejean-McCormick/Kristal_Farms.wiki.git",
-    str(MYCODE / "Kristal_Farms" / "kristal-farms-docs").casefold(): "https://github.com/Rejean-McCormick/Kristal_Farms.wiki.git",
-    str(MYCODE / "Kristal" / "kristal-framework").casefold(): "https://github.com/Rejean-McCormick/kristal-framework.wiki.git",
+    str(MYCODE / "01-Text_Based_Git" / "Kristal_Farms" / "kristal-farms").casefold(): "https://github.com/Rejean-McCormick/Kristal_Farms.wiki.git",
+    str(MYCODE / "01-Text_Based_Git" / "Kristal_Farms" / "kristal-farms-docs").casefold(): "https://github.com/Rejean-McCormick/Kristal_Farms.wiki.git",
+    str(MYCODE / "Kristal" / "Kristal-Framework").casefold(): "https://github.com/Rejean-McCormick/kristal-framework.wiki.git",
     str(MYCODE / "Orgo" / "Orgo").casefold(): "https://github.com/Rejean-McCormick/Orgo.wiki.git",
     str(MYCODE / "SemantiK_Architect" / "SemantiK_Architect").casefold(): "https://github.com/Rejean-McCormick/SemantiK_Architect.wiki.git",
     str(MYCODE / "SenTient" / "SenTient").casefold(): "https://github.com/Rejean-McCormick/SenTient.wiki.git",
@@ -256,7 +345,11 @@ def is_git_repo(path: Path) -> bool:
     if not path.exists():
         return False
     result = git(path, "rev-parse", "--is-inside-work-tree", check=False)
-    return result.returncode == 0 and result.stdout.strip() == "true"
+    if result.returncode != 0 or result.stdout.strip() != "true":
+        return False
+    # Do not mistake a subfolder of an unrelated checkout for the intended root.
+    root = git(path, "rev-parse", "--show-toplevel", check=False)
+    return root.returncode == 0 and Path(root.stdout.strip()).resolve() == path.resolve()
 
 
 def origin_remote_url(repo: Path) -> str | None:
@@ -829,6 +922,10 @@ def existing_pack_hash(path: Path):
     return None
 
 
+def pack_filename(label: str) -> str:
+    return f"{PACK_SLUG_OVERRIDES.get(label.casefold(), slugify(label))}-context-pack.txt"
+
+
 def make_pack(label: str, repo: Path, policy: dict | None = None):
     if not repo.exists():
         raise FileNotFoundError(f"Dossier absent : {repo}")
@@ -852,14 +949,27 @@ def make_pack(label: str, repo: Path, policy: dict | None = None):
     remote_name = github_repo_from_remote(repo, label) if repo_is_git else label
     repo_policy = _policy_repo_entry(policy, label, remote_name)
     source_mode = source_mode_for(label, repo_policy)
+    # A directory exception permits an offline folder snapshot, but if that
+    # source is now a real Git checkout, use the stricter committed Git guard.
+    if source_mode == "directory" and repo_is_git:
+        source_mode = "git"
+    if repo_is_git:
+        allowed_slugs = {
+            pack_slug_from_filename(pack_filename(label)),
+            slugify(label),
+            *PACK_REMOTE_ALIASES.get(label.casefold(), set()),
+        }
+        if slugify(remote_name) not in allowed_slugs:
+            raise RuntimeError(f"Origine Git inattendue pour {label} : {remote_name}")
     selection_mode = str(repo_policy.get("selectionMode") or "markdown").strip().lower()
     if selection_mode not in {"markdown", "curated", "alltext"}:
         raise RuntimeError(f"selectionMode non supporté pour {label} : {selection_mode}")
 
-    commit = current_commit(repo) if repo_is_git else "local-directory"
+    source_head = current_commit(repo) if repo_is_git else None
+    commit = source_head if source_mode == "git" else "local-directory"
     warnings: list[str] = []
     if source_mode == "directory" and bool(build_policy.get("committedOnly", True)):
-        warnings.append("Source locale non-Git : committedOnly n'est pas applicable; état du filesystem utilisé.")
+        warnings.append("Source en mode dossier : committedOnly n'est pas applicable; état du filesystem utilisé.")
 
     skipped_binary_files: list[Path] = []
     if selection_mode == "curated":
@@ -957,6 +1067,21 @@ def make_pack(label: str, repo: Path, policy: dict | None = None):
 
     candidates.sort(key=candidate_sort_key)
 
+    # Directory-mode is an explicit existing policy exception, not a Git
+    # commit. Verify that its selected filesystem snapshot remains stable
+    # during unattended reads, including additions/deletions.
+    def directory_fingerprint(paths):
+        entries = []
+        for selected in paths:
+            info = selected.stat()
+            entries.append((selected.relative_to(repo).as_posix(), info.st_size, info.st_mtime_ns))
+        return tuple(sorted(entries))
+
+    directory_before = (
+        directory_fingerprint(repo_source_files)
+        if UNATTENDED and source_mode == "directory" else None
+    )
+
     source_file_count = len(candidates)
     # rel, content, authority, content_role, content_sha256, content_bytes
     file_entries: list[tuple[str, str, str, str, str, int]] = []
@@ -998,8 +1123,32 @@ def make_pack(label: str, repo: Path, policy: dict | None = None):
         hash_material.extend(encoded)
         hash_material.extend(b"\0")
 
+    if UNATTENDED:
+        if directory_before is not None:
+            if selection_mode == "curated":
+                final_paths = directory_files(repo, include_patterns)
+            elif selection_mode == "alltext":
+                final_paths, _ = directory_all_text_files(repo)
+            else:
+                final_paths = directory_markdown_files(repo)
+            if directory_fingerprint(final_paths) != directory_before:
+                raise RuntimeError(f"Dossier source modifié pendant la lecture : {label}")
+        if repo_is_git and current_commit(repo) != source_head:
+            raise RuntimeError(f"HEAD a changé pendant la lecture : {label}")
+        if require_clean and source_mode == "git":
+            still_dirty = (
+                selected_files_dirty(repo, repo_source_files)
+                if selection_mode in {"curated", "alltext"}
+                else markdown_dirty(repo)
+            )
+            if still_dirty:
+                raise RuntimeError(f"Sources modifiées pendant la lecture : {label}")
+        if include_wiki and wiki_is_git:
+            if current_commit(wiki_path) != wiki_commit or (require_clean and markdown_dirty(wiki_path)):
+                raise RuntimeError(f"Wiki modifié pendant la lecture : {label}")
+
     content_hash = hashlib.sha256(bytes(hash_material)).hexdigest()
-    output_path = OUTPUT_DIR / f"{slugify(remote_name)}-context-pack.txt"
+    output_path = OUTPUT_DIR / pack_filename(label)
     excluded_file_count = len(excluded_records) + len(duplicate_records)
     duplicate_file_count = len(duplicate_records)
 
@@ -1028,6 +1177,8 @@ def make_pack(label: str, repo: Path, policy: dict | None = None):
         existing_header.get("content_sha256") == content_hash
         and existing_header.get("policy_version") == policy_version
         and existing_header.get("selection_mode", "markdown") == selection_mode
+        and existing_header.get("source_mode") == source_mode
+        and existing_header.get("repository") == remote_name
     ):
         return {**result_base, "changed": False}
 
@@ -1116,8 +1267,11 @@ def make_pack(label: str, repo: Path, policy: dict | None = None):
 
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
     temp_path = output_path.with_suffix(output_path.suffix + ".tmp")
-    temp_path.write_text(final_text, encoding="utf-8", newline="\n")
-    temp_path.replace(output_path)
+    try:
+        temp_path.write_text(final_text, encoding="utf-8", newline="\n")
+        temp_path.replace(output_path)
+    finally:
+        temp_path.unlink(missing_ok=True)
 
     return {**result_base, "pack_bytes": pack_bytes, "warnings": warnings, "changed": True}
 
@@ -1147,6 +1301,8 @@ def read_pack_header(path: Path) -> dict[str, str]:
                 if key in {
                     "repository",
                     "source_commit",
+                    "source_mode",
+                    "selection_mode",
                     "generated_at",
                     "files",
                     "content_sha256",
@@ -1286,15 +1442,10 @@ def write_context_pack_sitemap(log=None) -> bool:
 
 def expected_pack_filenames() -> set[str]:
     """Return the exact pack filenames managed by the current REPOS configuration."""
-    expected: set[str] = set()
-    for label, repo in included_repos():
-        repo_is_git = is_git_repo(repo)
-        remote_name = github_repo_from_remote(repo, label) if repo_is_git else label
-        expected.add(f"{slugify(remote_name)}-context-pack.txt".casefold())
-    return expected
+    return {pack_filename(label).casefold() for label, _ in included_repos()}
 
 
-def cleanup_retired_packs(log=None) -> int:
+def cleanup_retired_packs(log=None, *, explicit_only=False) -> int:
     """Reconcile public/context-packs with the repositories managed by this builder.
 
     Every .txt file in OUTPUT_DIR is treated as a generated Context Pack because
@@ -1309,7 +1460,7 @@ def cleanup_retired_packs(log=None) -> int:
     for path in sorted(OUTPUT_DIR.glob("*.txt"), key=lambda p: p.name.casefold()):
         file_name = path.name
         normalized = file_name.casefold()
-        if normalized in expected and normalized not in explicitly_retired:
+        if normalized not in explicitly_retired and (explicit_only or normalized in expected):
             continue
 
         try:
@@ -1325,6 +1476,9 @@ def cleanup_retired_packs(log=None) -> int:
 
 
 def install_self_into_initkoa():
+    # Never copy tools from a potentially dirty local checkout during daily runs.
+    if UNATTENDED:
+        return False
     source = Path(__file__).resolve()
     TOOL_TARGET.parent.mkdir(parents=True, exist_ok=True)
     try:
@@ -1340,6 +1494,8 @@ def install_self_into_initkoa():
 
 
 def install_policy_into_initkoa():
+    if UNATTENDED:
+        return False
     source = Path(__file__).resolve().with_name("context_pack_policy.json")
     if not source.exists():
         if POLICY_TARGET.exists():
@@ -1401,7 +1557,9 @@ def build_all(log):
         except Exception as exc:
             results.append({"label": label, "path": repo, "error": str(exc), "files": 0, "changed": False})
             log(f"    ERREUR : {exc}")
-    cleanup_retired_packs(log)
+    # A missing/dirty source must never cause an inferred deletion. During
+    # unattended runs only intentional retirements can remove published packs.
+    cleanup_retired_packs(log, explicit_only=UNATTENDED or bool(failed_repo_labels(results)))
     write_manifest(log, policy)
     write_context_pack_sitemap(log)
     return results
@@ -1653,7 +1811,7 @@ def git_commit_only_paths(repo: Path, message: str, paths: list[str]):
             pass
 
 
-def sync_initkoa(log, pull_first=True):
+def sync_initkoa(log, pull_first=True, *, push_remote=None, push_target=None):
     if not is_git_repo(INITKOA_REPO):
         raise RuntimeError(f"Repo initkoa introuvable ou non Git : {INITKOA_REPO}")
 
@@ -1693,7 +1851,10 @@ def sync_initkoa(log, pull_first=True):
         git_commit_only_paths(INITKOA_REPO, message, managed_paths)
 
     log("Git : push...")
-    git(INITKOA_REPO, "push")
+    if push_remote and push_target:
+        git(INITKOA_REPO, "push", push_remote, f"HEAD:refs/heads/{push_target}")
+    else:
+        git(INITKOA_REPO, "push")
     log("Git : sync terminé.")
 
 
@@ -1797,7 +1958,8 @@ class ContextPackApp(Tk):
         self.status_var.set(name)
         def worker():
             try:
-                result = function()
+                with operation_lock():
+                    result = function()
                 self.work_queue.put(("done", (name, result, None)))
             except Exception as exc:
                 self.work_queue.put(("done", (name, None, exc)))
@@ -1847,7 +2009,7 @@ class ContextPackApp(Tk):
             wiki_count = "-"
             if not repo.exists():
                 md_count, status = "-", "ABSENT"
-            elif source_mode == "directory":
+            elif source_mode == "directory" and not is_git_repo(repo):
                 try:
                     selection_mode = str(repo_policy.get("selectionMode") or "markdown").strip().lower()
                     if selection_mode == "alltext":
@@ -1960,8 +2122,138 @@ def _report_startup_failure(exc: BaseException) -> None:
         pass
 
 
+
+def daily_build(site_repo: Path, remote: str, branch: str, log, *, plan_only=False):
+    """Build against a remote ref in a detached, disposable Git worktree.
+
+    The user's active checkout, index and local changes remain untouched.
+    Only generated managed paths are committed and published, without force.
+    """
+    import uuid
+    node = shutil.which("node")
+    if not shutil.which("git") or not node:
+        raise RuntimeError("Git et Node.js doivent être disponibles dans le PATH.")
+    site_repo = site_repo.resolve()
+    if not is_git_repo(site_repo):
+        raise RuntimeError(f"Repo initkoa introuvable ou non Git : {site_repo}")
+    if not remote or remote.startswith("-") or any(c.isspace() for c in remote):
+        raise ValueError("Nom de remote Git invalide.")
+    if not branch or branch.startswith("-"):
+        raise ValueError("Nom de branche Git invalide.")
+    git(site_repo, "remote", "get-url", remote)
+    git(site_repo, "check-ref-format", f"refs/heads/{branch}")
+
+    # Fetch into a unique temporary reference, not the user's local branch
+    # or FETCH_HEAD. A simultaneous fetch cannot substitute another commit.
+    temp_ref = f"refs/koa/context-pack-daily/{uuid.uuid4().hex}"
+    refspec = f"refs/heads/{branch}:{temp_ref}"
+    try:
+        log(f"Git : lecture de {remote}/{branch} (checkout local intact).")
+        git(site_repo, "fetch", "--no-tags", "--no-write-fetch-head", remote, refspec)
+        base = git(site_repo, "rev-parse", temp_ref).stdout.strip()
+        if not re.fullmatch(r"[0-9a-fA-F]{40,64}", base):
+            raise RuntimeError("Impossible d'identifier le commit publié.")
+        log(f"Commit de départ : {base}")
+        with tempfile.TemporaryDirectory(prefix="koa-context-daily-", ignore_cleanup_errors=True) as temp:
+            checkout = Path(temp) / "site"
+            git(site_repo, "worktree", "add", "--detach", checkout, base)
+            try:
+                with isolated_site_paths(checkout):
+                    results = build_all(log)
+                    errors = failed_repo_labels(results)
+                    successful = [result for result in results if not result.get("error")]
+                    if not successful:
+                        raise RuntimeError("Publication annulée : aucune source générée avec succès. "
+                                           + ", ".join(errors))
+                    if errors:
+                        log(f"MISE À JOUR PARTIELLE : {len(successful)} source(s) OK, {len(errors)} en erreur.")
+                        for label in errors:
+                            previous = OUTPUT_DIR / pack_filename(label)
+                            if previous.is_file():
+                                log(f"    {label} : dernière version publiée conservée ({previous.name}).")
+                            else:
+                                log(f"    {label} : aucun pack publié disponible; nouvelle tentative la semaine prochaine.")
+
+                    # Run the same pack validator used by the normal site build.
+                    validator = checkout / "scripts" / "validate-context-packs.mjs"
+                    if not validator.is_file():
+                        raise RuntimeError("Validateur Context Packs introuvable.")
+                    outcome = run_command([node, validator], cwd=checkout)
+                    if outcome.stdout.strip():
+                        log(outcome.stdout.strip())
+                    if outcome.stderr.strip():
+                        log(outcome.stderr.strip())
+
+                    changes = git(checkout, "status", "--porcelain", "--untracked-files=all",
+                                  "--", "public/context-packs").stdout.strip()
+                    if not changes:
+                        log("Context Packs et index identiques : aucun commit, aucun push.")
+                        return False
+                    if plan_only:
+                        log("Mode vérification : changements validés, aucun commit ni push.")
+                        return False
+
+                    # Existing managed-path staging and AI index regeneration;
+                    # explicit non-forced push from the detached worktree.
+                    sync_initkoa(log, pull_first=False, push_remote=remote, push_target=branch)
+                    return True
+            finally:
+                # Cleanup only the worktree created by this run.
+                removed = git(site_repo, "worktree", "remove", "--force", checkout, check=False)
+                if removed.returncode:
+                    log(f"AVERTISSEMENT : nettoyage du worktree temporaire à vérifier : {checkout}")
+    finally:
+        removed_ref = git(site_repo, "update-ref", "-d", temp_ref, check=False)
+        if removed_ref.returncode:
+            log(f"AVERTISSEMENT : référence temporaire à vérifier : {temp_ref}")
+
+
+def daily_main(argv):
+    parser = argparse.ArgumentParser(description="Génération Context Packs autonome.")
+    parser.add_argument("--daily", action="store_true", required=True)
+    parser.add_argument("--site-repo", type=Path, default=INITKOA_REPO)
+    parser.add_argument("--remote", default="origin")
+    parser.add_argument("--branch", default="main")
+    parser.add_argument("--log-dir", type=Path, default=(
+        Path(os.environ.get("LOCALAPPDATA") or Path.home()) / "kOA" / "ContextPackBuilder" / "logs"
+    ))
+    parser.add_argument("--check-only", action="store_true",
+                        help="Génère et valide dans le worktree sans commit ni push.")
+    options = parser.parse_args(argv)
+
+    # Unattended execution must not request terminal or GCM input.
+    os.environ["GIT_TERMINAL_PROMPT"] = "0"
+    os.environ["GCM_INTERACTIVE"] = "Never"
+    options.log_dir.mkdir(parents=True, exist_ok=True)
+    logger = logging.getLogger("koa.context-packs.daily")
+    logger.setLevel(logging.INFO)
+    logger.propagate = False
+    handler = TimedRotatingFileHandler(options.log_dir / "context-pack-daily.log",
+                                       when="midnight", backupCount=14, encoding="utf-8")
+    handler.setFormatter(logging.Formatter("%(asctime)s %(levelname)s %(message)s"))
+    logger.addHandler(handler)
+    try:
+        logger.info("Début : %s/%s, check_only=%s", options.remote, options.branch, options.check_only)
+        with operation_lock():
+            published = daily_build(options.site_repo, options.remote, options.branch, logger.info,
+                                    plan_only=options.check_only)
+        logger.info("Terminé : %s", "publication effectuée" if published else "aucune publication")
+        return 0
+    except BuilderBusy as exc:
+        logger.warning("Report : %s", exc)
+        return 3
+    except Exception:
+        logger.exception("Échec de la mise à jour automatique.")
+        return 1
+    finally:
+        logger.removeHandler(handler)
+        handler.close()
+
+
 def main():
-    terminated_pids = enforce_single_instance()
+    # Avoid replacing a previous GUI while it is performing an operation.
+    with operation_lock():
+        terminated_pids = enforce_single_instance()
     if shutil.which("git") is None:
         root = Tk()
         root.withdraw()
@@ -1978,6 +2270,9 @@ def main():
 
 
 if __name__ == "__main__":
+    import sys
+    if "--daily" in sys.argv[1:] or "--help" in sys.argv[1:]:
+        raise SystemExit(daily_main(sys.argv[1:]))
     try:
         main()
     except BaseException as exc:

@@ -1,0 +1,22 @@
+.stages {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--koa-space3);
+  list-style: none;
+  margin: 0 0 var(--koa-space5);
+  padding: 0;
+}
+
+.stages > li {
+  min-width: 0;
+  padding: var(--koa-space4);
+  border: 1px solid var(--koa-line);
+  border-radius: var(--koa-facet-control-radius);
+  background: var(--koa-raised);
+}
+
+@media (max-width: 800px) {
+  .stages {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

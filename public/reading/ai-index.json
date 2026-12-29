@@ -1,6 +1,6 @@
 {
   "schema": "initkoa.reading.ai-index.v1",
-  "generated_at": "2026-12-22T19:12:35.589Z",
+  "generated_at": "2026-12-29T16:20:32.928Z",
   "source": "supabase.documents",
   "visibility": "public",
   "policy": {
@@ -9,44 +9,27 @@
       "draft",
       "archived"
     ],
+    "excludes_test_fixtures": true,
     "full_text_location": "/reading/[slug]",
-    "note": "This index is for discovery and metadata. It is not the canonical full-text corpus."
+    "note": "This index is for discovery and metadata. It is not the canonical full-text corpus.",
+    "related_themes": "Explicit stored discovery_* topic keys matched against the public thematic catalogue. Editorial navigation only; not verification of a claim, attribution of authorship or evidence of deployment."
   },
   "routes": {
-    "reading_index": "http://localhost:3000/reading",
-    "document_pattern": "http://localhost:3000/reading/[slug]"
+    "reading_index": "https://initkoa.org/reading",
+    "document_pattern": "https://initkoa.org/reading/[slug]",
+    "discovery_themes_en": "https://initkoa.org/topics",
+    "discovery_themes_fr": "https://initkoa.org/fr/topics"
   },
   "counts": {
-    "documents": 2,
-    "topics": 12,
+    "documents": 1,
+    "topics": 9,
     "sources": 1,
-    "languages": 1
+    "languages": 1,
+    "related_themes": 0,
+    "theme_relations": 0,
+    "documents_with_related_themes": 0
   },
   "documents": [
-    {
-      "id": "41dffb33-2806-4171-ad47-3def99fb12c0",
-      "slug": "test-reading-document",
-      "title": "Test Reading Document",
-      "description": "Document de test pour valider l'import Markdown, l'index Reading et la page document.",
-      "summary": "Document de test pour valider l'import Markdown, l'index Reading et la page document.",
-      "source": "markdown",
-      "language": "en",
-      "author": "Réjean McCormick",
-      "topics": [
-        "markdown",
-        "reading",
-        "test"
-      ],
-      "status": "published",
-      "internal_path": "/reading/test-reading-document",
-      "url": "http://localhost:3000/reading/test-reading-document",
-      "canonical_url": null,
-      "published_at": "2026-05-25T00:00:00+00:00",
-      "updated_at": "2026-05-26T02:17:53.523254+00:00",
-      "word_count": 96,
-      "reading_time_minutes": 1,
-      "content_hash": "7427795e20f2c1c93ef14d5b0cf24d511a6c52326a19dbf006d738195ceab3b7"
-    },
     {
       "id": "c45d984b-f6cf-4e72-a26b-79fd35c8878a",
       "slug": "hacking-reality",
@@ -67,9 +50,10 @@
         "reality_hacking",
         "symbolic_innovation"
       ],
+      "related_themes": [],
       "status": "published",
       "internal_path": "/reading/hacking-reality",
-      "url": "http://localhost:3000/reading/hacking-reality",
+      "url": "https://initkoa.org/reading/hacking-reality",
       "canonical_url": null,
       "published_at": "2025-06-28T00:00:00+00:00",
       "updated_at": "2026-05-26T02:27:13.322855+00:00",

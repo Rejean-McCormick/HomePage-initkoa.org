@@ -2,6 +2,15 @@ import "server-only";
 
 import { cache } from "react";
 import { createSupabaseServerClient } from "@/lib/supabase/server";
+import {
+  isPublicReadingRow,
+  PUBLIC_READING_EXCLUDED_SLUGS,
+  PUBLIC_READING_STATUS,
+  READING_TEST_FIXTURE_SLUG,
+} from "@/lib/reading/public-discovery.mjs";
+
+// Preserve the existing named export for consumers of the public query module.
+export { PUBLIC_READING_EXCLUDED_SLUGS };
 
 export type DocumentSource =
   | "medium"
@@ -103,8 +112,6 @@ export type ReadingFilterOptions = {
   languages: ReadingFilterOption[];
 };
 
-// Test fixtures must never appear in public listings, metadata, facets or routes.
-export const PUBLIC_READING_EXCLUDED_SLUGS = new Set(["test-reading-document"]);
 const DEFAULT_PAGE_SIZE = 20;
 const MAX_PAGE_SIZE = 100;
 
@@ -126,22 +133,11 @@ const INDEX_SELECT = `
   document_topics(topic)
 `;
 
+// The inner alias filters the parent documents; keep the unfiltered relation
+// for the complete set of topics on each matching document.
 const INDEX_SELECT_WITH_TOPIC_FILTER = `
-  id,
-  slug,
-  title,
-  description,
-  source,
-  canonical_url,
-  internal_path,
-  author,
-  language,
-  status,
-  published_at,
-  updated_at,
-  word_count,
-  reading_time_minutes,
-  document_topics!inner(topic)
+  ${INDEX_SELECT},
+  matched_topic:document_topics!inner(topic)
 `;
 
 const DOCUMENT_SELECT = `
@@ -184,8 +180,8 @@ export async function getPublishedReadingDocuments(
   let query = supabase
     .from("documents")
     .select(select, { count: "exact" })
-    .eq("status", "published")
-    .neq("slug", "test-reading-document");
+    .eq("status", PUBLIC_READING_STATUS)
+    .neq("slug", READING_TEST_FIXTURE_SLUG);
 
   if (queryText) {
     query = applySearchFilter(query, queryText);
@@ -196,7 +192,7 @@ export async function getPublishedReadingDocuments(
   }
 
   if (topic) {
-    query = query.eq("document_topics.topic", topic);
+    query = query.eq("matched_topic.topic", topic);
   }
 
   if (language) {
@@ -212,8 +208,14 @@ export async function getPublishedReadingDocuments(
     throw new Error(`Failed to fetch reading documents: ${error.message}`);
   }
 
+  // Avoid reporting a count from a response that violates the public filter.
+  const rows = data ?? [];
+  if (rows.some((row) => !isPublicReadingRow(row))) {
+    throw new Error("Public Reading query returned a non-public document");
+  }
+
   return makeReadingListResult({
-    items: (data ?? []).map(mapIndexRow),
+    items: rows.map(mapIndexRow),
     total: count ?? 0,
     page,
     pageSize,
@@ -228,26 +230,26 @@ export async function getPublishedDocumentsByTopic(
 
 export const getPublishedReadingDocumentBySlug = cache(
   async (slug: string): Promise<ReadingDocument | null> => {
-    const supabase = await createSupabaseServerClient();
     const normalizedSlug = normalizeSlug(slug);
 
     if (!normalizedSlug || PUBLIC_READING_EXCLUDED_SLUGS.has(normalizedSlug)) {
       return null;
     }
 
+    const supabase = await createSupabaseServerClient();
     const { data, error } = await supabase
       .from("documents")
       .select(DOCUMENT_SELECT)
       .eq("slug", normalizedSlug)
-      .eq("status", "published")
-    .neq("slug", "test-reading-document")
+      .eq("status", PUBLIC_READING_STATUS)
+      .neq("slug", READING_TEST_FIXTURE_SLUG)
       .maybeSingle();
 
     if (error) {
       throw new Error(`Failed to fetch reading document: ${error.message}`);
     }
 
-    if (!data) {
+    if (!isPublicReadingRow(data)) {
       return null;
     }
 
@@ -259,19 +261,19 @@ export const getPublishedDocumentBySlug = getPublishedReadingDocumentBySlug;
 
 export const getPublishedReadingDocumentMetadataBySlug = cache(
   async (slug: string): Promise<ReadingIndexItem | null> => {
-    const supabase = await createSupabaseServerClient();
     const normalizedSlug = normalizeSlug(slug);
 
     if (!normalizedSlug || PUBLIC_READING_EXCLUDED_SLUGS.has(normalizedSlug)) {
       return null;
     }
 
+    const supabase = await createSupabaseServerClient();
     const { data, error } = await supabase
       .from("documents")
       .select(INDEX_SELECT)
       .eq("slug", normalizedSlug)
-      .eq("status", "published")
-    .neq("slug", "test-reading-document")
+      .eq("status", PUBLIC_READING_STATUS)
+      .neq("slug", READING_TEST_FIXTURE_SLUG)
       .maybeSingle();
 
     if (error) {
@@ -280,7 +282,7 @@ export const getPublishedReadingDocumentMetadataBySlug = cache(
       );
     }
 
-    if (!data) {
+    if (!isPublicReadingRow(data)) {
       return null;
     }
 
@@ -293,9 +295,9 @@ export async function getAllPublishedDocumentSlugs(): Promise<string[]> {
 
   const { data, error } = await supabase
     .from("documents")
-    .select("slug")
-    .eq("status", "published")
-    .neq("slug", "test-reading-document")
+    .select("slug,status")
+    .eq("status", PUBLIC_READING_STATUS)
+    .neq("slug", READING_TEST_FIXTURE_SLUG)
     .order("published_at", { ascending: false, nullsFirst: false })
     .order("updated_at", { ascending: false });
 
@@ -304,6 +306,7 @@ export async function getAllPublishedDocumentSlugs(): Promise<string[]> {
   }
 
   return (data ?? [])
+    .filter(isPublicReadingRow)
     .map((row) => normalizeSlug(row.slug))
     .filter(Boolean) as string[];
 }
@@ -314,13 +317,17 @@ export async function getReadingTopics(
     status?: DocumentStatus | "published";
   } = {},
 ): Promise<ReadingTopicSummary[]> {
+  // This is a public facet query, not an administrative status filter.
+  if (params.status && params.status !== PUBLIC_READING_STATUS) {
+    return [];
+  }
   const supabase = await createSupabaseServerClient();
 
   let query = supabase
     .from("documents")
-    .select("document_topics(topic)")
-    .eq("status", params.status ?? "published")
-    .neq("slug", "test-reading-document");
+    .select("slug,status,document_topics(topic)")
+    .eq("status", PUBLIC_READING_STATUS)
+    .neq("slug", READING_TEST_FIXTURE_SLUG);
 
   if (params.source) {
     query = query.eq("source", params.source);
@@ -334,7 +341,7 @@ export async function getReadingTopics(
 
   const counts = new Map<string, number>();
 
-  for (const row of data ?? []) {
+  for (const row of (data ?? []).filter(isPublicReadingRow)) {
     for (const item of normalizeRelationArray(row.document_topics)) {
       const topic = normalizeTopicKey(item.topic);
 
@@ -366,9 +373,9 @@ export async function getReadingSources(): Promise<ReadingSourceSummary[]> {
 
   const { data, error } = await supabase
     .from("documents")
-    .select("source")
-    .eq("status", "published")
-    .neq("slug", "test-reading-document");
+    .select("slug,status,source")
+    .eq("status", PUBLIC_READING_STATUS)
+    .neq("slug", READING_TEST_FIXTURE_SLUG);
 
   if (error) {
     throw new Error(`Failed to fetch reading sources: ${error.message}`);
@@ -376,7 +383,7 @@ export async function getReadingSources(): Promise<ReadingSourceSummary[]> {
 
   const counts = new Map<string, number>();
 
-  for (const row of data ?? []) {
+  for (const row of (data ?? []).filter(isPublicReadingRow)) {
     const source = normalizeNullable(row.source);
 
     if (!source) {
@@ -402,9 +409,9 @@ export async function getReadingLanguages(): Promise<ReadingFilterOption[]> {
 
   const { data, error } = await supabase
     .from("documents")
-    .select("language")
-    .eq("status", "published")
-    .neq("slug", "test-reading-document");
+    .select("slug,status,language")
+    .eq("status", PUBLIC_READING_STATUS)
+    .neq("slug", READING_TEST_FIXTURE_SLUG);
 
   if (error) {
     throw new Error(`Failed to fetch reading languages: ${error.message}`);
@@ -412,7 +419,7 @@ export async function getReadingLanguages(): Promise<ReadingFilterOption[]> {
 
   const counts = new Map<string, number>();
 
-  for (const row of data ?? []) {
+  for (const row of (data ?? []).filter(isPublicReadingRow)) {
     const language = normalizeNullable(row.language);
 
     if (!language) {
@@ -572,7 +579,7 @@ function mapIndexRow(row: any): ReadingIndexItem {
 
     author: row.author ?? null,
     language: row.language ?? "en",
-    status: "published",
+    status: PUBLIC_READING_STATUS,
 
     publishedAt,
     published_at: publishedAt,

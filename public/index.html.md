@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/index.html.md
 > Route: /
 > Source: app\page.tsx
-> Generated: 2026-12-22T19:12:35.876Z
+> Generated: 2026-12-29T16:20:33.163Z
 
 [Open the HTML page](https://initkoa.org)
 
@@ -33,6 +33,24 @@ Act. Coordinate responsibilities, work and results.
 Remember. Preserve what happened and what was learned.
 
 ↺ What we learn informs the next cycle.
+
+The kOA Multiplier
+
+Human expertise is already distributed across organizations and communities. kOA is designed to make it available, combine complementary contributions and make the results reusable, so each cycle strengthens the next. At scale, this feedback could multiply humanity’s collective capacity.
+
+Activate
+
+Bring relevant, often overlooked expertise to the problems where it can make a difference.
+
+Compose
+
+Combine knowledge and contributions across people, languages and organizations without centralizing authority.
+
+Accumulate
+
+Preserve results, their validation status and lessons learned so that future efforts can build on them.
+
+Explore its potential impact →
 
 kOA Digital Ecosystem · Four complementary capabilities A system for more than knowledge.
 

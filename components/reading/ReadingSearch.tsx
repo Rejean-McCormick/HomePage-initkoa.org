@@ -39,6 +39,9 @@ export function ReadingSearch({
   useEffect(() => {
     const timeout = window.setTimeout(() => {
       const trimmed = value.trim();
+      // Merely mounting or navigating to another result page is not a new
+      // search. Only a changed query should reset pagination.
+      if (trimmed === currentQueryValue) return;
       const params = new URLSearchParams(searchParams.toString());
 
       if (trimmed) {
@@ -60,6 +63,7 @@ export function ReadingSearch({
     return () => window.clearTimeout(timeout);
   }, [
     value,
+    currentQueryValue,
     pathname,
     router,
     searchParams,

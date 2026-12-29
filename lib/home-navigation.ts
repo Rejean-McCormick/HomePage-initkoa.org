@@ -2,6 +2,7 @@ import { navigation } from "./site-navigation";
 
 const frenchLabels: Record<string, string> = {
   "Explore": "Explorer",
+  "The kOA Multiplier": "L’effet multiplicateur de kOA",
   "What you can do": "Les parcours",
   "Koali Scenario Mosaic": "Scénarios Koali",
   "Ecosystem": "Écosystème",

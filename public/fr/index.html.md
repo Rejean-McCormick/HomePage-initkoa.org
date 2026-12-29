@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/fr/index.html.md
 > Route: /fr
 > Source: app\fr\page.tsx
-> Generated: 2026-12-22T19:12:35.876Z
+> Generated: 2026-12-29T16:20:33.163Z
 
 [Open the HTML page](https://initkoa.org/fr)
 
@@ -29,6 +29,24 @@ Agir. Coordonner les responsabilités, les tâches et les résultats.
 Se souvenir. Conserver ce qui a été fait et ce qu’on a appris.
 
 ↺ Ce que nous apprenons éclaire le cycle suivant.
+
+L’effet multiplicateur de kOA
+
+L’expertise humaine est déjà répartie entre les organisations et les communautés. kOA est conçu pour la rendre accessible, combiner des contributions complémentaires et réutiliser les acquis, afin que chaque cycle renforce le suivant. À grande échelle, cette dynamique pourrait multiplier la capacité collective de l’humanité.
+
+Activer
+
+Mobiliser les compétences pertinentes, souvent méconnues, là où elles peuvent faire une différence.
+
+Composer
+
+Relier les connaissances et les contributions de personnes et d’organisations, par-delà les langues, sans centraliser l’autorité.
+
+Accumuler
+
+Préserver les résultats, leur statut de validation et les enseignements pour que les efforts futurs bénéficient des acquis.
+
+Explorer son impact potentiel →
 
 Quatre capacités complémentaires
 

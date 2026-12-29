@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/technology/architect/index.html.md
 > Route: /technology/architect
 > Source: app\technology\architect\page.mdx
-> Generated: 2026-12-22T19:12:35.876Z
+> Generated: 2026-12-29T16:20:33.163Z
 
 [Open the HTML page](https://initkoa.org/technology/architect)
 

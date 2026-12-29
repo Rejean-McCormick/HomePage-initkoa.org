@@ -427,6 +427,65 @@ export function buildLlmsTxt(state) {
   );
   lines.push("");
 
+  const identityPages = ["/about", "/fr/about"]
+    .map((route) => pages.find((page) => getPageRoute(page) === route))
+    .filter(Boolean);
+  if (identityPages.length) {
+    lines.push(`## ${getPageTitle(identityPages[0])} — public identity and work`);
+    lines.push("");
+    lines.push("For identity questions, use the public profile in the relevant language, then follow its work-area and source links.");
+    lines.push("");
+    for (const page of identityPages) {
+      const locale = getPageRoute(page) === "/fr/about" ? "Français" : "English";
+      pushLinkedResource(lines, `${getPageTitle(page)} — ${locale}`, getPageUrl(page));
+    }
+    lines.push("");
+  }
+
+  // Keep the localized Impact entrypoints outside the compact page budget.
+  // Derive only from actual projected pages; never duplicate their content.
+  const impactPages = ["/impact", "/fr/impact"]
+    .map((route) => pages.find((page) => getPageRoute(page) === route))
+    .filter(Boolean);
+  if (impactPages.length) {
+    lines.push("## Impact — public editorial overview");
+    lines.push("");
+    for (const page of impactPages) {
+      const language = getPageRoute(page) === "/fr/impact" ? "Français" : "English";
+      pushLinkedResource(lines, `${getPageTitle(page)} — ${language}`, getPageUrl(page));
+    }
+    lines.push("");
+  }
+
+  const topicIndexes = ["/topics", "/fr/topics"]
+    .map((route) => pages.find((page) => getPageRoute(page) === route))
+    .filter(Boolean);
+  if (topicIndexes.length) {
+    lines.push("## Discover work by question");
+    lines.push("");
+    lines.push("For thematic questions, these public editorial indexes orient readers toward mechanisms, scoped status and related sources. They do not replace owner documentation or evidence.");
+    lines.push("");
+    for (const page of topicIndexes) {
+      const language = getPageRoute(page) === "/fr/topics" ? "Français" : "English";
+      pushLinkedResource(lines, `${getPageTitle(page)} — ${language}`, getPageUrl(page));
+    }
+    lines.push("");
+  }
+  const chainIndexes = ["/ecosystem/functional-chains", "/fr/ecosystem/functional-chains"]
+    .map((route) => pages.find((page) => getPageRoute(page) === route))
+    .filter(Boolean);
+  if (chainIndexes.length) {
+    lines.push("## Functional chains — C0 target design");
+    lines.push("");
+    lines.push("Use the functional-chain indexes to locate intended outcomes, responsible owner references, and source-attributed specifications. This is target architecture, not qualified behavior or deployment evidence.");
+    lines.push("");
+    for (const page of chainIndexes) {
+      const language = getPageRoute(page).startsWith("/fr/") ? "Français" : "English";
+      pushLinkedResource(lines, `${getPageTitle(page)} — ${language}`, getPageUrl(page));
+      pushLinkedResource(lines, `Markdown index — ${language}`, getPageMarkdownUrl(page));
+    }
+    lines.push("");
+  }
   lines.push("## Metadata");
   lines.push("");
   pushMetadataLine(lines, "Generated", generatedAt);
@@ -446,7 +505,7 @@ export function buildLlmsTxt(state) {
     "Context packs are linked here as external/static reference bundles. Their contents are not duplicated into this compact entrypoint or the generated route corpus."
   );
   lines.push(
-    "For questions about a specific kOA Digital Ecosystem system, architecture, implementation, or repository, prefer the corresponding Context Pack as the primary technical reference."
+    "For questions about a specific kOA Digital Ecosystem system, consult its dated Context Pack as a reference snapshot. Check the responsible owner documentation and applicable version/profile for normative or current implementation claims; independent qualification, release and deployment evidence are distinct from target design."
   );
   lines.push("");
   pushConfiguredResources(lines, CONTEXT_PACK_DISCOVERY_RESOURCES, config.baseUrl);

@@ -207,3 +207,7 @@ pack size is within the configured maximum
 ```
 
 If these conditions cannot be verified, publication must fail closed.
+
+## Regeneration quotidienne
+
+Voir [la tâche Windows autonome](daily-update.md) pour automatiser la génération selon cette politique et la publication conditionnelle sur la branche distante.

@@ -14,6 +14,9 @@ import {
   summarizeText,
 } from "./cleaners/index.mjs";
 import { buildMarkdownMirror } from "./generators/index.mjs";
+import { projectDiscoveryTheme } from "./discovery-themes.mjs";
+import { projectFunctionalChain } from "./functional-chains.mjs";
+import { prepareKristalSource, projectKristalHub, kristalMdxTitle } from "./kristal-discovery.mjs";
 
 function truncate(text, maxChars) {
   if (!maxChars || maxChars <= 0) return text;
@@ -247,17 +250,70 @@ function connectionsDirectoryForDiscovery(route, config) {
   return lines.join("\n");
 }
 
+const IDENTITY_DISCOVERY_ROUTES = new Set(["/about", "/fr/about"]);
+
+function identityDiscovery(raw, route, config) {
+  if (!IDENTITY_DISCOVERY_ROUTES.has(route)) return null;
+  const locale = route === "/fr/about" ? "fr" : "en";
+  const heading = raw.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i)?.[1];
+  const title = heading?.replace(/<[^>]*>/g, " ").replace(/\s+/g, " ").trim();
+
+  // The JSX cleaner removes href attributes. Re-attach destinations from the
+  // public page itself, rather than maintaining another directory of links.
+  const internal = [];
+  const seen = new Set();
+  for (const match of raw.matchAll(/<(SiteLink|Link|a)\b([^>]*)>([\s\S]*?)<\/\1>/g)) {
+    const pathName = match[2].match(/\bhref\s*=\s*["'](\/[^/"'][^"']*|\/)["']/)?.[1];
+    if (!pathName || pathName.startsWith("//")) continue;
+    const url = new URL(pathName, config.baseUrl);
+    if (url.origin !== new URL(config.baseUrl).origin || isExcludedRoute(url.pathname, config.excludePrefixes)) continue;
+    // Never append private/test paths as discovery hints.
+    if (isExcludedRoute(url.pathname, ["/private", "/admin", "/api", "/reading/test-reading-document"])) continue;
+    const label = match[3].replace(/<[^>]*>/g, " ").replace(/\{[^{}]*\}/g, " ").replace(/\s+/g, " ").trim();
+    if (!label || seen.has(url.href)) continue;
+    seen.add(url.href);
+    internal.push(`- [${label}](${url.href})`);
+  }
+
+  // Reuse only the explicitly approved identity links from the public link
+  // registry. No inference from cultural channels, projects or other URLs.
+  const registry = JSON.parse(fs.readFileSync(
+    path.join(config.rootDir, "public/data/initkoa-links.v1.json"), "utf8"
+  ));
+  const profiles = [];
+  for (const entry of registry.entries) {
+    if (entry.profileRelation !== "sameAs") continue;
+    const url = new URL(entry.url);
+    if (url.protocol !== "https:" || seen.has(url.href)) continue;
+    const label = entry.title?.[locale];
+    if (!label) continue;
+    seen.add(url.href);
+    profiles.push(`- [${label}](${url.href})`);
+  }
+
+  return {
+    title: title && !/[{}]/.test(title) ? title : null,
+    directory: [
+      internal.length ? [locale === "fr" ? "Parcours publics" : "Public work and navigation", ...internal].join("\n") : "",
+      profiles.length ? [locale === "fr" ? "Profils publics de la même personne" : "Public profiles of the same person", ...profiles].join("\n") : "",
+    ].filter(Boolean).join("\n\n"),
+  };
+}
+
 function buildSinglePage({ config, nowIso, route, fileAbsPath }) {
   const raw = fs.readFileSync(fileAbsPath, "utf8");
   const ext = getSourceExt(fileAbsPath);
 
+  const structured = projectDiscoveryTheme(route, config) ?? projectFunctionalChain(route, config);
+  const kristalHub = projectKristalHub(raw, route, config);
   const cleanedText = truncate(
-    cleanContent(raw, ext, config),
+    structured?.body ?? cleanContent(prepareKristalSource(route, raw, ext, config), ext, config),
     config.maxCharsPerPage
   );
   const externalLinks = publicExternalLinks(raw, route, config);
   const connectionDirectory = connectionsDirectoryForDiscovery(route, config);
-  const cleaned = [cleanedText, externalLinks.length ? `External links\n\n${externalLinks.join("\n")}` : "", connectionDirectory]
+  const identity = identityDiscovery(raw, route, config);
+  const cleaned = [kristalHub?.body, cleanedText, externalLinks.length ? `External links\n\n${externalLinks.join("\n")}` : "", connectionDirectory, identity?.directory]
     .filter(Boolean).join("\n\n");
 
   if (!cleaned || cleaned.length < config.minCharsPerPage) {
@@ -266,19 +322,25 @@ function buildSinglePage({ config, nowIso, route, fileAbsPath }) {
 
   if (
     config.skipCodeLikePages &&
+    !structured &&
     !isMarkdownLike(fileAbsPath) &&
-    codeLikenessScore(cleaned) > config.codeLikeThreshold &&
+    codeLikenessScore(identity || kristalHub ? cleanedText : cleaned) > config.codeLikeThreshold &&
     route !== "/connections"
   ) {
     return { skippedAsCodeLike: true };
   }
 
-  const sourceRel = toRelativeFromCwd(fileAbsPath);
+  const sourceRel = structured?.sourceRel || toRelativeFromCwd(fileAbsPath);
   const url = routeToUrl(route, config);
   const markdownUrl = routeToMarkdownUrl(route, config);
   const markdownRelPath = routeToMarkdownRelativePath(route, config);
-  const title = extractTitleFromContent(cleaned, route, config);
-  const summary = summarizeText(cleaned, config.summaryMaxChars);
+  // The localized multiplier pages have a literal h1; retain it as their
+  // discovery title instead of the generic route-name fallback.
+  const impactTitle = (route === "/impact" || route === "/fr/impact")
+    ? raw.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i)?.[1]?.trim()
+    : undefined;
+  const title = structured?.title || kristalHub?.title || kristalMdxTitle(route, cleaned) || identity?.title || impactTitle || extractTitleFromContent(cleaned, route, config);
+  const summary = structured?.summary || summarizeText(cleaned, config.summaryMaxChars);
   const markdownMirror = buildMarkdownMirror({
     route,
     url,

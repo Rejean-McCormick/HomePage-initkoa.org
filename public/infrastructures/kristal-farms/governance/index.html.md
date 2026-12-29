@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/infrastructures/kristal-farms/governance/index.html.md
 > Route: /infrastructures/kristal-farms/governance
 > Source: app\infrastructures\kristal-farms\governance\page.mdx
-> Generated: 2026-12-22T19:12:35.876Z
+> Generated: 2026-12-29T16:20:33.163Z
 
 [Open the HTML page](https://initkoa.org/infrastructures/kristal-farms/governance)
 

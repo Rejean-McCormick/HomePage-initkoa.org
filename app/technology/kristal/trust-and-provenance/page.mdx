@@ -8,6 +8,8 @@ description:
 
 # Trust, Provenance & Authority
 
+**Scope:** This is a public explanation of the Kristal concept and the historical v5 reference, not a current implementation or deployment report. The C0 public architecture snapshot dated 2026-12-03 describes target design, not qualification or deployment evidence. Consult the [Kristal-Framework owner repository](https://github.com/Rejean-McCormick/Kristal-Framework) for the applicable version and profile; the [2026-09-22 context pack](/context-packs/kristal-framework-context-pack.txt) is a dated reference, not proof of current release or integration. Relevant target chains: [FC-04 — canonical authoring and conformance](/ecosystem/functional-chains/FC-04), [FC-05 — independent qualification and authorized publication](/ecosystem/functional-chains/FC-05), [FC-06 — derived read-only consumption](/ecosystem/functional-chains/FC-06). [FC-22 — public discovery and documentation](/ecosystem/functional-chains/FC-22) explains the public editorial role; it does not confer qualification or publication approval.
+
 A Kristal is designed to be **verifiable without asking you to trust a platform**.
 
 It is not “true because a website says so.” It is useful because it carries the information needed to inspect:
@@ -19,7 +21,7 @@ It is not “true because a website says so.” It is useful because it carries 
 * what scope that validation applies to,
 * and which reader policy made it visible.
 
-Kristal v5 separates **artifact integrity** from **assertion validity**.
+The historical Kristal v5 model separates **artifact integrity** from **assertion validity**.
 
 A Kristal can be well-formed, signed, content-addressed, and portable while still containing assertions that are hypothetical, disputed, fictional, mythological, low-certainty, rejected by one authority, or recognized by another.
 
@@ -55,7 +57,7 @@ When you receive a Kristal, you should be able to verify:
 
 This is **artifact verification**.
 
-It proves that the artifact is the artifact it claims to be.
+Successful applicable checks can establish that the artifact matches its declared identity and integrity claims; the verifier, signatures, and trust assumptions remain relevant.
 
 It does **not** prove that every assertion inside it is universally true.
 
@@ -209,9 +211,9 @@ Kristals are built to make disagreement legible, not to erase it.
 
 ## What this changes
 
-Kristal v5 does not promise that every Kristal contains only perfect truth.
+The historical Kristal v5 model does not promise that every Kristal contains only perfect truth.
 
-It promises that knowledge can travel with the labels needed to understand it:
+Its design goal is for knowledge to travel with the labels needed to understand it:
 
 * assertion status,
 * certainty level,

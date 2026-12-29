@@ -4,6 +4,8 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 import { ReadingCard } from "@/components/reading/ReadingCard";
+import { topicPath } from "@/lib/discovery-themes";
+import { readingThemeForTag } from "@/lib/reading/discovery-links";
 import { ReadingEmptyState } from "@/components/reading/ReadingEmptyState";
 import { ReadingFilters } from "@/components/reading/ReadingFilters";
 import { ReadingPagination } from "@/components/reading/ReadingPagination";
@@ -111,6 +113,7 @@ export default async function ReadingIndexPage({
   const totalCount = result.total;
   const totalPages = result.totalPages;
   const hasFilters = Boolean(query || source || topic || language);
+  const emptyTheme = readingThemeForTag(topic) && totalCount === 0 && !query && !source && !language;
 
   return (
     <section className="space-y-10">
@@ -129,6 +132,15 @@ export default async function ReadingIndexPage({
             grows as sources are reviewed; drafts and import tests are not public.
           </p>
         </div>
+
+        <nav aria-label="Editorial themes" className="flex flex-wrap gap-x-4 gap-y-2 text-sm">
+          <Link href={topicPath("en")} className="font-medium text-[#1e6864] underline-offset-4 hover:underline">
+            Explore editorial themes
+          </Link>
+          <Link href={topicPath("fr")} lang="fr" className="font-medium text-[#1e6864] underline-offset-4 hover:underline">
+            Explorer les thématiques
+          </Link>
+        </nav>
 
         <ReadingSearch defaultValue={query} />
 
@@ -178,12 +190,16 @@ export default async function ReadingIndexPage({
       ) : (
         <ReadingEmptyState
           title={
-            hasFilters
+            emptyTheme
+              ? "No published reading is assigned to this theme yet."
+              : hasFilters
               ? "No documents match this search."
               : "No published documents found."
           }
           description={
-            hasFilters
+            emptyTheme
+              ? "Browse another editorial theme or clear filters to see all published reading."
+              : hasFilters
               ? "Try clearing the filters or using a broader search term."
               : "No reviewed reading documents are available yet. Explore the evidence and other public resources."
           }

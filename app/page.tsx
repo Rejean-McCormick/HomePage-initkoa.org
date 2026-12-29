@@ -2,6 +2,7 @@ import { FacetHero, FacetHeroCopy, FacetEyebrow, FacetTileIcon, FacetSurface } f
 import SiteLink from "@/components/SiteLink";
 import KsmWorldHighlights from "@/components/KsmWorldHighlights";
 import GatewayPortfolio from "@/components/GatewayPortfolio";
+import impactStyles from "@/components/HomeImpactTeaser.module.css";
 import { BookOpen, Network, Gem, Workflow, ShieldCheck, WifiOff, Users, Cpu, ArrowRight, GraduationCap, Building2, Library, Globe, Layers } from "lucide-react";
 import { MOSAIC_URL } from "@/lib/site-navigation";
 
@@ -40,6 +41,20 @@ export default function HomePage() {
         </div>
       </FacetHero>
 
+      <FacetSurface id="multiplier" className="gateway-applications" lang="en" aria-labelledby="multiplier-title">
+        <div className="gateway-heading">
+          <h2 id="multiplier-title">The kOA Multiplier</h2>
+          <p>Human expertise is already distributed across organizations and communities. kOA is designed to make it available, combine complementary contributions and make the results reusable, so each cycle strengthens the next. At scale, this feedback could multiply humanity’s collective capacity.</p>
+        </div>
+        <ol className={impactStyles.stages} role="list">
+          <li className="gateway-channel"><h3>Activate</h3><p>Bring relevant, often overlooked expertise to the problems where it can make a difference.</p></li>
+          <li className="gateway-channel"><h3>Compose</h3><p>Combine knowledge and contributions across people, languages and organizations without centralizing authority.</p></li>
+          <li className="gateway-channel"><h3>Accumulate</h3><p>Preserve results, their validation status and lessons learned so that future efforts can build on them.</p></li>
+        </ol>
+        <div className="facet-actions">
+          <SiteLink className="facet-action" data-primary href="/impact">Explore its potential impact <span aria-hidden="true">→</span></SiteLink>
+        </div>
+      </FacetSurface>
       <KsmWorldHighlights locale="en" />
       <GatewayPortfolio locale="en" />
 

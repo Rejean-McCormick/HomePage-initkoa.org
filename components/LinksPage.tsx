@@ -25,6 +25,7 @@ export function LinksPage({locale,filters}:{locale:Locale;filters?:Filters}){
    </div>
   </header>
   <nav className="klinks-destinations" aria-label={fr?"Explorer l’écosystème":"Explore the ecosystem"}>
+    <Link className="facet-destination" href={local("/about")}><strong>Réjean McCormick</strong><span>{fr?"Identité et domaines de travail":"Identity and areas of work"} →</span></Link>
     <a className="facet-destination" href={local("/portfolio")}><strong>{fr?"Atlas des projets":"Project atlas"}</strong><span>{fr?"Systèmes et dépôts publics":"Systems and public repositories"} →</span></a>
     <a className="facet-destination" href={local("/connections")}><strong>{fr?"Connexions":"Connections"}</strong><span>{fr?"13 Worlds et architecture":"13 Worlds and architecture"} →</span></a>
     <a className="facet-destination" href={"/go/graph?lang="+locale}><strong>kOA Graph</strong><span>{fr?"Parcours et preuves":"Workflows and evidence"} ↗</span></a>

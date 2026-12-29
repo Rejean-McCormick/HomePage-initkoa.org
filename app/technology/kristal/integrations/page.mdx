@@ -6,6 +6,8 @@ description:
 
 # Kristal — Integrations
 
+**Scope:** This is a public explanation of the Kristal concept and the historical v5 reference, not a current implementation or deployment report. The C0 public architecture snapshot dated 2026-12-03 describes target design, not qualification or deployment evidence. Consult the [Kristal-Framework owner repository](https://github.com/Rejean-McCormick/Kristal-Framework) for the applicable version and profile; the [2026-09-22 context pack](/context-packs/kristal-framework-context-pack.txt) is a dated reference, not proof of current release or integration. Relevant target chains: [FC-04 — canonical authoring and conformance](/ecosystem/functional-chains/FC-04), [FC-05 — independent qualification and authorized publication](/ecosystem/functional-chains/FC-05), [FC-06 — derived read-only consumption](/ecosystem/functional-chains/FC-06). [FC-22 — public discovery and documentation](/ecosystem/functional-chains/FC-22) explains the public editorial role; it does not confer qualification or publication approval.
+
 Kristals are not a product feature. They are **shared epistemic substrate**: portable, verifiable knowledge artifacts that other parts of the ecosystem can reference, query, render, distribute, and audit.
 
 A Kristal is not a magic truth object. It is a structured artifact that preserves:
@@ -18,7 +20,7 @@ A Kristal is not a magic truth object. It is a structured artifact that preserve
 * how it was validated,
 * and which reader policy makes it visible.
 
-This page explains **where Kristals show up** in the kOA Digital Ecosystem and **what they enable**.
+This page explains **intended integration patterns** in the kOA Digital Ecosystem and **what they aim to enable**.
 
 ---
 
@@ -131,11 +133,11 @@ It makes plural authority usable.
 
 ---
 
-## Where Kristals integrate in kOA Digital Ecosystem
+## Intended Kristal integration patterns in kOA Digital Ecosystem
 
 ### Konnaxion — public knowledge, distribution, and legitimacy
 
-Kristals appear as:
+Kristals could support:
 
 * published epistemic artifacts,
 * civic dossiers that deliberation can reference,
@@ -144,13 +146,13 @@ Kristals appear as:
 * offline Runtime Packs,
 * reader-policy-selected public views.
 
-**Outcome:** deliberation becomes more grounded and more contestable because users can inspect the artifact, its sources, its authority context, its scope, and the policy that made it visible.
+**Intended outcome:** deliberation can become more grounded and more contestable because users can inspect the artifact, its sources, its authority context, its scope, and the policy that made it visible.
 
 ---
 
 ### Orgo — execution, workflow, and continuity
 
-Kristals appear as:
+Kristals could support:
 
 * the context bundle attached to a case or workflow,
 * requirements and constraints for operational execution,
@@ -159,13 +161,13 @@ Kristals appear as:
 * repeatable playbooks,
 * accountability anchors for reviews and post-mortems.
 
-**Outcome:** work is executed with shared context, and later reviews can reconstruct what was known, assumed, validated, disputed, or excluded.
+**Intended outcome:** work can be executed with shared context, and later reviews can reconstruct what was known, assumed, validated, disputed, or excluded.
 
 ---
 
 ### SenTient — extraction, resolution, and ambiguity preservation
 
-Kristals appear as:
+Kristals could support:
 
 * structured epistemic states produced from extraction or resolution workflows,
 * disambiguated entities and properties,
@@ -173,15 +175,15 @@ Kristals appear as:
 * candidate resolutions,
 * unresolved ambiguity that must remain visible until policy or review resolves it.
 
-**Outcome:** extracted knowledge can enter the Kristal pipeline without pretending every claim is already validated or unambiguous.
+**Intended outcome:** extracted knowledge can enter the Kristal pipeline without pretending every claim is already validated or unambiguous.
 
-SenTient may help produce or refine Structured Epistemic States, but Claim-IR is not the universal input boundary for Kristal v5.
+The historical v5 reference describes how SenTient may help produce or refine Structured Epistemic States, but Claim-IR is not its universal input boundary. Consult the current Kristal-Framework contract for the applicable canonical profile.
 
 ---
 
 ### Architect — deterministic rendering
 
-Kristals appear as:
+Kristals could support:
 
 * source artifacts for generated pages,
 * traceable summaries,
@@ -191,13 +193,13 @@ Kristals appear as:
 * multilingual renderings,
 * public or private views selected by reader policy.
 
-**Outcome:** rendered content can remain deterministic and traceable. Architect should not invent facts or flatten labels. A rendered statement should never appear more certain, more validated, more recognized, or more universal than the Kristal input and reader policy support.
+**Intended outcome:** rendered content can remain deterministic and traceable. Architect should not invent facts or flatten labels. A rendered statement should never appear more certain, more validated, more recognized, or more universal than the Kristal input and reader policy support.
 
 ---
 
 ### Ariane — semantic navigation and assistance
 
-Kristals appear as:
+Kristals could support:
 
 * stable meaning layers,
 * definitions,
@@ -206,13 +208,13 @@ Kristals appear as:
 * domain packets,
 * queryable context surfaces.
 
-**Outcome:** assistance becomes more explainable and reproducible because it can point back to portable, verifiable epistemic artifacts instead of relying only on transient model context.
+**Intended outcome:** assistance can become more explainable and reproducible because it can point back to portable, verifiable epistemic artifacts instead of relying only on transient model context.
 
 ---
 
 ### Deterministic decision workflows
 
-Kristals appear as:
+Kristals could support:
 
 * reference packets for a decision,
 * scoped inputs and constraints,
@@ -221,13 +223,13 @@ Kristals appear as:
 * audit trails for what was considered,
 * reader-policy-selected views for different participants.
 
-**Outcome:** decisions can be audited and challenged without collapsing into semantic chaos.
+**Intended outcome:** decisions can be audited and challenged without collapsing into semantic chaos.
 
 The decision can be disputed, but the artifact trail remains inspectable.
 
 ---
 
-## Typical lifecycle
+## Illustrative v5 lifecycle
 
 1. **Represent**
    Material is structured as a Structured Epistemic State or projected into one from another ingestion surface.
@@ -242,7 +244,7 @@ The decision can be disputed, but the artifact trail remains inspectable.
    Authority channels may recognize artifacts or assertions for declared scopes.
 
 5. **Distribute**
-   Artifacts, shards, federations, and Runtime Packs are published, cached, mirrored, or carried offline.
+   After separate owner authorization, artifacts, shards, federations, and Runtime Packs may be published, cached, mirrored, or carried offline. A candidate build or qualification alone does not authorize a release.
 
 6. **Consume**
    Platforms reference, query, render, or activate artifacts under reader policy.
@@ -274,7 +276,7 @@ If users cannot inspect or contest the knowledge base, the integration is incomp
 
 ---
 
-## Examples
+## Illustrative examples (not observed deployments)
 
 ### Example A — civic project dossier
 

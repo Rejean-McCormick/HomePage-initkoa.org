@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/platforms/konnaxion/ethikos/kintsugi/index.html.md
 > Route: /platforms/konnaxion/ethikos/kintsugi
 > Source: app\platforms\konnaxion\ethikos\kintsugi\page.mdx
-> Generated: 2026-12-22T19:12:35.876Z
+> Generated: 2026-12-29T16:20:33.163Z
 
 [Open the HTML page](https://initkoa.org/platforms/konnaxion/ethikos/kintsugi)
 

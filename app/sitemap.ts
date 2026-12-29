@@ -3,11 +3,25 @@ import type { MetadataRoute } from "next";
 import fs from "node:fs";
 import path from "node:path";
 import { getSiteUrl } from "@/lib/site-url";
+import { finalArchitecture } from "@/lib/final-system";
+import { publicChainHref } from "@/lib/functional-chain-public.mjs";
 
 export const runtime = "nodejs";
 
 const BASE_URL = getSiteUrl();
 const PUBLIC_DIR = path.join(process.cwd(), "public");
+
+// Explicit static-param inventory from C0; never invent a dynamic route from
+// an AI mirror or a stale index. No dependency on the AI generator running first.
+const CHAIN_ROUTE_BASE = publicChainHref("", "en");
+const KNOWN_CHAIN_ROUTES = new Set(
+  ["en", "fr"].flatMap((locale) =>
+    ["", ...finalArchitecture.chains.map((chain) => chain.id)].map((id) =>
+      publicChainHref(id, locale as "en" | "fr")
+    )
+  )
+);
+
 
 // Never index these areas (even if they contain pages)
 const EXCLUDED_PREFIXES = [
@@ -208,6 +222,8 @@ function priorityFor(routePath: string): number {
   // Boost key hubs
   const hubs = new Set([
     "/ecosystem",
+    "/impact",
+    "/fr/impact",
     "/learning-and-culture",
     "/evidence",
     "/platforms",
@@ -312,6 +328,12 @@ function isCanonicalHumanPathname(pathname: string): boolean {
   if (isMarkdownMirrorPathname(pathname)) return false;
   if (isMachineAssetPathname(pathname)) return false;
 
+  // Chain detail routes are a closed C0 allowlist. Reject stale/malformed
+  // IDs (including the literal [id] template) in generated AI sitemap input.
+  if (/^\/(?:fr\/)?ecosystem\/functional-chains(?:\/|$)/i.test(pathname) &&
+      !KNOWN_CHAIN_ROUTES.has(pathname)) return false;
+
+
   // Keep the canonical sitemap focused on human HTML routes only.
   // Exclude other static file-like paths if they appear in ai-sitemap.json.
   if (pathname !== "/" && /\.(txt|xml|json)$/i.test(pathname)) return false;
@@ -395,6 +417,19 @@ function collectCanonicalRoutes(now: Date): {
 } {
   const appDirAbs = path.join(process.cwd(), "app");
   const scanned = walkForRoutes(appDirAbs);
+  // The generic scanner intentionally skips all dynamic segments. These two
+  // templates statically enumerate exactly the public chain registry.
+  for (const locale of ["en", "fr"] as const) {
+    const template = path.join(appDirAbs, ...publicChainHref("", locale).split("/").filter(Boolean), "[id]", "page.tsx");
+    const mtime = safeStatMtime(template);
+    if (!mtime) continue;
+    for (const chain of finalArchitecture.chains) {
+      const route = publicChainHref(chain.id, locale);
+      if (!scanned.routes.includes(route)) scanned.routes.push(route);
+      scanned.lastModifiedByPathname.set(route, mtime);
+    }
+  }
+
   const ai = readAiSitemapIfPresent();
 
   const scannedRouteLookup = buildScannedRouteLookup(scanned.routes);
@@ -466,7 +501,27 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const seenUrls = new Set<string>();
 
   // Canonical human routes only
+  const identityLanguages = routes.includes("/about") && routes.includes("/fr/about")
+    ? {
+        en: toCanonicalUrlFromPathname("/about"),
+        fr: toCanonicalUrlFromPathname("/fr/about"),
+      }
+    : undefined;
+  const routeSet = new Set(routes);
+  const impactLanguages = routeSet.has("/impact") && routeSet.has("/fr/impact")
+    ? { en: toCanonicalUrlFromPathname("/impact"), fr: toCanonicalUrlFromPathname("/fr/impact") }
+    : undefined;
   for (const routePath of routes) {
+    const enTopicRoute = routePath.startsWith("/fr/topics") ? routePath.slice(3) : routePath;
+    const topicLanguages = (enTopicRoute === "/topics" || enTopicRoute.startsWith("/topics/")) &&
+      routeSet.has(enTopicRoute) && routeSet.has(`/fr${enTopicRoute}`)
+      ? { en: toCanonicalUrlFromPathname(enTopicRoute), fr: toCanonicalUrlFromPathname(`/fr${enTopicRoute}`) }
+      : undefined;
+    const enChainRoute = routePath.startsWith("/fr/") ? routePath.slice(3) : routePath;
+    const chainLanguages = (enChainRoute === CHAIN_ROUTE_BASE || enChainRoute.startsWith(CHAIN_ROUTE_BASE + "/")) &&
+      KNOWN_CHAIN_ROUTES.has(enChainRoute) && routeSet.has(enChainRoute) && routeSet.has(`/fr${enChainRoute}`)
+      ? { en: toCanonicalUrlFromPathname(enChainRoute), fr: toCanonicalUrlFromPathname(`/fr${enChainRoute}`) }
+      : undefined;
     const meta = metaByPathname.get(routePath);
     const fallbackLastModified =
       fallbackLastModifiedByPathname.get(routePath) ?? now;
@@ -476,6 +531,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: meta?.lastModified ?? fallbackLastModified,
       changeFrequency: meta?.changeFrequency ?? changeFrequencyFor(routePath),
       priority: meta?.priority ?? priorityFor(routePath),
+      ...((routePath === "/about" || routePath === "/fr/about") && identityLanguages
+        ? { alternates: { languages: identityLanguages } }
+        : {}),
+      ...(topicLanguages ? { alternates: { languages: topicLanguages } } : {}),
+      ...((routePath === "/impact" || routePath === "/fr/impact") && impactLanguages
+        ? { alternates: { languages: impactLanguages } }
+        : {}),
+      ...(chainLanguages ? { alternates: { languages: chainLanguages } } : {}),
     });
   }
 

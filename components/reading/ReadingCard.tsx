@@ -1,6 +1,8 @@
 // components/reading/ReadingCard.tsx
 
 import Link from "next/link";
+import { ReadingThemeLinks } from "./ReadingThemeLinks";
+import { readingThemeForTag } from "@/lib/reading/discovery-links";
 
 export type ReadingCardProps = {
   title: string;
@@ -52,6 +54,7 @@ export function ReadingCard({
 }: ReadingCardProps) {
   const formattedDate = formatDate(publishedAt);
   const formattedSource = formatSource(source);
+  const ordinaryTopics = topics.filter((topic) => !readingThemeForTag(topic));
 
   return (
     <article className="koa-reference-card">
@@ -95,9 +98,9 @@ export function ReadingCard({
         </p>
       ) : null}
 
-      {topics.length > 0 ? (
+      {ordinaryTopics.length > 0 ? (
         <ul className="mt-4 flex flex-wrap gap-2">
-          {topics.map((topic) => (
+          {ordinaryTopics.map((topic) => (
             <li key={topic}>
               <Link
                 href={`/reading/topic/${encodeURIComponent(topic)}`}
@@ -109,6 +112,7 @@ export function ReadingCard({
           ))}
         </ul>
       ) : null}
+      <ReadingThemeLinks topics={topics} language={language} />
     </article>
   );
 }

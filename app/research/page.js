@@ -13,6 +13,8 @@ export default function ResearchPage() {
         <h1>Cumulative Human Capacity Research Programme</h1>
         <p>Research and engineering for modular, multilingual and polycentric sociotechnical infrastructure that increases human collective capacity while preserving individual freedom and organizational autonomy.</p>
         <p>Two principles unify the programme: governed composition of cumulative capabilities, and composition without implicit transfer of authority.</p>
+        <p><Link className="gateway-link" href="/impact">The kOA Multiplier — the potential impact of cumulative human capacity</Link></p>
+        <p><Link className="gateway-link" href="/topics">Explore the research and related proposals by question</Link></p>
       </header>
       <section className="koa-reference-card mb-8">
         <h2 className="text-2xl font-semibold">Institutional and Technological Overview</h2>

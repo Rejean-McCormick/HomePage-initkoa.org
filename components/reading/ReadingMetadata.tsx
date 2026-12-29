@@ -1,4 +1,6 @@
 import Link from "next/link";
+import { ReadingThemeLinks } from "./ReadingThemeLinks";
+import { readingThemeForTag } from "@/lib/reading/discovery-links";
 
 export type ReadingMetadataProps = {
   source: string;
@@ -21,6 +23,7 @@ export function ReadingMetadata({
   readingTimeMinutes,
   wordCount,
 }: ReadingMetadataProps) {
+  const ordinaryTopics = topics.filter((topic) => !readingThemeForTag(topic));
   const visibleItems = [
     formatSource(source),
     language ? language.toUpperCase() : null,
@@ -43,9 +46,9 @@ export function ReadingMetadata({
         </div>
       ) : null}
 
-      {topics.length > 0 ? (
+      {ordinaryTopics.length > 0 ? (
         <div className="flex flex-wrap gap-2">
-          {topics.map((topic) => (
+          {ordinaryTopics.map((topic) => (
             <Link
               key={topic}
               href={`/reading/topic/${encodeURIComponent(topic)}`}
@@ -56,6 +59,7 @@ export function ReadingMetadata({
           ))}
         </div>
       ) : null}
+      <ReadingThemeLinks topics={topics} language={language} />
     </div>
   );
 }

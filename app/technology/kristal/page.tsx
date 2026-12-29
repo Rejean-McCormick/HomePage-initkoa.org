@@ -2,6 +2,7 @@
 import type { Metadata } from 'next';
 import type { ReactNode } from 'react';
 import Link from 'next/link';
+import discovery from '@/content/kristal-discovery.v1.json';
 import {
 ArrowRight,
 FileCheck2,
@@ -53,36 +54,31 @@ return ( <main className="max-w-5xl mx-auto px-6 py-12">
         href="/platforms/konnaxion"
         className="inline-flex items-center justify-center px-5 py-3 rounded-md bg-white border border-slate-200 text-slate-900 hover:border-slate-400 transition-colors"
       >
-        See where Kristals are used <ArrowRight className="w-4 h-4 ml-2" />
+        Explore the Konnaxion design <ArrowRight className="w-4 h-4 ml-2" />
       </Link>
     </div>
   </div>
 
+  <section aria-labelledby="kristal-scope" className="mb-14 rounded-2xl border border-slate-200 bg-slate-50 p-6 md:p-8">
+    <h2 id="kristal-scope" className="text-2xl font-bold text-slate-900">{discovery.heading}</h2>
+    <p className="mt-4 text-slate-700 leading-relaxed">{discovery.scopeNote}</p>
+    <p className="mt-4 text-slate-700 leading-relaxed">{discovery.historicalNote}</p>
+    <ul className="mt-4 space-y-2 text-sm text-[#1e6864]">
+      {discovery.links.map((item) => (
+        <li key={item.href}><Link className="underline underline-offset-4" href={item.href}>{item.label}</Link></li>
+      ))}
+    </ul>
+  </section>
+
   {/* What it does */}
   <section className="mb-14">
-    <h2 className="text-2xl font-bold text-slate-900 mb-4">What it does</h2>
+    <h2 className="text-2xl font-bold text-slate-900 mb-4">{discovery.capabilitiesHeading}</h2>
 
     <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-      <InfoCard
-        icon={<Package className="w-6 h-6 text-[#1e6864]" />}
-        title="Makes knowledge portable"
-        body="A Kristal can be copied, mirrored, archived, and shared across organizations or communities without losing its declared structure, provenance, or integrity signals."
-      />
-      <InfoCard
-        icon={<ShieldCheck className="w-6 h-6 text-[#1e6864]" />}
-        title="Makes status visible"
-        body="A Kristal separates artifact integrity from assertion validity, certainty, validation status, authority recognition, and reader visibility."
-      />
-      <InfoCard
-        icon={<FileCheck2 className="w-6 h-6 text-[#1e6864]" />}
-        title="Supports scoped validation"
-        body="Assertions can be validated under a declared authority channel, scope, certainty level, and validation policy without being presented as universal agreement."
-      />
-      <InfoCard
-        icon={<Globe className="w-6 h-6 text-[#1e6864]" />}
-        title="Enables offline operation"
-        body="Kristals can ship with Runtime Packs so people can query, browse, and reason with structured knowledge without relying on always-on networks."
-      />
+      {discovery.capabilities.map((capability, index) => {
+        const Icon = [Package, ShieldCheck, FileCheck2, Globe][index] ?? FileCheck2;
+        return <InfoCard key={capability.title} icon={<Icon className="w-6 h-6 text-[#1e6864]" />} title={capability.title} body={capability.body} />;
+      })}
     </div>
   </section>
 
@@ -90,9 +86,7 @@ return ( <main className="max-w-5xl mx-auto px-6 py-12">
   <section className="mb-14">
     <h2 className="text-2xl font-bold text-slate-900 mb-4">Where it fits in the ecosystem</h2>
     <p className="text-slate-600 max-w-3xl leading-relaxed mb-6">
-      Kristals are the memory objects that flow through kOA Digital Ecosystem. They stabilize knowledge so
-      deliberation, learning, decision-making, publishing, and runtime systems can work from
-      artifacts people can inspect, filter, validate, contest, and preserve.
+      Kristals are designed as portable memory objects for deliberation, learning, decision-making, publishing, and runtime systems. The following model is an illustration of the v5 reference, not an observed end-to-end integration.
     </p>
 
     <div className="bg-slate-50 border border-slate-200 rounded-2xl p-6 md:p-8">
@@ -132,8 +126,7 @@ return ( <main className="max-w-5xl mx-auto px-6 py-12">
             4
           </span>
           <div>
-            <strong>Distribute:</strong> Reference Artifacts and Runtime Packs move through
-            Konnaxion, Orgo, Architect, and other ecosystem systems under explicit reader policies.
+            <strong>Distribute and consume:</strong> where publication is separately authorized, Reference Artifacts and Runtime Packs may be used through intended reader surfaces under explicit reader policies, subject to the applicable owner contracts.
           </div>
         </li>
       </ol>
@@ -173,9 +166,7 @@ return ( <main className="max-w-5xl mx-auto px-6 py-12">
   <section className="mb-6">
     <h2 className="text-2xl font-bold text-slate-900 mb-4">Explore Kristal</h2>
     <p className="text-slate-600 mb-8 max-w-3xl">
-      These pages stay focused on public meaning, outcomes, and guarantees. Deep technical
-      details such as JSON Schemas, canonicalization profiles, runtime manifests, and validation
-      reports belong in the technical reference docs.
+      These pages explain public meaning, intended outcomes, and design requirements. Deep technical details such as JSON Schemas, canonicalization profiles, runtime manifests, and validation reports belong in the applicable owner documentation.
     </p>
 
     <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -207,7 +198,7 @@ return ( <main className="max-w-5xl mx-auto px-6 py-12">
       <NavTile
         href="/technology/kristal/integrations"
         title="Integrations"
-        desc="Where Kristals plug into SenTient, Architect, Konnaxion, and Orgo as the shared epistemic substrate."
+        desc="How the reference architecture positions Kristal-related integration with SenTient, Architect, Konnaxion, and Orgo."
       />
     </div>
   </section>

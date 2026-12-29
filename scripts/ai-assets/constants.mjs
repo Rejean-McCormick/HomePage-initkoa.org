@@ -90,6 +90,13 @@ export const AI_DISCOVERY_ARTIFACTS = Object.freeze([
 
 export const AI_SUPPORTING_RESOURCES = Object.freeze([
   {
+    fileName: "reading/ai-index.json",
+    title: "Published Reading discovery index",
+    path: "/reading/ai-index.json",
+    type: "application/json",
+    purpose: "Metadata for published Reading documents, including explicit editorial theme links where assigned. Follow each document URL for its full text; editorial links are not evidence of implementation.",
+  },
+  {
     fileName: ARTIFACT_NAMES.llmsFull,
     title: "Full LLM context",
     path: `/${ARTIFACT_NAMES.llmsFull}`,
@@ -242,6 +249,9 @@ export const PRIORITY_LLMS_ROUTES = Object.freeze([
   // Core orientation
   "/",
   "/about",
+  "/fr/about",
+  "/impact",
+  "/fr/impact",
   "/why",
   "/diagnosis",
   "/reading",

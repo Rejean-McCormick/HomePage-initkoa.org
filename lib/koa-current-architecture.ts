@@ -1,10 +1,41 @@
-import { chainText } from "@/lib/koa-connections-language";
-import { getFunctionalChain } from "@/lib/final-system";
-import type { Locale } from "@/lib/ksm-world-connections";
+import type { Metadata } from "next";
+import translations from "@/lib/koa-connections-localization.v1.json";
+import { finalArchitecture } from "@/lib/final-system";
+import { buildPublicChainIndex, buildPublicChainView, type PublicChainLocale } from "@/lib/functional-chain-public.mjs";
+
+export function getPublicChainView(id: string, locale: PublicChainLocale) {
+  return buildPublicChainView(finalArchitecture, translations, id, locale);
+}
+
+export function getPublicChainIndex(locale: PublicChainLocale) {
+  return buildPublicChainIndex(finalArchitecture, translations, locale);
+}
+
 /** Current architecture copy is deliberately separate from the frozen directory translation. */
-export function currentChainText(id:string,locale:Locale){
- const chain=getFunctionalChain(id);
- if(!chain)throw new Error("Unknown functional chain: "+id);
- const fr=chainText(chain.id,"fr");
- return locale==="en"?{title:chain.title,description:chain.outcome}:chain.id==="FC-20"?{title:fr.title,description:"Un ensemble explicable d’hypothèses diagnostiques progressivement affinées, soumis aux politiques cliniques et de confidentialité."}:fr;
+export function currentChainText(id: string, locale: PublicChainLocale) {
+  const chain = getPublicChainView(id, locale);
+  if (!chain) throw new Error("Unknown functional chain: " + id);
+  return { title: chain.title, description: chain.description };
+}
+
+export function publicChainMetadata(id: string, locale: PublicChainLocale): Metadata {
+  const chain = getPublicChainView(id, locale);
+  if (!chain) return {
+    title: locale === "fr" ? "Chaîne fonctionnelle introuvable — kOA" : "Functional chain not found — kOA Digital Ecosystem",
+    robots: { index: false, follow: true },
+  };
+  return {
+    title: locale === "fr" ? chain.id + " : " + chain.title + " — kOA" : chain.id + ": " + chain.title + " — kOA Digital Ecosystem",
+    description: chain.description + " — " + chain.statusLabel + ".",
+    alternates: { canonical: chain.href, languages: chain.languages },
+  };
+}
+
+export function publicChainIndexMetadata(locale: PublicChainLocale): Metadata {
+  const index = getPublicChainIndex(locale);
+  return {
+    title: index.title,
+    description: index.description,
+    alternates: { canonical: index.href, languages: index.languages },
+  };
 }

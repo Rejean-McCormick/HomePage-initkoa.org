@@ -1,4 +1,6 @@
 import Link from "next/link";
+import { topicPath } from "@/lib/discovery-themes";
+import { discoveryTopicLabel, readingThemeForTag } from "@/lib/reading/discovery-links";
 
 type FilterOption = {
   value: string;
@@ -63,6 +65,22 @@ export function ReadingFilters({
   showLanguage = true,
 }: ReadingFiltersProps) {
   const hasActiveFilters = Boolean(query || source || topic || language);
+  const selectedTheme = readingThemeForTag(topic);
+  const topicOptions = topics.map((option) => ({
+    ...option,
+    label: readingThemeForTag(option.value)
+      ? `Editorial theme: ${discoveryTopicLabel(option.value)}`
+      : option.label,
+  }));
+  // A theme may have no published documents yet; keep its explicitly selected
+  // tag visible rather than silently resetting the apparent filter.
+  if (selectedTheme && !topicOptions.some((option) => option.value === topic)) {
+    topicOptions.push({
+      value: topic,
+      label: `Editorial theme: ${discoveryTopicLabel(topic)}`,
+      count: 0,
+    });
+  }
 
   return (
     <section
@@ -92,6 +110,26 @@ export function ReadingFilters({
           </Link>
         ) : null}
       </div>
+
+      {selectedTheme && showTopic ? (
+        <p className="mb-4 text-sm text-slate-600">
+          Editorial theme:{" "}
+          <Link
+            href={topicPath("en", selectedTheme.slug)}
+            className="font-medium underline underline-offset-4 hover:text-slate-950"
+          >
+            {selectedTheme.en.title}
+          </Link>
+          {" · "}
+          <Link
+            href={topicPath("fr", selectedTheme.slug)}
+            lang="fr"
+            className="font-medium underline underline-offset-4 hover:text-slate-950"
+          >
+            Version française
+          </Link>
+        </p>
+      ) : null}
 
       <form action={action} method="get" className="grid gap-3 md:grid-cols-12">
         <div className="md:col-span-5">
@@ -150,7 +188,7 @@ export function ReadingFilters({
               className="w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 outline-none transition focus:border-slate-900 focus:ring-2 focus:ring-slate-200"
             >
               <option value="">All topics</option>
-              {topics.map((option) => (
+              {topicOptions.map((option) => (
                 <option key={option.value} value={option.value}>
                   {formatOptionLabel(option)}
                 </option>

@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/diagnosis/index.html.md
 > Route: /diagnosis
 > Source: app\diagnosis\page.js
-> Generated: 2026-12-22T19:12:35.876Z
+> Generated: 2026-12-29T16:20:33.163Z
 
 [Open the HTML page](https://initkoa.org/diagnosis)
 
@@ -36,6 +36,8 @@ What this diagnosis implies
 Because these failures reinforce each other, solutions must be systemic. That means
 building shared infrastructure that improves learning, coordination, and governance at
 the same time—without requiring blind trust in black boxes.
+
+Read The kOA Multiplier to explore the potential of these designs to activate, compose and accumulate human capabilities across organizations.
 
 Three non-negotiable design requirements
 

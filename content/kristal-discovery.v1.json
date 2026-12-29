@@ -1,0 +1,52 @@
+{
+  "format": "koa.kristal-discovery.v1",
+  "classification": "editorial_reference_not_qualification",
+  "heading": "Scope and authoritative sources",
+  "scopeNote": "The C0 public architecture snapshot dated 2026-12-03 is target design, not qualification or deployment evidence. These pages explain the Kristal artifact concept and intended uses. Kristal-Framework owns canonical semantic identity and conformance rules; authoring, independent qualification and authorized publication, and derived read-only consumption remain separate. FC-22 is the public discovery and explanatory documentation chain, not the authority for artifact identity or publication approval.",
+  "historicalNote": "The pinned Kristal-Framework reference (2026-09-22) documents the v5.0.0-rc.2 candidate: a report dated 2026-09-17 records local framework/reference-implementation conformance PASS, with end-to-end ecosystem qualification addressed in a separate planned campaign. These dated records do not establish a current release, an accepted integration or a deployed service. Consult the owner for the applicable version, profile and evidence.",
+  "links": [
+    {
+      "label": "Kristal-Framework — canonical owner repository",
+      "href": "https://github.com/Rejean-McCormick/Kristal-Framework"
+    },
+    {
+      "label": "Kristal-Framework context pack — historical reference, 2026-09-22",
+      "href": "/context-packs/kristal-framework-context-pack.txt"
+    },
+    {
+      "label": "FC-04 — canonical authoring and conformance (target design)",
+      "href": "/ecosystem/functional-chains/FC-04"
+    },
+    {
+      "label": "FC-05 — qualification and authorized publication (target design)",
+      "href": "/ecosystem/functional-chains/FC-05"
+    },
+    {
+      "label": "FC-06 — derived read-only consumption (target design)",
+      "href": "/ecosystem/functional-chains/FC-06"
+    },
+    {
+      "label": "FC-22 — public discovery and documentation (target design)",
+      "href": "/ecosystem/functional-chains/FC-22"
+    }
+  ],
+  "capabilitiesHeading": "What it is designed to do",
+  "capabilities": [
+    {
+      "title": "Makes knowledge portable",
+      "body": "A Kristal can be copied, mirrored, archived, and shared across organizations or communities without losing its declared structure, provenance, or integrity signals."
+    },
+    {
+      "title": "Makes status visible",
+      "body": "A Kristal separates artifact integrity from assertion validity, certainty, validation status, authority recognition, and reader visibility."
+    },
+    {
+      "title": "Supports scoped validation",
+      "body": "Assertions can be validated under a declared authority channel, scope, certainty level, and validation policy without being presented as universal agreement."
+    },
+    {
+      "title": "Supports offline operation by design",
+      "body": "Kristals can ship with Runtime Packs so people can query, browse, and reason with structured knowledge without relying on always-on networks."
+    }
+  ]
+}

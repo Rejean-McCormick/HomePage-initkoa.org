@@ -1,16 +1,16 @@
-# What a Kristal does
+# Kristal (Overview)
 
 > Canonical HTML: https://initkoa.org/technology/kristal/overview
 > Markdown mirror: https://initkoa.org/technology/kristal/overview/index.html.md
 > Route: /technology/kristal/overview
 > Source: app\technology\kristal\overview\page.mdx
-> Generated: 2026-12-22T19:12:35.876Z
+> Generated: 2026-12-29T16:20:33.163Z
 
 [Open the HTML page](https://initkoa.org/technology/kristal/overview)
 
-"Kristal is the portable, verifiable epistemic artifact layer of the kOA Digital Ecosystem: a way to publish, audit, distribute, query, and read structured knowledge with explicit provenance, certainty, authority, and scope.",
-
 # Kristal (Overview)
+
+**Scope:** This is a public explanation of the Kristal concept and the historical v5 reference, not a current implementation or deployment report. The C0 public architecture snapshot dated 2026-12-03 describes target design, not qualification or deployment evidence. Consult the Kristal-Framework owner repository (https://github.com/Rejean-McCormick/Kristal-Framework) for the applicable version and profile; the 2026-09-22 context pack (/context-packs/kristal-framework-context-pack.txt) is a dated reference, not proof of current release or integration. Relevant target chains: FC-04 — canonical authoring and conformance (/ecosystem/functional-chains/FC-04), FC-05 — independent qualification and authorized publication (/ecosystem/functional-chains/FC-05), FC-06 — derived read-only consumption (/ecosystem/functional-chains/FC-06). FC-22 — public discovery and documentation (/ecosystem/functional-chains/FC-22) explains the public editorial role; it does not confer qualification or publication approval.
 
 A **Kristal** is the core epistemic artifact of the kOA Digital Ecosystem.
 
@@ -36,9 +36,9 @@ A Kristal turns knowledge into something that can be:
 * **Federated** — multiple authorities, domains, communities, or institutions can contribute without silent blending.
 * **Rendered safely** — summaries and explanations can preserve uncertainty, disagreement, authority, and scope.
 
-## What you get as a user
+## Intended user outcomes
 
-When a system is backed by Kristals, you get:
+A conforming implementation with the relevant owner-qualified behavior is intended to provide:
 
 * answers and summaries that can be **traced back to sources**;
 * a clearer separation between:
@@ -57,7 +57,7 @@ Kristals are meant to support **learning**, **deliberation**, **research**, **co
 
 ## Core model
 
-Kristal v5 keeps these layers separate:
+The historical Kristal v5 model keeps eight distinct layers separate: artifact existence, artifact integrity, assertion status, certainty level, validation status, authority recognition, reader visibility, and runtime activation. No one layer implies the next.
 
 This separation matters.
 
@@ -69,7 +69,7 @@ What matters is that the system must not present an assertion as more certain, m
 
 ## The basic flow
 
-A Kristal usually follows this model:
+The historical v5 reference illustrates a lifecycle from signal, draft, dataset, or submission to a Structured Epistemic State; compilation produces a Working Artifact. Review, validation, attestation or federation and authority recognition can support a Reference Artifact. Authorized distribution and derived Runtime Packs then serve eligible reader policies. Reference status alone is not publication approval; consult the owner contract for the applicable steps and profile.
 
 In plain language:
 
@@ -81,7 +81,7 @@ In plain language:
 
 ## Structured Epistemic State
 
-The normative input unit for Kristal v5 is the **Structured Epistemic State**.
+In the historical v5 reference, the normative input unit is the **Structured Epistemic State**. This is not a statement of the current canonical profile; use Kristal-Framework's applicable version and conformance rules.
 
 It can contain:
 
@@ -97,7 +97,7 @@ Older extractor formats such as Claim-IR may still be used internally by ingesti
 
 ## Two main runtime forms
 
-A Kristal is typically published or used through two complementary forms.
+The historical v5 reference describes two complementary forms for publication and use.
 
 ### 1) Exchange
 
@@ -154,11 +154,11 @@ The important rule is that the label must remain clear.
 ## Where Kristals fit in the ecosystem
 
 Kristals are not “a platform.”
-They are a shared artifact layer used by platforms, tools, institutions, and communities.
+They are designed as a shared artifact layer for platforms, tools, institutions, and communities.
 
-Typical roles:
+Illustrative integration roles; actual contracts and deployment status require independent owner evidence:
 
-* **Konnaxion** distributes Kristals, activates runtime packs, supports offline access, caching, rollback, and reader surfaces.
+* **Konnaxion** is intended to support reader views and use of authorized references and runtime packs, including eligible local access, caching, and rollback. Actual publication authorization and activation remain separate owner responsibilities.
 * **Ariane** can use Kristal-backed structures to guide users through complex interfaces with better trust, provenance, and traceability.
 * **Orgo** can route the work that creates, reviews, validates, updates, or publishes Kristals while preserving the audit trail.
 * **SenTient** can help extract, resolve, normalize, and disambiguate claims while preserving ambiguity instead of forcing premature certainty.
@@ -178,7 +178,7 @@ Kristals can be published by different authorities:
 * AI validators;
 * hybrid human/AI review groups.
 
-The ecosystem needs two guarantees:
+The design sets two goals:
 
 1. **You can identify who published, validated, or recognized what.**
 2. **You can compose multiple sources without silent blending.**
@@ -218,7 +218,7 @@ A disputed claim can be recorded as disputed.
 
 None of those should be rendered as universal physical-world fact.
 
-## Use cases
+## Illustrative use cases (not observed deployments)
 
 * A community publishes a **local policy Kristal** and distributes it as a Runtime Pack for offline access.
 * A school publishes **course Kristals** with versioned updates, source material, and clear provenance.
