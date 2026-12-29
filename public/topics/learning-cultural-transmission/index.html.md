@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/topics/learning-cultural-transmission/index.html.md
 > Route: /topics/learning-cultural-transmission
 > Source: content/discovery-themes.v1.json
-> Generated: 2026-12-29T16:20:33.163Z
+> Generated: 2026-12-29T17:01:15.795Z
 
 [Open the HTML page](https://initkoa.org/topics/learning-cultural-transmission)
 

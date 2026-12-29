@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/infrastructures/kristal-farms/go-no-go/index.html.md
 > Route: /infrastructures/kristal-farms/go-no-go
 > Source: app\infrastructures\kristal-farms\go-no-go\page.mdx
-> Generated: 2026-12-29T16:20:33.163Z
+> Generated: 2026-12-29T17:01:15.795Z
 
 [Open the HTML page](https://initkoa.org/infrastructures/kristal-farms/go-no-go)
 

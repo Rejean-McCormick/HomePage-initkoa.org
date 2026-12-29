@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/principles/index.html.md
 > Route: /principles
 > Source: app\principles\page.js
-> Generated: 2026-12-29T16:20:33.163Z
+> Generated: 2026-12-29T17:01:15.795Z
 
 [Open the HTML page](https://initkoa.org/principles)
 

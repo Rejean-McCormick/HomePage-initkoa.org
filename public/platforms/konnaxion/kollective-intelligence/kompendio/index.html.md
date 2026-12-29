@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/platforms/konnaxion/kollective-intelligence/kompendio/index.html.md
 > Route: /platforms/konnaxion/kollective-intelligence/kompendio
 > Source: app\platforms\konnaxion\kollective-intelligence\kompendio\page.mdx
-> Generated: 2026-12-29T16:20:33.163Z
+> Generated: 2026-12-29T17:01:15.795Z
 
 [Open the HTML page](https://initkoa.org/platforms/konnaxion/kollective-intelligence/kompendio)
 

@@ -338,7 +338,12 @@ def run_command(args, cwd=None, check=True):
 
 
 def git(repo: Path, *args, check=True):
-    return run_command(["git", "-C", repo, *args], check=check)
+    # Scope Windows line-ending overrides to the disposable site checkout;
+    # never change the source repositories' config or the user's checkout.
+    config = []
+    if UNATTENDED and repo.resolve() == INITKOA_REPO.resolve():
+        config = ["-c", "core.autocrlf=false", "-c", "core.eol=lf"]
+    return run_command(["git", "-C", repo, *config, *args], check=check)
 
 
 def is_git_repo(path: Path) -> bool:
@@ -1094,6 +1099,7 @@ def make_pack(label: str, repo: Path, policy: dict | None = None):
     authority_counts: dict[str, int] = {}
     content_role_counts: dict[str, int] = {}
     content_bytes = 0
+    escaped_sections = 0
 
     for pack_rel, path, _source_kind in candidates:
         authority, include, reason, content_role = classify_policy_path(policy, repo_policy, pack_rel)
@@ -1102,6 +1108,14 @@ def make_pack(label: str, repo: Path, policy: dict | None = None):
             continue
 
         content = read_source_text(path)
+        # A nested Context Pack or syntax example can contain the reserved
+        # outer FILE marker. Stuff one backslash before each matching line
+        # (including existing backslashes), a reversible export-only escape.
+        content, escaped = re.subn(r"(?m)^(\\*)={96}\n(?=FILE: )",
+                                   lambda match: "\\" + match.group(0), content)
+        if escaped:
+            escaped_sections += escaped
+            warnings.append(f"Séparateur FILE imbriqué échappé dans {pack_rel} ({escaped}).")
         encoded = content.encode("utf-8")
         file_content_sha256 = hashlib.sha256(encoded).hexdigest()
         if file_content_sha256 in seen_content:
@@ -1214,6 +1228,13 @@ def make_pack(label: str, repo: Path, policy: dict | None = None):
         "",
     ]
 
+    if escaped_sections:
+        # This applies only to exported body lines, not the source files.
+        separator_index = lines.index("=" * 96)
+        lines[separator_index:separator_index] = [
+            "body_escape: add-one-backslash-before-nested-file-divider-v1",
+        ]
+
     if bool(build_policy.get("publishLocalPaths", False)):
         # Insert before the first separator so header parsing remains simple.
         separator_index = lines.index("=" * 96)
@@ -1257,6 +1278,8 @@ def make_pack(label: str, repo: Path, policy: dict | None = None):
         ])
 
     final_text = "\n".join(lines).rstrip() + "\n"
+    if final_text.count("\n" + "=" * 96 + "\nFILE: ") != len(file_entries):
+        raise RuntimeError(f"Encadrement FILE ambigu après sérialisation : {label}")
     pack_bytes = len(final_text.encode("utf-8"))
     warning_bytes = int(build_policy.get("warningBytes") or 0)
     max_bytes = int(build_policy.get("maxBytes") or 0)
@@ -1811,7 +1834,38 @@ def git_commit_only_paths(repo: Path, message: str, paths: list[str]):
             pass
 
 
-def sync_initkoa(log, pull_first=True, *, push_remote=None, push_target=None):
+def context_pack_snapshot() -> dict[str, bytes]:
+    """Exact bytes of the published corpus and both indexes."""
+    paths = sorted(OUTPUT_DIR.glob("*.txt")) + [MANIFEST_PATH, SITEMAP_PATH]
+    return {path.name: path.read_bytes() for path in paths if path.is_file()}
+
+
+def verify_committed_pack_snapshot(repo: Path, expected: dict[str, bytes], revision="HEAD"):
+    """Check validated disk bytes against the actual Git objects, not a text checkout."""
+    object_format = git(repo, "rev-parse", "--show-object-format").stdout.strip()
+    tree = git(repo, "ls-tree", "-r", "-z", revision, "--", "public/context-packs").stdout
+    objects = {}
+    for entry in tree.split("\0"):
+        if not entry:
+            continue
+        attrs, rel = entry.split("\t", 1)
+        _mode, kind, oid = attrs.split()
+        if kind == "blob":
+            objects[rel] = oid
+    relevant = {rel for rel in objects
+                if (rel.endswith(".txt") or rel in {
+                    "public/context-packs/index.json", "public/context-packs/sitemap.xml"
+                })}
+    wanted = {"public/context-packs/" + name for name in expected}
+    if relevant != wanted:
+        raise RuntimeError("Fichiers Context Packs committés différents de l'ensemble validé.")
+    for name, data in expected.items():
+        blob = b"blob " + str(len(data)).encode("ascii") + b"\0" + data
+        if hashlib.new(object_format, blob).hexdigest() != objects["public/context-packs/" + name]:
+            raise RuntimeError(f"Octets Git différents pour {name}; publication annulée.")
+
+
+def sync_initkoa(log, pull_first=True, *, push_remote=None, push_target=None, expected_pack_snapshot=None):
     if not is_git_repo(INITKOA_REPO):
         raise RuntimeError(f"Repo initkoa introuvable ou non Git : {INITKOA_REPO}")
 
@@ -1824,10 +1878,12 @@ def sync_initkoa(log, pull_first=True, *, push_remote=None, push_target=None):
 
     # Keep published Context Packs and all AI discovery surfaces coherent even
     # when the user runs Sync only.
-    cleanup_retired_packs(log)
+    cleanup_retired_packs(log, explicit_only=UNATTENDED)
     write_manifest(log, policy)
     write_context_pack_sitemap(log)
     ai_generated_paths = regenerate_ai_assets(log)
+    if expected_pack_snapshot is not None and context_pack_snapshot() != expected_pack_snapshot:
+        raise RuntimeError("Les packs ont changé après la validation; publication annulée.")
 
     relative_output = OUTPUT_DIR.relative_to(INITKOA_REPO).as_posix()
     relative_tool = TOOL_TARGET.relative_to(INITKOA_REPO).as_posix()
@@ -1850,6 +1906,9 @@ def sync_initkoa(log, pull_first=True, *, push_remote=None, push_target=None):
         log(f"Git : commit « {message} »")
         git_commit_only_paths(INITKOA_REPO, message, managed_paths)
 
+    if expected_pack_snapshot is not None:
+        verify_committed_pack_snapshot(INITKOA_REPO, expected_pack_snapshot)
+        log("Git : octets des packs et index committés conformes à la validation.")
     log("Git : push...")
     if push_remote and push_target:
         git(INITKOA_REPO, "push", push_remote, f"HEAD:refs/heads/{push_target}")
@@ -2123,6 +2182,93 @@ def _report_startup_failure(exc: BaseException) -> None:
 
 
 
+def _validation_detail(outcome):
+    return (outcome.stderr or outcome.stdout or "").strip()
+
+
+def _log_validation_success(outcome, log):
+    if outcome.stdout.strip():
+        log(outcome.stdout.strip())
+    if outcome.stderr.strip():
+        log(outcome.stderr.strip())
+
+
+def validate_with_pack_recovery(checkout, node, validator, baseline, results, log):
+    """Use the unchanged site validator; isolate candidates only if it fails.
+
+    Never relax its checks or suppress a global error. Only candidate packs
+    actually rejected by that same validator in isolation may be rolled back.
+    The complete rebuilt corpus is then validated again before publication.
+    """
+    outcome = run_command([node, validator], cwd=checkout, check=False)
+    if outcome.returncode == 0:
+        _log_validation_success(outcome, log)
+        return
+    original_error = _validation_detail(outcome)
+    log("Validation globale refusée; vérification isolée des nouveaux packs.")
+    log(original_error)
+    candidates = [
+        result for result in results if result.get("changed") and not result.get("error")
+        and result.get("output") is not None
+    ]
+    # The validator expects exactly the manifest/files/sitemap under its CWD.
+    # Run it in a disposable candidate workspace with the same policy.
+    actual_output = OUTPUT_DIR
+    policy_bytes = POLICY_TARGET.read_bytes()
+    policy = load_context_pack_policy()
+    rejected = []
+    with tempfile.TemporaryDirectory(prefix="koa-pack-validation-", ignore_cleanup_errors=True) as temp:
+        validation_root = Path(temp)
+        with isolated_site_paths(validation_root):
+            POLICY_TARGET.parent.mkdir(parents=True, exist_ok=True)
+            POLICY_TARGET.write_bytes(policy_bytes)
+            OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
+            for result in candidates:
+                name = pack_filename(str(result["label"]))
+                candidate = actual_output / name
+                if result["output"] != candidate or not candidate.is_file():
+                    raise RuntimeError(f"Pack candidat introuvable : {name}")
+                data = candidate.read_bytes()
+                dest = OUTPUT_DIR / name
+                dest.write_bytes(data)
+                try:
+                    write_manifest(policy=policy)
+                    write_context_pack_sitemap()
+                    test = run_command([node, validator], cwd=validation_root, check=False)
+                    if test.returncode:
+                        rejected.append((result, name, _validation_detail(test)))
+                finally:
+                    dest.unlink(missing_ok=True)
+    if not rejected:
+        # A metadata/global/infrastructure failure cannot be assigned safely
+        # to a candidate; leave the remote entirely unchanged.
+        raise CommandError(f"{validator}\n{original_error}")
+
+    for result, name, details in rejected:
+        candidate = actual_output / name
+        if name in baseline:
+            candidate.write_bytes(baseline[name])
+            action = "dernière version publiée restaurée"
+        else:
+            candidate.unlink(missing_ok=True)
+            action = "nouveau pack non publié"
+        result["error"] = "Pack refusé par la validation"
+        result["changed"] = False
+        log(f"VALIDATION : {result['label']} — {action}.")
+        log(details)
+    # Reset indexes to the base before regeneration, avoiding timestamp-only
+    # commits when every proposed modification was rejected.
+    for path in (MANIFEST_PATH, SITEMAP_PATH):
+        if path.name in baseline:
+            path.write_bytes(baseline[path.name])
+        else:
+            path.unlink(missing_ok=True)
+    write_manifest(log, policy)
+    write_context_pack_sitemap(log)
+    outcome = run_command([node, validator], cwd=checkout)
+    _log_validation_success(outcome, log)
+
+
 def daily_build(site_repo: Path, remote: str, branch: str, log, *, plan_only=False):
     """Build against a remote ref in a detached, disposable Git worktree.
 
@@ -2156,10 +2302,26 @@ def daily_build(site_repo: Path, remote: str, branch: str, log, *, plan_only=Fal
         log(f"Commit de départ : {base}")
         with tempfile.TemporaryDirectory(prefix="koa-context-daily-", ignore_cleanup_errors=True) as temp:
             checkout = Path(temp) / "site"
-            git(site_repo, "worktree", "add", "--detach", checkout, base)
+            # The existing validator expects LF bodies. Do not allow Windows
+            # core.autocrlf to transform already published packs in the isolated
+            # checkout; these overrides apply to this invocation alone.
+            git(site_repo, "-c", "core.autocrlf=false", "-c", "core.eol=lf",
+                "worktree", "add", "--detach", checkout, base)
             try:
                 with isolated_site_paths(checkout):
+                    baseline = context_pack_snapshot()
+                    verify_committed_pack_snapshot(checkout, baseline, revision=base)
+                    log("Git : octets des packs publiés conservés (worktree LF).")
                     results = build_all(log)
+                    # The unchanged production validator gets the complete
+                    # generated corpus first, and again after any rollback.
+                    validator = checkout / "scripts" / "validate-context-packs.mjs"
+                    if not validator.is_file():
+                        raise RuntimeError("Validateur Context Packs introuvable.")
+                    if not any(not result.get("error") for result in results):
+                        raise RuntimeError("Publication annulée : aucune source générée avec succès. "
+                                           + ", ".join(failed_repo_labels(results)))
+                    validate_with_pack_recovery(checkout, node, validator, baseline, results, log)
                     errors = failed_repo_labels(results)
                     successful = [result for result in results if not result.get("error")]
                     if not successful:
@@ -2174,16 +2336,7 @@ def daily_build(site_repo: Path, remote: str, branch: str, log, *, plan_only=Fal
                             else:
                                 log(f"    {label} : aucun pack publié disponible; nouvelle tentative la semaine prochaine.")
 
-                    # Run the same pack validator used by the normal site build.
-                    validator = checkout / "scripts" / "validate-context-packs.mjs"
-                    if not validator.is_file():
-                        raise RuntimeError("Validateur Context Packs introuvable.")
-                    outcome = run_command([node, validator], cwd=checkout)
-                    if outcome.stdout.strip():
-                        log(outcome.stdout.strip())
-                    if outcome.stderr.strip():
-                        log(outcome.stderr.strip())
-
+                    validated = context_pack_snapshot()
                     changes = git(checkout, "status", "--porcelain", "--untracked-files=all",
                                   "--", "public/context-packs").stdout.strip()
                     if not changes:
@@ -2195,7 +2348,8 @@ def daily_build(site_repo: Path, remote: str, branch: str, log, *, plan_only=Fal
 
                     # Existing managed-path staging and AI index regeneration;
                     # explicit non-forced push from the detached worktree.
-                    sync_initkoa(log, pull_first=False, push_remote=remote, push_target=branch)
+                    sync_initkoa(log, pull_first=False, push_remote=remote, push_target=branch,
+                                 expected_pack_snapshot=validated)
                     return True
             finally:
                 # Cleanup only the worktree created by this run.

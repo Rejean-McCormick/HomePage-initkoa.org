@@ -10,6 +10,7 @@ from importlib.util import module_from_spec, spec_from_loader
 from pathlib import Path
 import shutil
 import json
+import hashlib
 import subprocess
 import sys
 import tempfile
@@ -241,6 +242,98 @@ except mod.BuilderBusy:
                 with self.assertRaisesRegex(RuntimeError, "Publication annulée"):
                     self.run_daily()
             self.assertEqual(self.remote_head(), published)
+            self.assert_site_untouched()
+
+    def test_windows_autocrlf_preserves_retained_pack_and_blob_hash(self):
+        second = self.base / "second"
+        second.mkdir()
+        git(second, "init", "--initial-branch=main")
+        self.identity(second)
+        (second / "README.md").write_text("Second source published.\n", encoding="utf-8")
+        git(second, "add", ".")
+        git(second, "commit", "-m", "Initial")
+        repos = [("TestSource", self.source), ("SecondSource", second)]
+        with patch.object(builder, "REPOS", repos):
+            self.assertTrue(self.run_daily())
+            # Simulate the Windows checkout behavior that breaks the old validator.
+            git(self.site, "config", "core.autocrlf", "true")
+            git(self.site, "config", "core.safecrlf", "true")
+            old = subprocess.check_output(["git", "-C", str(self.remote), "show",
+                                           "main:public/context-packs/secondsource-context-pack.txt"])
+            (second / "README.md").write_text("Private edit.\n", encoding="utf-8")
+            (self.source / "README.md").write_text("Another committed update.\n", encoding="utf-8")
+            git(self.source, "add", ".")
+            git(self.source, "commit", "-m", "Update")
+            # The user's config and checkout must remain unchanged; take its
+            # current status now that autocrlf changes how Git displays it.
+            self.status = git(self.site, "status", "--porcelain")
+            self.index_diff = git(self.site, "diff", "--cached")
+            self.assertTrue(self.run_daily())
+            retained = subprocess.check_output(["git", "-C", str(self.remote), "show",
+                                                "main:public/context-packs/secondsource-context-pack.txt"])
+            self.assertEqual(retained, old)
+            self.assertNotIn(b"\r\n", retained)
+            manifest = json.loads(git(self.remote, "show", "main:public/context-packs/index.json"))
+            for item in manifest["packs"]:
+                data = subprocess.check_output(["git", "-C", str(self.remote), "show",
+                                                "main:public/context-packs/" + item["file"]])
+                self.assertEqual(hashlib.sha256(data).hexdigest(), item["sha256"])
+            self.assertEqual(git(self.site, "config", "core.autocrlf"), "true")
+            self.assertEqual(git(self.site, "config", "core.safecrlf"), "true")
+            self.assert_site_untouched()
+
+    def test_nested_file_separator_is_escaped_without_editing_source(self):
+        divider = "=" * 96
+        original = f"{divider}\nFILE: inner.md\nNested example.\n\n\\{divider}\nFILE: example.md\nAlready escaped.\n"
+        manuscript = self.source / "README.md"
+        manuscript.write_text(original, encoding="utf-8")
+        git(self.source, "add", ".")
+        git(self.source, "commit", "-m", "Nested context example")
+        self.assertTrue(self.run_daily())
+        pack = git(self.remote, "show", "main:public/context-packs/testsource-context-pack.txt")
+        self.assertIn("body_escape: add-one-backslash-before-nested-file-divider-v1", pack)
+        self.assertEqual(pack.count("\n" + divider + "\nFILE: "), 1)
+        self.assertIn("\\" + divider + "\nFILE: inner.md", pack)
+        self.assertIn("\\\\" + divider + "\nFILE: example.md", pack)
+        self.assertEqual(manuscript.read_text(), original)
+        self.assertFalse(self.run_daily())
+
+    def test_validator_recovery_restores_bad_candidate_and_publishes_good(self):
+        bad = self.base / "bad"
+        bad.mkdir()
+        git(bad, "init", "--initial-branch=main")
+        self.identity(bad)
+        (bad / "README.md").write_text("Old validated bad-source pack.\n", encoding="utf-8")
+        git(bad, "add", ".")
+        git(bad, "commit", "-m", "Initial")
+        with patch.object(builder, "REPOS", [("TestSource", self.source), ("BadSource", bad)]):
+            self.assertTrue(self.run_daily())
+            old = subprocess.check_output(["git", "-C", str(self.remote), "show",
+                                           "main:public/context-packs/badsource-context-pack.txt"])
+            for repo in (self.source, bad):
+                (repo / "README.md").write_text(f"Updated {repo.name} source.\n", encoding="utf-8")
+                git(repo, "add", ".")
+                git(repo, "commit", "-m", "Update")
+            original_make = builder.make_pack
+            def invalid_candidate(label, repo, policy):
+                result = original_make(label, repo, policy)
+                if label == "BadSource" and result["changed"]:
+                    path = result["output"]
+                    text = path.read_text(encoding="utf-8")
+                    path.write_text(text.replace("included_files: 1", "included_files: 99", 1),
+                                    encoding="utf-8", newline="\n")
+                return result
+            with patch.object(builder, "make_pack", side_effect=invalid_candidate):
+                self.assertTrue(self.run_daily())
+                retained = subprocess.check_output(["git", "-C", str(self.remote), "show",
+                                                    "main:public/context-packs/badsource-context-pack.txt"])
+                self.assertEqual(retained, old)
+                self.assertIn("Updated source source.", git(self.remote, "show", "main:public/context-packs/testsource-context-pack.txt"))
+                self.assertTrue(any("dernière version publiée restaurée" in line for line in self.logs))
+                # A subsequent failed candidate must not cause timestamp-only commits.
+                published = self.remote_head()
+                self.assertFalse(self.run_daily())
+                self.assertEqual(self.remote_head(), published)
             self.assert_site_untouched()
 
     def test_validator_failure_no_publish(self):

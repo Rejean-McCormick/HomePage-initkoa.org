@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/initiatives/ukraine-peace-plan/index.html.md
 > Route: /initiatives/ukraine-peace-plan
 > Source: app\initiatives\ukraine-peace-plan\page.mdx
-> Generated: 2026-12-29T16:20:33.163Z
+> Generated: 2026-12-29T17:01:15.795Z
 
 [Open the HTML page](https://initkoa.org/initiatives/ukraine-peace-plan)
 

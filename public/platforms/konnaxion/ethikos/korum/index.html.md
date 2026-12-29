@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/platforms/konnaxion/ethikos/korum/index.html.md
 > Route: /platforms/konnaxion/ethikos/korum
 > Source: app\platforms\konnaxion\ethikos\korum\page.mdx
-> Generated: 2026-12-29T16:20:33.163Z
+> Generated: 2026-12-29T17:01:15.795Z
 
 [Open the HTML page](https://initkoa.org/platforms/konnaxion/ethikos/korum)
 
