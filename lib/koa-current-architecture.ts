@@ -24,10 +24,20 @@ export function publicChainMetadata(id: string, locale: PublicChainLocale): Meta
     title: locale === "fr" ? "Chaîne fonctionnelle introuvable — kOA" : "Functional chain not found — kOA Digital Ecosystem",
     robots: { index: false, follow: true },
   };
+  const title = locale === "fr" ? chain.id + " : " + chain.title + " — kOA" : chain.id + ": " + chain.title + " — kOA Digital Ecosystem";
+  const description = chain.description + " — " + chain.statusLabel + ".";
   return {
-    title: locale === "fr" ? chain.id + " : " + chain.title + " — kOA" : chain.id + ": " + chain.title + " — kOA Digital Ecosystem",
-    description: chain.description + " — " + chain.statusLabel + ".",
+    title,
+    description,
     alternates: { canonical: chain.href, languages: chain.languages },
+    openGraph: {
+      type: "website",
+      title,
+      description,
+      url: chain.href,
+      locale: locale === "fr" ? "fr_CA" : "en_CA",
+      alternateLocale: [locale === "fr" ? "en_CA" : "fr_CA"],
+    },
   };
 }
 
@@ -37,5 +47,13 @@ export function publicChainIndexMetadata(locale: PublicChainLocale): Metadata {
     title: index.title,
     description: index.description,
     alternates: { canonical: index.href, languages: index.languages },
+    openGraph: {
+      type: "website",
+      title: index.title,
+      description: index.description,
+      url: index.href,
+      locale: locale === "fr" ? "fr_CA" : "en_CA",
+      alternateLocale: [locale === "fr" ? "en_CA" : "fr_CA"],
+    },
   };
 }

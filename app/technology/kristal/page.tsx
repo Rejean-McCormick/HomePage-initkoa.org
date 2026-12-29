@@ -18,6 +18,13 @@ title: 'Kristal — Portable Epistemic Artifacts | kOA Digital Ecosystem',
 description:
 'Kristal is the portable epistemic artifact system in the kOA Digital Ecosystem: scoped validation, explicit certainty, plural authority, reader policies, offline-capable runtime packs, and durable versioning for governable knowledge.',
 alternates: { canonical: '/technology/kristal' },
+openGraph: {
+  type: "website",
+  title: 'Kristal — Portable Epistemic Artifacts | kOA Digital Ecosystem',
+  description: 'Kristal is the portable epistemic artifact system in the kOA Digital Ecosystem: scoped validation, explicit certainty, plural authority, reader policies, offline-capable runtime packs, and durable versioning for governable knowledge.',
+  url: "/technology/kristal",
+  locale: "en_CA",
+},
 };
 
 export default function KristalPage() {

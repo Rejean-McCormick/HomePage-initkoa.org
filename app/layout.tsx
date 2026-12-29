@@ -31,8 +31,14 @@ export const metadata: Metadata = {
   authors: [{ name: "Réjean McCormick", url: SITE_URL }],
   creator: "Réjean McCormick",
 
+  // Keep the rectangular header logo separate from square discovery icons.
   icons: {
-    icon: "/koa-mark.svg",
+    icon: [
+      { url: "/koa-favicon-48.png", sizes: "48x48", type: "image/png" },
+      { url: "/koa-favicon-192.png", sizes: "192x192", type: "image/png" },
+      { url: "/koa-favicon.svg", sizes: "any", type: "image/svg+xml" },
+    ],
+    apple: [{ url: "/koa-apple-touch-icon.png", sizes: "180x180", type: "image/png" }],
   },
   manifest: "/site.webmanifest",
 
