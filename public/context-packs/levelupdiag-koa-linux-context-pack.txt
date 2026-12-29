@@ -1,7 +1,7 @@
 # INITKOA CONTEXT PACK
 
-repository: Rejean-McCormick/LevelUpDiag-Koa-Linux
-source_commit: db00cf04c684dcb7eb802ad366bb7323cb694f84
+repository: Rejean-McCormick/LevelUpDiag-kOA-Linux
+source_commit: 5d7d77811057cff880e8aa1082f61d4061af7cf4
 source_mode: git
 working_tree_markdown: clean
 working_tree_selected: clean
@@ -9,118 +9,176 @@ selection_mode: markdown
 wiki_source_commit: none
 wiki_working_tree_markdown: none
 policy_version: 2026-09-18.3
-repo_files: 12
+repo_files: 18
 wiki_files: 0
-source_files: 12
-included_files: 12
+source_files: 18
+included_files: 18
 excluded_files: 0
 duplicate_files: 0
-content_bytes: 40659
-authority_counts: {"reference":12}
-content_role_counts: {"knowledge":12}
-generated_at: 2026-09-22T15:18:14-04:00
-files: 12
-content_sha256: d492cff039cd318e02f11dff480e7828a2cdd5244215f3369add075fee838420
+content_bytes: 45873
+authority_counts: {"reference":18}
+content_role_counts: {"knowledge":18}
+generated_at: 2026-12-29T12:03:18-05:00
+files: 18
+content_sha256: 02f64e852b9590b6f6cb36619703db6f81a7659e337ef3d1a088d59a51f19332
 
 ================================================================================================
 FILE INDEX
 ================================================================================================
 
-01. [reference] [knowledge] CODE_SNAPSHOT_MANIFEST.md | bytes=2853 | sha256=936bd5b29334c6c720d46e2e612ae4f1bd5367ca365732d813fdee315efbe2a8
-02. [reference] [knowledge] docs/ARCHITECTURE.md | bytes=3298 | sha256=112fea3900b83380d5d5e8552e61328380b1ec6306212971e9b9314e294d5415
-03. [reference] [knowledge] docs/KOALI_SEQUENCE.md | bytes=1654 | sha256=6b2d8834c6edcb814db841f476cb82e9f834b30d723412da49ff463154e99dfa
-04. [reference] [knowledge] docs/KOALI_SYSTEM_TESTS.md | bytes=1514 | sha256=447c3d4d1a586f10464722395928e49821f4d4fbd73fea9c5d68b9f52dbfb6a9
-05. [reference] [knowledge] docs/MIGRATION_FROM_V1.md | bytes=939 | sha256=f322541d47fea81a45bb2b11fc1371d289f7dbc129adf130c6f7c44ad575365c
-06. [reference] [knowledge] docs/README.md | bytes=659 | sha256=6d165d77710d285f103422ac9b3d2ae37b1274b360795c8e4cf6a09d6fc7ae3f
-07. [reference] [knowledge] docs/RESULT_MODEL.md | bytes=1641 | sha256=9b4497138697abd4c398361e4f7a6f9f94bc975f585f5b465c58981c2d813de7
-08. [reference] [knowledge] docs/SECURITY_MODEL.md | bytes=797 | sha256=b8cf498f59c451104f4d8bdc5dba9524477b95100313ce214bca861732f806a3
-09. [reference] [knowledge] docs/STORE_TESTS.md | bytes=5151 | sha256=994e25f981796411c6d1c6f4e2cd1d9d5669464f06d50d2c28d615c249e0eddb
-10. [reference] [knowledge] docs/UI_MODULARITY.md | bytes=2668 | sha256=0ef0d3068065a42f96b6383ec9182a0cb2ff211553eea07aa23642baaf04910b
-11. [reference] [knowledge] README.md | bytes=15163 | sha256=a3e15147bfd92b073ef9268391a9de84477cdae32bbca56f5f0245fbd84a5d75
-12. [reference] [knowledge] UPDATE_20260919.md | bytes=4322 | sha256=2b8fa977ee4ef1f93a8230184f115489ca289feec79c74e8df27f5e1c82add3a
+01. [reference] [knowledge] AGENTS.md | bytes=1825 | sha256=20c3a52123b1d0519c8769e5099d5ec3ee756637f5962511589e1897a635b3e9
+02. [reference] [knowledge] docs/ai/AI_CONTEXT.md | bytes=3874 | sha256=cd16ecfb11451ef1b4c0e7db723eebead62030fc0f8705a7bf2244a5e73b98cc
+03. [reference] [knowledge] docs/ai/INDEX.md | bytes=3425 | sha256=03fcec54d10291baedf84a2ab0da4b80448b964b2f1d55d8c8d0a447e7d861c8
+04. [reference] [knowledge] docs/ARCHITECTURE.md | bytes=3298 | sha256=112fea3900b83380d5d5e8552e61328380b1ec6306212971e9b9314e294d5415
+05. [reference] [knowledge] docs/BRANCH08_OBSERVED_READINESS.md | bytes=1849 | sha256=ef0dfa2b9e5a107d14b4fcf23195e4648029158b2fcaf3c66963dce5bebc01ce
+06. [reference] [knowledge] docs/CODE_A_METTRE_A_JOUR_MULTILINGUE.md | bytes=2293 | sha256=d02ab22c74df0a03e1816b14931279c50c956c4a932844da6ce095847429987b
+07. [reference] [knowledge] docs/KOALI_FINAL_DELTA.md | bytes=598 | sha256=5470e62edbb322ccdd2e7142b7132eff0a5602cd82ae199538eb35ecb371637a
+08. [reference] [knowledge] docs/KOALI_SEQUENCE.md | bytes=599 | sha256=1fde96d02dea4be4fe9084a0d6df618be2a43dedeaf0dc6138727a82310dc65e
+09. [reference] [knowledge] docs/KOALI_SYSTEM_TESTS.md | bytes=2058 | sha256=cd0b6508d960437044e1656310c23520330fadb17fcc06b1142e6e5bc1f419e5
+10. [reference] [knowledge] docs/MIGRATION_FROM_V1.md | bytes=939 | sha256=f322541d47fea81a45bb2b11fc1371d289f7dbc129adf130c6f7c44ad575365c
+11. [reference] [knowledge] docs/MULTILINGUE_ARCHITECTURE.md | bytes=4832 | sha256=62d53d1d82554129adc8cadddebc03e1b432da530ca988c6776adacb5b53a6de
+12. [reference] [knowledge] docs/README.md | bytes=724 | sha256=7a0675f18baaa6ff0ea091c94f7b5e5755918b983a99a7cea33f92e3537514d8
+13. [reference] [knowledge] docs/RESULT_MODEL.md | bytes=2715 | sha256=6469be327dd0888179858c7a124e0e03031e462d4d310f96f4077a01df63440d
+14. [reference] [knowledge] docs/SECURITY_MODEL.md | bytes=797 | sha256=b8cf498f59c451104f4d8bdc5dba9524477b95100313ce214bca861732f806a3
+15. [reference] [knowledge] docs/STORE_TESTS.md | bytes=5151 | sha256=994e25f981796411c6d1c6f4e2cd1d9d5669464f06d50d2c28d615c249e0eddb
+16. [reference] [knowledge] docs/UI_MODULARITY.md | bytes=2668 | sha256=0ef0d3068065a42f96b6383ec9182a0cb2ff211553eea07aa23642baaf04910b
+17. [reference] [knowledge] FINAL_VALIDATION.md | bytes=1340 | sha256=0ad282f6f2b73c95469d201ce551de9e2458f596d234e0afcbca8bc75441b897
+18. [reference] [knowledge] README.md | bytes=6888 | sha256=a8d5fae2d5a6454f362dfd0f49e0295b9c5188d3de69089955f27aa4aff033b0
 
 
 ================================================================================================
-FILE: CODE_SNAPSHOT_MANIFEST.md
+FILE: AGENTS.md
 AUTHORITY: reference
 CONTENT_ROLE: knowledge
-CONTENT_SHA256: 936bd5b29334c6c720d46e2e612ae4f1bd5367ca365732d813fdee315efbe2a8
-CONTENT_BYTES: 2853
+CONTENT_SHA256: 20c3a52123b1d0519c8769e5099d5ec3ee756637f5962511589e1897a635b3e9
+CONTENT_BYTES: 1825
 ================================================================================================
 
-# Code snapshot
+<!-- koa-multilingual-v6-20261129:begin -->
+> **Référence de développement multilingue :** [Architecture multilingue du dépôt](docs/MULTILINGUE_ARCHITECTURE.md). Elle décrit le fonctionnement cible achevé et prévaut sur les anciennes orientations linguistiques. Les [adaptations et vérifications du code](docs/CODE_A_METTRE_A_JOUR_MULTILINGUE.md) sont suivies séparément. Les états de version, preuves historiques, verrous et contrats d’exécution propriétaires restent inchangés.
+<!-- koa-multilingual-v6-20261129:end -->
 
-- generated_at: 2026-09-19T07:51:28.756911
-- repository: LevelUpDiag-Koali
-- archive_layout: repository-relative paths
+# Consignes agents — LevelUpDiag-Koali
 
-## Snapshot files
-- `.gitignore` (80 bytes)
-- `.smartignore` (14 bytes)
-- `docs/ARCHITECTURE.md` (3298 bytes)
-- `docs/KOALI_SEQUENCE.md` (1654 bytes)
-- `docs/KOALI_SYSTEM_TESTS.md` (1514 bytes)
-- `docs/MIGRATION_FROM_V1.md` (939 bytes)
-- `docs/README.md` (659 bytes)
-- `docs/RESULT_MODEL.md` (1641 bytes)
-- `docs/SECURITY_MODEL.md` (797 bytes)
-- `docs/STORE_TESTS.md` (5151 bytes)
-- `docs/UI_MODULARITY.md` (2668 bytes)
-- `levels/__init__.py` (0 bytes)
-- `levels/koali_support.py` (20629 bytes)
-- `levels/koali_system_support.py` (26854 bytes)
-- `levels/n00_diagnostic_integrity.py` (4587 bytes)
-- `levels/n01_environment.py` (4531 bytes)
-- `levels/n02_repository.py` (4058 bytes)
-- `levels/n03_documentation.py` (264 bytes)
-- `levels/n04_contracts.py` (268 bytes)
-- `levels/n05_components.py` (275 bytes)
-- `levels/n06_integrations.py` (391 bytes)
-- `levels/n07_profiles.py` (538 bytes)
-- `levels/n08_security.py` (340 bytes)
-- `levels/n09_offline.py` (337 bytes)
-- `levels/n10_system.py` (334 bytes)
-- `levels/n11_delivery.py` (3418 bytes)
-- `levels/n12_koali_system.py` (139 bytes)
-- `levels/n13_store.py` (118 bytes)
-- `levels/store_support.py` (12155 bytes)
-- `levelupdiag.config.json` (4700 bytes)
-- `levelupdiag.config.local.example.json` (1069 bytes)
-- `levelupdiag.py` (310 bytes)
-- `LEVELUPDIAG_CONSOLE.pyw` (16166 bytes)
-- `levelupdiag_core/__init__.py` (134 bytes)
-- `levelupdiag_core/cli.py` (5333 bytes)
-- `levelupdiag_core/commands.py` (2025 bytes)
-- `levelupdiag_core/config.py` (1788 bytes)
-- `levelupdiag_core/execution_backend.py` (7532 bytes)
-- `levelupdiag_core/manifest.py` (2130 bytes)
-- `levelupdiag_core/modes.py` (1534 bytes)
-- `levelupdiag_core/report.py` (2162 bytes)
-- `levelupdiag_core/runner.py` (13669 bytes)
-- `levelupdiag_core/util.py` (1479 bytes)
-- `levelupdiag_core/vcs.py` (844 bytes)
-- `levelupdiag_core/verdicts.py` (2401 bytes)
-- `levelupdiag_core/worker.py` (1680 bytes)
-- `levelupdiag_manifest.json` (14445 bytes)
-- `pyproject.toml` (281 bytes)
-- `README.md` (13484 bytes)
-- `RUN_KOALI_SYSTEM_DIAG.cmd` (104 bytes)
-- `RUN_LEVELUPDIAG.bat` (197 bytes)
-- `RUN_LEVELUPDIAG.sh` (187 bytes)
-- `schemas/campaign-summary.schema.json` (1097 bytes)
-- `schemas/report.schema.json` (778 bytes)
-- `scripts/run_level.py` (1365 bytes)
-- `tests/__init__.py` (0 bytes)
-- `tests/test_commands.py` (588 bytes)
-- `tests/test_delivery.py` (558 bytes)
-- `tests/test_execution_backend.py` (6017 bytes)
-- `tests/test_koali_support.py` (1468 bytes)
-- `tests/test_koali_system.py` (8396 bytes)
-- `tests/test_manifest.py` (3119 bytes)
-- `tests/test_modes.py` (1850 bytes)
-- `tests/test_stabilization.py` (2153 bytes)
-- `tests/test_store.py` (6668 bytes)
-- `tests/test_ui_modularity.py` (4303 bytes)
+> Proposition rédigée à partir du SmartDump du 20 novembre 2026. Ce fichier ne remplace pas une décision, un contrat ni une politique du propriétaire. En cas de consigne plus récente, **la consigne propriétaire prévaut**.
+
+- Commencer par [`docs/ai/INDEX.md`](docs/ai/INDEX.md), puis [`docs/ai/AI_CONTEXT.md`](docs/ai/AI_CONTEXT.md).
+- Domaine : Diagnostic indépendant de la disponibilité Koali et des liaisons entre produits propriétaires.
+- Autorité : N00 contrôle l’intégrité du diagnostic; N12 examine le produit Koali; N14 l’écart d’intégration; le propriétaire de l’hôte conserve l’admission.
+- Précaution principale : Un rapport de qualification locale n’autorise ni release hôte ni activation Koali Spaces.
+- Avant de modifier, relire les sources propriétaire listées dans l'index, les éventuels locks et les tests du dépôt actif.
+- Ne lancer ni effet distant, ni déploiement, ni publication, ni migration, ni promotion de preuves sans approbation explicite.
+- Les rapports RepoSurveyor sont des **profils d'ingénierie**, pas des certificats de maturité. Ne pas les inventer.
+- Le Framework Kristal v11 reste facultatif et non bloquant, sauf contrat adopté explicitement par ce propriétaire.
+
+
+================================================================================================
+FILE: docs/ai/AI_CONTEXT.md
+AUTHORITY: reference
+CONTENT_ROLE: knowledge
+CONTENT_SHA256: cd16ecfb11451ef1b4c0e7db723eebead62030fc0f8705a7bf2244a5e73b98cc
+CONTENT_BYTES: 3874
+================================================================================================
+
+<!-- koa-multilingual-v6-20261129:begin -->
+> **Référence de développement multilingue :** [Architecture multilingue du dépôt](../MULTILINGUE_ARCHITECTURE.md). Elle décrit le fonctionnement cible achevé et prévaut sur les anciennes orientations linguistiques. Les [adaptations et vérifications du code](../CODE_A_METTRE_A_JOUR_MULTILINGUE.md) sont suivies séparément. Les états de version, preuves historiques, verrous et contrats d’exécution propriétaires restent inchangés.
+<!-- koa-multilingual-v6-20261129:end -->
+
+<!-- kOA Doc Server · Docs IA · lot 03 · projet : LevelUpDiag-Koali · proposition dérivée à valider -->
+# Contexte IA — LevelUpDiag-Koali
+
+## Identité et périmètre observés
+
+Diagnostic indépendant de la disponibilité Koali et des liaisons entre produits propriétaires.
+
+**Limite d'autorité :** N00 contrôle l’intégrité du diagnostic; N12 examine le produit Koali; N14 l’écart d’intégration; le propriétaire de l’hôte conserve l’admission.
+
+**Provenance :** `SmartDump_20261120_221507.zip` → `LevelUpDiag-Koali_Code_snapshot.zip` (20 novembre 2026). Les sources citées sont celles de cette capture; le propriétaire du dépôt conserve l'autorité sur les révisions présentes et futures.
+
+## Avant toute proposition de modification
+
+1. Déterminer si le travail demandé porte sur **un document, un contrat, une donnée, un exécutable ou un résultat dérivé**.
+2. Consulter les fichiers propriétaires, dans cet ordre :
+   - [`README.md`](../../README.md)
+   - [`docs/ARCHITECTURE.md`](../../docs/ARCHITECTURE.md)
+   - [`docs/BRANCH08_OBSERVED_READINESS.md`](../../docs/BRANCH08_OBSERVED_READINESS.md)
+   - [`docs/SECURITY_MODEL.md`](../../docs/SECURITY_MODEL.md)
+   - [`pyproject.toml`](../../pyproject.toml)
+
+3. Vérifier les éventuels `AGENTS.md`, manifests, locks, schémas ou décisions de ce checkout; ne pas traiter cette fiche dérivée comme un substitut.
+4. Cartographier producteur, consommateur, format, version et permissions pour chaque frontière franchie.
+
+## Procédure adaptée
+
+**Tâche type :** Épingler le profil de campagne koali-final, examiner les prérequis et les résultats par niveau avant tout verdict d’aptitude.
+
+**Éviter précisément :** Un rapport de qualification locale n’autorise ni release hôte ni activation Koali Spaces.
+
+**Contrôles attendus avant la conclusion :** identifier les tests, validateurs et rapports réellement présents sur le système cible; exécuter uniquement ceux qui sont non destructifs et appropriés; relier chaque résultat à une révision et un environnement précis. En absence de code/test (ou si les sources sont insuffisantes), écrire « non vérifié », jamais « PASS ».
+
+## Utilisation par kOA Doc Server
+
+- **Lecture et export :** n'inclure que les documents explicitement sélectionnés, avec chemins relatifs, empreintes et provenance.
+- **RepoSurveyor :** profils mesurés séparément à partir du code local. Ne pas fabriquer `ENGINEERING_PROFILE.md` depuis cette fiche; l'alias français est `PROFIL_INGENIERIE.md` après génération réelle.
+- **Diagnostics :** observations datées, preuves historiques et états certifiés restent distincts. Aucune promotion automatique.
+- **Wikis et vues :** documents dérivés, jamais propriétaires des contrats ni des permissions.
+- **Confidentialité :** filtrer secrets, données personnelles, médias sous droits, caches, backups et rapports privés avant un ZIP de contexte IA.
+- **Standard Kristal Framework v11 :** si pertinent, consulter le cadre comme référence possible, sans l'exiger pour naviguer ni forcer une migration du profil historique du dépôt.
+
+## État de cette fiche
+
+`DOCUMENTATION_REDACTIONNELLE_A_REVOIR` : elle facilite le démarrage d'un agent, mais **ne prouve aucun état d'intégration, publication, conformité ni maturité**.
+
+
+================================================================================================
+FILE: docs/ai/INDEX.md
+AUTHORITY: reference
+CONTENT_ROLE: knowledge
+CONTENT_SHA256: 03fcec54d10291baedf84a2ab0da4b80448b964b2f1d55d8c8d0a447e7d861c8
+CONTENT_BYTES: 3425
+================================================================================================
+
+<!-- koa-multilingual-v6-20261129:begin -->
+> **Référence de développement multilingue :** [Architecture multilingue du dépôt](../MULTILINGUE_ARCHITECTURE.md). Elle décrit le fonctionnement cible achevé et prévaut sur les anciennes orientations linguistiques. Les [adaptations et vérifications du code](../CODE_A_METTRE_A_JOUR_MULTILINGUE.md) sont suivies séparément. Les états de version, preuves historiques, verrous et contrats d’exécution propriétaires restent inchangés.
+<!-- koa-multilingual-v6-20261129:end -->
+
+<!-- kOA Doc Server · Docs IA · lot 03 · projet : LevelUpDiag-Koali · proposition dérivée à valider -->
+# Navigation IA — LevelUpDiag-Koali
+
+**Objet constaté :** Diagnostic indépendant de la disponibilité Koali et des liaisons entre produits propriétaires.
+
+**Frontière de responsabilité :** N00 contrôle l’intégrité du diagnostic; N12 examine le produit Koali; N14 l’écart d’intégration; le propriétaire de l’hôte conserve l’admission.
+
+**Source :** `SmartDump_20261120_221507.zip` → `LevelUpDiag-Koali_Code_snapshot.zip` (20 novembre 2026). Le chemin Windows est une déclaration de snapshot, pas une vérification de l'état actuel.
+
+**Statut :** Documentation de navigation dérivée de sources propriétaires, à revoir. Ce document ne vaut ni profil d'ingénierie mesuré, ni certification, ni permission d'exécution.
+
+## Ordre de lecture — fichiers réellement présents dans la capture
+
+1. [`README.md`](../../README.md) — SHA-256 `6b47cd347067cd00…` dans la capture.
+2. [`docs/ARCHITECTURE.md`](../../docs/ARCHITECTURE.md) — SHA-256 `112fea3900b83380…` dans la capture.
+3. [`docs/BRANCH08_OBSERVED_READINESS.md`](../../docs/BRANCH08_OBSERVED_READINESS.md) — SHA-256 `b576f3ad05c46956…` dans la capture.
+4. [`docs/SECURITY_MODEL.md`](../../docs/SECURITY_MODEL.md) — SHA-256 `b8cf498f59c45110…` dans la capture.
+5. [`pyproject.toml`](../../pyproject.toml) — SHA-256 `2eeea074ae95bed0…` dans la capture.
+
+## Parcours recommandé pour une intervention assistée par IA
+
+1. Identifier la question, le sous-système concerné et les responsabilités du propriétaire.
+2. Lire les documents ci-dessus **dans cet ordre**; consulter les contrats et consignes propriétaires plus récents si le checkout a évolué.
+3. Épingler le profil de campagne koali-final, examiner les prérequis et les résultats par niveau avant tout verdict d’aptitude.
+4. Établir les vérifications effectivement disponibles dans la révision locale, consigner les résultats et ne conclure qu'à l'intérieur du périmètre couvert.
+5. Proposer les changements; demander une décision explicite avant toute écriture à effet, déploiement, publication ou promotion de preuves.
+
+## Risque propre à ce dépôt
+
+Un rapport de qualification locale n’autorise ni release hôte ni activation Koali Spaces.
+
+## Compléments
+
+- [`AI_CONTEXT.md`](AI_CONTEXT.md) : règles de travail et frontières de confiance.
+- `AGENTS.md` : s'il existe déjà chez le propriétaire, ses consignes priment sur ces propositions; sinon l'overlay peut en ajouter un sans remplacement.
+- `PROFIL_INGENIERIE.md` : optionnel, uniquement après exécution réelle de RepoSurveyor sur un dépôt local et accord explicite pour sa copie.
+- Le Framework Kristal v11 est un standard documentaire **facultatif** : lire le profil réellement verrouillé, sans imposer de migration.
 
 
 ================================================================================================
@@ -175,98 +233,143 @@ The Windows desktop console executes Linux qualification through WSL. Because `w
 
 
 ================================================================================================
+FILE: docs/BRANCH08_OBSERVED_READINESS.md
+AUTHORITY: reference
+CONTENT_ROLE: knowledge
+CONTENT_SHA256: ef0dfa2b9e5a107d14b4fcf23195e4648029158b2fcaf3c66963dce5bebc01ce
+CONTENT_BYTES: 1849
+================================================================================================
+
+# Branch 08 — Independent runtime and shell readiness qualification
+
+**Status:** local diagnostic checks; no actual Windows bootstrap or machine activation performed in this branch.
+
+LevelUpDiag-Koali N12 already verifies required owner runtimes, true web/headless product topology, source identity, canonical state, public projection privacy, actual loopback probes, and `module_health` semantics. `affects_shell_state=false` permits the **shell** to remain ready during an optional product outage; it does not make the owner product itself ready. N14 checks the remaining source/bootstrap/instance separation and real `checkOnly=false` bootstrap evidence without executing real installation or deployment.
+
+A new regression fixture in `tests/test_koali_system.py` asserts that a required module with missing `module_health` fails diagnostic qualification even when the top-level shell state claims `ready`. This is the third independent view of the same Koali Spaces producer → Control Panel consumer readiness boundary.
+
+Run: `python -m unittest discover -s tests -q`. To claim actual system readiness, run the owner's `koali-final` campaign against an **installed and started** Koali ecosystem on the named host, preserve exact report hashes and revisions, and distinguish source observation from host evidence.
+
+## Follow-up bootstrap checks
+
+N12 honours `KOALI_SPACES_STATE_ROOT` and `KOALI_SPACES_SURFACE_REGISTRY` when explicitly supplied. It compares public and canonical module-health projections, including shell-critical flags, and checks owner-accepted HTTP status codes without following product-probe redirects. For older observations without an explicit status list it uses the default 200–399 policy. N14 opens the persistent Médiathèque SQLite database read-only. These checks do not promote proof or authorize activation.
+
+
+================================================================================================
+FILE: docs/CODE_A_METTRE_A_JOUR_MULTILINGUE.md
+AUTHORITY: reference
+CONTENT_ROLE: knowledge
+CONTENT_SHA256: d02ab22c74df0a03e1816b14931279c50c956c4a932844da6ce095847429987b
+CONTENT_BYTES: 2293
+================================================================================================
+
+# LevelUpDiag-Koali — code et intégrations à mettre à jour
+
+**Registre de développement séparé de l’architecture cible.** Source : export documentaire kOA du 30 novembre 2026 UTC (partiel). Aucun audit exhaustif des exécutables : les constats ci-dessous sont documentaires; les adaptations restent à confirmer par inspection du code et tests. Les chemins cités sont des documents d’entrée, pas des fichiers de code supposés défaillants.
+
+| ID | Priorité | État | Travail |
+|---|---|---|---|
+| ML-LEVELUPDIAG-KOALI-01 | P1 | À vérifier / adapter | Inspecter profils et rapports pour la traçabilité langue/révision et adapter les tests des surfaces réellement concernées; pas de qualification par simple présence de fichier. |
+| ML-LEVELUPDIAG-KOALI-02 | P1 | À vérifier | Cartographier les points de consommation linguistique et les champs de langue/ID/révision; réutiliser le contrat propriétaire et l’adaptateur diK là où il y a des concepts, sans dépendance diK artificielle. |
+| ML-LEVELUPDIAG-KOALI-03 | P1 | À qualifier | Vérifier mêmes verdicts et IDs de tests entre locales, distinction libellé/phrase/runtime/publication, statut absent/non testé/échec, confidentialité des rapports. Ne lancer que les tests applicables à la cible. |
+
+## Conditions de réalisation
+
+1. Inspecter les implémentations réelles, tests et schémas propriétaires; préciser chemins et fonctions, identifier ce qui est déjà conforme. Pour un dépôt de contenu ou de spécification, adapter les métadonnées et outils propriétaires en amont plutôt que créer du code local inutile.
+2. Si un contrat doit évoluer, préparer la révision propriétaire et ses fixtures; ne pas changer un pin, un lock, une autorisation, une publication ou une identité implicitement.
+3. Implémenter uniquement l’écart confirmé; tester les profils supportés et au moins une langue hors profil quand le produit est extensible, sans déclarer 80 langues grammaticalement validées.
+4. Enregistrer preuves, versions, résultats et périmètre. Fermer une tâche uniquement après vérification; aucun statut de release automatique.
+
+## Sources documentaires à vérifier
+
+- `AGENTS.md`
+- `README.md`
+- `docs/ai/AI_CONTEXT.md`
+- `docs/ai/INDEX.md`
+- `docs/ARCHITECTURE.md`
+
+
+================================================================================================
+FILE: docs/KOALI_FINAL_DELTA.md
+AUTHORITY: reference
+CONTENT_ROLE: knowledge
+CONTENT_SHA256: 5470e62edbb322ccdd2e7142b7132eff0a5602cd82ae199538eb35ecb371637a
+CONTENT_BYTES: 598
+================================================================================================
+
+# N14 — Koali Final Integration Delta
+
+N14 is a read-only diagnostic for the parts of the finalized Koali integration that are not established by already-green component suites.
+
+It verifies catalog topology, web/headless owner roles, required source authorities, Kristal reference-only policy, absence of Diag products, bootstrap contract/evidence, launcher files/ports, and Médiathèque sibling-instance persistence.
+
+A successful `CHECK_KOALI.cmd` alone is not accepted as final bootstrap evidence: N14 requires a real bootstrap status with `checkOnly=false` and all required events `ready`.
+
+
+================================================================================================
 FILE: docs/KOALI_SEQUENCE.md
 AUTHORITY: reference
 CONTENT_ROLE: knowledge
-CONTENT_SHA256: 6b2d8834c6edcb814db841f476cb82e9f834b30d723412da49ff463154e99dfa
-CONTENT_BYTES: 1654
+CONTENT_SHA256: 1fde96d02dea4be4fe9084a0d6df618be2a43dedeaf0dc6138727a82310dc65e
+CONTENT_BYTES: 599
 ================================================================================================
 
-# Koali sequence — LevelUpDiag 2.5
+# Koali sequence — LevelUpDiag 3.0
 
-## Primary path: live Koali product system
-
-Start Koali with its managed launcher, wait for the Shell to become available, then run:
+Default targeted sequence:
 
 ```text
-RUN_KOALI.cmd
-→ LevelUpDiag koali-system
-→ N00 Diagnostic Integrity
+N00 Diagnostic Integrity
 → N12 Koali Product System
-→ N13 Store and Third-Party Applications
+→ N14 Koali Final Integration Delta
 ```
 
-N12 consumes the runtime evidence produced by Koali itself:
+This is the `koali-final` campaign. It intentionally omits N01-N11 and N13 because those belong to legacy kOA validation, release, or Store scopes and would repeat evidence unrelated to the current Koali integration delta.
 
-```text
-.koali-dev/state/ecosystem-status.json
-.koali-dev/state/surface-runtime.json
-.koali-dev/state/active-state.json
-        ↓
-owner contracts + surface projection + module health
-        ↓
-/api/shell-state + independent loopback probes
-```
+N12 proves the live six-product composition. N14 proves the one-click/bootstrap/storage boundaries without mutating the workspace.
 
-The expected KS4.4 policy is:
-
-- Konnaxion, Orgo and Médiathèque kOA are Shell-critical and must be ready.
-- SemantiK Architect remains linked/projected but its current runtime outage is accepted and must not degrade the global Shell.
-- Kristal, kOA Linux, Koali Control Panel and kOA Digital Ecosystem remain source-only discoveries.
-- Koali must not expose repository paths, commands, PIDs or other orchestration-private fields through the public Shell state.
-- Hosted applications keep their own internal navigation; Koali must not recreate a redundant product sidebar.
-
-## Legacy path: kOA core stabilization
-
-The historical campaigns remain available unchanged for the underlying kOA-Linux target:
-
-```text
-stabilization
-stabilization-runtime
-audit-total
-validation
-release
-```
-
-These continue to use N01-N11 and the WSL/native toolchain rules documented by the kOA-Linux qualification flow.
-
-N13 checks koa-linux store sources by default; Linux session checks are opt-in. See [Store tests](STORE_TESTS.md).
+N13 Store remains independently available through the `store` campaign.
 
 
 ================================================================================================
 FILE: docs/KOALI_SYSTEM_TESTS.md
 AUTHORITY: reference
 CONTENT_ROLE: knowledge
-CONTENT_SHA256: 447c3d4d1a586f10464722395928e49821f4d4fbd73fea9c5d68b9f52dbfb6a9
-CONTENT_BYTES: 1514
+CONTENT_SHA256: cd0b6508d960437044e1656310c23520330fadb17fcc06b1142e6e5bc1f419e5
+CONTENT_BYTES: 2058
 ================================================================================================
 
-# N12 — Koali Product System
+# N12 — Koali Product System (v3.0)
 
-N12 is a read-only live-system diagnostic for the KS4.x Koali composition layer.
+N12 validates the **live** final Koali composition. It does not rerun product unit/integration test suites.
 
-It verifies:
+Expected products:
 
-1. the Koali repository and managed launcher are present;
-2. `ecosystem-status.json`, `surface-runtime.json`, and `active-state.json` exist and are fresh;
-3. every expected application remains in its owner repository with a discoverable `koali.integration.json`;
-4. Konnaxion, Orgo, and Médiathèque are ready;
-5. SemantiK Architect may be unready while remaining linked and visible;
-6. every product has a runtime registration and resolved local embed target;
-7. owner application manifests expose routes but no redundant Koali sidebar;
-8. presentation authority remains presentation-only and does not grant capabilities or perform direct domain writes;
-9. the global Shell is `ready` and `online` when all Shell-critical products are ready;
-10. `/api/shell-state` matches the canonical active projection and does not expose orchestration-private fields;
-11. required runtime probes are independently rechecked over loopback only.
+- Konnaxion — web, shell-critical, required ready.
+- Orgo — web, shell-critical, required ready.
+- Orgo Worlds — headless context runtime, required ready, no separate UI projection.
+- SemantiK Architect — headless, required ready, no fake UI projection.
+- Médiathèque kOA — web, shell-critical, required ready.
+- Konfid — headless, required ready, no fake UI projection.
+- Kor — headless, required ready, no fake UI projection.
 
-N12 refuses non-loopback HTTP targets. It does not turn `allow_network=false` into general network access.
+N12 checks canonical state freshness, owner-contract discovery, runtime readiness, web-surface registration only where appropriate, active Space projection, shell health semantics, public `/api/shell-state` privacy and independent loopback probes.
 
-## Changes in 2.6
+It also checks required source/runtime authorities and their qualification state. Kristal is optional and must remain reference-only if present.
 
-Optional runtime outages now report WARN, not PASS. Disabled HTTP checks and
-products without independently testable required HTTP probes report PARTIAL.
-Loopback restrictions apply to redirects too, and environment HTTP proxies are
-disabled for these probes. `koali-system` also runs N13; see [Store tests](STORE_TESTS.md).
+Run after Koali is started:
+
+```bat
+python levelupdiag.py run koali-system
+```
+
+For the full targeted final integration check, use `koali-final` (N00 + N12 + N14).
+
+## Dated bootstrap evidence · 2026-12-23
+
+N12 retains its configured live observation window, 30 seconds by default in both directions. N14 separately applies `koali_final.bootstrap_max_age_seconds` to completed installation evidence. The local default in this revision is 86400 seconds. This is a configurable review policy. It is not a service availability promise. Use an integer greater than zero. A completed run must also match the workspace, the input files, their timestamps and all required events. A recorded repair followed by readiness is permitted. A prior failure cannot be erased by appending a success.
+
+A stale or incomplete receipt requires fresh evidence from the owner on the intended workspace. It never requires a database migration just to refresh a timestamp. An ordinary run checks the prepared Universe. A check-only receipt cannot qualify the installation.
 
 
 ================================================================================================
@@ -296,11 +399,54 @@ Historical campaign names remain available for compatibility, but new automation
 
 
 ================================================================================================
+FILE: docs/MULTILINGUE_ARCHITECTURE.md
+AUTHORITY: reference
+CONTENT_ROLE: knowledge
+CONTENT_SHA256: 62d53d1d82554129adc8cadddebc03e1b432da530ca988c6776adacb5b53a6de
+CONTENT_BYTES: 4832
+================================================================================================
+
+# LevelUpDiag-Koali — architecture multilingue
+
+**Guide de développement — système cible achevé.** Ce document spécifie le fonctionnement de ce dépôt, indépendamment du niveau d’implémentation actuel. Le registre [CODE_A_METTRE_A_JOUR_MULTILINGUE.md](CODE_A_METTRE_A_JOUR_MULTILINGUE.md) sépare les travaux et vérifications; les preuves et contrats historiques restent valides dans leur périmètre. Référence inter-dépôts : kOA Digital Ecosystem, `docs/2-Technical-Reference/40-integration/multilingual/ARCHITECTURE_MULTILINGUE_REFERENCE.md`.
+
+## Rôle et frontières
+
+**Diagnostic et preuves.** Observe les capacités linguistiques de Koali (N00, N12, N14) avec des preuves épinglées. Localise l’interface et les rapports sans changer codes de test, verdicts, niveaux de sécurité ou données source. Ne se substitue ni à diK, ni aux propriétaires des contrats, ni aux gates de release.
+
+Interfaces et partenaires : Koali (N00, N12, N14). Ces liens sont logiques; aucun couplage réseau ou appel direct à tous les systèmes n’est imposé. Les contrats propriétaires, épinglés et adaptés explicitement, régissent les échanges.
+
+## Contrat multilingue commun
+
+**La langue est une représentation, pas une identité.** Les objets, assertions, rôles, règles, références et autorisations gardent les mêmes identifiants et révisions lors d’un changement de langue. Les applications distinguent : (1) locale d’interface et messages, (2) langue des connaissances et termes (diK), (3) langue des textes sources, (4) langue de réalisation grammaticale ou éditoriale (SemantiK/GF/Spek). Ces quatre dimensions peuvent différer. Les libellés d'interface propres à un produit restent dans ses ressources i18n, non dans un dictionnaire sémantique concurrent.
+
+Les profils sont **6 langues** (`fr en es it fi de`), **14 langues** (les six + `nl sv da no nn et af pt`), **80 langues** (sélection configurable) et **Toutes les langues**. Les profils applicatifs sont des engagements explicites par surface, pas des plafonds techniques. Une application peut consommer plus de langues si son contrat, ses ressources et ses gates le permettent. Les profils de compilation de diK ne portent pas les noms des applications. `mul` est hors quota, `nb` est un code auxiliaire de `no` et `nn` reste distinct. Les variantes et systèmes d'écriture sont conservés; le code source exact et la locale normalisée autorisée restent traçables. UTF-8, BCP 47 pour les locales applicatives, gestion du sens d'écriture, formatage des nombres/dates/unités, tri et recherche adaptés; ne jamais utiliser la forme normalisée comme preuve d'identité.
+
+Pour une référence sémantique, l'adaptateur diK résout : libellé exact préféré selon la politique de provenance → variante autorisée (dont `no`→`nb`, `mul` uniquement si générique applicable) → `en` en italique dans un affichage non anglais → absence explicite. Le résultat conserve identité complète, révision, langue demandée, langue effective, mode, type de valeur, provenance, statut et droits. La présence d'un alias ou d'une description ne vaut pas libellé préférentiel. L'anglais de repli n'est jamais stocké comme traduction locale. Une ressource non compilée, un accès refusé, une indisponibilité E/S et une véritable lacune ne sont pas synonymes. Les valeurs structurées (dates, mesures, coordonnées, références, identifiants, `novalue`/`somevalue`) ont leur propre rendu; on ne leur invente pas des mots. Le repli lexical ne s'applique pas aux phrases ou documents entiers : une réalisation absente bloque sa publication ou apparaît explicitement indisponible.
+
+Les textes attestés, curatés, reconstruits, candidats et générés restent distincts; liens exacts de même sens réutilisables sans revue répétitive, homographes non assimilés. Les clés de cache et manifests épinglent identité, révisions, langue, politique, périmètre et version du dictionnaire. En mode public ou hors ligne, utiliser une projection autorisée, minimale, immuable; aucun accès direct à une base privée et aucune publication implicite. Les identifiants d'erreur, les décisions de sécurité et les calculs sont indépendants de leur formulation humaine.
+
+## Critères d’acceptation du dépôt
+
+Vérifier mêmes verdicts et IDs de tests entre locales, distinction libellé/phrase/runtime/publication, statut absent/non testé/échec, confidentialité des rapports. Ne lancer que les tests applicables à la cible.
+
+Les ressources et tests de qualification de chaque langue sont indépendants; les tests de contrat ne certifient pas à eux seuls une langue ni une release.
+
+## Documents propriétaires à lire
+
+- `AGENTS.md`
+- `README.md`
+- `docs/ai/AI_CONTEXT.md`
+- `docs/ai/INDEX.md`
+- `docs/ARCHITECTURE.md`
+
+
+================================================================================================
 FILE: docs/README.md
 AUTHORITY: reference
 CONTENT_ROLE: knowledge
-CONTENT_SHA256: 6d165d77710d285f103422ac9b3d2ae37b1274b360795c8e4cf6a09d6fc7ae3f
-CONTENT_BYTES: 659
+CONTENT_SHA256: 7a0675f18baaa6ff0ea091c94f7b5e5755918b983a99a7cea33f92e3537514d8
+CONTENT_BYTES: 724
 ================================================================================================
 
 # LevelUpDiag-Koali documentation
@@ -316,13 +462,15 @@ CONTENT_BYTES: 659
 
 - [N13 — Store and third-party applications](STORE_TESTS.md)
 
+- [N14 — Koali Final Integration Delta](KOALI_FINAL_DELTA.md)
+
 
 ================================================================================================
 FILE: docs/RESULT_MODEL.md
 AUTHORITY: reference
 CONTENT_ROLE: knowledge
-CONTENT_SHA256: 9b4497138697abd4c398361e4f7a6f9f94bc975f585f5b465c58981c2d813de7
-CONTENT_BYTES: 1641
+CONTENT_SHA256: 6469be327dd0888179858c7a124e0e03031e462d4d310f96f4077a01df63440d
+CONTENT_BYTES: 2715
 ================================================================================================
 
 # Result model
@@ -356,6 +504,25 @@ Strict evidence semantics are preserved. `FAIL` remains failure, required unavai
 ## Optional product removal evidence
 
 An explicitly configured UI product with `required: false` can be absent and still produce a local `PASS` observation in the N06 UI-modularity diagnostic. This represents the intended independent-removal property, not a claim that the product was tested. A configured required product that is absent reports `BLOCKED`; missing configured markers on an available product report `FAIL`; invalid diagnostic configuration reports `CONFIG_ERROR`.
+
+## Last completed campaign
+
+Read `latest.json` once under the configured control directory. Follow its
+`summary` field to `runs/<run_id>/summary.json`, then resolve each level's
+`result` relative to that summary. A completed run can still have a failing
+verdict. Check the run ID and the selected levels before using the results.
+Never choose a directory by modification time. Runs can be in progress.
+
+The publisher validates the expected level list, IDs and verdicts before
+changing the pointer. An empty, duplicate or incomplete set is rejected.
+The compatibility view `latest/` retains both `levels/<id>/result.json` and
+`<id>/result.json`. Its directory can briefly disappear during replacement.
+After an interrupted process trust the pointer, even if a compatibility
+copy remains. A preserved `.latest-previous-*` directory may contain manual
+files. Inspect it locally before cleanup. Reports may contain private data.
+
+Run `python -B -m unittest discover -s tests -p test_latest_publication.py -v`
+on a test copy to exercise publication, interruption and retrieval.
 
 
 ================================================================================================
@@ -568,422 +735,182 @@ The check is read-only. It reads only explicit marker paths and explicit scan fi
 
 
 ================================================================================================
+FILE: FINAL_VALIDATION.md
+AUTHORITY: reference
+CONTENT_ROLE: knowledge
+CONTENT_SHA256: 0ad282f6f2b73c95469d201ce551de9e2458f596d234e0afcbca8bc75441b897
+CONTENT_BYTES: 1340
+================================================================================================
+
+# LevelUpDiag-Koali 3.0 validation
+
+- Internal test suite: **62/62 PASS** (historical result; retained as prior evidence).
+- Python compileall: PASS.
+- Manifest exposes `koali-final = N00 + N12 + N14`.
+- N12 updated to six required products and explicit web/headless semantics.
+- N14 added for finalized catalog, bootstrap evidence, owner contracts, launcher/ports, Kristal boundary, no-Diag onboarding, and Mediatheque persistent sibling instance.
+- Static N14 run against the integrated Koali workspace passes all code/catalog/contract/launcher boundaries; bootstrap-status and persistent SQLite are intentionally BLOCKED there because the packaged Linux workspace has not undergone the real first Windows bootstrap.
+
+The intended final acceptance run is on the Windows host after `START_KOALI.cmd`: `RUN_KOALI_FINAL_DIAG.cmd`.
+
+## Local audit recheck — 2026-11-23
+
+On the supplied 2026-11-23 snapshot, the audit executed:
+
+```bash
+python -m unittest discover -s tests -q
+```
+
+**Result: 63 tests passed (0 failures).** This count supersedes the old headline for the **current observed test suite**, without retroactively rewriting the earlier 62/62 run. It is a code-level local check, not a final Windows host, QEMU or deployment qualification. The final `koali-final` acceptance campaign still requires its real host/runtime context.
+
+
+================================================================================================
 FILE: README.md
 AUTHORITY: reference
 CONTENT_ROLE: knowledge
-CONTENT_SHA256: a3e15147bfd92b073ef9268391a9de84477cdae32bbca56f5f0245fbd84a5d75
-CONTENT_BYTES: 15163
+CONTENT_SHA256: a8d5fae2d5a6454f362dfd0f49e0295b9c5188d3de69089955f27aa4aff033b0
+CONTENT_BYTES: 6888
 ================================================================================================
 
-# LevelUpDiag-Koali v2.5
+<!-- koa-multilingual-v6-20261129:begin -->
+> **Référence de développement multilingue :** [Architecture multilingue du dépôt](docs/MULTILINGUE_ARCHITECTURE.md). Elle décrit le fonctionnement cible achevé et prévaut sur les anciennes orientations linguistiques. Les [adaptations et vérifications du code](docs/CODE_A_METTRE_A_JOUR_MULTILINGUE.md) sont suivies séparément. Les états de version, preuves historiques, verrous et contrats d’exécution propriétaires restent inchangés.
+<!-- koa-multilingual-v6-20261129:end -->
 
-LevelUpDiag-Koali 2.5 is the diagnostic suite for the **live Koali product system**, while preserving the historical kOA-Linux stabilization and release campaigns.
+# LevelUpDiag-Koali v3.0
 
-Its primary default is now `koali-system`: it observes the Koali shell that is actually running on the Windows host, reads the canonical `.koali-dev/state` projection, validates linked owner contracts without copying application repositories, independently probes required runtimes, and verifies that optional modules do not incorrectly degrade the global Shell.
+> **Branch 08 target-system alignment:** see [docs/BRANCH08_OBSERVED_READINESS.md](docs/BRANCH08_OBSERVED_READINESS.md) for verified local interoperability tests, explicit authority boundaries, and unresolved deployment gates. This note does not confer release or host permissions.
 
-Current KS4.4 product policy:
+LevelUpDiag-Koali 3.0 targets the **final Koali integration**, without replaying component test suites that are already known green.
 
-```text
-Konnaxion          shell-critical / must be ready
-Orgo               shell-critical / must be ready
-Médiathèque kOA    shell-critical / must be ready
-SemantiK Architect linked + projected / runtime outage currently accepted
-Kristal / kOA Linux / Control Panel / Digital Ecosystem   source-only
-```
-
-Run it after starting Koali with `RUN_KOALI.cmd`:
-
-```powershell
-python levelupdiag.py run koali-system
-# or
-RUN_KOALI_SYSTEM_DIAG.cmd
-```
-
-The desktop console automatically uses **native Windows Python** for `koali-system`, because it must inspect the Windows-hosted Koali process/state and loopback endpoints. Legacy kOA-Linux campaigns keep the existing WSL-aware backend policy.
-
-
-## Legacy kOA core stabilization scope
-
-The legacy core campaign remains `stabilization`:
+The default campaign is now:
 
 ```text
-N00 Diagnostic Integrity
-N01 Environment
-N04 Contracts
-N05 Components
+koali-final = N00 + N12 + N14
 ```
 
-This scope deliberately defers independent subsystems while the Koali host/build/runtime environment is being stabilized:
+- **N00 Diagnostic Integrity** verifies that the diagnostic frame itself is trustworthy.
+- **N12 Koali Product System** validates the live Koali state, seven required owner products, loopback probes, source qualification, public shell projection, and web/headless boundaries.
+- **N14 Koali Final Integration Delta** validates the remaining one-click integration risks: final catalog topology, owner contracts, bootstrap evidence, launcher contract, reserved service ports, Kristal reference-only policy, no Diag onboarding, and Médiathèque engine/instance persistence.
+
+It intentionally does **not** run the legacy kOA component/security/offline/system suites unless you explicitly select those campaigns.
+
+## Final product policy
 
 ```text
-Konnaxion          placeholder_until_integration
-Ariane             deferred_until_koali_integration_test
-Orgo               draft_not_admitted
-Semantik Architect deferred_not_admitted
+Konnaxion           required / web / shell-critical
+Orgo                required / web / shell-critical
+Orgo Worlds         required / headless / shell-critical Orgo context
+SemantiK Architect  required / headless / not projected as UI
+Médiathèque kOA     required / web / shell-critical
+Konfid               required / headless / not projected as UI
+Kor                  required / headless / not projected as UI
 ```
 
-This does **not** weaken or rewrite the canonical `sovereign-linux-node` profile. Full-target VALIDATION and RELEASE remain strict and can still report those subsystem authorities as unresolved. The `stabilization-runtime` campaign adds N08/N09/N10 when a bootable image/runtime context becomes available, while retaining DEBUG non-blocking campaign semantics.
-
-## Repository layout
-
-The specialization remains a sibling of the kOA-Linux repository:
+Required source/runtime authorities:
 
 ```text
-C:\mycode\kOA-Linux\
-├── koa-linux\
-└── LevelUpDiag-Koali\
+Konnaxion Worlds Engine
+Médiathèque blank instance
+kOA Linux
+Koali Control Panel
+kOA Digital Ecosystem
+Interaction Kernel
+SemantiK Runtime Orchestrator
 ```
 
-The default target is `../koa-linux`.
+Kristal Framework is accepted only as `reference_only`; it is not part of operational bootstrap. Diagnostic repositories must not be onboarded as Koali products.
 
-Local developer utilities such as `GitSink.bat` are not a DEBUG gate. If an underlying kOA conformance validator reports a local utility or generated build residue, that individual level may report `FAIL/WARN`, but DEBUG continues collecting independent functional/runtime evidence.
+## Run
 
-## Modes
-
-### DEBUG — default
-
-Use while developing, loading, testing, or diagnosing kOA-Linux.
-
-- no tracked-Git-state protection;
-- no dependency verdict blocks another level;
-- repository/documentation/release formalities are excluded from the default campaign;
-- `FAIL`, `BLOCKED`, `CONFIG_ERROR`, `SKIP`, and `PARTIAL` remain visible at their local level but make the campaign `WARN`, not globally `BLOCKED`;
-- `ERROR`/`INFRA_ERROR` still mean the diagnostic execution itself had a problem.
-
-### VALIDATION
-
-Use to check repository/documentation/conformance in addition to functional gates.
-Dependencies can be blocked by `BLOCKED`, `ERROR`, `INFRA_ERROR`, or `CONFIG_ERROR`, but a clean Git worktree is not imposed globally.
-
-### RELEASE
-
-Use for strict finalization. Tracked Git state is snapshotted before and after the campaign; mutation by diagnostics is an error.
-
-## Normal execution
-
-```bash
-python levelupdiag.py doctor
-python levelupdiag.py list
-python levelupdiag.py run stabilization
-```
-
-Explicit modes are supported:
-
-```bash
-python levelupdiag.py run N08,N09,N10 --mode debug
-python levelupdiag.py run validation --mode validation
-python levelupdiag.py run release --mode release
-```
-
-Windows launcher default:
+First start Koali normally on Windows:
 
 ```bat
-RUN_LEVELUPDIAG.bat
+C:\mycode\kOA-Linux\koali-spaces\START_KOALI.cmd
 ```
 
-Linux/macOS launcher default:
+Then run LevelUpDiag from its sibling repository:
 
-```bash
-./RUN_LEVELUPDIAG.sh
+```bat
+C:\mycode\kOA-Linux\LevelUpDiag-Koali\RUN_KOALI_FINAL_DIAG.cmd
 ```
 
-Both now default to the `koali-system` campaign.
+or:
 
-## Console
-
-`LEVELUPDIAG_CONSOLE.pyw` exposes three policies and an execution backend. With `desktop_console.execution_backend = "auto"`, Windows uses WSL automatically; Linux/macOS use the native interpreter. The Windows UI does not silently fall back to native Python if WSL is unavailable.
-
-- **DEBUG — non bloquant**
-- **VALIDATION — conformité**
-- **RELEASE — strict**
-
-Presets:
-
-- **KOALI SYSTEM**: N00 + N12, strict live product-system validation.
-- **KOALI DEBUG**: N00 + N12, same evidence with non-blocking DEBUG aggregation.
-- **STABILISATION kOA**: N00, N01, N04, N05.
-- **AUDIT TOTAL**: legacy N00-N10 in DEBUG non-blocking mode.
-- **VALIDATION kOA**: legacy N00-N10.
-- **RELEASE**: legacy N00-N11.
-
-N02 Repository and N03 Documentation are intentionally absent from DEBUG PRINCIPAL.
-
-## Level sequence
-
-```text
-N00 Diagnostic Integrity
-N01 Environment
-N02 Repository / Structure
-N03 Documentation
-N04 Contracts
-N05 Components
-N06 Integrations
-N07 Profiles
-N08 Security Runtime
-N09 Offline Runtime
-N10 System Runtime
-N11 Delivery
-N12 Koali Product System
+```bat
+python levelupdiag.py run koali-final
 ```
 
-All levels remain serial for stable evidence ordering.
+The desktop console `LEVELUPDIAG_CONSOLE.pyw` defaults to **KOALI FINAL**.
 
-Functional levels no longer depend transitively on N02. Selecting `N08,N09,N10` adds functional prerequisites N00, N01, N04 and N05, but not repository/documentation formalities.
+## What N12 proves
+
+N12 reads Koali's canonical `.koali-dev/state` projection and independently probes required loopback endpoints. It verifies:
+
+- all seven products are discovered with valid owner contracts;
+- all seven required runtimes are `ready`;
+- Konnaxion, Orgo, and Médiathèque are projected as owner-controlled web surfaces;
+- Orgo Worlds, SemantiK Architect, Konfid, and Kor remain headless and are **not** projected as fake UI modules;
+- the public `/api/shell-state` matches the canonical projection without leaking orchestration-private fields;
+- required source/runtime authorities are found and qualified;
+- an optional Kristal repository, if present, remains reference-only.
+
+A headless runtime may be non-shell-critical, but because it is part of the finalized bootstrap profile its runtime outage still fails N12. `affectsShellState=false` only means the public shell projection itself need not become degraded.
+
+## What N14 proves
+
+N14 is deliberately narrow. It checks the things that were not established by the already-green internal suites:
+
+- exact finalized catalog policy and required products/sources;
+- owner contract roles (`web` versus `headless`) and required readiness probes;
+- Kristal reference-only boundary and absence of Diag products;
+- the Windows bootstrap script still contains the required Node/uv/Python 3.12/3.13/3.14, Interaction Kernel, Kor, Médiathèque, and local Orgo/PGlite provisions;
+- a **real non-CheckOnly bootstrap** has produced `.koali-dev/bootstrap/bootstrap-status.json` with every required event `ready`;
+- `START_KOALI.cmd`, `CHECK_KOALI.cmd`, `STOP_KOALI.cmd`, and `KOALI.pyw` are installed;
+- finalized service ports are protected by the launcher;
+- Médiathèque code and its `mediatheque-blank` data instance remain separate sibling roots, and the persistent SQLite database is initialized.
+
+N14 is read-only. It does not install dependencies, restart Koali, delete files, or mutate product data.
 
 ## Campaigns
 
-- `koali-system` — default live Koali qualification, N00 + N12 in VALIDATION mode.
-- `koali-system-debug` — non-blocking live Koali diagnosis, N00 + N12 in DEBUG mode.
-- `stabilization` — primary pre-subsystem Koali core stabilization, mode DEBUG.
-- `stabilization-runtime` — core runtime qualification when image/QEMU context exists, mode DEBUG.
-- `debug` — broader development diagnosis including integration/profile/runtime levels, mode DEBUG.
-- `audit-total` — N00-N10 in one non-blocking DEBUG pass, scope `full_target_diagnostic`.
-- `structure` — repository/documentation checks, mode VALIDATION.
-- `validation` — N00-N10, mode VALIDATION.
-- `release` — N00-N11, mode RELEASE.
+The current Koali-focused campaigns are:
 
-Compatibility aliases remain: `preflight`, `core`, `standard`, `delivery`, `full`.
+- `koali-final` — default, N00 + N12 + N14, VALIDATION.
+- `koali-final-debug` — same targeted checks, DEBUG aggregation.
+- `koali-system` — N00 + N12 live system only.
+- `koali-system-debug` — N00 + N12 live system only, DEBUG.
+- `store` — independent N00 + N13 third-party/store diagnostics.
 
-## Modular product UI diagnostics
+Historical kOA-Linux campaigns (`stabilization`, `debug`, `validation`, `release`, etc.) remain available for explicit use. They are no longer the default because they would replay known component work unrelated to the final Koali integration delta.
 
-LevelUpDiag does **not** define the Koali UX, shell implementation, product manifest filename, or product framework. Those remain owned by Koali documentation and the individual products.
+## Repository layout
 
-N06 can optionally diagnose consequences of the Koali modular-UI contract when `ui_modularity.enabled` is set in local configuration. The diagnostic is read-only and configuration-driven:
-
-- an optional product repository may be absent and that absence is accepted as an independent-removal state;
-- a required product repository that is unavailable reports `BLOCKED`;
-- configured standalone markers can verify that a product retains its own runnable UI entry point or equivalent product-owned surface;
-- configured integration markers can verify that the product exposes its declared integrated contribution;
-- configured dependency scan files can reject explicit private cross-product UI dependency tokens;
-- LevelUpDiag does not invent or hard-code Orgo, Konnaxion, Kristal, Spaces, or other product UI file names.
-
-Example local policy:
-
-```json
-{
-  "ui_modularity": {
-    "enabled": true,
-    "base_root": "..",
-    "products": [
-      {
-        "id": "example-product",
-        "root": "example-product",
-        "required": false,
-        "standalone_markers": ["<product-owned standalone marker>"],
-        "integration_markers": ["<public Koali integration marker>"],
-        "scan_files": ["<dependency manifest or source file>"],
-        "forbidden_private_ui_tokens": ["<private cross-product UI import token>"]
-      }
-    ]
-  }
-}
-```
-
-The example deliberately uses placeholders: concrete marker paths belong to each product's admitted contract, not to LevelUpDiag. This check is outside the `stabilization` campaign and therefore cannot turn a missing optional UI product into a Koali core-stabilization prerequisite.
-
-## Result model
-
-A campaign summary now separates:
+Expected layout:
 
 ```text
-verdict
-execution_verdict
-system testability
-conformance_verdict
+C:\mycode\
+├── Interaction-Kernel\interaction_kernel\
+├── Konfid\konfid\
+├── Kor\kor\
+├── Orgo\Orgo\
+├── Orgo\Orgo_Worlds\
+├── SemantiK_Architect\SemantiK_Architect\
+├── SemantiK_Architect\SemantiK_Runtime_Orchestrator\
+├── kOA_Mediatheque\mediatheque\
+├── kOA_Mediatheque\mediatheque-blank\
+└── kOA-Linux\
+    ├── koa-linux\
+    ├── koali-spaces\
+    ├── Koali-Control-Panel\
+    └── LevelUpDiag-Koali\
 ```
 
-In DEBUG, conformance is reported as `NOT_EVALUATED` by the campaign summary. Local level findings are still preserved exactly.
-
-Example:
-
-```text
-LevelUpDiag debug [DEBUG] - WARN
-Diagnostic execution: PASS
-System testability: PARTIAL
-Conformance: NOT_EVALUATED
-```
-
-That means the diagnostic completed and found unavailable/failed local checks; it does **not** mean the whole debug session is blocked.
-
-## Git policy
-
-DEBUG does not inspect Git globally before/after a run. N02 performs Git observations only when N02 is explicitly selected.
-A dirty worktree in N02 is advisory in DEBUG.
-
-RELEASE retains tracked-state mutation protection because release/finalization provenance is a separate concern.
-
-## kOA-specific validation commands
-
-Default commands are still the canonical public kOA-Linux vectors:
-
-```text
-Documentation  uv run --frozen python docs/tools/validate_docs.py
-Contracts      uv run --frozen python ci/scripts/run-contracts.py
-Components     uv run --frozen python ci/scripts/run-components.py
-Profiles       uv run --frozen pytest -q tests/profiles
-Security       uv run --frozen python ci/scripts/run-security.py
-Offline        uv run --frozen python ci/scripts/run-offline.py
-System         uv run --frozen python ci/scripts/run-system-tests.py
-```
-
-Koali gate markers such as `security: blocked`, `offline: blocked`, and `system: blocked` remain local level verdicts. In DEBUG they do not prevent independent levels from running.
+LevelUpDiag remains an external diagnostic specialization. It is not onboarded into Koali as a product.
 
 ## Evidence
 
-Evidence remains under the target repository:
+Reports remain under the selected target repository in `.levelupdiag/`. The final campaign reports both execution verdict and system findings; a `BLOCKED` bootstrap-status finding means Koali has not yet produced real first-run bootstrap evidence on that Windows installation.
 
-```text
-.levelupdiag/
-├── runs/<run-id>/
-│   ├── effective_config.json
-│   ├── summary.json
-│   ├── summary.txt
-│   └── levels/Nxx/result.json
-└── latest/
-```
+## Version 3.0
 
-Commands use `shell=false`; output is bounded and redacted; target mutation remains disabled by configuration.
-
-## Version 2.5.0
-
-2.5.0 adds N12 **Koali Product System**. It validates the KS4.x multi-repository composition layer from its canonical runtime evidence instead of treating integrated applications as copied dependencies. N12 checks live state freshness, owner-contract discovery, runtime readiness, surface registrations, active Space projection, Shell-critical versus optional health semantics, public `/api/shell-state` privacy, and independent loopback probes. SemantiK Architect may remain unavailable without failing Koali while its catalog entry has `affectsShellState=false`.
-
-The `koali-system` desktop campaign is forced to the native Windows backend; legacy kOA-Linux campaigns retain WSL-aware execution.
-
-## Version 2.4.1
-
-2.4.1 fixes the WSL environment inherited by the Windows desktop console. A direct `wsl.exe --exec` launch can expose a narrower `PATH` than an interactive WSL session, which made user-installed `uv`, Cargo, Rust and rustup disappear even though the run was correctly executing under WSL.
-
-The WSL backend now probes `HOME` and `PATH` with the selected WSL Python interpreter, prepends the configurable `desktop_console.wsl_path_prepend` entries (default: `~/.local/bin` and `~/.cargo/bin`), and launches LevelUpDiag through `/usr/bin/env`. The Windows subprocess still uses `shell=false`; no login shell or profile-script dependency is introduced.
-
-## Version 2.4.0
-
-2.4.0 made desktop execution environment-aware. On Windows, the console `auto` backend launches LevelUpDiag through `wsl.exe --exec` and resolves the script path with `wslpath`, preventing Windows Python from producing misleading Linux-toolchain failures. It also added **AUDIT TOTAL**, a named N00-N10 DEBUG campaign for complete one-pass evidence collection, and aligned `levelupdiag_manifest.json` suite version with the package/UI version.
-
-## Version 2.3.0
-
-2.3.0 keeps the 2.2 core-stabilization policy and adds opt-in N06 diagnostics for modular product user interfaces. The new check validates only explicitly configured product roots, standalone/integration markers, and private-dependency tokens; it does not define the Koali UI architecture itself. Optional product absence is accepted as a valid independent-removal state.
-
-It also fixes the desktop console's **DEBUG COMPLET** preset so it selects the `debug` campaign rather than `stabilization`.
-
-## Version 2.2.0
-
-2.2.0 changed the default workflow from broad debug to explicit **Koali core stabilization before subsystem integration**. It also requires the core Rust/native toolchain in N01 (`git`, `cargo`, `rustc`, `cc`), adds qualification-scope metadata to campaign summaries, and provides compatibility aliases plus `scripts/run_level.py` for older Koali Control Panel integrations.
-
-## 2.6 — Store coverage and honest partial results
-
-In version 2.6, `koali-system` ran N00 + N12 + N13. Version 2.7 separates the Store again. The **STORE** button
-and `python levelupdiag.py run store` run N00 + N13 independently. N13 targets
-`../koa-linux`, not the Spaces repository. Linux session probes are opt-in with
-`store.runtime_checks=true`; Windows source checks do not certify the Linux store.
-No packages are installed by this diagnostic. See [N13 setup and VM acceptance](docs/STORE_TESTS.md).
-
-N12 reports accepted optional outages as WARN, disabled/missing live checks as
-PARTIAL, and refuses redirects away from loopback. HTTP proxy environment variables
-are ignored for local probes. Version 2.7 restores the Windows-only N00 + N12 campaign.
-
-
-## Version 2.7 — Independent diagnostic scopes
-
-The console now provides **AUDIT SANS VM** (`audit-local`) and **AUDIT QEMU**
-(`audit-qemu`). Select the preset, then **LANCER SÉLECTION**. **AUDIT TOTAL**
-keeps both scopes and documentation: missing VM prerequisites remain visible,
-while available local tests still execute. **KOALI SYSTEM** remains native Windows,
-N00 + N12. **STORE** remains an independent N00 + N13 campaign; its PARTIAL result
-honestly means no end-to-end installation has been validated.
-
-WSL probes and launches explicitly select `desktop_console.wsl_distro`
-(default `Ubuntu-24.04`) and pass `--target` from `wsl_target_root`
-(default `~/work/koa-linux`). On Rejean's configured distro this expands to
-`/home/rejean/work/koa-linux`. The execution banner shows the distro and target.
-The log button follows the report emitted by the completed run, including WSL paths.
-
-Install this update together with the kOA-Linux gate-scope update. Use the Control
-Panel's development preparation to refresh the imported Linux workspace after
-copying the updated sources. Preserve existing `levelupdiag.config.local.json`;
-check that it does not override `commands.offline` or `commands.system` with empty
-arrays, or override the WSL distro/workspace with stale values.
-
-`audit-local` covers configured source tests, including Store source tests in N10.
-It does not validate a running Linux desktop. `audit-qemu` retains its prerequisite
-levels and selects VM tests in N08–N10. RELEASE always selects the full runtime
-scope. Scope and omitted commands are recorded in kOA gate reports.
-
-See `UPDATE_20260919.md` for verification results and remaining image prerequisites.
-
-
-================================================================================================
-FILE: UPDATE_20260919.md
-AUTHORITY: reference
-CONTENT_ROLE: knowledge
-CONTENT_SHA256: 2b8fa977ee4ef1f93a8230184f115489ca289feec79c74e8df27f5e1c82add3a
-CONTENT_BYTES: 4322
-================================================================================================
-
-# Mise à jour du 19 septembre 2026
-
-## Installation
-
-Copier les fichiers de chaque archive par-dessus son dépôt existant : koa-linux
-et LevelUpDiag-Koali. Ne pas supprimer le dépôt ou les fichiers absents du snapshot.
-Conserver les réglages locaux et les ressources non exportées, notamment les SVG.
-Fermer puis rouvrir la console LevelUpDiag après copie. Dans le Control Panel,
-relancer la préparation du développement pour réimporter le checkout kOA modifié
-vers Ubuntu-24.04, /home/rejean/work/koa-linux.
-
-Dans LevelUpDiag : KOALI SYSTEM puis LANCER SÉLECTION pour Windows natif ;
-AUDIT SANS VM puis LANCER SÉLECTION pour les sources Linux ; AUDIT TOTAL pour
-collecter aussi la documentation et les blocages VM. AUDIT QEMU cible les essais
-VM après les niveaux prérequis. STORE reste la campagne indépendante du Store.
-La ligne Backend doit afficher Ubuntu-24.04 et /home/rejean/work/koa-linux pour
-les audits Linux. Adapter desktop_console.wsl_distro et wsl_target_root dans
-levelupdiag.config.local.json si nécessaire. Un ancien override commands.offline
-ou commands.system égal à [] désactive encore ces essais : retirer cet override
-pour utiliser les commandes du fichier de base.
-
-## Changements
-
-- kOA : séparation --scope all/local/qemu dans les gates sécurité, hors-ligne,
-  système ; les groupes pytest locaux sont exécutés même sans image VM.
-- Les échecs restent dans le verdict ; ils n'interrompent plus les commandes suivantes.
-- Rapports avec scope, full_gate et omitted_commands. Une VM non exécutée est
-  BLOCKED et n'est jamais comptée comme un test réussi. Le mode par défaut reste all.
-- N10 couvre aussi les sources du Store, le workspace natif, les paquets,
-  la matérialisation rootfs et la construction d'image.
-- docs/CODE_SNAPSHOT_MANIFEST.md est un inventaire d'export, exclu exactement
-  du corpus normatif. Les autres documents restent contrôlés. Index régénérés.
-- LevelUpDiag 2.7 : campagnes audit-local/audit-qemu, sélection conservée dans
-  l'interface, distribution WSL explicite pour chaque sonde, cible Linux explicite,
-  timeout des sondes, bouton des logs suivant le rapport de l'exécution.
-- Koali System N00/N12 reste sous Windows ; N13 reste dans STORE avec une
-  couverture PARTIAL tant que l'installation réelle n'est pas vérifiée.
-- RELEASE force la portée runtime all ; aucun prérequis produit n'est inventé.
-
-## Vérification effectuée ici
-
-- LevelUpDiag : 57 tests unittest réussis, dont routage WSL simulé et sélection UI.
-- kOA scripts : 3 tests de régression réussis (partition sans perte, poursuite
-  après échec documentaire et VM absente, exclusion exacte du manifeste).
-- Suite kOA étendue : 1 075 réussis, 1 échec existant du snapshot :
-  integrations/koa-spaces/tests/test_boundary.py::test_only_declared_bundle_files_exist.
-  Les neuf SVG attendus dans integrations/koa-spaces/interface/icons/ sont absents
-  de l'archive d'entrée. Aucun assouplissement de ce contrôle ni icône inventée.
-- Scripts réels : sécurité all = 5 contrôles statiques + 34 tests locaux réussis,
-  puis BLOCKED pour QEMU absent ; système local = 64 tests réussis ; hors-ligne
-  local = réussi. Les rapports conservent explicitement la couverture manquante.
-- Environnement de vérification : Linux, Python 3.12.14, pytest 9.1.1 et
-  jsonschema 4.26.0 installés isolément. Ce n'est pas le frozen environnement
-  Python 3.13/pytest 9.0.3 du poste Windows/WSL. Aucune VM ni installation
-  Flatpak interactive n'a été exécutée ici.
-
-## Image QEMU : prérequis réels encore absents
-
-packaging/system/image.toml référence generated/assembly/B-0092/bundle.json,
-qui n'est pas fourni, et des entrypoints générés. Les projections
-resolved-plan/effective-profile et l'image système générée sont également absentes.
-Le pipeline build.image existant demande un rootfs, un noyau, un initramfs,
-du matériel de boot, un rootfs de récupération et leurs identités/provenances.
-Ses tests de construction passent, mais les données binaires et les bundles admis
-ne peuvent pas être déduits d'un snapshot de code. activation_ready reste false.
-Les regex de session, de confinement et de navigation doivent provenir du runtime
-réel de l'image. QEMU restera NOT READY tant que ces prérequis ne sont pas produits.
+Version 3.0 aligns LevelUpDiag with the finalized Koali topology after the cumulative integration work. The current catalog requires seven products, including Konnaxion, and treats Orgo Worlds as a headless context service. It qualifies required source/runtime authorities and includes N14 so the remaining Windows/bootstrap/storage risks can be checked without rerunning already-green product suites.

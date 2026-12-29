@@ -1,12 +1,12 @@
 # Glossary
 
-> Canonical HTML: https://initkoa.org/technology/ariane/concepts/glossary
-> Markdown mirror: https://initkoa.org/technology/ariane/concepts/glossary/index.html.md
+> Canonical HTML: https://initkoa.org/technology/ariane/concepts/Glossary
+> Markdown mirror: https://initkoa.org/technology/ariane/concepts/Glossary/index.html.md
 > Route: /technology/ariane/concepts/glossary
-> Source: app\technology\ariane\concepts\glossary\page.mdx
-> Generated: 2026-12-29T16:20:33.163Z
+> Source: app\technology\ariane\concepts\Glossary\page.mdx
+> Generated: 2026-12-29T17:03:34.783Z
 
-[Open the HTML page](https://initkoa.org/technology/ariane/concepts/glossary)
+[Open the HTML page](https://initkoa.org/technology/ariane/concepts/Glossary)
 
 # Glossary
 

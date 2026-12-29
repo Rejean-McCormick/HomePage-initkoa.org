@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/principles/map/index.html.md
 > Route: /principles/map
 > Source: app\principles\map\page.js
-> Generated: 2026-12-29T16:20:33.163Z
+> Generated: 2026-12-29T17:03:34.783Z
 
 [Open the HTML page](https://initkoa.org/principles/map)
 

@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/infrastructures/kristal-farms/tenancy-model/index.html.md
 > Route: /infrastructures/kristal-farms/tenancy-model
 > Source: app\infrastructures\kristal-farms\tenancy-model\page.mdx
-> Generated: 2026-12-29T16:20:33.163Z
+> Generated: 2026-12-29T17:03:34.783Z
 
 [Open the HTML page](https://initkoa.org/infrastructures/kristal-farms/tenancy-model)
 

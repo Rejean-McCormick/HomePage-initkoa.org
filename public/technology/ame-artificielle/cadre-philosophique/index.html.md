@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/technology/ame-artificielle/cadre-philosophique/index.html.md
 > Route: /technology/ame-artificielle/cadre-philosophique
 > Source: app\technology\ame-artificielle\cadre-philosophique\page.mdx
-> Generated: 2026-12-29T16:20:33.163Z
+> Generated: 2026-12-29T17:03:34.783Z
 
 [Open the HTML page](https://initkoa.org/technology/ame-artificielle/cadre-philosophique)
 
