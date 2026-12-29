@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/platforms/orgo/use-cases/local-government/index.html.md
 > Route: /platforms/orgo/use-cases/local-government
 > Source: app\platforms\orgo\use-cases\local-government\page.mdx
-> Generated: 2026-12-29T17:01:15.795Z
+> Generated: 2026-12-29T19:01:44.366Z
 
 [Open the HTML page](https://initkoa.org/platforms/orgo/use-cases/local-government)
 

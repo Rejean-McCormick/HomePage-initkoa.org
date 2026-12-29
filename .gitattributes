@@ -6,3 +6,6 @@
 *.cmd text eol=crlf
 *.ps1 text eol=crlf
 # END GITSINK OVERLAY 9.1
+
+# Preserve context-pack SHA-256 byte integrity
+public/context-packs/*.txt -text

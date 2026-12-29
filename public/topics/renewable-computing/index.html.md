@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/topics/renewable-computing/index.html.md
 > Route: /topics/renewable-computing
 > Source: content/discovery-themes.v1.json
-> Generated: 2026-12-29T17:01:15.795Z
+> Generated: 2026-12-29T19:01:44.366Z
 
 [Open the HTML page](https://initkoa.org/topics/renewable-computing)
 

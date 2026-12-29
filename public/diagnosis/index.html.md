@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/diagnosis/index.html.md
 > Route: /diagnosis
 > Source: app\diagnosis\page.js
-> Generated: 2026-12-29T17:01:15.795Z
+> Generated: 2026-12-29T19:01:44.366Z
 
 [Open the HTML page](https://initkoa.org/diagnosis)
 

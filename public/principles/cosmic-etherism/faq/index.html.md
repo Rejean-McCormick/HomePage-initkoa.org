@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/principles/cosmic-etherism/faq/index.html.md
 > Route: /principles/cosmic-etherism/faq
 > Source: app\principles\cosmic-etherism\faq\page.js
-> Generated: 2026-12-29T17:01:15.795Z
+> Generated: 2026-12-29T19:01:44.366Z
 
 [Open the HTML page](https://initkoa.org/principles/cosmic-etherism/faq)
 

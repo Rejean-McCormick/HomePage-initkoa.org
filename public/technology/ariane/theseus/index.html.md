@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/technology/ariane/theseus/index.html.md
 > Route: /technology/ariane/theseus
 > Source: app\technology\ariane\theseus\page.tsx
-> Generated: 2026-12-29T17:01:15.795Z
+> Generated: 2026-12-29T19:01:44.366Z
 
 [Open the HTML page](https://initkoa.org/technology/ariane/theseus)
 

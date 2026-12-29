@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/initiatives/civic-governance/modules/education/index.html.md
 > Route: /initiatives/civic-governance/modules/education
 > Source: app\initiatives\civic-governance\modules\education\page.mdx
-> Generated: 2026-12-29T17:01:15.795Z
+> Generated: 2026-12-29T19:01:44.366Z
 
 [Open the HTML page](https://initkoa.org/initiatives/civic-governance/modules/education)
 

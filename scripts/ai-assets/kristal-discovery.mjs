@@ -1,5 +1,6 @@
 // Preserve the shared editorial qualification block for the Kristal hub.
-// The historical reference pack is linked, never copied into this corpus.
+// Distinguish immutable historical reports from the independently refreshed context pack.
+// Link the public references; never copy the pack into this corpus.
 import fs from "node:fs";
 import path from "node:path";
 import { stripBalancedExportObject } from "./cleaners/index.mjs";
@@ -8,6 +9,11 @@ export const KRISTAL_DISCOVERY_SOURCE_REL = "content/kristal-discovery.v1.json";
 const KRISTAL_HUB = "/technology/kristal";
 const KRISTAL_MDX = /^\/technology\/kristal\/(overview|integrations|trust-and-provenance|what-it-does|portability-and-offline|distribution-and-versioning)$/;
 const PACK_LINK = "/context-packs/kristal-framework-context-pack.txt";
+const OWNER_LINK = "https://github.com/Rejean-McCormick/Kristal-Framework";
+const PINNED_REPORT_LINKS = new Set([
+  "https://github.com/Rejean-McCormick/Kristal-Framework/blob/8571087483eafa157df1c9a2fbb2d73f727d1bc9/docs/status/2026-09-17-v5.0.0-rc.2-final-local-conformance.md",
+  "https://github.com/Rejean-McCormick/Kristal-Framework/blob/8571087483eafa157df1c9a2fbb2d73f727d1bc9/docs/status/2026-09-17-kristal-ecosystem-e2e-qualification-plan-TODO.md",
+]);
 const ORIENTATION_CHAIN = /^\/ecosystem\/functional-chains\/FC-(04|05|06|22)$/;
 
 function blocked(pathname, config) {
@@ -20,7 +26,7 @@ function blocked(pathname, config) {
 
 function link(label, href, config) {
   const url = new URL(href, config.baseUrl);
-  if (href === "https://github.com/Rejean-McCormick/Kristal-Framework") {
+  if (href === OWNER_LINK || PINNED_REPORT_LINKS.has(href)) {
     return `- [${label}](${href})`;
   }
   if (!href.startsWith("/") || href.startsWith("//") || url.origin !== new URL(config.baseUrl).origin) {

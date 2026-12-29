@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/initiatives/ukraine-peace-plan/concepts/future-vision/index.html.md
 > Route: /initiatives/ukraine-peace-plan/concepts/future-vision
 > Source: app\initiatives\ukraine-peace-plan\concepts\future-vision\page.mdx
-> Generated: 2026-12-29T17:01:15.795Z
+> Generated: 2026-12-29T19:01:44.366Z
 
 [Open the HTML page](https://initkoa.org/initiatives/ukraine-peace-plan/concepts/future-vision)
 

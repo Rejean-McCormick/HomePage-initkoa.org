@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/learning-and-culture/index.html.md
 > Route: /learning-and-culture
 > Source: app\learning-and-culture\page.tsx
-> Generated: 2026-12-29T17:01:15.795Z
+> Generated: 2026-12-29T19:01:44.366Z
 
 [Open the HTML page](https://initkoa.org/learning-and-culture)
 

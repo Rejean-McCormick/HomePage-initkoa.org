@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/technology/kristal/index.html.md
 > Route: /technology/kristal
 > Source: app\technology\kristal\page.tsx
-> Generated: 2026-12-29T17:01:15.795Z
+> Generated: 2026-12-29T19:01:44.366Z
 
 [Open the HTML page](https://initkoa.org/technology/kristal)
 
@@ -12,11 +12,15 @@
 
 The C0 public architecture snapshot dated 2026-12-03 is target design, not qualification or deployment evidence. These pages explain the Kristal artifact concept and intended uses. Kristal-Framework owns canonical semantic identity and conformance rules; authoring, independent qualification and authorized publication, and derived read-only consumption remain separate. FC-22 is the public discovery and explanatory documentation chain, not the authority for artifact identity or publication approval.
 
-The pinned Kristal-Framework reference (2026-09-22) documents the v5.0.0-rc.2 candidate: a report dated 2026-09-17 records local framework/reference-implementation conformance PASS, with end-to-end ecosystem qualification addressed in a separate planned campaign. These dated records do not establish a current release, an accepted integration or a deployed service. Consult the owner for the applicable version, profile and evidence.
+The Kristal-Framework snapshot reviewed on 2026-09-22 documents the v5.0.0-rc.2 candidate. At the recorded Git revision, a report dated 2026-09-17 records local framework/reference-implementation conformance PASS; end-to-end ecosystem qualification is addressed in a separate planned campaign. The current context pack is independently refreshed and is not that historical snapshot. These dated records do not establish a current release, an accepted integration or a deployed service. Consult the owner for the applicable version, profile and evidence.
 
 - [Kristal-Framework — canonical owner repository](https://github.com/Rejean-McCormick/Kristal-Framework)
 
-- [Kristal-Framework context pack — historical reference, 2026-09-22](https://initkoa.org/context-packs/kristal-framework-context-pack.txt)
+- [2026-09-17 local conformance report — immutable source revision](https://github.com/Rejean-McCormick/Kristal-Framework/blob/8571087483eafa157df1c9a2fbb2d73f727d1bc9/docs/status/2026-09-17-v5.0.0-rc.2-final-local-conformance.md)
+
+- [2026-09-17 end-to-end qualification plan — immutable source revision](https://github.com/Rejean-McCormick/Kristal-Framework/blob/8571087483eafa157df1c9a2fbb2d73f727d1bc9/docs/status/2026-09-17-kristal-ecosystem-e2e-qualification-plan-TODO.md)
+
+- [Kristal-Framework context pack — current, independently refreshed](https://initkoa.org/context-packs/kristal-framework-context-pack.txt)
 
 - [FC-04 — canonical authoring and conformance (target design)](https://initkoa.org/ecosystem/functional-chains/FC-04)
 
