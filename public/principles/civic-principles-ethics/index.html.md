@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/principles/civic-principles-ethics/index.html.md
 > Route: /principles/civic-principles-ethics
 > Source: app\principles\civic-principles-ethics\page.js
-> Generated: 2026-12-29T19:01:44.366Z
+> Generated: 2026-12-29T19:32:40.895Z
 
 [Open the HTML page](https://initkoa.org/principles/civic-principles-ethics)
 

@@ -1,4 +1,6 @@
-export const MOSAIC_URL = "https://koaliscenariomosaic.netlify.app/";
+export const MOSAIC_URL = "https://mosaic.uckk.org/";
+export const KING_KLOWN_SHOWCASE_URL = "https://kk.uckk.org/";
+export const KING_KLOWN_SHOWCASE_EN_URL = "https://kk.uckk.org/en.html";
 export const UNIVERSITY_URL = "https://uckk.org/";
 export const AUDIT_URL =
   "https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/?lang=en#apps";

@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/initiatives/civic-governance/constitution/index.html.md
 > Route: /initiatives/civic-governance/constitution
 > Source: app\initiatives\civic-governance\constitution\page.tsx
-> Generated: 2026-12-29T19:01:44.366Z
+> Generated: 2026-12-29T19:32:40.895Z
 
 [Open the HTML page](https://initkoa.org/initiatives/civic-governance/constitution)
 

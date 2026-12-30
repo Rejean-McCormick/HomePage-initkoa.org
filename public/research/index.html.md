@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/research/index.html.md
 > Route: /research
 > Source: app\research\page.js
-> Generated: 2026-12-29T19:01:44.366Z
+> Generated: 2026-12-29T19:32:40.895Z
 
 [Open the HTML page](https://initkoa.org/research)
 

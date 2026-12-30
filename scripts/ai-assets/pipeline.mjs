@@ -177,6 +177,7 @@ function buildMdManifestEntries(pages, nowIso) {
 // the updated public entry pages discoverable in Markdown and text artifacts.
 const LINK_DISCOVERY_ROUTES = new Set([
   "/",
+  "/fr",
   "/evidence",
   "/ecosystem",
   "/infrastructures/kin-city",

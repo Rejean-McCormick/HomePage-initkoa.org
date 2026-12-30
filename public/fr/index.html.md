@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/fr/index.html.md
 > Route: /fr
 > Source: app\fr\page.tsx
-> Generated: 2026-12-29T19:01:44.366Z
+> Generated: 2026-12-29T19:32:40.895Z
 
 [Open the HTML page](https://initkoa.org/fr)
 
@@ -123,7 +123,9 @@ Relier sources, décisions, résultats et mémoire.
 
 Faciliter la participation, l’apprentissage et la création.
 
-Voir la mosaïque des 13 Worlds → Connexions
+Voir la mosaïque des 13 Worlds →
+Découvrir kOA avec King Klown ↗
+Connexions
 
 Exemple : un jardin de quartier Des voisins comparent leurs observations du terrain et la proposition d’un jardin. Les relevés, leurs sources et la question de l’humidité en août restent consultables dans un Kristal. La décision et les tâches sont distinguées.
 
@@ -159,3 +161,7 @@ Des preuves datées, limitées à leur périmètre, et des documents attribués 
 kOA Graph ↗ Atlas complet Bibliothèque de lecture
 
 Les pages et documents non encore traduits restent disponibles dans leur langue d’origine.
+
+External links
+
+- [Découvrir kOA avec King Klown ↗](https://kk.uckk.org/)

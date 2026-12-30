@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/fr/connections/index.html.md
 > Route: /fr/connections
 > Source: app\fr\connections\page.tsx
-> Generated: 2026-12-29T19:01:44.366Z
+> Generated: 2026-12-29T19:32:40.895Z
 
 [Open the HTML page](https://initkoa.org/fr/connections)
 

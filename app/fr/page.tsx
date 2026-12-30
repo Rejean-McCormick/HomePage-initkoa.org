@@ -3,6 +3,7 @@ import SiteLink from "@/components/SiteLink";
 import KsmWorldHighlights from "@/components/KsmWorldHighlights";
 import GatewayPortfolio from "@/components/GatewayPortfolio";
 import impactStyles from "@/components/HomeImpactTeaser.module.css";
+import { KING_KLOWN_SHOWCASE_URL } from "@/lib/site-navigation";
 import { BookOpen, Gem, Workflow, ShieldCheck, WifiOff, Users, Cpu, GraduationCap, Building2, Globe, Layers } from "lucide-react";
 
 export const metadata={
@@ -56,7 +57,11 @@ export default function FrenchOverview(){
   </FacetSurface>
   <FacetSurface id="applications" className="gateway-applications" aria-labelledby="applications-title"><div className="gateway-heading"><h2 id="applications-title">Des contextes différents, des principes communs.</h2><p>Découvrir des scénarios concrets, sans confondre simulation et déploiement institutionnel.</p></div>
    <div className="gateway-contexts"><div><Users size={22} aria-hidden="true"/><h3>Communautés</h3><p>Agir autour d’objectifs communs et transmettre l’expérience.</p></div><div><Building2 size={22} aria-hidden="true"/><h3>Organisations</h3><p>Coordonner les responsabilités et préserver l’expertise.</p></div><div><Workflow size={22} aria-hidden="true"/><h3>Recherche et institutions</h3><p>Relier sources, décisions, résultats et mémoire.</p></div><div><Globe size={22} aria-hidden="true"/><h3>Éducation et culture</h3><p>Faciliter la participation, l’apprentissage et la création.</p></div></div>
-   <div className="facet-actions"><SiteLink id="create" className="facet-action" data-primary href="/fr/connections?type=worlds">Voir la mosaïque des 13 Worlds →</SiteLink><SiteLink className="facet-action" href="/fr/connections">Connexions</SiteLink></div>
+   <div className="facet-actions">
+    <SiteLink id="create" className="facet-action" data-primary href="/fr/connections?type=worlds">Voir la mosaïque des 13 Worlds →</SiteLink>
+    <SiteLink className="facet-action" href={KING_KLOWN_SHOWCASE_URL}>Découvrir kOA avec King Klown <span aria-hidden="true">↗</span></SiteLink>
+    <SiteLink className="facet-action" href="/fr/connections">Connexions</SiteLink>
+   </div>
    <details id="exemple" className="gateway-example"><summary>Exemple : un jardin de quartier</summary><p>Des voisins comparent leurs observations du terrain et la proposition d’un jardin. Les relevés, leurs sources et la question de l’humidité en août restent consultables dans un Kristal. La décision et les tâches sont distinguées.</p></details>
   </FacetSurface>
   <section className="koa-home-section" aria-labelledby="initiative-title"><div className="gateway-heading"><h2 id="initiative-title">L’initiative au-delà de la technologie</h2><p>Recherche, propositions institutionnelles, création et infrastructures.</p></div><div className="gateway-branches">

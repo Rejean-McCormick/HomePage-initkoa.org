@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/technology/ariane/atlas/index.html.md
 > Route: /technology/ariane/atlas
 > Source: app\technology\ariane\atlas\page.tsx
-> Generated: 2026-12-29T19:01:44.366Z
+> Generated: 2026-12-29T19:32:40.895Z
 
 [Open the HTML page](https://initkoa.org/technology/ariane/atlas)
 

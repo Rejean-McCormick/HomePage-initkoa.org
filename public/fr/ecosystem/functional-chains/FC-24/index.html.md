@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/fr/ecosystem/functional-chains/FC-24/index.html.md
 > Route: /fr/ecosystem/functional-chains/FC-24
 > Source: content/final-system/public-architecture.v1.json
-> Generated: 2026-12-29T19:01:44.366Z
+> Generated: 2026-12-29T19:32:40.895Z
 
 [Open the HTML page](https://initkoa.org/fr/ecosystem/functional-chains/FC-24)
 

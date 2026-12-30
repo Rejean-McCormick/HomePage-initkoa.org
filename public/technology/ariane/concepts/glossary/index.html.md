@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/technology/ariane/concepts/glossary/index.html.md
 > Route: /technology/ariane/concepts/glossary
 > Source: app\technology\ariane\concepts\glossary\page.mdx
-> Generated: 2026-12-29T19:01:44.366Z
+> Generated: 2026-12-29T19:32:40.895Z
 
 [Open the HTML page](https://initkoa.org/technology/ariane/concepts/glossary)
 

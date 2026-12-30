@@ -4,7 +4,7 @@ import KsmWorldHighlights from "@/components/KsmWorldHighlights";
 import GatewayPortfolio from "@/components/GatewayPortfolio";
 import impactStyles from "@/components/HomeImpactTeaser.module.css";
 import { BookOpen, Network, Gem, Workflow, ShieldCheck, WifiOff, Users, Cpu, ArrowRight, GraduationCap, Building2, Library, Globe, Layers } from "lucide-react";
-import { MOSAIC_URL } from "@/lib/site-navigation";
+import { KING_KLOWN_SHOWCASE_EN_URL, MOSAIC_URL } from "@/lib/site-navigation";
 
 const title = "kOA — Knowledge in common";
 const description = "Explore the kOA Initiative: the kOA Digital Ecosystem, political and institutional proposals, the King Klown Universe and related projects.";
@@ -104,7 +104,11 @@ export default function HomePage() {
           <div><Network size={22} aria-hidden="true"/><h3>Research &amp; institutions</h3><p>Trace evidence, support deliberation and improve institutional continuity.</p></div>
           <div><Globe size={22} aria-hidden="true"/><h3>Education &amp; culture</h3><p>Make learning and creative collaboration accessible and reusable.</p></div>
         </div>
-        <div className="facet-actions"><SiteLink className="facet-action" data-primary href={MOSAIC_URL}>Explore Scenario Mosaic <span aria-hidden="true">↗</span></SiteLink><SiteLink id="create" className="facet-action" href="/platforms/konnaxion">Collaborative spaces <span aria-hidden="true">→</span></SiteLink></div>
+        <div className="facet-actions">
+          <SiteLink className="facet-action" data-primary href={MOSAIC_URL}>Explore Scenario Mosaic <span aria-hidden="true">↗</span></SiteLink>
+          <SiteLink className="facet-action" href={KING_KLOWN_SHOWCASE_EN_URL}>Explore kOA with King Klown <span aria-hidden="true">↗</span></SiteLink>
+          <SiteLink id="create" className="facet-action" href="/platforms/konnaxion">Collaborative spaces <span aria-hidden="true">→</span></SiteLink>
+        </div>
         <details id="exemple" className="gateway-example"><summary>A simple worked example: a neighbourhood garden</summary><p>In spring, neighbours weigh an orchard against a vegetable garden. One has known the plot for twenty years; another has just spent his first winter there.</p><ol><li>Record shade and soil readings with dates and sources.</li><li>Compare the readings with neighbours’ accounts of flooding and propose a trial vegetable bed.</li><li>Preserve the map, accounts and proposal in a Kristal. Keep the question of moisture in August open.</li></ol><p>This illustrative scenario shows a small part of the collective capacity cycle.</p></details>
       </FacetSurface>
 

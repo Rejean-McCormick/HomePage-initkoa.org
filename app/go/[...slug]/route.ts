@@ -1,10 +1,11 @@
 import { NextRequest, NextResponse } from "next/server";
 import registry from "@/lib/koa-connections-public.json";
+import { MOSAIC_URL } from "@/lib/site-navigation";
 
 const allowedHosts = new Set([
   "initkoa.org",
   "docs.initkoa.org",
-  "koaliscenariomosaic.netlify.app",
+  new URL(MOSAIC_URL).hostname,
   "rejean-mccormick.github.io",
 ]);
 const destinations = new Map(registry.aliases.map((entry) => [entry.path, entry.target]));
@@ -43,8 +44,11 @@ export async function GET(request: NextRequest, { params }: { params: Promise<{ 
     if (local) return NextResponse.redirect(new URL(target.search + target.hash, "http://127.0.0.1:4330/"), 307);
   }
   if (worldAlias || key === "/go/mosaic") {
-    const p = "/" + lang + "/worlds/" + (worldAlias ? worldAlias.world_key + "/" : "");
-    return NextResponse.redirect(new URL(p, local ? "http://localhost:4321/" : "https://koaliscenariomosaic.netlify.app/"), 307);
+    if (!worldAlias) target.pathname = `/${lang}/worlds/`;
+    const mosaicTarget = local
+      ? new URL(target.pathname + target.search + target.hash, "http://localhost:4321/")
+      : target;
+    return NextResponse.redirect(mosaicTarget, 307);
   }
   return NextResponse.redirect(target, 307);
 }

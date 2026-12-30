@@ -6,7 +6,7 @@ import {createHash} from "node:crypto";
 const hash=b=>createHash("sha256").update(b).digest("hex");
 const read=(root,p)=>JSON.parse(fs.readFileSync(path.join(root,p),"utf8"));
 const need=(v,m)=>{if(!v)throw new Error("KSM connections: "+m);};
-const sites={mosaic:"https://koaliscenariomosaic.netlify.app/",audit:"https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/"};
+const pinnedSites={mosaic:"https://koaliscenariomosaic.netlify.app/",audit:"https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/"};
 export const domains=["public-services","education","health","community","daily-life","research-culture"];
 const caps=new Set(["know","choose","act","transmit"]);
 const scope=new Set(["native_chain","ksm_forward","ksm_return","composition","projection","knowledge_context","scenario_context","presentation"]);
@@ -28,7 +28,10 @@ export function projectKSM(root,registry){
   need(c.format==="koa.homepage.scenario-crosswalk.v1"&&c.classification==="proposed_editorial_navigation_only"&&c.mosaic_alignment_sha256===hash(bytes),"crosswalk source hash");
   need(arch.source_sha256===c.architecture_owner_sha256&&registry.source_snapshots.site.source_sha256===arch.source_sha256,"C0 target source drift");
   need(a.architecture.source_sha256===registry.source_snapshots.audit.focus_source_sha256,"focus graph source drift");
-  need(a.links.mosaic===sites.mosaic&&a.links.audit===sites.audit,"unknown destination");
+  need(a.links.mosaic===pinnedSites.mosaic&&a.links.audit===pinnedSites.audit,"unknown source destination");
+  // The frozen alignment records the original host. Public links use the live registry alias.
+  const mosaic=registry.aliases.find(alias=>alias.path==="/go/mosaic");
+  need(mosaic?.kind==="external_public","missing public Mosaic destination");
   const worlds=new Map(a.worlds.map(w=>[w.world_key,w])), rows=new Map(c.worlds.map(w=>[w.world_key,w]));
   need(a.worlds.length===13&&c.worlds.length===13&&worlds.size===13&&rows.size===13&&[...worlds.keys()].every(k=>rows.has(k)),"World perimeter");
   // Current scenario references may point to the verified public atlas without
@@ -53,7 +56,7 @@ export function projectKSM(root,registry){
     need(b.length>=24&&b.subarray(0,8).equals(Buffer.from([137,80,78,71,13,10,26,10]))&&b.toString("ascii",12,16)==="IHDR"&&b.readUInt32BE(16)>0&&b.readUInt32BE(20)>0,"missing or invalid scenario illustration: "+w.world_key);
     return {id:"world:"+w.world_key,world_key:w.world_key,order:w.order,title:{en:w.title.en,fr:w.title.fr},intent:{en:w.intent.en,fr:w.intent.fr},domain:r.domain,capabilities:r.capabilities,keywords:r.keywords,
       chains:r.chains,chain_scope:"proposed_editorial_navigation_only",apps:w.apps.map(x=>({repo:x.repo,slug:x.slug,scope:x.scope,reference:repos.has(x.repo)?"pinned_registry":"current_portfolio"})),unlinked_context_apps:contextApps,relations:w.relations.map(x=>({path:x.path,kind:x.kind,ref:x.ref,scope:x.scope,label:refs.get(x.path+"|"+x.kind+"|"+x.ref)})),primary_path:w.primary_path,image:thumb,
-      mosaic_url:{en:sites.mosaic+"en/worlds/"+w.world_key+"/",fr:sites.mosaic+"fr/worlds/"+w.world_key+"/"},
+      mosaic_url:{en:new URL("en/worlds/"+w.world_key+"/",mosaic.target).href,fr:new URL("fr/worlds/"+w.world_key+"/",mosaic.target).href},
       status:"synthetic_editorial_not_deployment_evidence"};
   });
   need(unique(c.featured)&&c.featured.length===3&&c.featured.every(x=>worlds.has(x)),"featured references");

@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/index.html.md
 > Route: /
 > Source: app\page.tsx
-> Generated: 2026-12-29T19:01:44.366Z
+> Generated: 2026-12-29T19:32:40.895Z
 
 [Open the HTML page](https://initkoa.org)
 
@@ -150,7 +150,9 @@ Education & culture
 
 Make learning and creative collaboration accessible and reusable.
 
-Explore Scenario Mosaic ↗ Collaborative spaces →
+Explore Scenario Mosaic ↗
+Explore kOA with King Klown ↗
+Collaborative spaces →
 
 A simple worked example: a neighbourhood garden In spring, neighbours weigh an orchard against a vegetable garden. One has known the plot for twenty years; another has just spent his first winter there.
 
@@ -197,4 +199,5 @@ A creation by King Klown
 
 External links
 
-- [Explore Scenario Mosaic ↗](https://koaliscenariomosaic.netlify.app/)
+- [Explore Scenario Mosaic ↗](https://mosaic.uckk.org/)
+- [Explore kOA with King Klown ↗](https://kk.uckk.org/en.html)

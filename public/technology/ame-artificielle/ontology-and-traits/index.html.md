@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/technology/ame-artificielle/ontology-and-traits/index.html.md
 > Route: /technology/ame-artificielle/ontology-and-traits
 > Source: app\technology\ame-artificielle\ontology-and-traits\page.mdx
-> Generated: 2026-12-29T19:01:44.366Z
+> Generated: 2026-12-29T19:32:40.895Z
 
 [Open the HTML page](https://initkoa.org/technology/ame-artificielle/ontology-and-traits)
 
