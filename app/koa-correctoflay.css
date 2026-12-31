@@ -119,14 +119,7 @@
   .bg-rose-900, .bg-blue-900, .bg-blue-950
 ).text-white { color: #ffffff; }
 
-/* 4. Logo : l'ancienne cascade laissait parfois deux SVG visibles.
- * Ces sélecteurs ne ciblent que le composant Header, pas les autres images. */
-:root .koa-header .koa-brand-mark .koa-logo--light,
-:root .koa-header .koa-brand-mark .koa-logo--dark { display: none; }
-:root:not([data-koa-theme="dark"]) .koa-header .koa-brand-mark .koa-logo--light { display: block; }
-:root[data-koa-theme="dark"] .koa-header .koa-brand-mark .koa-logo--dark { display: block; }
-
-/* 5. Des colonnes longues ne doivent jamais étirer les grilles ni masquer le
+/* 4. Des colonnes longues ne doivent jamais étirer les grilles ni masquer le
  * texte ; les tableaux et blocs code gardent leur propre scroll horizontal. */
 .site-shell :is(.grid, .flex) > * { min-width: 0; }
 .site-shell :is(pre, table) { max-width: 100%; overflow-x: auto; }

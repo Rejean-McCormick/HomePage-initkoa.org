@@ -67,8 +67,6 @@
   .atelier-link { padding-top: .4rem; justify-content: flex-start; }
 }
 body:has(main.atelier) .koa-header { background: #062f30; color: #fff4dc; border-bottom: 1px solid #aa905e; --koa-ink: #fff4dc; --koa-muted: #e2d6b9; --koa-link: #f0cd89; --koa-soft: #23534e; --koa-surface: #0e3a37; --koa-line: #56716a; --koa-focus: #ffdc8f; }
-body:has(main.atelier) .koa-header .koa-logo { display: none; }
-body:has(main.atelier) .koa-header .koa-logo--dark { display: block; }
 body:has(main.atelier) .koa-brand-copy small { color: #f0cd89; }
 body:has(main.atelier) .koa-header select { background: #103d38; color: #fff4dc; }
 .atelier-directory { border-top: 1px solid var(--rule); margin-top: 1.3rem; padding-top: .65rem; }

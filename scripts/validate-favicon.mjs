@@ -32,8 +32,8 @@ assert.equal(getAttribute(rootSvg, "height"), "250");
 assert.equal(getAttribute(rootSvg, "viewBox"), "0 0 250 250");
 assert.match(squareMark, /<g\s+transform="translate\(20\.5 79\)">/, "Centre the original mark without stretching.");
 assert.doesNotMatch(squareMark, /<image\b|\bhref=|<script\b/, "Favicon must be self-contained.");
-assert.ok(header.includes('src="/koa-mark.svg"') && header.includes('src="/koa-mark-dark.svg"'),
-  "The existing rectangular header logo and dark variant must stay unchanged.");
+assert.deepEqual([...header.matchAll(/src="(\/koa-mark[^"\s]*\.svg)"/g)].map((match) => match[1]),
+  ["/koa-mark.svg"], "The header must use the same original logo in every theme.");
 
 const icons = [
   ["/koa-favicon-48.png", 48],

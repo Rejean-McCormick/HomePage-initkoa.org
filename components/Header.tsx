@@ -84,8 +84,7 @@ export default function Header() {
           <div className="koa-brand">
             <a className="koa-brand-mark" href="http://127.0.0.1:47653/" target="_blank" rel="noopener noreferrer"
               aria-label={fr?"Ouvrir Wormhole":"Open Wormhole"} title={fr?"Ouvrir Wormhole":"Open Wormhole"}>
-              <img className="koa-logo koa-logo--light" src="/koa-mark.svg" alt="" width={82} height={36} />
-              <img className="koa-logo koa-logo--dark" src="/koa-mark-dark.svg" alt="" width={82} height={36} />
+              <img className="koa-logo" src="/koa-mark.svg" alt="" width={209} height={92} />
             </a>
             <SiteLink href={fr?"/fr":"/"} className="koa-brand-copy" aria-label={fr?"L’initiative kOA — accueil":"The kOA Initiative — home"}>
               <strong>The kOA</strong>

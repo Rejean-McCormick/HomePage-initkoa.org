@@ -282,19 +282,20 @@ html { scroll-padding-top: 6rem; }
 /* Identity lockup: typography restored from 11151935, with the official UCKK mark. */
 .koa-brand { gap: .75rem; text-decoration: none; }
 .koa-brand-mark { display: grid; place-items: center; width: 5.125rem; height: 2.25rem; flex-shrink: 0; }
-.koa-brand-mark .koa-logo { grid-area: 1 / 1; display: block; width: 5.125rem; height: 2.25rem; max-width: none; object-fit: contain; background: transparent; padding: 0; border-radius: 0; }
-.koa-brand-mark .koa-logo--dark { display: none; }
+.koa-brand-mark .koa-logo { display: block; width: 100%; height: auto; max-height: 100%; object-fit: contain; }
+:root[data-koa-theme="dark"] .koa-brand-mark,
+body:has(main.atelier) .koa-brand-mark {
+  background: #fafaf8;
+  border-radius: var(--koa-facet-control-radius, 9px);
+  padding: .25rem .375rem;
+}
 .koa-brand-copy { display: flex; flex-direction: column; justify-content: center; gap: .15rem; line-height: 1; }
 .koa-header .koa-brand-copy strong { font-family: var(--koa-font-ui); font-weight: 700; font-size: 1.125rem; line-height: 1; letter-spacing: -.025em; color: var(--koa-link); }
 .koa-header .koa-brand-copy small { font-family: var(--koa-font-ui); font-weight: 500; font-size: .75rem; line-height: 1.1; letter-spacing: .1em; text-transform: uppercase; color: var(--koa-muted); }
-/* A single visible logo per theme; the browser applies this before React hydration. */
- :root[data-koa-theme="dark"] .koa-brand-mark .koa-logo--light { display:none; }
-:root[data-koa-theme="dark"] .koa-brand-mark .koa-logo--dark { display: block; }
-/* Dark text and logo both readable on a dark header. */
 :root[data-koa-theme="dark"] .koa-header .koa-brand-copy strong { color: #ffffff; }
 @media (max-width: 26rem) {
   .koa-brand { gap: .5rem; }
-  .koa-brand-mark, .koa-brand-mark .koa-logo { width: 4.5rem; height: 2rem; }
+  .koa-brand-mark { width: 4.5rem; height: 2rem; }
   .koa-header .koa-brand-copy strong { font-size: 1rem; }
   .koa-header .koa-brand-copy small { font-size: .625rem; }
 }
