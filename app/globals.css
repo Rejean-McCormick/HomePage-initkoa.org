@@ -64,9 +64,8 @@ html { scroll-padding-top: 6rem; }
 .koa-nav-group:nth-last-child(-n+2) .koa-subnav { left: auto; right: 0; }
 .koa-subnav a { display: block; padding: .65rem .75rem; border-radius: .2rem; }
 .koa-subnav a:hover { background: var(--koa-soft); }
-.koa-header :focus-visible, .koa-home :focus-visible, .koa-search :focus-visible, .site-skip:focus-visible { outline: 3px solid var(--koa-focus); outline-offset: 3px; }
-.site-skip { position: fixed; top: 0; z-index: 60; transform: translateY(-150%); background: var(--koa-surface); color: var(--koa-ink); padding: .6rem 1rem; }
-.site-skip:focus { transform: translateY(0); }
+.koa-header :focus-visible, .koa-home :focus-visible, .koa-search :focus-visible, #site-content:focus-visible { outline: 3px solid var(--koa-focus); outline-offset: 3px; }
+.site-navigation-tools { position: fixed; inset: 0 auto auto 0; z-index: 60; }
 .koa-search { position: fixed; inset: 0; width: min(92vw, 35rem); max-height: 75vh; overflow: auto; margin: auto; border: 1px solid var(--koa-line); border-radius: .65rem; padding: 1.25rem; background: var(--koa-surface); color: var(--koa-ink); }
 .koa-search::backdrop { background: #13292899; }
 .koa-search-heading { display: flex; align-items: center; justify-content: space-between; }

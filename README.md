@@ -1,5 +1,7 @@
 # initkoa.org — HomePage
 
+Use Tab twice and Enter to open **Explore page**. See [keyboard navigation](docs/ACCESSIBILITY.md) for the English and French shortcuts.
+
 Public gateway of the kOA Digital Ecosystem. Existing application notes: [README_APPLICATION.md](README_APPLICATION.md) and [README.txt](README.txt).
 
 For local operation and AI-assisted changes, see the [agent guide](AGENTS.md).

@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { usePathname } from "next/navigation";
+import { installAccessibility } from "@/app/design/koa-accessibility.mjs";
 import { ChevronDown, Menu, Palette, Search, X } from "lucide-react";
 import SiteLink from "@/components/SiteLink";
 import { capabilities } from "@/lib/site-navigation";
@@ -25,6 +26,7 @@ export default function Header() {
   const modal = useRef<HTMLDialogElement>(null);
   const searchInput = useRef<HTMLInputElement>(null);
   const mobile = useRef<HTMLButtonElement>(null);
+  const navigationTools = useRef<HTMLDivElement>(null);
   const triggers = useRef<Record<string, HTMLButtonElement | null>>({});
   const pathname = usePathname();
   const locale = pathname?.startsWith("/fr/")||pathname==="/fr"?"fr":"en";
@@ -33,6 +35,11 @@ export default function Header() {
   const capabilityFR:Record<string,string>={understand:"Trouver et comprendre",learn:"Apprendre et partager",create:"Collaborer et créer",choose:"Choisir et gouverner",act:"Organiser et agir",respond:"Répondre et coordonner",remember:"Se souvenir et s’améliorer",publish:"Publier et rejoindre les gens"};
   const searchEntries=[...navigation.flatMap(g=>g.links),...capabilities.map(({id,title,href,description})=>({label:fr?capabilityFR[id]:title,href:localeHref(href,locale),keywords:[description,title,capabilityFR[id]].join(" ")}))];
   useEffect(()=>{document.documentElement.lang=locale;},[locale]);
+  useEffect(() => {
+    if (navigationTools.current) {
+      return installAccessibility({ container: navigationTools.current, main: "#site-content" });
+    }
+  }, []);
 
   useEffect(() => {
     const current = document.documentElement.getAttribute("data-koa-theme");
@@ -69,7 +76,7 @@ export default function Header() {
 
   return (
     <>
-      <a className="site-skip" href="#site-content">{fr?"Aller au contenu":"Skip to content"}</a>
+      <div ref={navigationTools} className="site-navigation-tools" />
       <header className="koa-header koa-shell-bar" onKeyDown={(event) => {
         if (event.key !== "Escape") return;
         if (active) {
