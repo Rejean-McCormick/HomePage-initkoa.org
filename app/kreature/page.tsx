@@ -13,6 +13,7 @@ export default function KreatureGuide() {
       <p>Kréature uses story, imagery and practical methods to explain how people can build and learn together. King Klown is one of its voices.</p>
       <h2>Choose a way in</h2>
       <ul>
+        <li><a href="https://rejean-mccormick.github.io/Omni-Wiki-Rejean-King-Klown/KK-fr/parcours/" hrefLang="fr">Follow King Klown’s guided paths in Omni-Wiki</a> (French)</li>
         <li><SiteLink href="/kreature/mythos" hrefLang="fr">Read the mythos</SiteLink> (French original)</li>
         <li><SiteLink href="/kreature/rituels" hrefLang="fr">Explore the methods and rituals</SiteLink> (French original)</li>
         <li><SiteLink href="/kreature/anatomie" hrefLang="fr">Read the technical anatomy</SiteLink> (French original)</li>
