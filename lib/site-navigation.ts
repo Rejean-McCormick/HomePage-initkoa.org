@@ -1,6 +1,8 @@
 export const MOSAIC_URL = "https://mosaic.uckk.org/";
 export const KING_KLOWN_SHOWCASE_URL = "https://kk.uckk.org/";
 export const KING_KLOWN_SHOWCASE_EN_URL = "https://kk.uckk.org/en.html";
+export const KOALI_GUIDE_URL = KING_KLOWN_SHOWCASE_URL + "koali/";
+export const KOALI_GUIDE_EN_URL = KOALI_GUIDE_URL + "en/";
 export const UNIVERSITY_URL = "https://uckk.org/";
 export const AUDIT_URL =
   "https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/?lang=en#apps";
@@ -46,7 +48,7 @@ export const navigation = [
     { label: "Publication and language", href: "/learning-and-culture#publishing", keywords: "semantik architect bokristal books distribution" },
     { label: "King Klown Univers-City", href: UNIVERSITY_URL, keywords: "uckk moodle campus course account" },
     { label: "Kin City", href: "/infrastructures/kin-city", keywords: "virtual city roblox" },
-    { label: "Kréature", href: "/learning-and-culture#kreature", keywords: "king klown myth story French" },
+    { label: "Koali", href: KOALI_GUIDE_EN_URL, keywords: "king klown koa-linux story anatomy" },
     { label: "Watch & Listen", href: "/play", keywords: "videos music media play" },
   ] },
   { label: "Initiative & Proposals", href: "/initiatives", links: [

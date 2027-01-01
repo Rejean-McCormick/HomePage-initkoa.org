@@ -3,7 +3,7 @@ import SiteLink from "@/components/SiteLink";
 import KsmWorldHighlights from "@/components/KsmWorldHighlights";
 import GatewayPortfolio from "@/components/GatewayPortfolio";
 import impactStyles from "@/components/HomeImpactTeaser.module.css";
-import { KING_KLOWN_SHOWCASE_URL } from "@/lib/site-navigation";
+import { KING_KLOWN_SHOWCASE_URL, KOALI_GUIDE_URL } from "@/lib/site-navigation";
 import { BookOpen, Gem, Workflow, ShieldCheck, WifiOff, Users, Cpu, GraduationCap, Building2, Globe, Layers } from "lucide-react";
 
 export const metadata={
@@ -67,7 +67,7 @@ export default function FrenchOverview(){
   <section className="koa-home-section" aria-labelledby="initiative-title"><div className="gateway-heading"><h2 id="initiative-title">L’initiative au-delà de la technologie</h2><p>Recherche, propositions institutionnelles, création et infrastructures.</p></div><div className="gateway-branches">
    <SiteLink className="facet-destination" href="/fr/ecosystem"><h3>Écosystème numérique</h3><p>Architecture et responsabilités.</p><span className="facet-destination-foot">Explorer →</span></SiteLink>
    <SiteLink className="facet-destination" href="/initiatives#politics"><h3>Initiatives politiques</h3><p>Gouvernance et propositions civiques.</p><span className="facet-destination-foot">Documentation (EN) →</span></SiteLink>
-   <SiteLink className="facet-destination" href="/learning-and-culture#kreature"><h3>Univers King Klown</h3><p>Récits, culture et création.</p><span className="facet-destination-foot">Documentation (EN) →</span></SiteLink>
+   <SiteLink className="facet-destination" href={KOALI_GUIDE_URL}><h3>Univers King Klown</h3><p>Récits, culture et création.</p><span className="facet-destination-foot">Découvrir Koali ↗</span></SiteLink>
    <SiteLink className="facet-destination" href="/infrastructures"><h3>Infrastructures</h3><p>Calcul, territoire et énergie.</p><span className="facet-destination-foot">Documentation (EN) →</span></SiteLink>
   </div></section>
   <FacetSurface className="gateway-evidence"><div className="gateway-heading"><h2>Vérifier plutôt que supposer.</h2><p>Des preuves datées, limitées à leur périmètre, et des documents attribués à leurs propriétaires.</p></div><div className="facet-actions"><SiteLink className="facet-action" data-primary href="/go/graph?lang=fr">kOA Graph ↗</SiteLink><SiteLink className="facet-action" href="/fr/portfolio">Atlas complet</SiteLink><SiteLink className="facet-action" href="/reading">Bibliothèque de lecture</SiteLink></div><p className="gateway-note">Les pages et documents non encore traduits restent disponibles dans leur langue d’origine.</p></FacetSurface>

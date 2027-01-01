@@ -1,4 +1,4 @@
-import { navigation, MOSAIC_URL, AUDIT_URL } from "@/lib/site-navigation";
+import { navigation, MOSAIC_URL, AUDIT_URL, KOALI_GUIDE_URL, KOALI_GUIDE_EN_URL } from "@/lib/site-navigation";
 import type { Locale } from "@/lib/ksm-world-connections";
 const translation:Record<string,string>={
  "Explore":"Explorer","The kOA Multiplier":"L’effet multiplicateur de kOA","Explore by question":"Explorer par question","Four capabilities":"Quatre capacités","AI independence and offline operation":"Indépendance de l’IA et fonctionnement hors ligne","Applications and contexts":"Applications et contextes","Explore the 13 Worlds":"Explorer les 13 Worlds",
@@ -9,6 +9,7 @@ const translation:Record<string,string>={
  "Evidence & Documentation":"Preuves et documentation","Evidence and status":"Preuves et état","Engineering audit":"Audit d’ingénierie","Reading library":"Bibliothèque de lecture","Context Packs":"Packs de contexte","About":"À propos",
 };
 export function localeHref(href:string,locale:Locale){
+ if(href===KOALI_GUIDE_EN_URL && locale==="fr")return KOALI_GUIDE_URL;
  if(href===MOSAIC_URL)return "/go/mosaic?lang="+locale;
  if(href===AUDIT_URL)return "/go/graph?lang="+locale;
  if(locale==="en")return href;

@@ -232,7 +232,6 @@ function priorityFor(routePath: string): number {
     "/principles",
     "/research",
     "/technology",
-    "/kreature",
   "/technology/swarmcraft",
   "/technology/voting-machine",
   ]);

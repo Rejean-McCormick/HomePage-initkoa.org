@@ -17,7 +17,7 @@ const frenchLabels: Record<string, string> = {
   "Learning and publishing": "Apprendre et publier",
   "King Klown Univers-City": "King Klown Univers-City",
   "Kin City": "Kin City",
-  "Kréature": "Kréature",
+  "Koali": "Koali",
   "Watch & Listen": "Regarder et écouter",
   "Research & Proposals": "Projets",
   "Initiative & Proposals": "Initiative et propositions",

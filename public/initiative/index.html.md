@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/initiative/index.html.md
 > Route: /initiative
 > Source: app\initiative\page.tsx
-> Generated: 2026-12-29T19:32:40.895Z
+> Generated: 2027-01-01T18:38:08.283Z
 
 [Open the HTML page](https://initkoa.org/initiative)
 
@@ -33,7 +33,7 @@ Art & culture King Klown Universe
 
 Stories, music, symbolic worlds, education and creative expression.
 
-Kréature → Watch & listen → King Klown Univers-City ↗
+Explore Koali ↗ Watch & listen → King Klown Univers-City ↗
 Related projects Infrastructure & exploration
 
 Explore Kristal Farms, Kin City and other research and experimental projects.

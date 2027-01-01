@@ -30,7 +30,7 @@ export default function InitiativesPage() {
         </p>
       </div>
 
-      <section className="mb-12 grid gap-6 md:grid-cols-2"><Link href="/learning-and-culture#kreature" className="block p-7 border border-slate-200 rounded-2xl bg-white"><h2 className="text-2xl font-bold">King Klown Universe</h2><p>Stories, music, education and symbolic exploration.</p></Link><Link href="/ecosystem" className="block p-7 border border-slate-200 rounded-2xl bg-white"><h2 className="text-2xl font-bold">kOA Digital Ecosystem</h2><p>Infrastructure for human collective capacity.</p></Link></section>
+      <section className="mb-12 grid gap-6 md:grid-cols-2"><Link href="/learning-and-culture#king-klown" className="block p-7 border border-slate-200 rounded-2xl bg-white"><h2 className="text-2xl font-bold">King Klown Universe</h2><p>Stories, music, education and symbolic exploration.</p></Link><Link href="/ecosystem" className="block p-7 border border-slate-200 rounded-2xl bg-white"><h2 className="text-2xl font-bold">kOA Digital Ecosystem</h2><p>Infrastructure for human collective capacity.</p></Link></section>
       {/* SECTION 1: THEORY */}
       <section className="mb-20">
         <div className="flex items-center mb-8">

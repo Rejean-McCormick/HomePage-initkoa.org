@@ -105,7 +105,8 @@ const nextConfig = {
 
   async redirects() {
     return [
-      { source: "/kreature/anatomie/memoire/swarmcraft", destination: "/technology/kristal", permanent: true },
+      { source: "/kreature", destination: "https://kk.uckk.org/koali/en/", permanent: true },
+      { source: "/kreature/:path+", destination: "https://kk.uckk.org/koali/:path*/", permanent: true },
       {
         source: "/context-packs/koa-digital-ecosystem-context-pack--architecture-and-contracts--v1.0.txt",
         destination: "/context-packs/koa-digital-ecosystem-context-pack.txt",

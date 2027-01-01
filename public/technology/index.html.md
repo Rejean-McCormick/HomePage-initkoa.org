@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/technology/index.html.md
 > Route: /technology
 > Source: app\technology\page.tsx
-> Generated: 2026-12-29T19:32:40.895Z
+> Generated: 2027-01-01T18:38:08.283Z
 
 [Open the HTML page](https://initkoa.org/technology)
 
@@ -16,6 +16,8 @@ Find the applications, foundations and research behind the kOA Digital Ecosystem
 Each entry describes a role and links to its documentation.
 
 Explore the 103-project atlas
+
+Omni-Wiki documentation
 
 Explore the catalog
 

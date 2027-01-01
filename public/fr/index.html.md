@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/fr/index.html.md
 > Route: /fr
 > Source: app\fr\page.tsx
-> Generated: 2026-12-29T19:32:40.895Z
+> Generated: 2027-01-01T18:38:08.283Z
 
 [Open the HTML page](https://initkoa.org/fr)
 
@@ -147,7 +147,7 @@ Univers King Klown
 
 Récits, culture et création.
 
-Documentation (EN) →
+Découvrir Koali ↗
 Infrastructures
 
 Calcul, territoire et énergie.

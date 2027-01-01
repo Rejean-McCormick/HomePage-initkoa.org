@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/learning-and-culture/index.html.md
 > Route: /learning-and-culture
 > Source: app\learning-and-culture\page.tsx
-> Generated: 2026-12-29T19:32:40.895Z
+> Generated: 2027-01-01T18:38:08.283Z
 
 [Open the HTML page](https://initkoa.org/learning-and-culture)
 
@@ -48,10 +48,10 @@ Research and engineering toward structured multilingual expression, preserving m
 
 Explore the language architecture →
 
-King Klown Universe King Klown and Kréature
+King Klown Universe Stories and learning
 
-Stories, music and performance help people approach difficult ideas. Kréature lets readers enter through story, practical method or technical anatomy, then explore learning or project spaces.
+Stories, music and performance help people approach difficult ideas.
 
-King Klown Univers-City ↗ Kin City prototype Kréature guide Watch & listen Channels
+King Klown Univers-City ↗ Kin City prototype Explore Koali ↗ Koali en français ↗ Watch & listen Channels
 
 These platforms and prototypes have distinct qualification and access conditions. Review evidence and status.

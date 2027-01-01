@@ -1,7 +1,7 @@
 import SiteLink from "@/components/SiteLink";
 import { FacetSurface, FacetEyebrow, FacetTileIcon } from "@/app/design/Facet";
 import { GraduationCap, BookOpen, Globe } from "lucide-react";
-import { UNIVERSITY_URL } from "@/lib/site-navigation";
+import { UNIVERSITY_URL, KOALI_GUIDE_EN_URL, KOALI_GUIDE_URL } from "@/lib/site-navigation";
 export const metadata = { title: "Learning & Culture — kOA", description: "Explore learning, publishing, multilingual expression and the King Klown Universe.", alternates: { canonical: "/learning-and-culture" } };
 export default function LearningAndCulture() {
   return <main lang="en" className="gateway-subpage not-prose">
@@ -19,7 +19,7 @@ export default function LearningAndCulture() {
       <FacetSurface className="gateway-channel"><FacetTileIcon><BookOpen size={24} aria-hidden="true"/></FacetTileIcon><h3>Structured editions</h3><p>BoKristal is a prototype for portable local reading and distribution of authorized Kristal projections. It does not replace the canonical knowledge source.</p><SiteLink className="gateway-link" href="/reading">Browse published reading material →</SiteLink><SiteLink className="gateway-link" href="/portfolio?group=transmission">Explore transmission tools →</SiteLink></FacetSurface>
       <FacetSurface className="gateway-channel"><FacetTileIcon><Globe size={24} aria-hidden="true"/></FacetTileIcon><h3>SemantiK Architect</h3><p>Research and engineering toward structured multilingual expression, preserving meaning, context and nuance. Language quality and integration must be qualified rather than assumed.</p><SiteLink className="gateway-link" href="/technology/architect">Explore the language architecture →</SiteLink></FacetSurface>
     </div>
-    <FacetSurface id="kreature" className="gateway-channel"><FacetEyebrow>King Klown Universe</FacetEyebrow><h2>King Klown and Kréature</h2><p>Stories, music and performance help people approach difficult ideas. Kréature lets readers enter through story, practical method or technical anatomy, then explore learning or project spaces.</p><div className="facet-actions"><SiteLink className="facet-action" href={UNIVERSITY_URL}>King Klown Univers-City ↗</SiteLink><SiteLink className="facet-action" href="/infrastructures/kin-city">Kin City prototype</SiteLink><SiteLink className="facet-action" href="/kreature">Kréature guide</SiteLink><SiteLink className="facet-action" href="/play">Watch &amp; listen</SiteLink><SiteLink className="facet-action" href="/links">Channels</SiteLink></div></FacetSurface>
+    <FacetSurface id="king-klown" className="gateway-channel"><FacetEyebrow>King Klown Universe</FacetEyebrow><h2>Stories and learning</h2><p>Stories, music and performance help people approach difficult ideas.</p><div className="facet-actions"><SiteLink className="facet-action" href={UNIVERSITY_URL}>King Klown Univers-City ↗</SiteLink><SiteLink className="facet-action" href="/infrastructures/kin-city">Kin City prototype</SiteLink><SiteLink className="facet-action" href={KOALI_GUIDE_EN_URL}>Explore Koali ↗</SiteLink><SiteLink className="facet-action" href={KOALI_GUIDE_URL} lang="fr" hrefLang="fr">Koali en français ↗</SiteLink><SiteLink className="facet-action" href="/play">Watch &amp; listen</SiteLink><SiteLink className="facet-action" href="/links">Channels</SiteLink></div></FacetSurface>
     <p className="gateway-note">These platforms and prototypes have distinct qualification and access conditions. <SiteLink href="/evidence">Review evidence and status.</SiteLink></p>
   </main>;
 }
