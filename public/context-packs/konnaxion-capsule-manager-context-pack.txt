@@ -15,12 +15,12 @@ source_files: 103
 included_files: 101
 excluded_files: 2
 duplicate_files: 2
-content_bytes: 1046025
+content_bytes: 1045997
 authority_counts: {"reference":101}
 content_role_counts: {"knowledge":101}
-generated_at: 2026-12-29T12:03:15-05:00
+generated_at: 2027-01-01T12:35:03-05:00
 files: 101
-content_sha256: 6cdb01de4dae89723e21280ed401750e65293305d284182e4b3d78baab678acf
+content_sha256: 60c6216409a01f25fc024b433ccfe548d73522858e5a8e383244682857f66ed1
 
 ================================================================================================
 FILE INDEX
@@ -120,7 +120,7 @@ FILE INDEX
 092. [reference] [knowledge] tools/kristal-operations/retained-tools/Kristal/Kristal-Framework/docs/ai/INDEX.md | bytes=3880 | sha256=22143b6246b4f2730aa558f66415e88e280a4a0cd203b760d9ffcea74bdee7f6
 093. [reference] [knowledge] tools/kristal-operations/retained-tools/Kristal/Kristal-Framework/schemas/v9/README.md | bytes=518 | sha256=4a5f9b65c9ab10bb8c9380ec83f4c0e5bd932dc8a0cf685e682b8b47e19b336b
 094. [reference] [knowledge] tools/kristal-operations/retained-tools/Kristal/Kristal-Integration-Pack/docs/ai/INDEX.md | bytes=5419 | sha256=e33e2ba817ce7f899b21a2d869a45165b738e9c76264f4fbab64e47330c0910a
-095. [reference] [knowledge] tools/kristal-operations/retained-tools/Kristal/Kristal-Integration-Pack/docs/KU6_KNOWLEDGE_PRESENTATION.md | bytes=7320 | sha256=64b986141c4da93a4c809d99fb805cb1a5fe6553e541b0785df38e028e2c22ba
+095. [reference] [knowledge] tools/kristal-operations/retained-tools/Kristal/Kristal-Integration-Pack/docs/KU6_KNOWLEDGE_PRESENTATION.md | bytes=7292 | sha256=de438f1ba58add103fd2e5b2e1e456bcf8f8770513d68ebf318b7bc512c870ae
 096. [reference] [knowledge] tools/kristal-operations/retained-tools/Kristal/Kristal-Manager/docs/04-donnees/migration-sauvegardes-et-retention.md | bytes=4257 | sha256=995c646c0d7152d80da57ddd8abf51d290831c22d9a3fd00b55fcc406bfa104e
 097. [reference] [knowledge] tools/kristal-operations/retained-tools/Kristal/Kristal-Manager/docs/ai/INDEX.md | bytes=3101 | sha256=819754386b88e2b910b167327a5a2c65e995a4a7d6551c478010e3d4d3bc77d5
 098. [reference] [knowledge] tools/kristal-operations/retained-tools/Kristal/Kristal-Manager/kristal_manager/reference/README.md | bytes=854 | sha256=35ad8c2c758b6a051fe0cb2d60bd26b1c8a23a2fa683a7a3cd118dadd3493595
@@ -35727,8 +35727,8 @@ See [KU6 knowledge presentation](../KU6_KNOWLEDGE_PRESENTATION.md) for the disti
 FILE: tools/kristal-operations/retained-tools/Kristal/Kristal-Integration-Pack/docs/KU6_KNOWLEDGE_PRESENTATION.md
 AUTHORITY: reference
 CONTENT_ROLE: knowledge
-CONTENT_SHA256: 64b986141c4da93a4c809d99fb805cb1a5fe6553e541b0785df38e028e2c22ba
-CONTENT_BYTES: 7320
+CONTENT_SHA256: de438f1ba58add103fd2e5b2e1e456bcf8f8770513d68ebf318b7bc512c870ae
+CONTENT_BYTES: 7292
 ================================================================================================
 
 # KU6-A — Contrat de présentation privée des connaissances
@@ -35769,7 +35769,7 @@ Identités et IDs de slots invariants. UI Light 6 langues, Konstellation 14 lang
 
 L'installation vérifie les empreintes exactes du contrat Arketype observé, du registre KU5-F, de la génération KU5-E et de ses modules, des fichiers serveur modifiés KU5-F, puis ajoute uniquement les trois fichiers de consommation (module, tests, documentation). Tests du pack puis du module installé; démarrage temporaire des passerelles Python exactes pour obtenir capacités et échantillons de fiches réelles, avec/sans mapping lorsque présents. Le test JS reçoit les réponses par pipe, sans les écrire sur disque ni en extraire de textes dans le rapport. Aucune nouvelle API HTTP, aucun port et aucune activation permanente. Les tests ne certifient pas le rendu navigateur, la qualité linguistique, la résistance à un acteur local malveillant ni les droits de redistribution. Les modifications locales divergentes sont refusées; les fichiers ajoutés par cette exécution sont retirés en cas d'échec s'ils sont inchangés. Toute dérive de contrat épinglé nécessite une revue ciblée, pas un contournement.
 
-Suite : KU6-B modèles de présentation des notions, KU6-C rendu des sens et sources, KU6-D i18n, KU6-E adaptateurs lecteurs, KU6-F qualification fonctionnelle. KU7 : interfaces visuelles et navigation. Aucun changement canonique, push, publication, acquisition ou admission. Ariane reste indépendante.
+Suite : KU6-B modèles de présentation des notions, KU6-C rendu des sens et sources, KU6-D i18n, KU6-E adaptateurs lecteurs, KU6-F qualification fonctionnelle. KU7 : interfaces visuelles et navigation. Aucun changement canonique, push, publication, acquisition ou admission.
 
 ## Organisation-operations — future consumption boundary (2026-12-11)
 

@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/technology/kristal/what-it-does/index.html.md
 > Route: /technology/kristal/what-it-does
 > Source: app\technology\kristal\what-it-does\page.mdx
-> Generated: 2026-12-29T19:32:40.895Z
+> Generated: 2027-01-01T17:34:06.158Z
 
 [Open the HTML page](https://initkoa.org/technology/kristal/what-it-does)
 
@@ -158,10 +158,6 @@ Its job is not to invent facts.
 
 Its job is to render from selected Kristal material under a reader policy while preserving traceability, certainty, validation, authority, and scope.
 
-### Ariane
-
-Ariane can use Kristals for structured navigation and interpretation that depends on stable meaning, provenance, and reader-policy-aware context.
-
 ### Voting and decision workflows
 
 Voting or decision workflows can reference Kristals so outcomes remain auditable over time.
@@ -294,4 +290,4 @@ It helps people, institutions, communities, and systems share knowledge without 
 * **Trust & provenance:** how publication, authority, validation, signatures, and recognition work.
 * **Portability & offline:** how Kristals stay usable under degraded conditions.
 * **Distribution & versioning:** how Kristals evolve without breaking integrity, lineage, or reader-policy guarantees.
-* **Integrations:** how platforms consume Kristals, including Konnaxion, Orgo, SenTient, Architect, Ariane, and decision workflows.
+* **Integrations:** how platforms consume Kristals, including Konnaxion, Orgo, SenTient, Architect, and decision workflows.

@@ -38,13 +38,7 @@ function normalizeRouteCase(route) {
   const value = String(route || "").trim();
   if (!value) return "/";
 
-  const normalized = value.startsWith("/") ? value : `/${value}`;
-
-  if (normalized.toLowerCase() === "/technology/ariane/concepts/glossary") {
-    return "/technology/ariane/concepts/glossary";
-  }
-
-  return normalized;
+  return value.startsWith("/") ? value : "/" + value;
 }
 
 function getPageRoute(page) {

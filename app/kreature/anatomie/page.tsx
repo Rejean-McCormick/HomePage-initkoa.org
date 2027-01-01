@@ -4,7 +4,6 @@ import Link from 'next/link';
 import { 
   Shield, 
   Ear, 
-  Eye, 
   BrainCircuit, 
   Mic2, 
   BookOpen, 
@@ -49,14 +48,6 @@ const ORGANS = [
         href: "/kreature/anatomie/sens/sentient",
         icon: <Ear className="w-6 h-6 text-amber-600" />,
         color: "bg-amber-50 border-amber-100"
-      },
-      {
-        name: "Ariane",
-        role: "Les Yeux",
-        desc: "Vision sémantique. Elle transforme les interfaces en cartes navigables.",
-        href: "/kreature/anatomie/sens/ariane",
-        icon: <Eye className="w-6 h-6 text-cyan-600" />,
-        color: "bg-cyan-50 border-cyan-100"
       }
     ]
   },

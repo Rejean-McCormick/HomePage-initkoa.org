@@ -3,7 +3,6 @@ import Link from 'next/link';
 import { 
   User, 
   Lightbulb, 
-  Eye, 
   Mic2, 
   BrainCircuit, 
   Shield, 
@@ -25,15 +24,6 @@ const NAVIGATION_MODES = [
     href: "/kreature/anatomie/corps/orgo",
     icon: <Shield className="w-5 h-5 text-emerald-600" />,
     color: "bg-emerald-50 border-emerald-100"
-  },
-  {
-    intent: "Quand tu veux comprendre où tu es (Voir)",
-    action: "Ouvrir les Yeux",
-    organ: "Ariane",
-    // FIXED: Ariane is in /technology, not /kreature/anatomie/sens
-    href: "/technology/ariane", 
-    icon: <Eye className="w-5 h-5 text-cyan-600" />,
-    color: "bg-cyan-50 border-cyan-100"
   },
   {
     intent: "Quand tu veux décider (Juger)",

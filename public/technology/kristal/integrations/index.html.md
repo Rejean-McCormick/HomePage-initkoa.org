@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/technology/kristal/integrations/index.html.md
 > Route: /technology/kristal/integrations
 > Source: app\technology\kristal\integrations\page.mdx
-> Generated: 2026-12-29T19:32:40.895Z
+> Generated: 2027-01-01T17:34:06.158Z
 
 [Open the HTML page](https://initkoa.org/technology/kristal/integrations)
 
@@ -178,19 +178,6 @@ Kristals could support:
 * public or private views selected by reader policy.
 
 **Intended outcome:** rendered content can remain deterministic and traceable. Architect should not invent facts or flatten labels. A rendered statement should never appear more certain, more validated, more recognized, or more universal than the Kristal input and reader policy support.
-
-### Ariane — semantic navigation and assistance
-
-Kristals could support:
-
-* stable meaning layers,
-* definitions,
-* entities,
-* structured descriptions,
-* domain packets,
-* queryable context surfaces.
-
-**Intended outcome:** assistance can become more explainable and reproducible because it can point back to portable, verifiable epistemic artifacts instead of relying only on transient model context.
 
 ### Deterministic decision workflows
 

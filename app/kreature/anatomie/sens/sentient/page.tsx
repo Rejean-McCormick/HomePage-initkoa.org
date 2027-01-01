@@ -199,8 +199,8 @@ export default function SenTientPage() {
         <Link href="/kreature/anatomie" className="text-slate-500 hover:text-slate-900 font-medium flex items-center gap-2 transition-colors">
           ← Retour à l'Anatomie
         </Link>
-        <Link href="/kreature/anatomie/sens/ariane" className="text-cyan-600 hover:text-cyan-800 font-bold flex items-center gap-2 transition-colors">
-          Ouvrir les Yeux (Ariane) →
+        <Link href="/kreature/anatomie/voix/architect" className="text-blue-600 hover:text-blue-800 font-bold flex items-center gap-2 transition-colors">
+          Prendre la parole (Architect) →
         </Link>
       </div>
 

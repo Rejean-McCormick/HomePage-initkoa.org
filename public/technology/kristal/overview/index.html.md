@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/technology/kristal/overview/index.html.md
 > Route: /technology/kristal/overview
 > Source: app\technology\kristal\overview\page.mdx
-> Generated: 2026-12-29T19:32:40.895Z
+> Generated: 2027-01-01T17:34:06.158Z
 
 [Open the HTML page](https://initkoa.org/technology/kristal/overview)
 
@@ -159,7 +159,6 @@ They are designed as a shared artifact layer for platforms, tools, institutions,
 Illustrative integration roles; actual contracts and deployment status require independent owner evidence:
 
 * **Konnaxion** is intended to support reader views and use of authorized references and runtime packs, including eligible local access, caching, and rollback. Actual publication authorization and activation remain separate owner responsibilities.
-* **Ariane** can use Kristal-backed structures to guide users through complex interfaces with better trust, provenance, and traceability.
 * **Orgo** can route the work that creates, reviews, validates, updates, or publishes Kristals while preserving the audit trail.
 * **SenTient** can help extract, resolve, normalize, and disambiguate claims while preserving ambiguity instead of forcing premature certainty.
 * **Architect** can render text and summaries from Kristals while keeping every factual assertion traceable to source claims and evidence.

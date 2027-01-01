@@ -295,8 +295,6 @@ export const PRIORITY_LLMS_ROUTES = Object.freeze([
   "/technology/kristal",
   "/technology/kristal/overview",
   "/technology/kristal/trust-and-provenance",
-  "/technology/ariane",
-  "/technology/ariane/concepts/glossary",
   "/technology/sentient",
 
   // Infrastructure detail

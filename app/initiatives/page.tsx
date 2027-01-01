@@ -165,9 +165,6 @@ export default function InitiativesPage() {
             </p>
             <div className="flex flex-wrap gap-3 mb-6">
               <span className="flex items-center text-xs font-bold uppercase tracking-widest bg-[#1e6864]/5 px-3 py-1.5 rounded text-[#1e6864] border border-[#1e6864]/20">
-                <Layers className="w-3 h-3 mr-2" /> Ariane
-              </span>
-              <span className="flex items-center text-xs font-bold uppercase tracking-widest bg-[#1e6864]/5 px-3 py-1.5 rounded text-[#1e6864] border border-[#1e6864]/20">
                 <Cpu className="w-3 h-3 mr-2" /> Kristal
               </span>
               <span className="flex items-center text-xs font-bold uppercase tracking-widest bg-[#1e6864]/5 px-3 py-1.5 rounded text-[#1e6864] border border-[#1e6864]/20">

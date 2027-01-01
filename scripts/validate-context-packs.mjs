@@ -134,6 +134,7 @@ for (const pack of manifest.packs) {
   }
 
   const text = bytes.toString("utf8");
+  if (/ariane/i.test(text)) fail(`${file}: withdrawn subject in public context pack`);
   const isLegacyExempt = legacyExemptFiles.has(file);
 
   for (const field of ["sourceFileCount", "includedFileCount", "excludedFileCount", "duplicateFileCount", "contentBytes", "authorityCounts"]) {

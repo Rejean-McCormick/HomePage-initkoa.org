@@ -133,8 +133,8 @@ export default function ArchitectPage() {
 
       {/* NAVIGATION FOOTER */}
       <div className="flex justify-between pt-10 border-t border-slate-200 mt-12">
-        <Link href="/kreature/anatomie/sens/ariane" className="text-slate-500 hover:text-slate-900 font-medium flex items-center gap-2 transition-colors">
-          ← Voir (Ariane)
+        <Link href="/kreature/anatomie/sens/sentient" className="text-slate-500 hover:text-slate-900 font-medium flex items-center gap-2 transition-colors">
+          ← Écouter (SenTient)
         </Link>
         <Link href="/technology/kristal" className="text-indigo-600 hover:text-indigo-800 font-bold flex items-center gap-2 transition-colors">
           Consulter les connaissances (Kristal) →

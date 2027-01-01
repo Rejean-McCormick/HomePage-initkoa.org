@@ -12,155 +12,150 @@ policy_version: 2026-09-18.3
 repo_files: 57
 wiki_files: 78
 source_files: 135
-included_files: 135
-excluded_files: 0
+included_files: 130
+excluded_files: 5
 duplicate_files: 0
-content_bytes: 1952149
-authority_counts: {"canonical":40,"reference":95}
-content_role_counts: {"generated":16,"knowledge":40,"navigation":79}
-generated_at: 2026-12-29T12:02:58-05:00
-files: 135
-content_sha256: c625d9ba315cbf71599c31a8cf5865442899482362a1de9cf69cffda0d475732
+content_bytes: 1926754
+authority_counts: {"canonical":38,"reference":92}
+content_role_counts: {"generated":15,"knowledge":38,"navigation":77}
+generated_at: 2027-01-01T12:35:01-05:00
+files: 130
+content_sha256: ea81e56d297631ee9f81a008dbea1a3dc62c2080a2ce1060bad22ca142a472f5
 
 ================================================================================================
 FILE INDEX
 ================================================================================================
 
 001. [reference] [navigation] wiki/_Footer.md | bytes=172 | sha256=44b5d1ac7a3ea5e5ddf88466b594ac73d5d5cca35cca66d418980736383f5ec1
-002. [reference] [navigation] wiki/_Sidebar.md | bytes=3147 | sha256=eb590dd9f0dd14815f9eb93bf599819bbeb9de5ea6dee8d4c20c814637d0b0fb
+002. [reference] [navigation] wiki/_Sidebar.md | bytes=3134 | sha256=0128c403417895bf47899d3d863c6fb4363a9fe40dfb249d7619888e396f4064
 003. [reference] [navigation] wiki/About-the-Wiki.md | bytes=1371 | sha256=45b334f0688b6f11daf51d7840d09a91e8a8bee71c4c08fbf167cb5361b5cf33
-004. [reference] [navigation] wiki/AI-and-External-Integrations.md | bytes=2506 | sha256=4ee1e217fa4ab5962cfe490e14db2362886392b28b9e0a51897c559fe4af30e1
+004. [reference] [navigation] wiki/AI-and-External-Integrations.md | bytes=2313 | sha256=f1d02ed38d4b914db52bcdaeaedf3699a541642a8ecd219dfa041d5c77d78188
 005. [reference] [navigation] wiki/AI-without-Automatic-Authority.md | bytes=2551 | sha256=67056ff33490ecef7a0304cdedfb2235661d8a589cea141d76d83b9eb67b278c
-006. [reference] [navigation] wiki/Architecture-Decisions.md | bytes=4573 | sha256=ab3c79a1862a98c45eb762759d6469b0c60471e49dd13e682813bb95cc376b32
-007. [reference] [navigation] wiki/Ariane.md | bytes=872 | sha256=e09930267508e092d95686029c133046fba0e195da9d01cec3df4628f3d20eba
-008. [reference] [navigation] wiki/Assisted-Navigation-with-Ariane.md | bytes=2918 | sha256=510fab4fa81a0fb4e5cb2d70c1e22bed45a12af07bf1419a186854c873df95a1
-009. [reference] [navigation] wiki/Authority-and-Documentation.md | bytes=3021 | sha256=780fadb0b7d9e03f2c7d032a7ff6af5e46d7f124bdf648015c505fecb47c8187
-010. [reference] [navigation] wiki/Capability-Status.md | bytes=2790 | sha256=0eae02fa533fe942c642b42b63070b1c7a8c3bbdcbb70b26fb031b417cd5a1ee
-011. [reference] [navigation] wiki/Code-Status-2026-10-27.md | bytes=1564 | sha256=1949a0b67fe86a0bd618e936b82a87bea0fdfd097057678c68f7078637328c80
-012. [reference] [navigation] wiki/Collective-Intelligence-to-Governance.md | bytes=2671 | sha256=fb7541b7b3c84c165b0c5eaa5577602ff04fc7a5c19afdcf17f1f00aa0319645
-013. [reference] [navigation] wiki/Community-and-Civic-Use.md | bytes=1560 | sha256=109aaa120a49a04fa3a54da7c5f9930a1f08e5395f5f221ca8eb4ebf1c2635a1
-014. [reference] [navigation] wiki/Conformance-and-Validation.md | bytes=3449 | sha256=32c7540ec9a1f7d0b3999623bce15f31b747caf6745003ef1dd94738b18ef4e8
-015. [reference] [navigation] wiki/Constitutional-Principles.md | bytes=3553 | sha256=5c1ba545b4c85d77fc9c38c5645b5dbf3317fe8deb973c5a861f221248acdbfb
-016. [reference] [navigation] wiki/Contracts-and-Schemas.md | bytes=1798 | sha256=f1920b516604a2679fb10db744ffa35b3ea8473288f32efd0202667561c7d48b
-017. [reference] [navigation] wiki/Contributing.md | bytes=1814 | sha256=ab856b59b9bc5d8abcae2e0a9f879cd8f831aa413a4c511e09b2638e7483f0c6
-018. [reference] [navigation] wiki/Control-Portability-and-Recovery.md | bytes=1224 | sha256=03de2a9bc77f29497a33509d3fb0743acef80452642418458aee0d4e15f22047
-019. [reference] [navigation] wiki/Crisis-Field-and-Air-Gapped-Use.md | bytes=1859 | sha256=fef3e3a06f9766df2ee37a8b713e84dc1da7bc8a5f6249e9d5667df0a519821c
-020. [reference] [navigation] wiki/Cultural-Sovereignty.md | bytes=1919 | sha256=1b6736302ca79a552413df20a697dc1b6c2cadc7c0d5f47bf241d9c08000a19d
-021. [reference] [navigation] wiki/Current-Scope-and-Limits.md | bytes=3086 | sha256=084df1bf0e15d8f59da7be16303d33a106a3292476554fdfa739b438e7838842
-022. [reference] [navigation] wiki/Decisions-to-Execution.md | bytes=2434 | sha256=816b72741c7717284cf12582f36694ec8eb409e35c906a1b851c955af94a4427
-023. [reference] [navigation] wiki/Deployment-Choices.md | bytes=2067 | sha256=4a58227996feb6a127bac9ad009f6d54a85f21ab66adf1b8d7576e30a98008c4
-024. [reference] [navigation] wiki/Deployment-Profiles.md | bytes=4062 | sha256=e3cc27551ab7ab1717051e1d2a82fcc0bb1c97d35a8f1e944901b1f601ac9fed
-025. [reference] [navigation] wiki/Deployment-Scenarios.md | bytes=1695 | sha256=747ea33cfa911b6903e4e10e8e482fb7d55ffa286c629831cf30ad288b550130
-026. [reference] [navigation] wiki/Development-Model.md | bytes=2769 | sha256=2c289d145f037fd4b1ea4c305886dab879e21baa47af99fc652f7f08c67686ec
-027. [reference] [navigation] wiki/Documentation-Map.md | bytes=1722 | sha256=382ffba5e9062d5a064761e4120af31f91f75792113e757b63fe1e0e4713876b
-028. [reference] [navigation] wiki/Education-and-Learning.md | bytes=1591 | sha256=81f5fbf9aaee7d6fa7862f27e8ed4ffb85ab01d2a6d63c6263e59ac0a22fa020
-029. [reference] [navigation] wiki/Everyday-Use.md | bytes=1161 | sha256=d837df5cb183d08076efd74bf72fcfc70f9af05a2607d6a266df464baeff8825
-030. [reference] [navigation] wiki/FAQ.md | bytes=1988 | sha256=e6e9cd650f2b3fe0763755e486579b98748a8664fc4b43dc5f6fbde0dc3a1eeb
-031. [reference] [navigation] wiki/Feature-Source-Map.md | bytes=2179 | sha256=f48c02bd41eed9704122c873a18ba2af69e2600b6e0aa2868901edeb6cfe837b
-032. [reference] [navigation] wiki/Files-Media-and-Provenance.md | bytes=1879 | sha256=263c102848723c2f027d2d508faa87d0d3481d6e6aaaaf0ceea77873bb6c2088
-033. [reference] [navigation] wiki/Global-Communications-and-Distribution.md | bytes=2833 | sha256=d30c5f56dd73c4deb39fbd768272a20251233578a01aedd0e620ffc691d5052a
-034. [reference] [navigation] wiki/Glossary.md | bytes=2706 | sha256=c8ec4bfb5c617329309f87adc4ba0bd1c5bb9f00f36cbfa56da2f1845a97f718
-035. [reference] [navigation] wiki/Governance-Plane.md | bytes=1516 | sha256=d1afb2567e8874b9103a95e9fb37dc6d0abf6f34a9121d5e9c1953f33b82d2c5
-036. [reference] [navigation] wiki/Governance-Trust-and-Recourse.md | bytes=2785 | sha256=63b6884043922e0aa21f6d73fdadf1432baa94fc60bead9f405bb987799b44a3
-037. [reference] [navigation] wiki/Groups-to-Organizations.md | bytes=2681 | sha256=8cad1a28ef6c6092e400c6bce2d2ed1861d5cb734a0cc4d0dbd41a0f794e56d6
-038. [reference] [navigation] wiki/Home.md | bytes=10368 | sha256=7f61b6df431fdf0d105535da0fb18573847eb989d9650a68b98821dc897748c6
-039. [reference] [navigation] wiki/Institutional-Memory-and-Learning.md | bytes=1371 | sha256=889fbce72557e94a51ea4107bf3c8b007e71c7f769cf4d6136676b24c7971790
-040. [reference] [navigation] wiki/Integrated-Subsystems.md | bytes=1672 | sha256=e8a3191f822723baec25b2bbd61c36d8f56a20068cb0c6f220f915110bb9c4b7
-041. [reference] [navigation] wiki/Integration-Verification-2026-10-27.md | bytes=1692 | sha256=0e9b2c83614eba988506c07bc595b5af4f9d875d1ea8c1607d8ef2f8e57a8ae3
-042. [reference] [navigation] wiki/Internal-Components.md | bytes=1390 | sha256=5ed3db2d553c86f7ca8bf681ccf43dc58fb8750d5332fab1634b5da961922fca
-043. [reference] [navigation] wiki/Knowledge-to-Action-Loop.md | bytes=2490 | sha256=1e288d6f5dd32bd7fd6d1d13a0be91c98716a4c6e77b73986490c9bf69765e78
-044. [reference] [navigation] wiki/kOA-Linux-Responsibilities.md | bytes=2315 | sha256=fe9db96ebb72862d3eac9643d83e6b7b9f9bfb3a08777258858a547d41043af6
-045. [reference] [navigation] wiki/Konnaxion.md | bytes=1051 | sha256=161a3edc8a2b380def82095af10620107244f422951b098aa7728601c5d391a6
-046. [reference] [navigation] wiki/Kristal.md | bytes=876 | sha256=bc0f503c538f658e479ecc139639c9fdb3199fa04a3fa5d02d739c9025fca5bc
-047. [reference] [navigation] wiki/Local-and-Offline-Operation.md | bytes=868 | sha256=e29c63752336449c0a275d960002df25e7967a72aa6bb2e722f32b3ab53d0040
-048. [reference] [navigation] wiki/Modules-and-Submodules.md | bytes=4204 | sha256=007de74397deb222a4f540d22e2defb891420246d4349abdb83ba8e002ca482a
-049. [reference] [navigation] wiki/Multilingual-Knowledge-Networks.md | bytes=1881 | sha256=2999d85c5d195968ed4c450852c1a41710294d2eaa9c4a6f4944097afa4440e7
-050. [reference] [navigation] wiki/Multilingual-Operation.md | bytes=2611 | sha256=eb7afb228d449901d0a3d275c843ce21aeae1f1120b8b7fe2bd814e4df03fc01
-051. [reference] [navigation] wiki/Municipality-and-Public-Service.md | bytes=1617 | sha256=7ca05b85a23ec6a8903dc817804822ba749670f64e3a2bd825adc402e6f9ef41
-052. [reference] [navigation] wiki/Naming-and-Scope.md | bytes=1593 | sha256=08767e517e6105a3333707ff48fca609bbee56d8098d0f5470e90f24f9fa6263
-053. [reference] [navigation] wiki/Offline-First-Operation.md | bytes=1162 | sha256=676e2f881ee7b6cdd9cefb4eb99f813beefa454913d5f22b52e183e7c78d1fe3
-054. [reference] [navigation] wiki/Operations.md | bytes=2960 | sha256=3f966992eaef80e2aeba94a973a9875a2f23847b3539fc44ea91ff64729b1156
-055. [reference] [navigation] wiki/Organizational-Operations.md | bytes=1415 | sha256=83d1667585c8dfea0695f762960145c17d81c6f0a56186567ca3696db4021b71
-056. [reference] [navigation] wiki/Orgo.md | bytes=900 | sha256=a9d7330312b84e15a1007198747546aedc2983b869fb2cb27d29b69e81605673
-057. [reference] [navigation] wiki/Personal-and-Local-Use.md | bytes=893 | sha256=4fe3ed1f91172c5f94a6ebdd267d7b086f9cdc93d8f7de85d5fe4ae93e4b52b1
-058. [reference] [navigation] wiki/Portable-Knowledge-with-Kristal.md | bytes=2386 | sha256=3bd179fa95a0e06b9ffdff70b4330c34892c5b8e28f0d762e1654fd72cc6efba
-059. [reference] [navigation] wiki/Related-Wikis.md | bytes=2174 | sha256=b31db8d7defa8e891f2ae65b52da818281385c87bbc96aec43d90e27d991da00
-060. [reference] [navigation] wiki/Release-and-Artifact-Lifecycle.md | bytes=4986 | sha256=288f16b07de2ea85baf42e6cd2c6346564693229b62fa8abc6c1280dfe0ce57d
-061. [reference] [navigation] wiki/Roles-Tasks-and-Accountability.md | bytes=2298 | sha256=b385c18725ffbf6bd8a06f0ad6e071563aeadb04c3d9edb27e4b604c942e4cd9
-062. [reference] [navigation] wiki/Security-Model.md | bytes=3016 | sha256=2231978d7db5011cd26100ab6f2b939985d88797ad0ee863a4f7a78ee7ab0dc2
-063. [reference] [navigation] wiki/Semantic-Sovereignty.md | bytes=2681 | sha256=268d8df14b64c009b8bc5f25e68889b714b6dcae70ce0d44de1fe6c5c1211aee
-064. [reference] [navigation] wiki/Semantik-Architect.md | bytes=993 | sha256=6bea4195ed14225e9eade428d275628d1068bf6116131ea1b53553ead5470ae2
-065. [reference] [navigation] wiki/SenTient.md | bytes=820 | sha256=0f80e5c40023af4757cf0fcdb6b17e24e8591852b8989023ebfc70126751891b
-066. [reference] [navigation] wiki/Siloed-and-Sovereign-Environments.md | bytes=3377 | sha256=18b0671ee807ad7cc1d6a774d4c0fc4337f9e6ef9f55b80ad691af6b7fd72305
-067. [reference] [navigation] wiki/Societal-Outcomes.md | bytes=2664 | sha256=5b89ca8bd257ea47d53a724ef5e33adb0ad81380b88af07e3cb8cffea7b502af
-068. [reference] [navigation] wiki/Sociotechnical-Operating-System.md | bytes=2256 | sha256=0dc24d9811a1a2c813490b00402879d1a9f1837c5f4b123a593759bd116b74bd
-069. [reference] [navigation] wiki/Start-Here.md | bytes=1791 | sha256=a3da6e876c3c16c5a937ecee26afe56b633dba49d27b72559d17a29b675da579
-070. [reference] [navigation] wiki/Subsystem-Documentation-Mounts.md | bytes=972 | sha256=e037cd9c5ac891f0c88b97ebbc044e33d1655b814796442dce4db15b0c072d70
-071. [reference] [navigation] wiki/System-Architecture.md | bytes=3885 | sha256=008e9aa79411b259c8d86a834de7f5674e2346b78e74ae2574bf04965742e659
-072. [reference] [navigation] wiki/System-of-Systems.md | bytes=2489 | sha256=4a7b7c0ec0142c2bcc5971cab729d84c26e16e894fd76884246f937362f38fc6
-073. [reference] [navigation] wiki/Technical-Reference.md | bytes=1720 | sha256=8fc5131f4f929f3b241a0f50c385f53ad25dab699e1c0d5f25ac6665b374d196
-074. [reference] [navigation] wiki/UCKK-Mediatheque.md | bytes=1060 | sha256=00a9432e39042d6bf22aa52a767e71a78440ac696ac8ba651ea4e63d747a23ae
-075. [reference] [navigation] wiki/UCKK.md | bytes=976 | sha256=83e19a488ebf70d97112580fa6c990f591f30e5c71cffd18c22173bdaa0084d7
-076. [reference] [navigation] wiki/Use-Cases.md | bytes=2427 | sha256=8804642ed31b9ca25968f3029b305c11ec3705075d6c79603aa96964e3f8571a
-077. [reference] [navigation] wiki/What-kOA-Does.md | bytes=2227 | sha256=28233aa8cc376ed23b8dd9bcb161c3e32a9f319fdee354c41c5e9c8b99a2be77
-078. [reference] [navigation] wiki/What-kOA-Linux-Does.md | bytes=1593 | sha256=b2e464f484dd0941218331723dcd65c94c8184938d0a027d1a7650ba3004ccc4
-079. [reference] [navigation] docs/AI_CONTEXT.md | bytes=4126 | sha256=f317f4afb6baffb1571338a8ffde44185372269b0cad2a38f6edf79d24cda13b
-080. [canonical] [knowledge] docs/contracts/ai-navigation.contract.json | bytes=4400 | sha256=3ae23d52c3199a675ff6b352e6da41fb2b5ab9824596f544800bb2310c3f76f3
-081. [reference] [generated] docs/generated/ai-context/koa-navigation.json | bytes=957 | sha256=48b8b16d47912d4082c3acf0b2f449def040de1f131b6cfc5f5e5676a6e9ccad
-082. [reference] [generated] docs/generated/ai-context/subsystem-ariane.json | bytes=1008 | sha256=d7c102f5dad2f5afead55d45d66f98555a379be3cb628d924453678667bb0ceb
-083. [reference] [generated] docs/generated/ai-context/subsystem-koa_spaces.json | bytes=1040 | sha256=1bc140bde17183dccefd7a7c61661282424b76f1dbdf4eeb9f8dcc1163c4488e
-084. [reference] [generated] docs/generated/ai-context/subsystem-konnaxion.json | bytes=1032 | sha256=806658560f56af804406d9407055a90ec843867dc7a29ae8a62f08177ac46660
-085. [reference] [generated] docs/generated/ai-context/subsystem-orgo.json | bytes=992 | sha256=a6469de5aad35a4ca3817e72eaa721f0bac75f5675d8ccc20688927a95fde2b9
-086. [reference] [generated] docs/generated/ai-context/subsystem-semantik_architect.json | bytes=1104 | sha256=761b4cba6da40df5896171cf8ea1998b204618d5cd5d9a52172b7df4e53fdbea
-087. [reference] [generated] docs/generated/ai-context/subsystem-sentient.json | bytes=1024 | sha256=d37a9d160477da7712271ea0855ca8e95ce29ba85f2a484ec2ac81dd3266de04
-088. [reference] [generated] docs/generated/ai-context/subsystem-uckk.json | bytes=992 | sha256=c267c19d6efb1d1d4ff5e22b373e0b799fa1586b393453bd99e8c4331df05fac
-089. [reference] [generated] docs/generated/authority-manifest.json | bytes=387 | sha256=647a30f29cae65f71b58e9802c1bb02e20364b5ed41b9b44cf8410ed561e1e25
-090. [reference] [generated] docs/generated/document-index.json | bytes=409540 | sha256=81b22be5a25c4e6e25249b678a1f0a18909d113618e654c6f0b9eb678fc0f845
-091. [reference] [generated] docs/generated/component-catalog.json | bytes=1691 | sha256=78c396731b047ac132544d70803ea94bf620d0092c8985d7d1bc7aae17c6c6df
-092. [reference] [generated] docs/generated/subsystem-catalog.json | bytes=1126 | sha256=010cda5c1d75a873db1e27aad03390e4628af0c854adb32182937e3801775cb7
-093. [reference] [generated] docs/generated/profile-catalog.json | bytes=2047 | sha256=cd0e7cbb4b30560a3abb67b09b05aedead5fc3f015c318bb634d4808dc54319e
-094. [reference] [generated] docs/generated/requirements-index.json | bytes=242431 | sha256=b3d79109a9e41bfb26edb29d569d85873f64089f143a4b1402134641dd5e0e53
-095. [reference] [generated] docs/generated/assertion-index.json | bytes=7178 | sha256=2205151e4b090334e744ce444c66f9d079d31aed452aa2fb80fc66d3f3b66040
-096. [reference] [generated] docs/generated/traceability.json | bytes=254268 | sha256=48d2ee224f936ad8dd2c471bbbcb92a3c13e6fcfccb824b2725370a42b6c5038
-097. [canonical] [knowledge] docs/contracts/architecture-patterns.contract.json | bytes=13335 | sha256=9b7a4db4c7c451b46f879e4d59ced5a235c31dc3ec360e1de51341425e6a6ae7
-098. [canonical] [knowledge] docs/contracts/artifact-classes.contract.json | bytes=80701 | sha256=d569e367bf65dba653b53f4f458c18ea9bd7dda91324eb8ce675617b064f42b7
-099. [canonical] [knowledge] docs/contracts/components/audit-broker.component.json | bytes=33626 | sha256=e38adea7ca7773b6131f9321e3c3c5b0de7a4843076493f20a8144410d48a351
-100. [canonical] [knowledge] docs/contracts/components/governance-policy-runtime.component.json | bytes=44030 | sha256=b32a0e63ac6bfe28f402d6b7e07eab8dfb9bdbb990475401f856e5d1296ec5e3
-101. [canonical] [knowledge] docs/contracts/components/identity-and-trust.component.json | bytes=37793 | sha256=41d42c3ca824c714b92be3cf6952731986c4b430b3740a27c91d05478b3e8bc7
-102. [canonical] [knowledge] docs/contracts/components/koa-mediatheque.component.json | bytes=21262 | sha256=7ac658e7d9bb6afe40f459a7858cbafb914082a1dbd4b8906f5615deb4b90a7d
-103. [canonical] [knowledge] docs/contracts/components/koa-node-agent.component.json | bytes=34748 | sha256=a19bfeea638d1de3c9ac6ea7d727ef9053497fc3be1b679d44c05965c254a225
-104. [canonical] [knowledge] docs/contracts/components/kristal-runtime.component.json | bytes=20758 | sha256=527aa261d780acfb7a790948abc410e4beb9433fda4a3aee2039e7ba58ede392
-105. [canonical] [knowledge] docs/contracts/components/publication-gateway.component.json | bytes=29018 | sha256=f5129c7d7a8967363bbf3dd56524f8ef34dd2565ba4dda683dc119df93384235
-106. [canonical] [knowledge] docs/contracts/components/resource-governor.component.json | bytes=44548 | sha256=1a0d34a1e0b46844e515956dcb80b74e8770d9463c570fc158947d78298cfa71
-107. [canonical] [knowledge] docs/contracts/integration-types.contract.json | bytes=914 | sha256=272652633886e1f2ef35afc1a96e27eac15fa0a732029ece76f532c1766eb403
-108. [canonical] [knowledge] docs/contracts/integrations/ariane-voice.integration.json | bytes=367 | sha256=40b1c9c5b72b492604fdf539630cb0cb0c1a208c3609bd2aed99ed32dde74855
-109. [canonical] [knowledge] docs/contracts/integrations/chatgpt.integration.json | bytes=363 | sha256=06a49bcb348d96fd8bf4cb9406f0baf05fbbf888eeb51758a335d05b9c13ac90
-110. [canonical] [knowledge] docs/contracts/integrations/gamma.integration.json | bytes=360 | sha256=d6b873fa3ef2a11a156ce35a994643c67c721f67e157575ec2a68820e2886e5d
-111. [canonical] [knowledge] docs/contracts/integrations/kristal-v6.integration.json | bytes=1599 | sha256=08713cb57cbbbc0473d460cee7df29d03289a911747755f2fc5c60f05aaec5ad
-112. [canonical] [knowledge] docs/contracts/integrations/suno.integration.json | bytes=362 | sha256=3d153513db2481a48bd0142b3c53018b52eb8d8e02851c9904d162ac74d4d060
-113. [canonical] [knowledge] docs/contracts/integrations/uckk-import.integration.json | bytes=8760 | sha256=3187ccdceb1a46ecc0472f19ac283ea2171c1dc07477d7e67999b5a330d1da1f
-114. [canonical] [knowledge] docs/contracts/integrations/uckk-publication.integration.json | bytes=8050 | sha256=ef8891c335816eac879b76580f393ceca6958f5799970335e27f34f82f2fd0ac
-115. [canonical] [knowledge] docs/contracts/profiles/appliance-shell.profile.json | bytes=20641 | sha256=d525921262c2df7df6b4db131baa41f99e72be9a23be4a02d27209d1456b378b
-116. [canonical] [knowledge] docs/contracts/profiles/build-farm.profile.json | bytes=28922 | sha256=6881324d0f54e15f6ad414f99e39bf9f082687537a956aeca94ca649b92059f4
-117. [canonical] [knowledge] docs/contracts/profiles/control-plane.profile.json | bytes=21110 | sha256=a430a6879c5e5530d9c04f56b5d9b5c908245a4d68c586002fd706bb83250767
-118. [canonical] [knowledge] docs/contracts/profiles/developer-linux-workstation.profile.json | bytes=16225 | sha256=5db5f5fde4e78aecee59383474e95cfb73244e9c93892f35f6c8956f631d4b70
-119. [canonical] [knowledge] docs/contracts/profiles/developer-windows-wsl.profile.json | bytes=24184 | sha256=fb02469b0e43529f5a25dfd012257e77bf49240bac75ece6790816d79bde7dee
-120. [canonical] [knowledge] docs/contracts/profiles/high-assurance.profile.json | bytes=19099 | sha256=551f327c58a8ab5ab73e968c87e9c6e170500ffb82b81fc9c2d855a44a319381
-121. [canonical] [knowledge] docs/contracts/profiles/sovereign-hub.profile.json | bytes=16682 | sha256=4b1dc59e58f5a560dacb4fde0359df1713e09b68f0b30cf68f46ac2b4b40de65
-122. [canonical] [knowledge] docs/contracts/profiles/sovereign-linux-node.profile.json | bytes=19290 | sha256=1410ae6bd6f89541149c685bae98cb95831e4da399de9225cfad8dca5c2ea01d
-123. [canonical] [knowledge] docs/contracts/profiles/sovereign-offline.profile.json | bytes=26170 | sha256=74ebe9bb3334480e168c48bbe1587c653649abf054c20a48ef513b13bccf265a
-124. [canonical] [knowledge] docs/contracts/profiles/user-lightweight.profile.json | bytes=19131 | sha256=28befeb29fe3c71d9a69a1c1a99e564aa83c1c8c42689c6c0e5097c4f3b60016
-125. [canonical] [knowledge] docs/contracts/release-channels.contract.json | bytes=8553 | sha256=b12b03ad029219c402718a0070b319672046673cb109253dfd49819cb6fcd2a6
-126. [canonical] [knowledge] docs/contracts/security-controls.contract.json | bytes=62668 | sha256=7198c30ec630146108901034c8dc1a7174c6b4cd10d9248c75c03f6c1d93e97b
-127. [canonical] [knowledge] docs/contracts/subsystems/ariane.subsystem.json | bytes=1371 | sha256=97a9e39319e3d87305f58065de19b721454a43eae9e6a12348dbbd19c376ff77
-128. [canonical] [knowledge] docs/contracts/subsystems/koa-spaces.subsystem.json | bytes=5317 | sha256=40d55403a50bd31673c6fd9e05660a7a5c6e393724dcdb24db780f9c2ed8333c
-129. [canonical] [knowledge] docs/contracts/subsystems/konnaxion.subsystem.json | bytes=2594 | sha256=9bfb0286d28e24df850a7869e65f35460aba62c60b7130a0259c2ae1c47d686a
-130. [canonical] [knowledge] docs/contracts/subsystems/orgo.subsystem.json | bytes=2565 | sha256=5950f380621982fea5f33d5bf7a7a7b647fd5fd060443efe7eb79f55616937e8
-131. [canonical] [knowledge] docs/contracts/subsystems/semantik-architect.subsystem.json | bytes=1584 | sha256=dbf2cc2392dc305a84925178c48a075dc5e432f6abf74f5e82c822cd6437588d
-132. [canonical] [knowledge] docs/contracts/subsystems/sentient.subsystem.json | bytes=1408 | sha256=7cb105bc9fac01b6a10c13cea07faf84097f5134491dd68c5a9a7e0a817b7c32
-133. [canonical] [knowledge] docs/contracts/system.contract.json | bytes=39239 | sha256=87a4b11fa9877114625fd4b23271a15a87212ca5d5fd7b7f39d409434031833d
-134. [canonical] [knowledge] docs/contracts/terminology.contract.json | bytes=108810 | sha256=63784ff255159eba7c03c25a7ab182a8ddb6ea06424880f9922ea7c807eb8be4
-135. [canonical] [knowledge] docs/contracts/toolchains/python-uv.toolchain.json | bytes=16043 | sha256=5947850cd3e07ac7249936c4261abfe83d8c20700fd0f845efad1a40c4df1477
+006. [reference] [navigation] wiki/Architecture-Decisions.md | bytes=4404 | sha256=54758a804ab0e5189ad2433d8acf18f6cc3c3e0ecef3484f9b85971b3d946206
+007. [reference] [navigation] wiki/Authority-and-Documentation.md | bytes=3021 | sha256=780fadb0b7d9e03f2c7d032a7ff6af5e46d7f124bdf648015c505fecb47c8187
+008. [reference] [navigation] wiki/Capability-Status.md | bytes=2645 | sha256=cfe05914c9f39504dbb16af0852caea3de0b6d3ea7c3bfcbc36ce30f81ac2c9d
+009. [reference] [navigation] wiki/Code-Status-2026-10-27.md | bytes=1564 | sha256=1949a0b67fe86a0bd618e936b82a87bea0fdfd097057678c68f7078637328c80
+010. [reference] [navigation] wiki/Collective-Intelligence-to-Governance.md | bytes=2671 | sha256=fb7541b7b3c84c165b0c5eaa5577602ff04fc7a5c19afdcf17f1f00aa0319645
+011. [reference] [navigation] wiki/Community-and-Civic-Use.md | bytes=1560 | sha256=109aaa120a49a04fa3a54da7c5f9930a1f08e5395f5f221ca8eb4ebf1c2635a1
+012. [reference] [navigation] wiki/Conformance-and-Validation.md | bytes=3449 | sha256=32c7540ec9a1f7d0b3999623bce15f31b747caf6745003ef1dd94738b18ef4e8
+013. [reference] [navigation] wiki/Constitutional-Principles.md | bytes=3553 | sha256=5c1ba545b4c85d77fc9c38c5645b5dbf3317fe8deb973c5a861f221248acdbfb
+014. [reference] [navigation] wiki/Contracts-and-Schemas.md | bytes=1798 | sha256=f1920b516604a2679fb10db744ffa35b3ea8473288f32efd0202667561c7d48b
+015. [reference] [navigation] wiki/Contributing.md | bytes=1814 | sha256=ab856b59b9bc5d8abcae2e0a9f879cd8f831aa413a4c511e09b2638e7483f0c6
+016. [reference] [navigation] wiki/Control-Portability-and-Recovery.md | bytes=1224 | sha256=03de2a9bc77f29497a33509d3fb0743acef80452642418458aee0d4e15f22047
+017. [reference] [navigation] wiki/Crisis-Field-and-Air-Gapped-Use.md | bytes=1859 | sha256=fef3e3a06f9766df2ee37a8b713e84dc1da7bc8a5f6249e9d5667df0a519821c
+018. [reference] [navigation] wiki/Cultural-Sovereignty.md | bytes=1919 | sha256=1b6736302ca79a552413df20a697dc1b6c2cadc7c0d5f47bf241d9c08000a19d
+019. [reference] [navigation] wiki/Current-Scope-and-Limits.md | bytes=3078 | sha256=54aebb49efc7702b65d0d1fb951059b01e0381e9b0628df98fbbb21726b69a4f
+020. [reference] [navigation] wiki/Decisions-to-Execution.md | bytes=2434 | sha256=816b72741c7717284cf12582f36694ec8eb409e35c906a1b851c955af94a4427
+021. [reference] [navigation] wiki/Deployment-Choices.md | bytes=2067 | sha256=4a58227996feb6a127bac9ad009f6d54a85f21ab66adf1b8d7576e30a98008c4
+022. [reference] [navigation] wiki/Deployment-Profiles.md | bytes=4062 | sha256=e3cc27551ab7ab1717051e1d2a82fcc0bb1c97d35a8f1e944901b1f601ac9fed
+023. [reference] [navigation] wiki/Deployment-Scenarios.md | bytes=1695 | sha256=747ea33cfa911b6903e4e10e8e482fb7d55ffa286c629831cf30ad288b550130
+024. [reference] [navigation] wiki/Development-Model.md | bytes=2769 | sha256=2c289d145f037fd4b1ea4c305886dab879e21baa47af99fc652f7f08c67686ec
+025. [reference] [navigation] wiki/Documentation-Map.md | bytes=1722 | sha256=382ffba5e9062d5a064761e4120af31f91f75792113e757b63fe1e0e4713876b
+026. [reference] [navigation] wiki/Education-and-Learning.md | bytes=1591 | sha256=81f5fbf9aaee7d6fa7862f27e8ed4ffb85ab01d2a6d63c6263e59ac0a22fa020
+027. [reference] [navigation] wiki/Everyday-Use.md | bytes=1108 | sha256=0883836f34478aeb78de7741619d9ab91a7791edd4fd6e24fbeacbe18d9c7ea8
+028. [reference] [navigation] wiki/FAQ.md | bytes=1988 | sha256=e6e9cd650f2b3fe0763755e486579b98748a8664fc4b43dc5f6fbde0dc3a1eeb
+029. [reference] [navigation] wiki/Feature-Source-Map.md | bytes=2067 | sha256=d9fd03bf8f655d01a1b850cd21c815191485de10eff39dd5e0b91d7bb420dc2d
+030. [reference] [navigation] wiki/Files-Media-and-Provenance.md | bytes=1879 | sha256=263c102848723c2f027d2d508faa87d0d3481d6e6aaaaf0ceea77873bb6c2088
+031. [reference] [navigation] wiki/Global-Communications-and-Distribution.md | bytes=2833 | sha256=d30c5f56dd73c4deb39fbd768272a20251233578a01aedd0e620ffc691d5052a
+032. [reference] [navigation] wiki/Glossary.md | bytes=2706 | sha256=c8ec4bfb5c617329309f87adc4ba0bd1c5bb9f00f36cbfa56da2f1845a97f718
+033. [reference] [navigation] wiki/Governance-Plane.md | bytes=1516 | sha256=d1afb2567e8874b9103a95e9fb37dc6d0abf6f34a9121d5e9c1953f33b82d2c5
+034. [reference] [navigation] wiki/Governance-Trust-and-Recourse.md | bytes=2785 | sha256=63b6884043922e0aa21f6d73fdadf1432baa94fc60bead9f405bb987799b44a3
+035. [reference] [navigation] wiki/Groups-to-Organizations.md | bytes=2681 | sha256=8cad1a28ef6c6092e400c6bce2d2ed1861d5cb734a0cc4d0dbd41a0f794e56d6
+036. [reference] [navigation] wiki/Home.md | bytes=10151 | sha256=6a970181e2b9e6283f4bacf197dfabc8305823b91067ab63ac68a543810ddf17
+037. [reference] [navigation] wiki/Institutional-Memory-and-Learning.md | bytes=1371 | sha256=889fbce72557e94a51ea4107bf3c8b007e71c7f769cf4d6136676b24c7971790
+038. [reference] [navigation] wiki/Integrated-Subsystems.md | bytes=1542 | sha256=8c32a2a6c5859ebf7622c5c98625d618ffcb50a1d16356565a92e818104fc180
+039. [reference] [navigation] wiki/Integration-Verification-2026-10-27.md | bytes=1692 | sha256=0e9b2c83614eba988506c07bc595b5af4f9d875d1ea8c1607d8ef2f8e57a8ae3
+040. [reference] [navigation] wiki/Internal-Components.md | bytes=1382 | sha256=5b072c54e44234778c056b9867150cde672e8875cf953ec8ea78f276d56a2786
+041. [reference] [navigation] wiki/Knowledge-to-Action-Loop.md | bytes=2490 | sha256=1e288d6f5dd32bd7fd6d1d13a0be91c98716a4c6e77b73986490c9bf69765e78
+042. [reference] [navigation] wiki/kOA-Linux-Responsibilities.md | bytes=2315 | sha256=fe9db96ebb72862d3eac9643d83e6b7b9f9bfb3a08777258858a547d41043af6
+043. [reference] [navigation] wiki/Konnaxion.md | bytes=1051 | sha256=161a3edc8a2b380def82095af10620107244f422951b098aa7728601c5d391a6
+044. [reference] [navigation] wiki/Kristal.md | bytes=876 | sha256=bc0f503c538f658e479ecc139639c9fdb3199fa04a3fa5d02d739c9025fca5bc
+045. [reference] [navigation] wiki/Local-and-Offline-Operation.md | bytes=868 | sha256=e29c63752336449c0a275d960002df25e7967a72aa6bb2e722f32b3ab53d0040
+046. [reference] [navigation] wiki/Modules-and-Submodules.md | bytes=4050 | sha256=891d559d33df1c38c2c454b0d3033402c00fcff27439c56b0e80791cd269055e
+047. [reference] [navigation] wiki/Multilingual-Knowledge-Networks.md | bytes=1819 | sha256=12bdf37ad84ab3a57129ceed778e1edede44a95e5b2523eba3582fef2055e2b3
+048. [reference] [navigation] wiki/Multilingual-Operation.md | bytes=2560 | sha256=72f07bfc236c644f5cb256c230ded63f4486133e3cff3cd86e98da2641769d01
+049. [reference] [navigation] wiki/Municipality-and-Public-Service.md | bytes=1617 | sha256=7ca05b85a23ec6a8903dc817804822ba749670f64e3a2bd825adc402e6f9ef41
+050. [reference] [navigation] wiki/Naming-and-Scope.md | bytes=1585 | sha256=659e5bfc866f6b16705a95237baac888b71864f924da2ca0e156b19cede8f8bf
+051. [reference] [navigation] wiki/Offline-First-Operation.md | bytes=1134 | sha256=8db9c002b21b50d15a2d6a3bad44300b9d7058c875c0bd68199c78da8052ac63
+052. [reference] [navigation] wiki/Operations.md | bytes=2960 | sha256=3f966992eaef80e2aeba94a973a9875a2f23847b3539fc44ea91ff64729b1156
+053. [reference] [navigation] wiki/Organizational-Operations.md | bytes=1415 | sha256=83d1667585c8dfea0695f762960145c17d81c6f0a56186567ca3696db4021b71
+054. [reference] [navigation] wiki/Orgo.md | bytes=900 | sha256=a9d7330312b84e15a1007198747546aedc2983b869fb2cb27d29b69e81605673
+055. [reference] [navigation] wiki/Personal-and-Local-Use.md | bytes=863 | sha256=61439035297cfd3fe46ed362cb97597233a844bd0b37dcff69b7ececc770f75a
+056. [reference] [navigation] wiki/Portable-Knowledge-with-Kristal.md | bytes=2386 | sha256=3bd179fa95a0e06b9ffdff70b4330c34892c5b8e28f0d762e1654fd72cc6efba
+057. [reference] [navigation] wiki/Related-Wikis.md | bytes=2104 | sha256=e6c599acec9e49b91b65d77c9d60232bbd83341b7e9c4de42b83d276a4dd59b5
+058. [reference] [navigation] wiki/Release-and-Artifact-Lifecycle.md | bytes=4986 | sha256=288f16b07de2ea85baf42e6cd2c6346564693229b62fa8abc6c1280dfe0ce57d
+059. [reference] [navigation] wiki/Roles-Tasks-and-Accountability.md | bytes=2298 | sha256=b385c18725ffbf6bd8a06f0ad6e071563aeadb04c3d9edb27e4b604c942e4cd9
+060. [reference] [navigation] wiki/Security-Model.md | bytes=3016 | sha256=2231978d7db5011cd26100ab6f2b939985d88797ad0ee863a4f7a78ee7ab0dc2
+061. [reference] [navigation] wiki/Semantic-Sovereignty.md | bytes=2471 | sha256=916f2d65fe70706515ec37333985bfec985f6aa97fa940ae494da33bd2841bbb
+062. [reference] [navigation] wiki/Semantik-Architect.md | bytes=993 | sha256=6bea4195ed14225e9eade428d275628d1068bf6116131ea1b53553ead5470ae2
+063. [reference] [navigation] wiki/SenTient.md | bytes=820 | sha256=0f80e5c40023af4757cf0fcdb6b17e24e8591852b8989023ebfc70126751891b
+064. [reference] [navigation] wiki/Siloed-and-Sovereign-Environments.md | bytes=3377 | sha256=18b0671ee807ad7cc1d6a774d4c0fc4337f9e6ef9f55b80ad691af6b7fd72305
+065. [reference] [navigation] wiki/Societal-Outcomes.md | bytes=2664 | sha256=5b89ca8bd257ea47d53a724ef5e33adb0ad81380b88af07e3cb8cffea7b502af
+066. [reference] [navigation] wiki/Sociotechnical-Operating-System.md | bytes=2248 | sha256=ae03b18f3346c721690011290df0b656fbd3f7cceb7c3a25866dbeff3c003a49
+067. [reference] [navigation] wiki/Start-Here.md | bytes=1791 | sha256=a3da6e876c3c16c5a937ecee26afe56b633dba49d27b72559d17a29b675da579
+068. [reference] [navigation] wiki/Subsystem-Documentation-Mounts.md | bytes=949 | sha256=e4ee580fe548ae11c0ce88c6bc6c70babfec2938e6754627ebebf73c81f754d9
+069. [reference] [navigation] wiki/System-Architecture.md | bytes=3885 | sha256=008e9aa79411b259c8d86a834de7f5674e2346b78e74ae2574bf04965742e659
+070. [reference] [navigation] wiki/System-of-Systems.md | bytes=2481 | sha256=75b93595d1d8493ef7fb51fc4fcee5a90192f7dc677246733080a6a443625425
+071. [reference] [navigation] wiki/Technical-Reference.md | bytes=1720 | sha256=8fc5131f4f929f3b241a0f50c385f53ad25dab699e1c0d5f25ac6665b374d196
+072. [reference] [navigation] wiki/UCKK-Mediatheque.md | bytes=1060 | sha256=00a9432e39042d6bf22aa52a767e71a78440ac696ac8ba651ea4e63d747a23ae
+073. [reference] [navigation] wiki/UCKK.md | bytes=976 | sha256=83e19a488ebf70d97112580fa6c990f591f30e5c71cffd18c22173bdaa0084d7
+074. [reference] [navigation] wiki/Use-Cases.md | bytes=2427 | sha256=8804642ed31b9ca25968f3029b305c11ec3705075d6c79603aa96964e3f8571a
+075. [reference] [navigation] wiki/What-kOA-Does.md | bytes=2227 | sha256=28233aa8cc376ed23b8dd9bcb161c3e32a9f319fdee354c41c5e9c8b99a2be77
+076. [reference] [navigation] wiki/What-kOA-Linux-Does.md | bytes=1561 | sha256=48f0d9b1862baf16d8c9ea47dfb0ad84d1e102cd0e68e4a6459377e66d7ad9d6
+077. [reference] [navigation] docs/AI_CONTEXT.md | bytes=4126 | sha256=f317f4afb6baffb1571338a8ffde44185372269b0cad2a38f6edf79d24cda13b
+078. [canonical] [knowledge] docs/contracts/ai-navigation.contract.json | bytes=4373 | sha256=9030bd2ef9b8f13df624bcb8a71666be4f0414ea75bee80bd36439957e39ff31
+079. [reference] [generated] docs/generated/ai-context/koa-navigation.json | bytes=957 | sha256=48b8b16d47912d4082c3acf0b2f449def040de1f131b6cfc5f5e5676a6e9ccad
+080. [reference] [generated] docs/generated/ai-context/subsystem-koa_spaces.json | bytes=1040 | sha256=1bc140bde17183dccefd7a7c61661282424b76f1dbdf4eeb9f8dcc1163c4488e
+081. [reference] [generated] docs/generated/ai-context/subsystem-konnaxion.json | bytes=1032 | sha256=806658560f56af804406d9407055a90ec843867dc7a29ae8a62f08177ac46660
+082. [reference] [generated] docs/generated/ai-context/subsystem-orgo.json | bytes=992 | sha256=a6469de5aad35a4ca3817e72eaa721f0bac75f5675d8ccc20688927a95fde2b9
+083. [reference] [generated] docs/generated/ai-context/subsystem-semantik_architect.json | bytes=1104 | sha256=761b4cba6da40df5896171cf8ea1998b204618d5cd5d9a52172b7df4e53fdbea
+084. [reference] [generated] docs/generated/ai-context/subsystem-sentient.json | bytes=1024 | sha256=d37a9d160477da7712271ea0855ca8e95ce29ba85f2a484ec2ac81dd3266de04
+085. [reference] [generated] docs/generated/ai-context/subsystem-uckk.json | bytes=992 | sha256=c267c19d6efb1d1d4ff5e22b373e0b799fa1586b393453bd99e8c4331df05fac
+086. [reference] [generated] docs/generated/authority-manifest.json | bytes=387 | sha256=647a30f29cae65f71b58e9802c1bb02e20364b5ed41b9b44cf8410ed561e1e25
+087. [reference] [generated] docs/generated/document-index.json | bytes=404285 | sha256=5c2a8e8b6dae336ff3b35e85447d1ba28d36629af79e423f14383ee263f6aba6
+088. [reference] [generated] docs/generated/component-catalog.json | bytes=1691 | sha256=78c396731b047ac132544d70803ea94bf620d0092c8985d7d1bc7aae17c6c6df
+089. [reference] [generated] docs/generated/subsystem-catalog.json | bytes=955 | sha256=4bb841f10b3279e328a8cd561820e60316956ab2ab6ef3652a28aa462d019dc7
+090. [reference] [generated] docs/generated/profile-catalog.json | bytes=2047 | sha256=cd0e7cbb4b30560a3abb67b09b05aedead5fc3f015c318bb634d4808dc54319e
+091. [reference] [generated] docs/generated/requirements-index.json | bytes=240751 | sha256=60c382d038684f24287cde9e39bb160af7f94077622908152ae75ecb0450ad4f
+092. [reference] [generated] docs/generated/assertion-index.json | bytes=7178 | sha256=2205151e4b090334e744ce444c66f9d079d31aed452aa2fb80fc66d3f3b66040
+093. [reference] [generated] docs/generated/traceability.json | bytes=252546 | sha256=41db3ae12108f27cdab79d625452ae60359d25d8c9eeefdf13f753a3c7962e5e
+094. [canonical] [knowledge] docs/contracts/architecture-patterns.contract.json | bytes=13335 | sha256=9b7a4db4c7c451b46f879e4d59ced5a235c31dc3ec360e1de51341425e6a6ae7
+095. [canonical] [knowledge] docs/contracts/artifact-classes.contract.json | bytes=80701 | sha256=d569e367bf65dba653b53f4f458c18ea9bd7dda91324eb8ce675617b064f42b7
+096. [canonical] [knowledge] docs/contracts/components/audit-broker.component.json | bytes=33604 | sha256=a0af8cdbb50927471c1aa5cfed3efaab34466c584a5c8b167dfda51987bdf7ea
+097. [canonical] [knowledge] docs/contracts/components/governance-policy-runtime.component.json | bytes=44030 | sha256=b32a0e63ac6bfe28f402d6b7e07eab8dfb9bdbb990475401f856e5d1296ec5e3
+098. [canonical] [knowledge] docs/contracts/components/identity-and-trust.component.json | bytes=37793 | sha256=41d42c3ca824c714b92be3cf6952731986c4b430b3740a27c91d05478b3e8bc7
+099. [canonical] [knowledge] docs/contracts/components/koa-mediatheque.component.json | bytes=21262 | sha256=7ac658e7d9bb6afe40f459a7858cbafb914082a1dbd4b8906f5615deb4b90a7d
+100. [canonical] [knowledge] docs/contracts/components/koa-node-agent.component.json | bytes=34726 | sha256=82604051ab9df63bb88a932ef7c880dc16368aa44f8ddfd31b1e975fe63d981b
+101. [canonical] [knowledge] docs/contracts/components/kristal-runtime.component.json | bytes=20702 | sha256=7b590bb9fc2a86c46948cb5a1dc362f53ca2eb624f9e1d344514c2a121dd389f
+102. [canonical] [knowledge] docs/contracts/components/publication-gateway.component.json | bytes=29018 | sha256=f5129c7d7a8967363bbf3dd56524f8ef34dd2565ba4dda683dc119df93384235
+103. [canonical] [knowledge] docs/contracts/components/resource-governor.component.json | bytes=44548 | sha256=1a0d34a1e0b46844e515956dcb80b74e8770d9463c570fc158947d78298cfa71
+104. [canonical] [knowledge] docs/contracts/integration-types.contract.json | bytes=914 | sha256=272652633886e1f2ef35afc1a96e27eac15fa0a732029ece76f532c1766eb403
+105. [canonical] [knowledge] docs/contracts/integrations/chatgpt.integration.json | bytes=363 | sha256=06a49bcb348d96fd8bf4cb9406f0baf05fbbf888eeb51758a335d05b9c13ac90
+106. [canonical] [knowledge] docs/contracts/integrations/gamma.integration.json | bytes=360 | sha256=d6b873fa3ef2a11a156ce35a994643c67c721f67e157575ec2a68820e2886e5d
+107. [canonical] [knowledge] docs/contracts/integrations/kristal-v6.integration.json | bytes=1599 | sha256=08713cb57cbbbc0473d460cee7df29d03289a911747755f2fc5c60f05aaec5ad
+108. [canonical] [knowledge] docs/contracts/integrations/suno.integration.json | bytes=362 | sha256=3d153513db2481a48bd0142b3c53018b52eb8d8e02851c9904d162ac74d4d060
+109. [canonical] [knowledge] docs/contracts/integrations/uckk-import.integration.json | bytes=8760 | sha256=3187ccdceb1a46ecc0472f19ac283ea2171c1dc07477d7e67999b5a330d1da1f
+110. [canonical] [knowledge] docs/contracts/integrations/uckk-publication.integration.json | bytes=8050 | sha256=ef8891c335816eac879b76580f393ceca6958f5799970335e27f34f82f2fd0ac
+111. [canonical] [knowledge] docs/contracts/profiles/appliance-shell.profile.json | bytes=19543 | sha256=dcf744f59710559366c403c290fdcac489434e176696d08def6ffbe4b75a7a8c
+112. [canonical] [knowledge] docs/contracts/profiles/build-farm.profile.json | bytes=28922 | sha256=6881324d0f54e15f6ad414f99e39bf9f082687537a956aeca94ca649b92059f4
+113. [canonical] [knowledge] docs/contracts/profiles/control-plane.profile.json | bytes=20802 | sha256=afb22e4dd9857aed5c78b16f613e84ef2308021cddb59330d5105019d43323ea
+114. [canonical] [knowledge] docs/contracts/profiles/developer-linux-workstation.profile.json | bytes=15959 | sha256=4de96ea8871ee67f5e86ea25c62c8e83b2798fb3cea053e259287baf291a925a
+115. [canonical] [knowledge] docs/contracts/profiles/developer-windows-wsl.profile.json | bytes=23286 | sha256=17c982eef8fd7747920de6a71dfbbc36318c18cf362f23b2dd610c13e83e58ab
+116. [canonical] [knowledge] docs/contracts/profiles/high-assurance.profile.json | bytes=19077 | sha256=a9a6bba65031fe243bd230c39bed94ffc13e828ff42ad96b58c1867d804ada62
+117. [canonical] [knowledge] docs/contracts/profiles/sovereign-hub.profile.json | bytes=16464 | sha256=25dd0422769c78292d78a31972eb6aca06f9bd765959f930e3fbbee99c956c99
+118. [canonical] [knowledge] docs/contracts/profiles/sovereign-linux-node.profile.json | bytes=18806 | sha256=fc1711ef58b983de10f12c910df5cde58daa315f943092b3acc879fe6aeae2de
+119. [canonical] [knowledge] docs/contracts/profiles/sovereign-offline.profile.json | bytes=24909 | sha256=4c20fb7d2b921e0dae832b6ea2c3ea75db35608c358b350fa9e2306e6450bd2d
+120. [canonical] [knowledge] docs/contracts/profiles/user-lightweight.profile.json | bytes=18432 | sha256=c7dba025d4b57c105d6a006637a7302b4b2735702fde8679c07eda9939de7b51
+121. [canonical] [knowledge] docs/contracts/release-channels.contract.json | bytes=8553 | sha256=b12b03ad029219c402718a0070b319672046673cb109253dfd49819cb6fcd2a6
+122. [canonical] [knowledge] docs/contracts/security-controls.contract.json | bytes=62668 | sha256=7198c30ec630146108901034c8dc1a7174c6b4cd10d9248c75c03f6c1d93e97b
+123. [canonical] [knowledge] docs/contracts/subsystems/koa-spaces.subsystem.json | bytes=5317 | sha256=40d55403a50bd31673c6fd9e05660a7a5c6e393724dcdb24db780f9c2ed8333c
+124. [canonical] [knowledge] docs/contracts/subsystems/konnaxion.subsystem.json | bytes=2594 | sha256=9bfb0286d28e24df850a7869e65f35460aba62c60b7130a0259c2ae1c47d686a
+125. [canonical] [knowledge] docs/contracts/subsystems/orgo.subsystem.json | bytes=2565 | sha256=5950f380621982fea5f33d5bf7a7a7b647fd5fd060443efe7eb79f55616937e8
+126. [canonical] [knowledge] docs/contracts/subsystems/semantik-architect.subsystem.json | bytes=1584 | sha256=dbf2cc2392dc305a84925178c48a075dc5e432f6abf74f5e82c822cd6437588d
+127. [canonical] [knowledge] docs/contracts/subsystems/sentient.subsystem.json | bytes=1408 | sha256=7cb105bc9fac01b6a10c13cea07faf84097f5134491dd68c5a9a7e0a817b7c32
+128. [canonical] [knowledge] docs/contracts/system.contract.json | bytes=38081 | sha256=3422760b4298787a70934fe17c69186ac912ae87a55ec006b87658a27e5435a6
+129. [canonical] [knowledge] docs/contracts/terminology.contract.json | bytes=107050 | sha256=d008ba1a29bbc3e5ac3861fafe271a0da6c32a3ce23c02cf64a0d8fa66dc5ff2
+130. [canonical] [knowledge] docs/contracts/toolchains/python-uv.toolchain.json | bytes=16043 | sha256=5947850cd3e07ac7249936c4261abfe83d8c20700fd0f845efad1a40c4df1477
 
 
 ================================================================================================
@@ -179,8 +174,8 @@ CONTENT_BYTES: 172
 FILE: wiki/_Sidebar.md
 AUTHORITY: reference
 CONTENT_ROLE: navigation
-CONTENT_SHA256: eb590dd9f0dd14815f9eb93bf599819bbeb9de5ea6dee8d4c20c814637d0b0fb
-CONTENT_BYTES: 3147
+CONTENT_SHA256: 0128c403417895bf47899d3d863c6fb4363a9fe40dfb249d7619888e396f4064
+CONTENT_BYTES: 3134
 ================================================================================================
 
 <!-- Explanatory wiki projection. -->
@@ -215,7 +210,6 @@ CONTENT_BYTES: 3147
 - [[Konnaxion]]
 - [[Orgo]]
 - [[Kristal]]
-- [[Ariane]]
 - [[SemantiK Architect|Semantik-Architect]]
 - [[SenTient]]
 - [[Files, media, and provenance|Files-Media-and-Provenance]]
@@ -302,8 +296,8 @@ The Wiki is explanatory. Repository contracts, accepted decisions, normative sou
 FILE: wiki/AI-and-External-Integrations.md
 AUTHORITY: reference
 CONTENT_ROLE: navigation
-CONTENT_SHA256: 4ee1e217fa4ab5962cfe490e14db2362886392b28b9e0a51897c559fe4af30e1
-CONTENT_BYTES: 2506
+CONTENT_SHA256: f1d02ed38d4b914db52bcdaeaedf3699a541642a8ecd219dfa041d5c77d78188
+CONTENT_BYTES: 2313
 ================================================================================================
 
 <!-- Navigational projection. Normative authority remains in the repository docs/ corpus. -->
@@ -322,7 +316,6 @@ External outputs remain non-authoritative unless an explicit review and admissio
 
 | Integration | Type | Role | Authority | Availability | Contract |
 | --- | --- | --- | --- | --- | --- |
-| Ariane Voice | external_voice | Optional voice-input surface for Ariane. | non_authoritative | optional | [contract](../blob/main/docs/contracts/integrations/ariane-voice.integration.json) |
 | ChatGPT | external_ai | Approved candidate metadata and analysis surface. | non_authoritative | optional | [contract](../blob/main/docs/contracts/integrations/chatgpt.integration.json) |
 | Gamma | external_media_service | Optional external presentation surface. | non_authoritative | optional | [contract](../blob/main/docs/contracts/integrations/gamma.integration.json) |
 | Suno | external_media_service | Optional external media-generation surface. | non_authoritative | optional | [contract](../blob/main/docs/contracts/integrations/suno.integration.json) |
@@ -408,8 +401,8 @@ When data leaves the local environment, the user and policy layer need to know w
 FILE: wiki/Architecture-Decisions.md
 AUTHORITY: reference
 CONTENT_ROLE: navigation
-CONTENT_SHA256: ab3c79a1862a98c45eb762759d6469b0c60471e49dd13e682813bb95cc376b32
-CONTENT_BYTES: 4573
+CONTENT_SHA256: 54758a804ab0e5189ad2433d8acf18f6cc3c3e0ecef3484f9b85971b3d946206
+CONTENT_BYTES: 4404
 ================================================================================================
 
 <!-- Navigational projection. Normative authority remains in the repository docs/ corpus. -->
@@ -443,7 +436,6 @@ ADRs preserve context, considered options, rationale, consequences, and impact. 
 | ADR-017 | — User Lightweight Hardware Profile | [record](../blob/main/docs/10-adrs/ADR-017-user-lightweight-hardware-profile.md) |
 | ADR-018 | SenTient as an Isolated Optional Workbench | [record](../blob/main/docs/10-adrs/ADR-018-sentient-as-isolated-optional-workbench.md) |
 | ADR-019 | Resource Governor and Policy Runtime Separation | [record](../blob/main/docs/10-adrs/ADR-019-resource-governor-and-policy-runtime-separation.md) |
-| ADR-021 | Ariane Local Navigation with Optional External Voice | [record](../blob/main/docs/10-adrs/ADR-021-ariane-local-navigation-with-optional-external-voice.md) |
 | ADR-023 | — Explicit Profile Overlays | [record](../blob/main/docs/10-adrs/ADR-023-explicit-profile-overlays.md) |
 | ADR-024 | — Logical Data Ownership with Profile-Dependent Physical Isolation | [record](../blob/main/docs/10-adrs/ADR-024-logical-data-ownership-with-profile-dependent-physical-isolation.md) |
 | ADR-025 | — English-Only Active Documentation | [record](../blob/main/docs/10-adrs/ADR-025-english-only-active-documentation.md) |
@@ -459,90 +451,6 @@ A significant architectural change should identify the affected authority, recor
 
 - [`docs/10-adrs/README.md`](../blob/main/docs/10-adrs/README.md)
 - [`docs/generated/decision-index.md`](../blob/main/docs/generated/decision-index.md)
-
-
-================================================================================================
-FILE: wiki/Ariane.md
-AUTHORITY: reference
-CONTENT_ROLE: navigation
-CONTENT_SHA256: e09930267508e092d95686029c133046fba0e195da9d01cec3df4628f3d20eba
-CONTENT_BYTES: 872
-================================================================================================
-
-<!-- Explanatory wiki projection. Normative authority remains in the repository and subsystem documentation. -->
-
-# Ariane
-
-> **Reading model:** The main path explains what the kOA ecosystem enables. The technical reference explains how kOA-Linux hosts, isolates, verifies, and operates those capabilities. Product-specific details remain in each subsystem's own documentation.
-
-Ariane represents interfaces, controls, actions, states, and relationships as a semantic navigation graph. It supports intent-based guidance, accessibility, and bounded automation without conflating navigation with authorization.
-
-Use the [public Ariane overview](https://initkoa.org/technology/ariane) and [Assisted Navigation with Ariane](Assisted-Navigation-with-Ariane).
-
-kOA-Linux provides local runtime, profile selection, permissions, resources, and optional external voice boundaries.
-
-
-================================================================================================
-FILE: wiki/Assisted-Navigation-with-Ariane.md
-AUTHORITY: reference
-CONTENT_ROLE: navigation
-CONTENT_SHA256: 510fab4fa81a0fb4e5cb2d70c1e22bed45a12af07bf1419a186854c873df95a1
-CONTENT_BYTES: 2918
-================================================================================================
-
-<!-- Explanatory wiki projection; not an independent normative authority. -->
-
-# Assisted Navigation with Ariane
-
-> **Authority and status:** This wiki is an explanatory navigation layer. The repository contracts, accepted ADRs, normative documents, and executable validators remain authoritative for kOA-Linux Operating System. Public initkoa.org pages explain the wider kOA ecosystem and the product capabilities provided by its independently documented subsystems.
-
-## What Ariane changes
-
-Traditional automation sees an interface as pixels, coordinates, selectors or undocumented scripts. Ariane treats the interface as data: screens, controls, actions, states and relationships form a semantic graph.
-
-That graph allows a person, an assistive technology, or a bounded agent to ask not only “where is the button?” but “what action is available, what does it do, what state is required, and what happens next?”
-
-## Navigation by intention
-
-```text
-user intention
-    ↓
-permitted capability and current context
-    ↓
-Ariane interface graph
-    ↓
-possible actions and prerequisites
-    ↓
-guided step, assistive action or bounded automation
-    ↓
-visible result and receipt when required
-```
-
-## Use cases
-
-- guide a user through a complex administrative process;
-- expose software to screen readers and other assistive systems through semantic actions;
-- provide consistent navigation across profile-specific interfaces;
-- help a local agent locate a permitted control without unrestricted host access;
-- support multilingual labels while preserving one underlying action model;
-- record which action was requested and which interface transition occurred.
-
-## Boundaries
-
-Ariane describes navigation and interaction possibilities. It does not automatically authorize an action. Authorization, consent, data disclosure and host privilege remain separate decisions.
-
-External voice or AI services are optional integrations. The local navigation model remains distinct from any provider and must degrade explicitly when an optional service is unavailable.
-
-## Offline behavior
-
-The local graph and approved interface metadata can remain usable without network access. Remote voice recognition or remote language services may be unavailable, but their absence must not silently change the action model.
-
-## Sources
-
-- [Ariane public overview](https://initkoa.org/technology/ariane)
-- [docs/02-system/11-ariane-system-boundary.md](https://github.com/Rejean-McCormick/kOA-Linux/blob/main/docs/02-system/11-ariane-system-boundary.md)
-- [docs/10-adrs/ADR-021-ariane-local-navigation-with-optional-external-voice.md](https://github.com/Rejean-McCormick/kOA-Linux/blob/main/docs/10-adrs/ADR-021-ariane-local-navigation-with-optional-external-voice.md)
-- [docs/contracts/subsystems/ariane.subsystem.json](https://github.com/Rejean-McCormick/kOA-Linux/blob/main/docs/contracts/subsystems/ariane.subsystem.json)
 
 
 ================================================================================================
@@ -617,8 +525,8 @@ python docs/tools/check_generated_content.py
 FILE: wiki/Capability-Status.md
 AUTHORITY: reference
 CONTENT_ROLE: navigation
-CONTENT_SHA256: 0eae02fa533fe942c642b42b63070b1c7a8c3bbdcbb70b26fb031b417cd5a1ee
-CONTENT_BYTES: 2790
+CONTENT_SHA256: cfe05914c9f39504dbb16af0852caea3de0b6d3ea7c3bfcbc36ce30f81ac2c9d
+CONTENT_BYTES: 2645
 ================================================================================================
 
 <!-- Explanatory wiki projection; not an independent normative authority. -->
@@ -643,7 +551,6 @@ CONTENT_BYTES: 2790
 | --- | --- | --- | --- |
 | Siloed sovereign operation | System-of-systems and offline/portable architecture | Strongly specified | Requires deployment evidence |
 | Kristal portable knowledge | Core public technology | Runtime and artifact lifecycle specified | Requires implementation and conformance evidence |
-| Ariane assisted navigation | Public technology | Local boundary and optional external voice ADR | Requires subsystem implementation evidence |
 | Orgo roles, tasks and closure | Core public platform | Subsystem boundary specified | Requires Orgo deployment evidence |
 | Konnaxion public coordination | Core public platform | Subsystem boundary specified | Requires Konnaxion deployment evidence |
 | Multilingual deterministic rendering | Publicly described | Language boundary and artifact lifecycle specified | Semantik Architect is still described as experimental |
@@ -1133,8 +1040,8 @@ AI may suggest tags, descriptions, translations, accessibility text, or duplicat
 FILE: wiki/Current-Scope-and-Limits.md
 AUTHORITY: reference
 CONTENT_ROLE: navigation
-CONTENT_SHA256: 084df1bf0e15d8f59da7be16303d33a106a3292476554fdfa739b438e7838842
-CONTENT_BYTES: 3086
+CONTENT_SHA256: 54aebb49efc7702b65d0d1fb951059b01e0381e9b0628df98fbbb21726b69a4f
+CONTENT_BYTES: 3078
 ================================================================================================
 
 <!-- Explanatory wiki projection; not an independent normative authority. -->
@@ -1160,7 +1067,7 @@ The repository does not prove that every component is already implemented or pro
 
 ## Subsystem dependency
 
-The detailed user behavior of Ariane, Konnaxion, Orgo, SenTient, and SemantiK Architect belongs to those subsystem specifications. The kOA-Linux repository currently reserves documentation mount points for pinned official subsystem documentation.
+The detailed user behavior of Konnaxion, Orgo, SenTient, and SemantiK Architect belongs to those subsystem specifications. The kOA-Linux repository currently reserves documentation mount points for pinned official subsystem documentation.
 
 ## Public-site status distinctions
 
@@ -1497,8 +1404,8 @@ Educational validity, certification authority and curriculum recognition require
 FILE: wiki/Everyday-Use.md
 AUTHORITY: reference
 CONTENT_ROLE: navigation
-CONTENT_SHA256: d837df5cb183d08076efd74bf72fcfc70f9af05a2607d6a266df464baeff8825
-CONTENT_BYTES: 1161
+CONTENT_SHA256: 0883836f34478aeb78de7741619d9ab91a7791edd4fd6e24fbeacbe18d9c7ea8
+CONTENT_BYTES: 1108
 ================================================================================================
 
 <!-- Explanatory wiki projection. Normative authority remains in the repository and subsystem documentation. -->
@@ -1512,7 +1419,6 @@ A person does not interact with the entire architecture at once. They enter thro
 Examples:
 
 - learn from local or shared resources;
-- navigate a complex process with Ariane assistance;
 - join a Konnaxion project, consultation, debate, or cultural space;
 - inspect the evidence and provenance behind a claim;
 - see baseline and advisory readings of collective support;
@@ -1578,8 +1484,8 @@ No. It proves the checks implemented for the documentation corpus. Runtime and d
 FILE: wiki/Feature-Source-Map.md
 AUTHORITY: reference
 CONTENT_ROLE: navigation
-CONTENT_SHA256: f48c02bd41eed9704122c873a18ba2af69e2600b6e0aa2868901edeb6cfe837b
-CONTENT_BYTES: 2179
+CONTENT_SHA256: d9fd03bf8f655d01a1b850cd21c815191485de10eff39dd5e0b91d7bb420dc2d
+CONTENT_BYTES: 2067
 ================================================================================================
 
 <!-- Explanatory wiki projection. Normative authority remains in the repository and subsystem documentation. -->
@@ -1599,7 +1505,6 @@ CONTENT_BYTES: 2179
 | Cultural memory and creator networks | Kreative / Konservation / Kontact | local storage, rights enforcement, privacy, backup, and publication controls |
 | Organizational execution | Orgo | isolation, local databases and queues, identity, availability, recovery |
 | Multilingual realization | SemantiK Architect | activate verified language artifacts and bound runtime resources |
-| Assisted navigation | Ariane | host local navigation, authorize actions separately, bound external voice/AI |
 | Local media authority | kOA Mediatheque | complete internal ownership |
 | External learning distribution | UCKK | explicit, optional publication/import integration only |
 | Policy and rights enforcement | Governance Policy Runtime | complete internal ownership |
@@ -1899,8 +1804,8 @@ The exact onboarding flow, legal status, membership lifecycle, voting rules, rol
 FILE: wiki/Home.md
 AUTHORITY: reference
 CONTENT_ROLE: navigation
-CONTENT_SHA256: 7f61b6df431fdf0d105535da0fb18573847eb989d9650a68b98821dc897748c6
-CONTENT_BYTES: 10368
+CONTENT_SHA256: 6a970181e2b9e6283f4bacf197dfabc8305823b91067ab63ac68a543810ddf17
+CONTENT_BYTES: 10151
 ================================================================================================
 
 <!-- Explanatory wiki projection. Normative authority remains in the repository and subsystem documentation. -->
@@ -1950,7 +1855,6 @@ The aim is not to build one giant application. kOA is a **system of systems**: e
 | Preserve culture with authority and context | Kreative and Konservation: provenance, consent, rights, community authority, exhibitions, and cultural memory |
 | Work across languages and meanings | [SemantiK Architect](https://github.com/Rejean-McCormick/SemantiK_Architect), governed terminology, multilingual mappings, and semantic sovereignty |
 | Reconcile unstructured information with semantic systems | [SenTient](https://github.com/Rejean-McCormick/SenTient) extraction, entity linking, structured review, and candidate knowledge |
-| Navigate complex software by intention | [Ariane](Ariane) semantic interface graphs and assisted navigation |
 | Preserve and exchange learning media | Local kOA media authority plus the operational [UCKK Mediatheque](https://uckk.org), under separate databases and authorities |
 | Continue locally and offline | kOA-Linux profiles, local storage, verified artifacts, queued exchange, backup, and safe degradation |
 | Deploy Konnaxion as a governed local service | [Konnaxion Capsule Manager](https://github.com/Rejean-McCormick/Konnaxion_Capsule_Manager) packaging, verification, deployment, backup, restore, and rollback |
@@ -1983,7 +1887,6 @@ Use the [Orgo Wiki](https://github.com/Rejean-McCormick/Orgo/wiki) for its compl
 - **[Kristal Framework](https://github.com/Rejean-McCormick/kristal-framework)** — portable, status-aware knowledge artifacts with provenance, validation, versioning, and offline runtime packs.
 - **[SenTient](https://github.com/Rejean-McCormick/SenTient)** — optional semantic reconciliation and structured-extraction workbench whose outputs remain candidates until accepted.
 - **[SemantiK Architect](https://github.com/Rejean-McCormick/SemantiK_Architect)** — deterministic multilingual realization of structured meaning.
-- **[Ariane](Ariane)** — semantic navigation and interaction orchestration inside the kOA environment.
 
 See [Related Wikis and Documentation](Related-Wikis) for the public repositories and product-specific documentation. This Wiki presents their place in the ecosystem without duplicating their complete specifications.
 
@@ -2108,8 +2011,8 @@ Memory becomes learning when results update knowledge, procedures, curriculum, p
 FILE: wiki/Integrated-Subsystems.md
 AUTHORITY: reference
 CONTENT_ROLE: navigation
-CONTENT_SHA256: e8a3191f822723baec25b2bbd61c36d8f56a20068cb0c6f220f915110bb9c4b7
-CONTENT_BYTES: 1672
+CONTENT_SHA256: 8c32a2a6c5859ebf7622c5c98625d618ffcb50a1d16356565a92e818104fc180
+CONTENT_BYTES: 1542
 ================================================================================================
 
 <!-- Explanatory wiki projection. Normative authority remains in the repository and subsystem documentation. -->
@@ -2118,11 +2021,10 @@ CONTENT_BYTES: 1672
 
 > **Reading model:** The main path explains what the kOA ecosystem enables. The technical reference explains how kOA-Linux hosts, isolates, verifies, and operates those capabilities. Product-specific details remain in each subsystem's own documentation.
 
-Ariane, Konnaxion, Orgo, SenTient, and SemantiK Architect retain their own product authority and documentation. kOA-Linux owns only their operating and integration boundaries.
+Konnaxion, Orgo, SenTient, and SemantiK Architect retain their own product authority and documentation. kOA-Linux owns only their operating and integration boundaries.
 
 | System | Role | Product documentation |
 | --- | --- | --- |
-| Ariane | semantic navigation and interaction orchestration | [public overview](https://initkoa.org/technology/ariane) |
 | Konnaxion | public learning, collaboration, deliberation, culture, and collective intelligence | [Wiki](https://github.com/Rejean-McCormick/Konnaxion/wiki) |
 | Orgo | organizational execution and operational continuity | [Wiki](https://github.com/Rejean-McCormick/Orgo/wiki) |
 | SenTient | optional semantic reconciliation workbench | [repository](https://github.com/Rejean-McCormick/SenTient) |
@@ -2163,8 +2065,8 @@ Cette page décrit un état vérifié **sur fichiers**. Si le code, les contrats
 FILE: wiki/Internal-Components.md
 AUTHORITY: reference
 CONTENT_ROLE: navigation
-CONTENT_SHA256: 5ed3db2d553c86f7ca8bf681ccf43dc58fb8750d5332fab1634b5da961922fca
-CONTENT_BYTES: 1390
+CONTENT_SHA256: 5b072c54e44234778c056b9867150cde672e8875cf953ec8ea78f276d56a2786
+CONTENT_BYTES: 1382
 ================================================================================================
 
 <!-- Explanatory wiki projection. Normative authority remains in the repository and subsystem documentation. -->
@@ -2186,7 +2088,7 @@ Internal components are fully owned by the kOA-Linux documentation corpus.
 | Publication Gateway | authorize governed cross-domain disclosure |
 | Resource Governor | deterministic resource limits, queues, concurrency, and pressure control |
 
-The UCKK adapter is an external-integration bridge, not a local media owner. Konnaxion, Orgo, Ariane, SenTient, and SemantiK Architect are independently documented products, not internal components.
+The UCKK adapter is an external-integration bridge, not a local media owner. Konnaxion, Orgo, SenTient, and SemantiK Architect are independently documented products, not internal components.
 
 
 ================================================================================================
@@ -2390,8 +2292,8 @@ Related pages:
 FILE: wiki/Modules-and-Submodules.md
 AUTHORITY: reference
 CONTENT_ROLE: navigation
-CONTENT_SHA256: 007de74397deb222a4f540d22e2defb891420246d4349abdb83ba8e002ca482a
-CONTENT_BYTES: 4204
+CONTENT_SHA256: 891d559d33df1c38c2c454b0d3033402c00fcff27439c56b0e80791cd269055e
+CONTENT_BYTES: 4050
 ================================================================================================
 
 <!-- Explanatory wiki projection. Normative authority remains in the repository and subsystem documentation. -->
@@ -2429,7 +2331,6 @@ Orgo owns the operational chain from signals to Cases and Tasks, functional rout
 | **Kristal** | [Repository](https://github.com/Rejean-McCormick/kristal-framework), [public overview](https://initkoa.org/technology/kristal) | portable, verifiable, status-aware knowledge artifacts and offline runtime packs |
 | **SenTient** | [Repository](https://github.com/Rejean-McCormick/SenTient), [public overview](https://initkoa.org/technology/sentient) | optional reconciliation, entity linking, extraction, and ambiguity-preserving candidate production |
 | **SemantiK Architect** | [Wiki](https://github.com/Rejean-McCormick/SemantiK_Architect/wiki), [public overview](https://initkoa.org/technology/architect) | deterministic multilingual realization from structured meaning |
-| **Ariane** | [public overview](https://initkoa.org/technology/ariane) | semantic interface graphs, assisted navigation, and interaction orchestration |
 
 ## Runtime, governance, and storage
 
@@ -2447,8 +2348,8 @@ Additional tools, narrative systems, and partner platforms may connect to the ec
 FILE: wiki/Multilingual-Knowledge-Networks.md
 AUTHORITY: reference
 CONTENT_ROLE: navigation
-CONTENT_SHA256: 2999d85c5d195968ed4c450852c1a41710294d2eaa9c4a6f4944097afa4440e7
-CONTENT_BYTES: 1881
+CONTENT_SHA256: 12bdf37ad84ab3a57129ceed778e1edede44a95e5b2523eba3582fef2055e2b3
+CONTENT_BYTES: 1819
 ================================================================================================
 
 <!-- Explanatory wiki projection; not an independent normative authority. -->
@@ -2466,9 +2367,8 @@ Several communities or institutions can share structured knowledge while using d
 1. Kristal carries structured assertions, provenance, scope and authority.
 2. Reader policy selects the permitted view.
 3. Semantik Architect renders the selected meaning in a target language.
-4. Ariane exposes actions and navigation labels semantically.
-5. Konnaxion distributes the resulting knowledge surface.
-6. kOA-Linux activates the required packs locally and supports offline use.
+4. Konnaxion distributes the resulting knowledge surface.
+5. kOA-Linux activates the required packs locally and supports offline use.
 
 ## Non-equivalence and disagreement
 
@@ -2486,8 +2386,8 @@ A term without an exact translation should remain explicitly mapped or unresolve
 FILE: wiki/Multilingual-Operation.md
 AUTHORITY: reference
 CONTENT_ROLE: navigation
-CONTENT_SHA256: eb7afb228d449901d0a3d275c843ce21aeae1f1120b8b7fe2bd814e4df03fc01
-CONTENT_BYTES: 2611
+CONTENT_SHA256: 72f07bfc236c644f5cb256c230ded63f4486133e3cff3cd86e98da2641769d01
+CONTENT_BYTES: 2560
 ================================================================================================
 
 <!-- Explanatory wiki projection; not an independent normative authority. -->
@@ -2511,7 +2411,6 @@ It may render:
 - knowledge query results;
 - civic process descriptions;
 - multilingual cards, snippets, reports and notices;
-- localized labels for Ariane-assisted navigation.
 
 It must not invent facts absent from the selected structured input.
 
@@ -2593,8 +2492,8 @@ citizen report
 FILE: wiki/Naming-and-Scope.md
 AUTHORITY: reference
 CONTENT_ROLE: navigation
-CONTENT_SHA256: 08767e517e6105a3333707ff48fca609bbee56d8098d0f5470e90f24f9fa6263
-CONTENT_BYTES: 1593
+CONTENT_SHA256: 659e5bfc866f6b16705a95237baac888b71864f924da2ca0e156b19cede8f8bf
+CONTENT_BYTES: 1585
 ================================================================================================
 
 <!-- Explanatory wiki projection. Normative authority remains in the repository and subsystem documentation. -->
@@ -2619,7 +2518,7 @@ The sovereign runtime and deployment environment. It hosts selected capabilities
 
 ### Product systems and modules
 
-Konnaxion, Orgo, Kristal, Ariane, SenTient, SemantiK Architect, and other products retain their own internal documentation and authority. Konnaxion also contains named modules and submodules documented in its own Wiki.
+Konnaxion, Orgo, Kristal, SenTient, SemantiK Architect, and other products retain their own internal documentation and authority. Konnaxion also contains named modules and submodules documented in its own Wiki.
 
 ## Naming rule
 
@@ -2632,8 +2531,8 @@ UCKK is an external Moodle platform, not an internal kOA-Linux subsystem. The lo
 FILE: wiki/Offline-First-Operation.md
 AUTHORITY: reference
 CONTENT_ROLE: navigation
-CONTENT_SHA256: 676e2f881ee7b6cdd9cefb4eb99f813beefa454913d5f22b52e183e7c78d1fe3
-CONTENT_BYTES: 1162
+CONTENT_SHA256: 8db9c002b21b50d15a2d6a3bad44300b9d7058c875c0bd68199c78da8052ac63
+CONTENT_BYTES: 1134
 ================================================================================================
 
 <!-- Explanatory wiki projection. Normative authority remains in the repository and subsystem documentation. -->
@@ -2647,7 +2546,6 @@ Offline capability is a governance guarantee: a community should be able to pres
 Depending on the active profile, local operation can include:
 
 - Kristal knowledge and provenance;
-- Ariane navigation graphs;
 - Konnaxion portable resources and selected local spaces;
 - Orgo cases, tasks, routing, and queues;
 - kOA Mediatheque files and imported learning packages;
@@ -2777,8 +2675,8 @@ kOA-Linux provides the runtime boundary; it does not redefine Orgo's internal ob
 FILE: wiki/Personal-and-Local-Use.md
 AUTHORITY: reference
 CONTENT_ROLE: navigation
-CONTENT_SHA256: 4fe3ed1f91172c5f94a6ebdd267d7b086f9cdc93d8f7de85d5fe4ae93e4b52b1
-CONTENT_BYTES: 893
+CONTENT_SHA256: 61439035297cfd3fe46ed362cb97597233a844bd0b37dcff69b7ececc770f75a
+CONTENT_BYTES: 863
 ================================================================================================
 
 <!-- Explanatory wiki projection. Normative authority remains in the repository and subsystem documentation. -->
@@ -2789,7 +2687,6 @@ CONTENT_BYTES: 893
 
 A lightweight local profile can provide:
 
-- Ariane-assisted navigation;
 - selected Kristal runtime packs;
 - local kOA Mediatheque files and media;
 - personal or small-team Orgo work;
@@ -2853,8 +2750,8 @@ The operating system stores, verifies, activates, pins, updates and rolls back R
 FILE: wiki/Related-Wikis.md
 AUTHORITY: reference
 CONTENT_ROLE: navigation
-CONTENT_SHA256: b31db8d7defa8e891f2ae65b52da818281385c87bbc96aec43d90e27d991da00
-CONTENT_BYTES: 2174
+CONTENT_SHA256: e6c599acec9e49b91b65d77c9d60232bbd83341b7e9c4de42b83d276a4dd59b5
+CONTENT_BYTES: 2104
 ================================================================================================
 
 <!-- Explanatory wiki projection. Normative authority remains in the repository and subsystem documentation. -->
@@ -2872,7 +2769,6 @@ CONTENT_BYTES: 2174
 | SemantiK Architect | [GitHub Wiki](https://github.com/Rejean-McCormick/SemantiK_Architect/wiki) · [Repository](https://github.com/Rejean-McCormick/SemantiK_Architect) · [Public overview](https://initkoa.org/technology/architect) |
 | Kristal | [Repository](https://github.com/Rejean-McCormick/kristal-framework) · [Public overview](https://initkoa.org/technology/kristal) |
 | SenTient | [Repository](https://github.com/Rejean-McCormick/SenTient) · [Public overview](https://initkoa.org/technology/sentient) |
-| Ariane | [Public overview](https://initkoa.org/technology/ariane) |
 | kOA-Linux | [Repository](https://github.com/Rejean-McCormick/kOA-Linux) · [Technical reference](Technical-Reference) |
 
 ## Ecosystem documentation
@@ -3085,8 +2981,8 @@ Audit is selective. Evidence access follows policy, purpose, identity, disclosur
 FILE: wiki/Semantic-Sovereignty.md
 AUTHORITY: reference
 CONTENT_ROLE: navigation
-CONTENT_SHA256: 268d8df14b64c009b8bc5f25e68889b714b6dcae70ce0d44de1fe6c5c1211aee
-CONTENT_BYTES: 2681
+CONTENT_SHA256: 916f2d65fe70706515ec37333985bfec985f6aa97fa940ae494da33bd2841bbb
+CONTENT_BYTES: 2471
 ================================================================================================
 
 <!-- Explanatory wiki projection; not an independent normative authority. -->
@@ -3122,10 +3018,6 @@ Kristal packages structured epistemic state so knowledge can be verified, querie
 
 Architect renders the selected structured meaning into language. It must not make a statement appear more certain, factual, validated or universal than the input allows.
 
-### Ariane
-
-Ariane represents the meaning and action structure of interfaces, allowing navigation by function rather than by fragile visual coordinates alone.
-
 ### SenTient
 
 SenTient may help reconcile ambiguous or messy inputs, but its output remains candidate material until separately reviewed and validated.
@@ -3138,7 +3030,6 @@ kOA-Linux verifies and activates the relevant artifacts, keeps versions visible,
 
 - [Kristal](https://initkoa.org/technology/kristal)
 - [Semantik Architect](https://initkoa.org/technology/architect)
-- [Ariane](https://initkoa.org/technology/ariane)
 - [docs/01-constitution/03-system-principles.md](https://github.com/Rejean-McCormick/kOA-Linux/blob/main/docs/01-constitution/03-system-principles.md)
 - [docs/02-system/13-language-system-boundary.md](https://github.com/Rejean-McCormick/kOA-Linux/blob/main/docs/02-system/13-language-system-boundary.md)
 
@@ -3326,8 +3217,8 @@ The architecture supports globally reusable knowledge and locally governed actio
 FILE: wiki/Sociotechnical-Operating-System.md
 AUTHORITY: reference
 CONTENT_ROLE: navigation
-CONTENT_SHA256: 0dc24d9811a1a2c813490b00402879d1a9f1837c5f4b123a593759bd116b74bd
-CONTENT_BYTES: 2256
+CONTENT_SHA256: ae03b18f3346c721690011290df0b656fbd3f7cceb7c3a25866dbeff3c003a49
+CONTENT_BYTES: 2248
 ================================================================================================
 
 <!-- Explanatory wiki projection. Normative authority remains in the repository and subsystem documentation. -->
@@ -3372,7 +3263,7 @@ Operational power is acceptable only when it remains:
 
 ## Role of kOA-Linux
 
-kOA-Linux is the technical runtime beneath this social architecture. It supplies the host-level conditions—profiles, isolation, trust, resources, activation, offline behavior, backup, and recovery—without claiming ownership of the product logic of Konnaxion, Orgo, Ariane, SemantiK Architect, SenTient, or other independent systems.
+kOA-Linux is the technical runtime beneath this social architecture. It supplies the host-level conditions—profiles, isolation, trust, resources, activation, offline behavior, backup, and recovery—without claiming ownership of the product logic of Konnaxion, Orgo, SemantiK Architect, SenTient, or other independent systems.
 
 
 ================================================================================================
@@ -3429,8 +3320,8 @@ Use [Modules and Submodules](Modules-and-Submodules) and [Related Wikis](Related
 FILE: wiki/Subsystem-Documentation-Mounts.md
 AUTHORITY: reference
 CONTENT_ROLE: navigation
-CONTENT_SHA256: e037cd9c5ac891f0c88b97ebbc044e33d1655b814796442dce4db15b0c072d70
-CONTENT_BYTES: 972
+CONTENT_SHA256: e4ee580fe548ae11c0ce88c6bc6c70babfec2938e6754627ebebf73c81f754d9
+CONTENT_BYTES: 949
 ================================================================================================
 
 <!-- Explanatory wiki projection. Normative authority remains in the repository and subsystem documentation. -->
@@ -3442,7 +3333,6 @@ CONTENT_BYTES: 972
 The repository reserves documentation mount points for independently maintained systems:
 
 ```text
-docs/subsystems/ariane
 docs/subsystems/konnaxion
 docs/subsystems/orgo
 docs/subsystems/sentient
@@ -3525,8 +3415,8 @@ flowchart TB
 FILE: wiki/System-of-Systems.md
 AUTHORITY: reference
 CONTENT_ROLE: navigation
-CONTENT_SHA256: 4a7b7c0ec0142c2bcc5971cab729d84c26e16e894fd76884246f937362f38fc6
-CONTENT_BYTES: 2489
+CONTENT_SHA256: 75b93595d1d8493ef7fb51fc4fcee5a90192f7dc677246733080a6a443625425
+CONTENT_BYTES: 2481
 ================================================================================================
 
 <!-- Explanatory wiki projection. Normative authority remains in the repository and subsystem documentation. -->
@@ -3549,7 +3439,7 @@ kOA therefore separates product ownership while connecting the products through 
 | Public learning and collaboration | Konnaxion / KonnectED, keenKonnect, Kreative | learning, projects, culture, public participation, creation |
 | Deliberation and judgment | Ethikos, Korum, Konsultations, EkoH, Smart Vote | disagreement mapping, consultation, decision procedures, advisory readings |
 | Organizational execution | Orgo | signals, cases, tasks, roles, routing, escalation, closure, insights |
-| Language and navigation | SemantiK Architect, Ariane | multilingual realization, semantic interfaces, assisted navigation |
+| Language and navigation | SemantiK Architect | multilingual realization, semantic interfaces, assisted navigation |
 | Local media and exchange | kOA Mediatheque, optional external UCKK exchange | local private media authority and explicit learning-content exchange |
 | Governance and trust | Governance runtime, identity, audit, receipts | authorization, disclosure, consent, recourse, evidence |
 | Sovereign runtime | kOA-Linux | profiles, isolation, resources, activation, offline continuity, recovery |
@@ -3773,8 +3663,8 @@ kOA is therefore not primarily a content platform. It is infrastructure for **co
 FILE: wiki/What-kOA-Linux-Does.md
 AUTHORITY: reference
 CONTENT_ROLE: navigation
-CONTENT_SHA256: b2e464f484dd0941218331723dcd65c94c8184938d0a027d1a7650ba3004ccc4
-CONTENT_BYTES: 1593
+CONTENT_SHA256: 48f0d9b1862baf16d8c9ea47dfb0ad84d1e102cd0e68e4a6459377e66d7ad9d6
+CONTENT_BYTES: 1561
 ================================================================================================
 
 <!-- Explanatory wiki projection. Normative authority remains in the repository and subsystem documentation. -->
@@ -3800,7 +3690,7 @@ kOA-Linux does not implement the entire sociotechnical ecosystem. It provides th
 
 ## What it does not own
 
-kOA-Linux does not define Konnaxion's civic modules, Orgo's internal workflows, SemantiK grammar construction, SenTient's reconciliation pipeline, Ariane's full navigation model, or UCKK's Moodle internals. Those belong to their owning products and Wikis.
+kOA-Linux does not define Konnaxion's civic modules, Orgo's internal workflows, SemantiK grammar construction, SenTient's reconciliation pipeline, or UCKK's Moodle internals. Those belong to their owning products and Wikis.
 
 Use [Related Wikis](Related-Wikis) for product detail and [Technical Reference](Technical-Reference) for the operating-system architecture.
 
@@ -3899,8 +3789,8 @@ When reasoning about Koali interfaces, preserve product autonomy: a product UI c
 FILE: docs/contracts/ai-navigation.contract.json
 AUTHORITY: canonical
 CONTENT_ROLE: knowledge
-CONTENT_SHA256: 3ae23d52c3199a675ff6b352e6da41fb2b5ab9824596f544800bb2310c3f76f3
-CONTENT_BYTES: 4400
+CONTENT_SHA256: 9030bd2ef9b8f13df624bcb8a71666be4f0414ea75bee80bd36439957e39ff31
+CONTENT_BYTES: 4373
 ================================================================================================
 
 {
@@ -3919,7 +3809,6 @@ CONTENT_BYTES: 4400
       "contracts/toolchains/*.toolchain.json"
     ],
     "subsystem_mounts": [
-      "subsystems/ariane",
       "subsystems/konnaxion",
       "subsystems/orgo",
       "subsystems/sentient",
@@ -4042,55 +3931,6 @@ CONTENT_BYTES: 957
     "applicable source contract",
     "applicable subsystem mount",
     "applicable kOA boundary document"
-  ]
-}
-
-
-================================================================================================
-FILE: docs/generated/ai-context/subsystem-ariane.json
-AUTHORITY: reference
-CONTENT_ROLE: generated
-CONTENT_SHA256: d7c102f5dad2f5afead55d45d66f98555a379be3cb628d924453678667bb0ceb
-CONTENT_BYTES: 1008
-================================================================================================
-
-{
-  "context_package_type": "generated_ai_context",
-  "version": "1.0.0",
-  "status": "active",
-  "language": "en",
-  "generated": true,
-  "authority": {
-    "authority_class": "derived_projection",
-    "independent_authority": false,
-    "authority_activation_claim": false
-  },
-  "generator": {
-    "generator_id": "build_ai_context",
-    "generator_version": "1.3.1",
-    "manual_editing": "prohibited"
-  },
-  "source_state": "sha256:d8ecdcfb0fe2ecce4be11d7a96f34fd2991e483f49c456a0dccc00da4aac781a",
-  "context_package_id": "subsystem-ariane",
-  "scope": {
-    "kind": "subsystem_boundary",
-    "included": [
-      "ariane",
-      "kOA operating boundary"
-    ],
-    "excluded": [
-      "internal subsystem behavior"
-    ]
-  },
-  "sources": [
-    "contracts/subsystems/ariane.subsystem.json",
-    "04-components/subsystems/ariane.md",
-    "subsystems/ariane"
-  ],
-  "read_order": [
-    "contracts/subsystems/ariane.subsystem.json",
-    "subsystems/ariane",
-    "04-components/subsystems/ariane.md"
   ]
 }
 
@@ -4416,8 +4256,8 @@ CONTENT_BYTES: 387
 FILE: docs/generated/document-index.json
 AUTHORITY: reference
 CONTENT_ROLE: generated
-CONTENT_SHA256: 81b22be5a25c4e6e25249b678a1f0a18909d113618e654c6f0b9eb678fc0f845
-CONTENT_BYTES: 409540
+CONTENT_SHA256: 5c2a8e8b6dae336ff3b35e85447d1ba28d36629af79e423f14383ee263f6aba6
+CONTENT_BYTES: 404285
 ================================================================================================
 
 {
@@ -6565,65 +6405,6 @@ CONTENT_BYTES: 409540
         "DEC-ARI-001",
         "DEC-PROFILE-001",
         "DEC-DATA-001"
-      ]
-    },
-    {
-      "path": "02-system/11-ariane-system-boundary.md",
-      "doc_id": "DOC-SYS-011",
-      "document_class": "normative_markdown",
-      "status": "active",
-      "requirement_ids": [
-        "REQ-ARI-EXP-001",
-        "REQ-ARI-EXP-002",
-        "REQ-ARI-EXP-003",
-        "REQ-ARI-EXP-004",
-        "REQ-ARI-EXP-005",
-        "REQ-ARI-EXP-006",
-        "REQ-ARI-EXP-007",
-        "REQ-ARI-EXP-008",
-        "REQ-ARI-EXP-009",
-        "REQ-ARI-EXP-010",
-        "REQ-ARI-EXP-011",
-        "REQ-ARI-EXP-012",
-        "REQ-ARI-EXP-013",
-        "REQ-ARI-EXP-014",
-        "REQ-ARI-EXP-015",
-        "REQ-ARI-EXP-016",
-        "REQ-ARI-EXP-017",
-        "REQ-ARI-EXP-018",
-        "REQ-ARI-EXP-019",
-        "REQ-ARI-EXP-020",
-        "REQ-ARI-EXP-021",
-        "REQ-ARI-EXP-022",
-        "REQ-ARI-EXP-023",
-        "REQ-ARI-EXP-024",
-        "REQ-ARI-EXP-025",
-        "REQ-ARI-EXP-026",
-        "REQ-ARI-EXP-027",
-        "REQ-ARI-EXP-028"
-      ],
-      "assertion_ids": [
-        "LOCK-ARI-001",
-        "LOCK-ARI-002",
-        "LOCK-AI-001",
-        "LOCK-AI-002",
-        "LOCK-AUTH-001",
-        "LOCK-DATA-001",
-        "LOCK-COMP-001",
-        "LOCK-GOV-001",
-        "LOCK-PROFILE-001",
-        "LOCK-PROFILE-002",
-        "LOCK-LIFE-001"
-      ],
-      "decision_ids": [
-        "DEC-ARI-001",
-        "DEC-AI-001",
-        "DEC-AUTH-001",
-        "DEC-IDENT-001",
-        "DEC-GOV-001",
-        "DEC-COMP-001",
-        "DEC-DATA-001",
-        "DEC-LIFE-001"
       ]
     },
     {
@@ -9293,15 +9074,6 @@ CONTENT_BYTES: 409540
       ]
     },
     {
-      "path": "04-components/subsystems/ariane.md",
-      "doc_id": "DOC-SUB-ARIANE",
-      "document_class": "explanatory_markdown",
-      "status": "active",
-      "requirement_ids": [],
-      "assertion_ids": [],
-      "decision_ids": []
-    },
-    {
       "path": "04-components/subsystems/koa-spaces.md",
       "doc_id": "DOC-SUB-KOA-SPACES",
       "document_class": "explanatory_markdown",
@@ -11267,67 +11039,6 @@ CONTENT_BYTES: 409540
         "DEC-PROFILE-001",
         "DEC-AI-001",
         "DEC-DATA-001"
-      ]
-    },
-    {
-      "path": "06-lifecycle/10-ariane-artifacts.md",
-      "doc_id": "DOC-LIFE-010",
-      "document_class": "normative_markdown",
-      "status": "active",
-      "requirement_ids": [
-        "REQ-LIFE-ARI-001",
-        "REQ-LIFE-ARI-002",
-        "REQ-LIFE-ARI-003",
-        "REQ-LIFE-ARI-004",
-        "REQ-LIFE-ARI-005",
-        "REQ-LIFE-ARI-006",
-        "REQ-LIFE-ARI-007",
-        "REQ-LIFE-ARI-008",
-        "REQ-LIFE-ARI-009",
-        "REQ-LIFE-ARI-010",
-        "REQ-LIFE-ARI-011",
-        "REQ-LIFE-ARI-012",
-        "REQ-LIFE-ARI-013",
-        "REQ-LIFE-ARI-014",
-        "REQ-LIFE-ARI-015",
-        "REQ-LIFE-ARI-016",
-        "REQ-LIFE-ARI-017",
-        "REQ-LIFE-ARI-018",
-        "REQ-LIFE-ARI-019",
-        "REQ-LIFE-ARI-020",
-        "REQ-LIFE-ARI-021",
-        "REQ-LIFE-ARI-022",
-        "REQ-LIFE-ARI-023",
-        "REQ-LIFE-ARI-024",
-        "REQ-LIFE-ARI-025",
-        "REQ-LIFE-ARI-026"
-      ],
-      "assertion_ids": [
-        "LOCK-DOC-002",
-        "LOCK-DOC-011",
-        "LOCK-DOC-013",
-        "LOCK-DOC-019",
-        "LOCK-PROFILE-001",
-        "LOCK-PROFILE-002",
-        "LOCK-IMPL-001",
-        "LOCK-IMPL-002",
-        "LOCK-AI-001",
-        "LOCK-AI-002",
-        "LOCK-ARI-001",
-        "LOCK-ARI-002",
-        "LOCK-DATA-001",
-        "LOCK-LIFE-001",
-        "LOCK-LIFE-002",
-        "LOCK-LIFE-003",
-        "LOCK-LIFE-004"
-      ],
-      "decision_ids": [
-        "DEC-ARI-001",
-        "DEC-AI-001",
-        "DEC-REL-001",
-        "DEC-LIFE-001",
-        "DEC-PROFILE-001",
-        "DEC-SHELL-001"
       ]
     },
     {
@@ -17622,82 +17333,6 @@ CONTENT_BYTES: 409540
       ]
     },
     {
-      "path": "10-adrs/ADR-021-ariane-local-navigation-with-optional-external-voice.md",
-      "doc_id": "DOC-ADR-021",
-      "document_class": "adr",
-      "status": "accepted",
-      "requirement_ids": [
-        "REQ-ARIANE-001",
-        "REQ-ARIANE-002",
-        "REQ-ARIANE-003",
-        "REQ-ARIANE-004",
-        "REQ-ARIANE-005",
-        "REQ-ARIANE-006",
-        "REQ-ARIANE-007",
-        "REQ-ARIANE-008",
-        "REQ-ARIANE-009",
-        "REQ-ARIANE-010",
-        "REQ-ARIANE-011",
-        "REQ-ARIANE-012",
-        "REQ-ARIANE-013",
-        "REQ-ARIANE-014",
-        "REQ-ARIANE-015",
-        "REQ-ARIANE-016",
-        "REQ-ARIANE-017",
-        "REQ-ARIANE-018",
-        "REQ-ARIANE-019",
-        "REQ-ARIANE-020",
-        "REQ-ARIANE-021",
-        "REQ-ARIANE-022",
-        "REQ-ARIANE-023",
-        "REQ-ARIANE-024",
-        "REQ-ARIANE-025",
-        "REQ-ARIANE-026",
-        "REQ-ARIANE-027",
-        "REQ-ARIANE-028",
-        "REQ-ARIANE-029",
-        "REQ-ARIANE-030",
-        "REQ-ARIANE-031",
-        "REQ-ARIANE-032",
-        "REQ-ARIANE-033",
-        "REQ-ARIANE-034",
-        "REQ-ARIANE-035",
-        "REQ-ARIANE-036",
-        "REQ-ARIANE-037",
-        "REQ-ARIANE-038",
-        "REQ-ARIANE-039",
-        "REQ-ARIANE-040"
-      ],
-      "assertion_ids": [
-        "LOCK-AI-001",
-        "LOCK-AI-002",
-        "LOCK-COMP-001",
-        "LOCK-COMP-002",
-        "LOCK-DATA-001",
-        "LOCK-GOV-001",
-        "LOCK-GATE-001",
-        "LOCK-PROFILE-001",
-        "LOCK-PROFILE-002",
-        "LOCK-OPS-001",
-        "LOCK-OPS-002",
-        "LOCK-OPS-003",
-        "LOCK-OPS-004",
-        "LOCK-LIFE-001",
-        "LOCK-LIFE-002",
-        "LOCK-LIFE-003",
-        "LOCK-LIFE-004"
-      ],
-      "decision_ids": [
-        "DEC-ARIANE-001",
-        "DEC-SYS-AI-001",
-        "DEC-SYS-CAP-001",
-        "DEC-SYS-COMP-001",
-        "DEC-SYS-OFFLINE-001",
-        "DEC-INT-001",
-        "DEC-DATA-DISCLOSURE-001"
-      ]
-    },
-    {
       "path": "10-adrs/ADR-023-explicit-profile-overlays.md",
       "doc_id": "ADR-023",
       "document_class": "adr",
@@ -20105,20 +19740,13 @@ CONTENT_BYTES: 1691
 FILE: docs/generated/subsystem-catalog.json
 AUTHORITY: reference
 CONTENT_ROLE: generated
-CONTENT_SHA256: 010cda5c1d75a873db1e27aad03390e4628af0c854adb32182937e3801775cb7
-CONTENT_BYTES: 1126
+CONTENT_SHA256: 4bb841f10b3279e328a8cd561820e60316956ab2ab6ef3652a28aa462d019dc7
+CONTENT_BYTES: 955
 ================================================================================================
 
 {
   "generated": true,
   "records": [
-    {
-      "id": "ariane",
-      "path": "contracts/subsystems/ariane.subsystem.json",
-      "title": "Ariane",
-      "status": "active",
-      "version": "1.0.0"
-    },
     {
       "id": "koa_spaces",
       "path": "contracts/subsystems/koa-spaces.subsystem.json",
@@ -20247,8 +19875,8 @@ CONTENT_BYTES: 2047
 FILE: docs/generated/requirements-index.json
 AUTHORITY: reference
 CONTENT_ROLE: generated
-CONTENT_SHA256: b3d79109a9e41bfb26edb29d569d85873f64089f143a4b1402134641dd5e0e53
-CONTENT_BYTES: 242431
+CONTENT_SHA256: 60c382d038684f24287cde9e39bb160af7f94077622908152ae75ecb0450ad4f
+CONTENT_BYTES: 240751
 ================================================================================================
 
 {
@@ -20616,126 +20244,6 @@ CONTENT_BYTES: 242431
     },
     {
       "id": "REQ-ARI-EXP-028"
-    },
-    {
-      "id": "REQ-ARIANE-001"
-    },
-    {
-      "id": "REQ-ARIANE-002"
-    },
-    {
-      "id": "REQ-ARIANE-003"
-    },
-    {
-      "id": "REQ-ARIANE-004"
-    },
-    {
-      "id": "REQ-ARIANE-005"
-    },
-    {
-      "id": "REQ-ARIANE-006"
-    },
-    {
-      "id": "REQ-ARIANE-007"
-    },
-    {
-      "id": "REQ-ARIANE-008"
-    },
-    {
-      "id": "REQ-ARIANE-009"
-    },
-    {
-      "id": "REQ-ARIANE-010"
-    },
-    {
-      "id": "REQ-ARIANE-011"
-    },
-    {
-      "id": "REQ-ARIANE-012"
-    },
-    {
-      "id": "REQ-ARIANE-013"
-    },
-    {
-      "id": "REQ-ARIANE-014"
-    },
-    {
-      "id": "REQ-ARIANE-015"
-    },
-    {
-      "id": "REQ-ARIANE-016"
-    },
-    {
-      "id": "REQ-ARIANE-017"
-    },
-    {
-      "id": "REQ-ARIANE-018"
-    },
-    {
-      "id": "REQ-ARIANE-019"
-    },
-    {
-      "id": "REQ-ARIANE-020"
-    },
-    {
-      "id": "REQ-ARIANE-021"
-    },
-    {
-      "id": "REQ-ARIANE-022"
-    },
-    {
-      "id": "REQ-ARIANE-023"
-    },
-    {
-      "id": "REQ-ARIANE-024"
-    },
-    {
-      "id": "REQ-ARIANE-025"
-    },
-    {
-      "id": "REQ-ARIANE-026"
-    },
-    {
-      "id": "REQ-ARIANE-027"
-    },
-    {
-      "id": "REQ-ARIANE-028"
-    },
-    {
-      "id": "REQ-ARIANE-029"
-    },
-    {
-      "id": "REQ-ARIANE-030"
-    },
-    {
-      "id": "REQ-ARIANE-031"
-    },
-    {
-      "id": "REQ-ARIANE-032"
-    },
-    {
-      "id": "REQ-ARIANE-033"
-    },
-    {
-      "id": "REQ-ARIANE-034"
-    },
-    {
-      "id": "REQ-ARIANE-035"
-    },
-    {
-      "id": "REQ-ARIANE-036"
-    },
-    {
-      "id": "REQ-ARIANE-037"
-    },
-    {
-      "id": "REQ-ARIANE-038"
-    },
-    {
-      "id": "REQ-ARIANE-039"
-    },
-    {
-      "id": "REQ-ARIANE-040"
     },
     {
       "id": "REQ-ART-OFFLINE-001"
@@ -37164,8 +36672,8 @@ CONTENT_BYTES: 7178
 FILE: docs/generated/traceability.json
 AUTHORITY: reference
 CONTENT_ROLE: generated
-CONTENT_SHA256: 48d2ee224f936ad8dd2c471bbbcb92a3c13e6fcfccb824b2725370a42b6c5038
-CONTENT_BYTES: 254268
+CONTENT_SHA256: 41db3ae12108f27cdab79d625452ae60359d25d8c9eeefdf13f753a3c7962e5e
+CONTENT_BYTES: 252546
 ================================================================================================
 
 {
@@ -37533,126 +37041,6 @@ CONTENT_BYTES: 254268
     },
     {
       "id": "REQ-ARI-EXP-028"
-    },
-    {
-      "id": "REQ-ARIANE-001"
-    },
-    {
-      "id": "REQ-ARIANE-002"
-    },
-    {
-      "id": "REQ-ARIANE-003"
-    },
-    {
-      "id": "REQ-ARIANE-004"
-    },
-    {
-      "id": "REQ-ARIANE-005"
-    },
-    {
-      "id": "REQ-ARIANE-006"
-    },
-    {
-      "id": "REQ-ARIANE-007"
-    },
-    {
-      "id": "REQ-ARIANE-008"
-    },
-    {
-      "id": "REQ-ARIANE-009"
-    },
-    {
-      "id": "REQ-ARIANE-010"
-    },
-    {
-      "id": "REQ-ARIANE-011"
-    },
-    {
-      "id": "REQ-ARIANE-012"
-    },
-    {
-      "id": "REQ-ARIANE-013"
-    },
-    {
-      "id": "REQ-ARIANE-014"
-    },
-    {
-      "id": "REQ-ARIANE-015"
-    },
-    {
-      "id": "REQ-ARIANE-016"
-    },
-    {
-      "id": "REQ-ARIANE-017"
-    },
-    {
-      "id": "REQ-ARIANE-018"
-    },
-    {
-      "id": "REQ-ARIANE-019"
-    },
-    {
-      "id": "REQ-ARIANE-020"
-    },
-    {
-      "id": "REQ-ARIANE-021"
-    },
-    {
-      "id": "REQ-ARIANE-022"
-    },
-    {
-      "id": "REQ-ARIANE-023"
-    },
-    {
-      "id": "REQ-ARIANE-024"
-    },
-    {
-      "id": "REQ-ARIANE-025"
-    },
-    {
-      "id": "REQ-ARIANE-026"
-    },
-    {
-      "id": "REQ-ARIANE-027"
-    },
-    {
-      "id": "REQ-ARIANE-028"
-    },
-    {
-      "id": "REQ-ARIANE-029"
-    },
-    {
-      "id": "REQ-ARIANE-030"
-    },
-    {
-      "id": "REQ-ARIANE-031"
-    },
-    {
-      "id": "REQ-ARIANE-032"
-    },
-    {
-      "id": "REQ-ARIANE-033"
-    },
-    {
-      "id": "REQ-ARIANE-034"
-    },
-    {
-      "id": "REQ-ARIANE-035"
-    },
-    {
-      "id": "REQ-ARIANE-036"
-    },
-    {
-      "id": "REQ-ARIANE-037"
-    },
-    {
-      "id": "REQ-ARIANE-038"
-    },
-    {
-      "id": "REQ-ARIANE-039"
-    },
-    {
-      "id": "REQ-ARIANE-040"
     },
     {
       "id": "REQ-ART-OFFLINE-001"
@@ -54069,9 +53457,6 @@ CONTENT_BYTES: 254268
       "id": "DEC-ARI-001"
     },
     {
-      "id": "DEC-ARIANE-001"
-    },
-    {
       "id": "DEC-ART-001"
     },
     {
@@ -57252,8 +56637,8 @@ CONTENT_BYTES: 80701
 FILE: docs/contracts/components/audit-broker.component.json
 AUTHORITY: canonical
 CONTENT_ROLE: knowledge
-CONTENT_SHA256: e38adea7ca7773b6131f9321e3c3c5b0de7a4843076493f20a8144410d48a351
-CONTENT_BYTES: 33626
+CONTENT_SHA256: a0af8cdbb50927471c1aa5cfed3efaab34466c584a5c8b167dfda51987bdf7ea
+CONTENT_BYTES: 33604
 ================================================================================================
 
 {
@@ -58009,8 +57394,7 @@ CONTENT_BYTES: 33626
     "prohibited": [
       "chatgpt",
       "suno",
-      "gamma",
-      "ariane-voice"
+      "gamma"
     ],
     "reason": "Protected audit content, disclosure decisions, redaction, classification, and evidence validity remain deterministic local or governed operations. An external service cannot act as the Audit Broker or receive automatic audit data.",
     "external_output_may_become_audit_authority": false,
@@ -61357,8 +60741,8 @@ CONTENT_BYTES: 21262
 FILE: docs/contracts/components/koa-node-agent.component.json
 AUTHORITY: canonical
 CONTENT_ROLE: knowledge
-CONTENT_SHA256: a19bfeea638d1de3c9ac6ea7d727ef9053497fc3be1b679d44c05965c254a225
-CONTENT_BYTES: 34748
+CONTENT_SHA256: 82604051ab9df63bb88a932ef7c880dc16368aa44f8ddfd31b1e975fe63d981b
+CONTENT_BYTES: 34726
 ================================================================================================
 
 {
@@ -62027,8 +61411,7 @@ CONTENT_BYTES: 34748
     "prohibited": [
       "chatgpt",
       "suno",
-      "gamma",
-      "ariane-voice"
+      "gamma"
     ],
     "reason": "External AI, media, presentation, or voice services cannot select, authorize, parameterize, execute, validate, repair, or acknowledge privileged node operations.",
     "external_output_may_become_operation_authority": false,
@@ -62294,8 +61677,8 @@ CONTENT_BYTES: 34748
 FILE: docs/contracts/components/kristal-runtime.component.json
 AUTHORITY: canonical
 CONTENT_ROLE: knowledge
-CONTENT_SHA256: 527aa261d780acfb7a790948abc410e4beb9433fda4a3aee2039e7ba58ede392
-CONTENT_BYTES: 20758
+CONTENT_SHA256: 7b590bb9fc2a86c46948cb5a1dc362f53ca2eb624f9e1d344514c2a121dd389f
+CONTENT_BYTES: 20702
 ================================================================================================
 
 {
@@ -62366,7 +61749,6 @@ CONTENT_BYTES: 20758
       "orgo_workflow_state",
       "konnaxion_domain_state",
       "koa_mediatheque_record_state",
-      "ariane_interface_state",
       "component_business_state",
       "universal_operational_storage",
       "universal_workflow_execution",
@@ -62553,7 +61935,6 @@ CONTENT_BYTES: 20758
       }
     ],
     "prohibited_direct_write_targets": [
-      "ariane_runtime",
       "audit_broker",
       "governance_policy_runtime",
       "identity_and_trust",
@@ -65026,28 +64407,6 @@ CONTENT_BYTES: 914
 
 
 ================================================================================================
-FILE: docs/contracts/integrations/ariane-voice.integration.json
-AUTHORITY: canonical
-CONTENT_ROLE: knowledge
-CONTENT_SHA256: 40b1c9c5b72b492604fdf539630cb0cb0c1a208c3609bd2aed99ed32dde74855
-CONTENT_BYTES: 367
-================================================================================================
-
-{
-  "$schema": "../../schemas/integration.schema.json",
-  "integration_id": "ariane-voice",
-  "title": "Ariane Voice",
-  "version": "1.0.0",
-  "status": "active",
-  "integration_type": "external_voice",
-  "role": "Optional voice-input surface for Ariane.",
-  "authority": "non_authoritative",
-  "undeclared_substitution": "prohibited",
-  "availability": "optional"
-}
-
-
-================================================================================================
 FILE: docs/contracts/integrations/chatgpt.integration.json
 AUTHORITY: canonical
 CONTENT_ROLE: knowledge
@@ -65576,8 +64935,8 @@ CONTENT_BYTES: 8050
 FILE: docs/contracts/profiles/appliance-shell.profile.json
 AUTHORITY: canonical
 CONTENT_ROLE: knowledge
-CONTENT_SHA256: d525921262c2df7df6b4db131baa41f99e72be9a23be4a02d27209d1456b378b
-CONTENT_BYTES: 20641
+CONTENT_SHA256: dcf744f59710559366c403c290fdcac489434e176696d08def6ffbe4b75a7a8c
+CONTENT_BYTES: 19543
 ================================================================================================
 
 {
@@ -65588,16 +64947,14 @@ CONTENT_BYTES: 20641
   "status": "active",
   "language": "en",
   "display_name": "Appliance Shell Overlay",
-  "purpose": "A composable Linux graphical-shell overlay that replaces a general-purpose desktop session with a constrained local kOA experience based on a minimal Wayland compositor, Ariane local navigation, and an optional embedded web interface.",
+  "purpose": "A composable Linux graphical-shell overlay that replaces a general-purpose desktop session with a constrained local kOA experience based on a minimal Wayland compositor, and an optional embedded web interface.",
   "terminology_ref": "contracts/terminology.contract.json#/terms/TERM-PROFILE-APPLIANCE-SHELL",
   "canonical_refs": [
     "generated/decision-index.json",
     "contracts/system.contract.json#/profile_model",
     "contracts/system.contract.json#/operating_modes",
-    "contracts/system.contract.json#/ariane",
     "generated/profile-catalog.json",
     "generated/component-catalog.json",
-    "contracts/subsystems/ariane.subsystem.json",
     "generated/requirements-index.json",
     "generated/assertion-index.json",
     "generated/traceability.json",
@@ -65688,8 +65045,7 @@ CONTENT_BYTES: 20641
       "local_input_available": true
     },
     "required_base_capabilities": [
-      "interactive_user",
-      "ariane_local_navigation"
+      "interactive_user"
     ]
   },
   "inheritance": {
@@ -65745,12 +65101,6 @@ CONTENT_BYTES: 20641
     "enforcement": "deployment_specific"
   },
   "capabilities": {
-    "ariane_local_navigation": {
-      "state": "required",
-      "conditions": [],
-      "degraded_behavior": "The affected capability is reported unavailable or degraded; no silent authority or provider substitution is permitted.",
-      "rationale": "Preserved from the canonical appliance-shell required capability declaration."
-    },
     "deterministic_local_commands": {
       "state": "required",
       "conditions": [],
@@ -65792,12 +65142,6 @@ CONTENT_BYTES: 20641
       "conditions": [],
       "degraded_behavior": "The affected capability is reported unavailable or degraded; no silent authority or provider substitution is permitted.",
       "rationale": "Preserved from the canonical appliance-shell required capability declaration."
-    },
-    "ariane_external_voice": {
-      "state": "optional",
-      "conditions": [],
-      "degraded_behavior": "The affected capability is reported unavailable or degraded; no silent authority or provider substitution is permitted.",
-      "rationale": "Preserved from the canonical appliance-shell optional capability declaration."
     },
     "embedded_local_web_interface": {
       "state": "optional",
@@ -65861,13 +65205,6 @@ CONTENT_BYTES: 20641
     }
   },
   "components": {
-    "ariane_runtime": {
-      "state": "required",
-      "activation": "service_activated",
-      "conditions": [],
-      "data_authority": "component_owned",
-      "failure_behavior": "local_navigation_and_shell_orchestration"
-    },
     "identity_and_trust": {
       "state": "required",
       "activation": "service_activated",
@@ -65945,7 +65282,6 @@ CONTENT_BYTES: 20641
     "offline_export": "supported",
     "recovery_without_internet": true,
     "unavailable_capabilities": [
-      "ariane_external_voice",
       "external_ai",
       "external_navigation"
     ]
@@ -66931,8 +66267,8 @@ CONTENT_BYTES: 28922
 FILE: docs/contracts/profiles/control-plane.profile.json
 AUTHORITY: canonical
 CONTENT_ROLE: knowledge
-CONTENT_SHA256: a430a6879c5e5530d9c04f56b5d9b5c908245a4d68c586002fd706bb83250767
-CONTENT_BYTES: 21110
+CONTENT_SHA256: afb22e4dd9857aed5c78b16f613e84ef2308021cddb59330d5105019d43323ea
+CONTENT_BYTES: 20802
 ================================================================================================
 
 {
@@ -67465,14 +66801,6 @@ CONTENT_BYTES: 21110
       "required_for_local_operation": false,
       "required_for_offline_operation": false
     },
-    "ariane_voice": {
-      "integration_id": "ariane-voice",
-      "contract_ref": "contracts/integrations/ariane-voice.integration.json",
-      "availability": "optional",
-      "direction": "bidirectional",
-      "required_for_local_operation": false,
-      "required_for_offline_operation": false
-    },
     "suno": {
       "integration_id": "suno",
       "contract_ref": "contracts/integrations/suno.integration.json",
@@ -67493,8 +66821,8 @@ CONTENT_BYTES: 21110
 FILE: docs/contracts/profiles/developer-linux-workstation.profile.json
 AUTHORITY: canonical
 CONTENT_ROLE: knowledge
-CONTENT_SHA256: 5db5f5fde4e78aecee59383474e95cfb73244e9c93892f35f6c8956f631d4b70
-CONTENT_BYTES: 16225
+CONTENT_SHA256: 4de96ea8871ee67f5e86ea25c62c8e83b2798fb3cea053e259287baf291a925a
+CONTENT_BYTES: 15959
 ================================================================================================
 
 {
@@ -67758,15 +67086,6 @@ CONTENT_BYTES: 16225
       "data_authority": "component_owned",
       "failure_behavior": "None"
     },
-    "ariane_runtime": {
-      "state": "optional",
-      "activation": "task_activated",
-      "conditions": [
-        "Optional workbench: ariane_lab"
-      ],
-      "data_authority": "component_owned",
-      "failure_behavior": "None"
-    },
     "koa_mediatheque": {
       "state": "optional",
       "activation": "task_activated",
@@ -67812,8 +67131,7 @@ CONTENT_BYTES: 16225
     "approved_external_surfaces": [
       "chatgpt",
       "suno",
-      "gamma",
-      "ariane-voice"
+      "gamma"
     ],
     "optional_components": [
       "sentient"
@@ -68003,8 +67321,8 @@ CONTENT_BYTES: 16225
 FILE: docs/contracts/profiles/developer-windows-wsl.profile.json
 AUTHORITY: canonical
 CONTENT_ROLE: knowledge
-CONTENT_SHA256: fb02469b0e43529f5a25dfd012257e77bf49240bac75ece6790816d79bde7dee
-CONTENT_BYTES: 24184
+CONTENT_SHA256: 17c982eef8fd7747920de6a71dfbbc36318c18cf362f23b2dd610c13e83e58ab
+CONTENT_BYTES: 23286
 ================================================================================================
 
 {
@@ -68214,12 +67532,6 @@ CONTENT_BYTES: 24184
       "degraded_behavior": "The affected capability is reported unavailable or degraded; no silent authority or provider substitution is permitted.",
       "rationale": "Preserved from the canonical Windows/WSL required capability declaration."
     },
-    "local_non_voice_ariane_navigation": {
-      "state": "required",
-      "conditions": [],
-      "degraded_behavior": "The affected capability is reported unavailable or degraded; no silent authority or provider substitution is permitted.",
-      "rationale": "Preserved from the canonical Windows/WSL required capability declaration."
-    },
     "deterministic_native_uckk_processing": {
       "state": "required",
       "conditions": [],
@@ -68269,12 +67581,6 @@ CONTENT_BYTES: 24184
       "rationale": "Preserved from the canonical Windows/WSL optional capability declaration."
     },
     "external_gamma_adapter": {
-      "state": "optional",
-      "conditions": [],
-      "degraded_behavior": "The affected capability is reported unavailable or degraded; no silent authority or provider substitution is permitted.",
-      "rationale": "Preserved from the canonical Windows/WSL optional capability declaration."
-    },
-    "external_ariane_voice": {
       "state": "optional",
       "conditions": [],
       "degraded_behavior": "The affected capability is reported unavailable or degraded; no silent authority or provider substitution is permitted.",
@@ -68370,13 +67676,6 @@ CONTENT_BYTES: 24184
       "data_authority": "component_owned",
       "failure_behavior": "None"
     },
-    "ariane_runtime": {
-      "state": "optional",
-      "activation": "task_activated",
-      "conditions": [],
-      "data_authority": "component_owned",
-      "failure_behavior": "None"
-    },
     "konnaxion": {
       "state": "optional",
       "activation": "task_activated",
@@ -68461,8 +67760,7 @@ CONTENT_BYTES: 24184
     "approved_external_surfaces": [
       "chatgpt",
       "suno",
-      "gamma",
-      "ariane-voice"
+      "gamma"
     ],
     "optional_components": [
       "sentient"
@@ -68642,8 +67940,8 @@ CONTENT_BYTES: 24184
 FILE: docs/contracts/profiles/high-assurance.profile.json
 AUTHORITY: canonical
 CONTENT_ROLE: knowledge
-CONTENT_SHA256: 551f327c58a8ab5ab73e968c87e9c6e170500ffb82b81fc9c2d855a44a319381
-CONTENT_BYTES: 19099
+CONTENT_SHA256: a9a6bba65031fe243bd230c39bed94ffc13e828ff42ad96b58c1867d804ada62
+CONTENT_BYTES: 19077
 ================================================================================================
 
 {
@@ -68968,8 +68266,7 @@ CONTENT_BYTES: 19099
     "approved_external_surfaces": [
       "chatgpt",
       "suno",
-      "gamma",
-      "ariane-voice"
+      "gamma"
     ],
     "optional_components": [
       "sentient"
@@ -69234,8 +68531,8 @@ CONTENT_BYTES: 19099
 FILE: docs/contracts/profiles/sovereign-hub.profile.json
 AUTHORITY: canonical
 CONTENT_ROLE: knowledge
-CONTENT_SHA256: 4b1dc59e58f5a560dacb4fde0359df1713e09b68f0b30cf68f46ac2b4b40de65
-CONTENT_BYTES: 16682
+CONTENT_SHA256: 25dd0422769c78292d78a31972eb6aca06f9bd765959f930e3fbbee99c956c99
+CONTENT_BYTES: 16464
 ================================================================================================
 
 {
@@ -69524,13 +68821,6 @@ CONTENT_BYTES: 16682
       "data_authority": "component_owned",
       "failure_behavior": "None"
     },
-    "ariane_runtime": {
-      "state": "optional",
-      "activation": "task_activated",
-      "conditions": [],
-      "data_authority": "component_owned",
-      "failure_behavior": "None"
-    },
     "sentient": {
       "state": "optional",
       "activation": "task_activated",
@@ -69568,8 +68858,7 @@ CONTENT_BYTES: 16682
     "approved_external_surfaces": [
       "chatgpt",
       "suno",
-      "gamma",
-      "ariane-voice"
+      "gamma"
     ],
     "optional_components": [
       "sentient"
@@ -69766,8 +69055,8 @@ CONTENT_BYTES: 16682
 FILE: docs/contracts/profiles/sovereign-linux-node.profile.json
 AUTHORITY: canonical
 CONTENT_ROLE: knowledge
-CONTENT_SHA256: 1410ae6bd6f89541149c685bae98cb95831e4da399de9225cfad8dca5c2ea01d
-CONTENT_BYTES: 19290
+CONTENT_SHA256: fc1711ef58b983de10f12c910df5cde58daa315f943092b3acc879fe6aeae2de
+CONTENT_BYTES: 18806
 ================================================================================================
 
 {
@@ -70069,15 +69358,6 @@ CONTENT_BYTES: 19290
       "data_authority": "component_owned",
       "failure_behavior": "None"
     },
-    "ariane": {
-      "state": "excluded",
-      "activation": "not_installed",
-      "conditions": [
-        "Ariane is intentionally deferred and retained as an integration stub for a future profile or release."
-      ],
-      "data_authority": "none",
-      "failure_behavior": "Ariane is not activated by sovereign-linux-node; its unresolved source lock remains fail-closed until a future profile explicitly admits it."
-    },
     "konnaxion": {
       "state": "required",
       "activation": "always_on",
@@ -70131,7 +69411,6 @@ CONTENT_BYTES: 19290
       "chatgpt",
       "suno",
       "gamma",
-      "ariane_external_voice",
       "remote_publication",
       "uncached_remote_artifact_retrieval"
     ]
@@ -70141,8 +69420,7 @@ CONTENT_BYTES: 19290
     "approved_external_surfaces": [
       "chatgpt",
       "suno",
-      "gamma",
-      "ariane-voice"
+      "gamma"
     ],
     "optional_components": [],
     "authoritative_decisions_allowed": false,
@@ -70343,8 +69621,8 @@ CONTENT_BYTES: 19290
 FILE: docs/contracts/profiles/sovereign-offline.profile.json
 AUTHORITY: canonical
 CONTENT_ROLE: knowledge
-CONTENT_SHA256: 74ebe9bb3334480e168c48bbe1587c653649abf054c20a48ef513b13bccf265a
-CONTENT_BYTES: 26170
+CONTENT_SHA256: 4c20fb7d2b921e0dae832b6ea2c3ea75db35608c358b350fa9e2306e6450bd2d
+CONTENT_BYTES: 24909
 ================================================================================================
 
 {
@@ -70561,12 +69839,6 @@ CONTENT_BYTES: 26170
       "degraded_behavior": "The affected capability is reported unavailable or degraded; no silent authority or provider substitution is permitted.",
       "rationale": "Preserved from sovereign-offline required_capability_ids."
     },
-    "local_ariane_navigation": {
-      "state": "required",
-      "conditions": [],
-      "degraded_behavior": "The affected capability is reported unavailable or degraded; no silent authority or provider substitution is permitted.",
-      "rationale": "Preserved from sovereign-offline required_capability_ids."
-    },
     "deterministic_koa_mediatheque_operation": {
       "state": "required",
       "conditions": [],
@@ -70584,12 +69856,6 @@ CONTENT_BYTES: 26170
       "conditions": [],
       "degraded_behavior": "The affected capability is reported unavailable or degraded; no silent authority or provider substitution is permitted.",
       "rationale": "Preserved from sovereign-offline required_capability_ids."
-    },
-    "ariane_external_voice": {
-      "state": "excluded",
-      "conditions": [],
-      "degraded_behavior": "The affected capability is reported unavailable or degraded; no silent authority or provider substitution is permitted.",
-      "rationale": "Preserved from sovereign-offline disabled_capability_ids."
     },
     "chatgpt_external_operation": {
       "state": "excluded",
@@ -70743,15 +70009,6 @@ CONTENT_BYTES: 26170
       "data_authority": "none",
       "failure_behavior": "The component remains unavailable and is not silently substituted."
     },
-    "ariane_runtime": {
-      "state": "conditional",
-      "activation": "service_activated",
-      "conditions": [
-        "keyboard_navigation; pointer_navigation"
-      ],
-      "data_authority": "component_owned",
-      "failure_behavior": "None"
-    },
     "koa_mediatheque": {
       "state": "conditional",
       "activation": "service_activated",
@@ -70790,7 +70047,6 @@ CONTENT_BYTES: 26170
       "chatgpt",
       "suno",
       "gamma",
-      "ariane_external_voice",
       "automatic_cloud_synchronization",
       "direct_internet_publication"
     ]
@@ -70852,7 +70108,7 @@ CONTENT_BYTES: 26170
     "claims": [
       {
         "claim_id": "CLAIM-PROFILE-SOVEREIGN-OFFLINE-001",
-        "statement": "All capabilities required by the composed profile operate without Internet access. Identity, policy, release, component, and data authority required for operation are locally resolvable. Updates enter through verified offline bundles and activate only as compatible release sets. Governed authorization, disclosure, consent, privilege, and exception decisions required by the profile are evaluated locally. The composed profile remains operational without ChatGPT, Suno, Gamma, external Ariane voice, or any other external AI service. Backup, restore, rollback, forward repair, evidence export, and data export are executable from locally held artifacts and keys.",
+        "statement": "All capabilities required by the composed profile operate without Internet access. Identity, policy, release, component, and data authority required for operation are locally resolvable. Updates enter through verified offline bundles and activate only as compatible release sets. Governed authorization, disclosure, consent, privilege, and exception decisions required by the profile are evaluated locally. The composed profile remains operational without ChatGPT, Suno, Gamma, or any other external AI service. Backup, restore, rollback, forward repair, evidence export, and data export are executable from locally held artifacts and keys.",
         "requirement_ids": [
           "REQ-DOC-AUTH-006",
           "REQ-DOC-CONTRACT-025",
@@ -70979,14 +70235,6 @@ CONTENT_BYTES: 26170
       "direction": "bidirectional",
       "required_for_local_operation": false,
       "required_for_offline_operation": false
-    },
-    "ariane_voice": {
-      "integration_id": "ariane-voice",
-      "contract_ref": "contracts/integrations/ariane-voice.integration.json",
-      "availability": "prohibited",
-      "direction": "bidirectional",
-      "required_for_local_operation": false,
-      "required_for_offline_operation": false
     }
   },
   "koa_spaces": {
@@ -71016,8 +70264,8 @@ CONTENT_BYTES: 26170
 FILE: docs/contracts/profiles/user-lightweight.profile.json
 AUTHORITY: canonical
 CONTENT_ROLE: knowledge
-CONTENT_SHA256: 28befeb29fe3c71d9a69a1c1a99e564aa83c1c8c42689c6c0e5097c4f3b60016
-CONTENT_BYTES: 19131
+CONTENT_SHA256: c7dba025d4b57c105d6a006637a7302b4b2735702fde8679c07eda9939de7b51
+CONTENT_BYTES: 18432
 ================================================================================================
 
 {
@@ -71190,12 +70438,6 @@ CONTENT_BYTES: 19131
       "degraded_behavior": "The affected capability is reported unavailable or degraded; no silent authority or provider substitution is permitted.",
       "rationale": "The profile provides a bounded interactive local user environment."
     },
-    "ariane_local_navigation": {
-      "state": "required",
-      "conditions": [],
-      "degraded_behavior": "The affected capability is reported unavailable or degraded; no silent authority or provider substitution is permitted.",
-      "rationale": "Local non-voice Ariane navigation remains available without external AI."
-    },
     "local_mediatheque": {
       "state": "required",
       "conditions": [],
@@ -71313,13 +70555,6 @@ CONTENT_BYTES: 19131
       "data_authority": "none",
       "failure_behavior": "Grammar authoring and compilation are development functions. The user profile consumes precompiled language artifacts."
     },
-    "ariane": {
-      "state": "required",
-      "activation": "always_on",
-      "conditions": [],
-      "data_authority": "component_owned",
-      "failure_behavior": "Ariane-owned navigation and interaction subsystem integrated through the kOA-Linux platform boundary."
-    },
     "konnaxion": {
       "state": "required",
       "activation": "always_on",
@@ -71371,7 +70606,6 @@ CONTENT_BYTES: 19131
       "chatgpt",
       "suno",
       "gamma",
-      "ariane_external_voice",
       "remote_synchronization",
       "remote_publication",
       "uncached_remote_artifact_retrieval"
@@ -71382,12 +70616,11 @@ CONTENT_BYTES: 19131
     "approved_external_surfaces": [
       "chatgpt",
       "suno",
-      "gamma",
-      "ariane-voice"
+      "gamma"
     ],
     "optional_components": [],
     "authoritative_decisions_allowed": false,
-    "fallback_behavior": "Core local operation and non-voice Ariane navigation continue; external AI assistance is unavailable only."
+    "fallback_behavior": "Core local operation continues; external AI assistance is unavailable only."
   },
   "data_and_storage": {
     "component_data_ownership_required": true,
@@ -73307,60 +72540,6 @@ CONTENT_BYTES: 62668
 
 
 ================================================================================================
-FILE: docs/contracts/subsystems/ariane.subsystem.json
-AUTHORITY: canonical
-CONTENT_ROLE: knowledge
-CONTENT_SHA256: 97a9e39319e3d87305f58065de19b721454a43eae9e6a12348dbbd19c376ff77
-CONTENT_BYTES: 1371
-================================================================================================
-
-{
-  "$schema": "../../schemas/subsystem.schema.json",
-  "subsystem_id": "ariane",
-  "title": "Ariane",
-  "status": "active",
-  "version": "1.0.0",
-  "relationship_to_koa": "integrated_subsystem",
-  "koa_role": "Deterministic local navigation and interaction orchestration.",
-  "official_documentation": {
-    "mount_path": "subsystems/ariane",
-    "mount_kind": "directory_junction_or_symbolic_link",
-    "required_for_final_alignment": true,
-    "authority": "subsystem_internal_documentation"
-  },
-  "koa_owns": [
-    "deployment profile membership",
-    "process lifecycle and activation",
-    "resource envelope",
-    "identity and trust boundary",
-    "network and storage exposure",
-    "artifact admission",
-    "cross-subsystem interactions",
-    "health integration",
-    "backup coordination",
-    "safe degradation"
-  ],
-  "koa_does_not_own": [
-    "internal domain model",
-    "internal workflow",
-    "internal state machine",
-    "complete subsystem API",
-    "internal user interface",
-    "subsystem-specific validation logic"
-  ],
-  "boundary_rules": {
-    "direct_cross_subsystem_writes": "prohibited",
-    "undeclared_substitution": "prohibited",
-    "internal_behavior_duplication": "prohibited",
-    "official_documentation_mount": "subsystems/ariane"
-  },
-  "documentation": {
-    "koa_boundary_document": "04-components/subsystems/ariane.md"
-  }
-}
-
-
-================================================================================================
 FILE: docs/contracts/subsystems/koa-spaces.subsystem.json
 AUTHORITY: canonical
 CONTENT_ROLE: knowledge
@@ -73741,8 +72920,8 @@ CONTENT_BYTES: 1408
 FILE: docs/contracts/system.contract.json
 AUTHORITY: canonical
 CONTENT_ROLE: knowledge
-CONTENT_SHA256: 87a4b11fa9877114625fd4b23271a15a87212ca5d5fd7b7f39d409434031833d
-CONTENT_BYTES: 39239
+CONTENT_SHA256: 3422760b4298787a70934fe17c69186ac912ae87a55ec006b87658a27e5435a6
+CONTENT_BYTES: 38081
 ================================================================================================
 
 {
@@ -73885,7 +73064,6 @@ CONTENT_BYTES: 39239
         "global_capabilities",
         "global_boundaries",
         "ai_boundary",
-        "ariane",
         "koa_mediatheque",
         "external_platform_integrations",
         "language_runtime",
@@ -74092,7 +73270,7 @@ CONTENT_BYTES: 39239
     {
       "capability_id": "deterministic_navigation",
       "availability": "profile_activated",
-      "description": "Ariane local navigation works without external AI or voice services."
+      "description": "Local navigation works without external AI or voice services."
     },
     {
       "capability_id": "governed_knowledge_runtime",
@@ -74226,11 +73404,6 @@ CONTENT_BYTES: 39239
         "integration_id": "gamma",
         "purpose_class": "explicit_external_presentation_generation",
         "integration_ref": "contracts/integration-types.contract.json#/integrations/gamma"
-      },
-      {
-        "integration_id": "ariane-voice",
-        "purpose_class": "optional_external_voice",
-        "integration_ref": "contracts/integration-types.contract.json#/integrations/ariane_voice_adapter"
       }
     ],
     "external_operation_rules": {
@@ -74269,36 +73442,6 @@ CONTENT_BYTES: 39239
       "controlled_import",
       "component_acceptance"
     ]
-  },
-  "ariane": {
-    "decision_id": "DEC-ARI-001",
-    "capability_levels": [
-      {
-        "capability_id": "ariane_local_navigation",
-        "external_service_required": false,
-        "functions": [
-          "keyboard_navigation",
-          "pointer_navigation",
-          "touch_navigation",
-          "menus",
-          "deterministic_commands",
-          "accessibility_controls",
-          "local_shortcuts"
-        ]
-      },
-      {
-        "capability_id": "ariane_external_voice",
-        "external_service_required": true,
-        "integration_ref": "contracts/integration-types.contract.json#/integrations/ariane_voice_adapter",
-        "availability": "optional"
-      }
-    ],
-    "external_voice_unavailable_behavior": {
-      "local_navigation": "operational",
-      "voice_controls": "unavailable",
-      "unrelated_core_capabilities": "operational",
-      "silent_substitution": false
-    }
   },
   "koa_mediatheque": {
     "decision_id": "DEC-MEDIATHEQUE-001",
@@ -74889,8 +74032,8 @@ CONTENT_BYTES: 39239
 FILE: docs/contracts/terminology.contract.json
 AUTHORITY: canonical
 CONTENT_ROLE: knowledge
-CONTENT_SHA256: 63784ff255159eba7c03c25a7ab182a8ddb6ea06424880f9922ea7c807eb8be4
-CONTENT_BYTES: 108810
+CONTENT_SHA256: d008ba1a29bbc3e5ac3861fafe271a0da6c32a3ce23c02cf64a0d8fa66dc5ff2
+CONTENT_BYTES: 107050
 ================================================================================================
 
 {
@@ -75169,12 +74312,6 @@ CONTENT_BYTES: 108810
       "required_distinction": "The Publication Gateway owns disclosure authorization; the UCKK Publication Bridge owns Moodle-specific packaging, transport, result handling, and receipts."
     },
     {
-      "rule_id": "TERM-DIST-003",
-      "left_term_id": "TERM-COMP-ARIANE-RUNTIME",
-      "right_term_id": "TERM-AI-APPROVED-ARIANE-VOICE-ADAPTER",
-      "required_distinction": "Local deterministic navigation is separate from the optional external voice capability."
-    },
-    {
       "rule_id": "TERM-DIST-004",
       "left_term_id": "TERM-COMP-KOA-MEDIATHEQUE",
       "right_term_id": "TERM-MEDIA-UCKK-MEDIATHEQUE",
@@ -75272,25 +74409,6 @@ CONTENT_BYTES: 108810
     }
   ],
   "terms": [
-    {
-      "term_id": "TERM-AI-APPROVED-ARIANE-VOICE-ADAPTER",
-      "canonical_name": "approved Ariane voice adapter",
-      "canonical_identifier": "ariane-voice",
-      "category": "ai_boundary",
-      "definition": "The optional approved external voice path used by Ariane without replacing local deterministic navigation.",
-      "semantic_owner_ref": "contracts/system.contract.json#/ai_boundary",
-      "scope": [
-        "global"
-      ],
-      "case_sensitive": false,
-      "accepted_aliases": [],
-      "deprecated_aliases": [],
-      "forbidden_aliases": [
-        "AI+Ariane"
-      ],
-      "status": "active",
-      "first_use_rule": "canonical_name"
-    },
     {
       "term_id": "TERM-AI-EXTERNAL-AI-SURFACE",
       "canonical_name": "external AI surface",
@@ -75630,25 +74748,6 @@ CONTENT_BYTES: 108810
       "forbidden_aliases": [],
       "status": "active",
       "first_use_rule": "canonical_name"
-    },
-    {
-      "term_id": "TERM-COMP-ARIANE-RUNTIME",
-      "canonical_name": "Ariane Runtime",
-      "canonical_identifier": "ariane_runtime",
-      "category": "runtime_boundary",
-      "definition": "The host-local runtime boundary used when the independently owned Ariane ecosystem system is integrated into kOA-Linux. Ariane remains an integrated subsystem; this label does not transfer its internal domain or workflow authority to kOA-Linux.",
-      "semantic_owner_ref": "contracts/subsystems/ariane.subsystem.json",
-      "scope": [
-        "global"
-      ],
-      "case_sensitive": true,
-      "accepted_aliases": [
-        "Ariane"
-      ],
-      "deprecated_aliases": [],
-      "forbidden_aliases": [],
-      "status": "active",
-      "first_use_rule": "use_full_name_then_registered_alias"
     },
     {
       "term_id": "TERM-COMP-AUDIT-BROKER",

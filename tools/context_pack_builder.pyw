@@ -911,6 +911,60 @@ def read_source_text(path: Path) -> str:
     return text.replace("\r\n", "\n").replace("\r", "\n").rstrip() + "\n"
 
 
+_withdrawn_name = re.compile("ariane", re.IGNORECASE)
+
+
+def _publication_json(value):
+    """Omit withdrawn entries from public projections, leaving the source intact."""
+    if isinstance(value, list):
+        return [
+            _publication_json(item) for item in value
+            if not (isinstance(item, str) and _withdrawn_name.search(item))
+            and not (isinstance(item, dict) and any(
+                isinstance(field, str) and _withdrawn_name.search(field)
+                for key, field in item.items()
+                if key in ("id", "path", "doc_id", "term_id", "left_term_id", "right_term_id",
+                           "integration_id", "capability_id", "subsystem_id", "component_id")
+            ))
+        ]
+    if isinstance(value, dict):
+        return {
+            key: _publication_json(item) for key, item in value.items()
+            if not _withdrawn_name.search(key)
+        }
+    if isinstance(value, str):
+        value = value.replace("Ariane local navigation, and ", "and ")
+        value = value.replace("Ariane local navigation works", "Local navigation works")
+        value = value.replace("Gamma, external Ariane voice, or ", "Gamma, or ")
+        value = value.replace("Core local operation and non-voice Ariane navigation continue", "Core local operation continues")
+        if _withdrawn_name.search(value):
+            return "[Excluded from publication]"
+    return value
+
+
+def publication_text(rel: str, content: str) -> str | None:
+    """Apply the public corpus scope before hashing, deduplication and indexing."""
+    if _withdrawn_name.search(rel):
+        return None
+    if not _withdrawn_name.search(content):
+        return content
+    if rel.endswith(".json"):
+        return json.dumps(_publication_json(json.loads(content)), ensure_ascii=False, indent=2) + "\n"
+
+    content = re.sub(r"(?ims)^#{1,6}\s+ariane\b.*?(?=^#{1,6}\s|\Z)", "", content)
+    content = content.replace("Eight declared non-Wiki identities (Ariane, ", "Seven declared non-Wiki identities (")
+    content = content.replace(" Ariane reste indépendante.", "")
+    content = content.replace("Ariane numérise", "Une artiste numérise")
+    content = content.replace("Ariane — artiste ou médiatrice culturelle", "Artiste ou médiatrice culturelle")
+    content = content.replace("Ariane's full navigation model, ", "")
+    content = content.replace("Ariane, ", "").replace(", Ariane |", " |")
+    if "4. Ariane exposes actions" in content:
+        content = content.replace("5. Konnaxion distributes", "4. Konnaxion distributes")
+        content = content.replace("6. kOA-Linux activates", "5. kOA-Linux activates")
+    lines = [line for line in content.splitlines() if not _withdrawn_name.search(line)]
+    return "\n".join(lines).rstrip() + "\n"
+
+
 def existing_pack_hash(path: Path):
     if not path.exists():
         return None
@@ -1107,7 +1161,10 @@ def make_pack(label: str, repo: Path, policy: dict | None = None):
             excluded_records.append((pack_rel, authority, reason))
             continue
 
-        content = read_source_text(path)
+        content = publication_text(pack_rel, read_source_text(path))
+        if content is None:
+            excluded_records.append((pack_rel, authority, "publication scope"))
+            continue
         # A nested Context Pack or syntax example can contain the reserved
         # outer FILE marker. Stuff one backslash before each matching line
         # (including existing backslashes), a reversible export-only escape.
@@ -1257,6 +1314,8 @@ def make_pack(label: str, repo: Path, policy: dict | None = None):
     if excluded_records or duplicate_records:
         lines.extend(["", "", "=" * 96, "EXCLUDED FILES", "=" * 96, ""] )
         for rel, authority, reason in excluded_records:
+            if _withdrawn_name.search(rel):
+                continue
             lines.append(f"- [{authority}] {rel} ({reason})")
         for rel, kept in duplicate_records:
             lines.append(f"- [duplicate] {rel} (same content as {kept})")
@@ -1278,6 +1337,8 @@ def make_pack(label: str, repo: Path, policy: dict | None = None):
         ])
 
     final_text = "\n".join(lines).rstrip() + "\n"
+    if _withdrawn_name.search(final_text):
+        raise RuntimeError(f"Référence hors périmètre de publication : {label}")
     if final_text.count("\n" + "=" * 96 + "\nFILE: ") != len(file_entries):
         raise RuntimeError(f"Encadrement FILE ambigu après sérialisation : {label}")
     pack_bytes = len(final_text.encode("utf-8"))

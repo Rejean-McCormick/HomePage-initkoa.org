@@ -98,7 +98,6 @@ export const TECHNOLOGY_CATALOG: TechnologyEntry[] = [
   { name: 'Iconik', category: 'creative', kind: 'Application', description: 'Independent visual studio for composition, review, approval and derivative assets.', repository: GH + 'Iconik' },
   { name: 'Inkuisite', category: 'learning', kind: 'Application', description: 'Local assessment workbench for instruments, grading, attempts and feedback; separate from certification.', repository: GH + 'Inkuisite' },
   { name: 'Khorus', category: 'learning', kind: 'Application', description: 'Local vocal practice prototype for pitch, rhythm and repertoire.', repository: GH + 'Khorus' },
-  { name: 'Ariane', category: 'creative', kind: 'Research', description: 'Models interfaces as states and transitions to guide software navigation.', internal: '/technology/ariane' },
 
   // Recherche : ne pas assimiler ces travaux à des services déployés.
   { name: 'Âme artificielle / EL', category: 'research', kind: 'Research', description: 'Research into how personality mechanisms, affects and memories can be modelled.', repository: GH + 'Ame-Artificielle', internal: '/technology/ame-artificielle' },

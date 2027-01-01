@@ -4,7 +4,7 @@
 > Markdown mirror: https://initkoa.org/initiatives/index.html.md
 > Route: /initiatives
 > Source: app\initiatives\page.tsx
-> Generated: 2026-12-29T19:32:40.895Z
+> Generated: 2027-01-01T17:34:06.158Z
 
 [Open the HTML page](https://initkoa.org/initiatives)
 
@@ -66,8 +66,6 @@ The tools that make governance and coordination auditable, offline-capable, and 
 Technology Stack
 
 System architecture and components (with clear separation between public explanations and technical specifications).
-
-Ariane
 
 Kristal
 

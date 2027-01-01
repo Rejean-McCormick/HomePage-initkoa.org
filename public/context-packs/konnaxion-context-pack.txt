@@ -15,12 +15,12 @@ source_files: 251
 included_files: 202
 excluded_files: 49
 duplicate_files: 49
-content_bytes: 2233913
+content_bytes: 2233907
 authority_counts: {"reference":202}
 content_role_counts: {"knowledge":171,"navigation":31}
-generated_at: 2026-12-29T12:02:56-05:00
+generated_at: 2027-01-01T12:35:02-05:00
 files: 202
-content_sha256: 3316912f7322682122c11fc77f4257ea44809cd3c4cba629bcb95c433c41508a
+content_sha256: c3f7be682dd7482b51a0e9b5846e001bc71726f3200abee80309debfc6cf1708
 
 ================================================================================================
 FILE INDEX
@@ -76,7 +76,7 @@ FILE INDEX
 048. [reference] [knowledge] docs/Integration-Verification-2026-10-27.md | bytes=2582 | sha256=68db55906725435e97e4ae2c3225da6e88d623aee7cbbc0bf6813eb697c73926
 049. [reference] [knowledge] docs/KONNAXION_UPGRADE_TO_DO(credentialAnalyser).md | bytes=16778 | sha256=c5f1ffb360552bbef12c4faa39e0dc8e5a93fd86746ee72aa1dc728aa4aa4008
 050. [reference] [knowledge] docs/Konnaxion_User_Workflows.md | bytes=5207 | sha256=94a4aa043eb291b2d51689927acaca494296a292e8b0fca24cb58e410431a9f2
-051. [reference] [knowledge] docs/Konnaxion_UserWorkflow_Documentation_v0_1.md | bytes=39281 | sha256=2e0b0ce626fffb06529935ce0f253a25efd9f5235c574084be22414881886590
+051. [reference] [knowledge] docs/Konnaxion_UserWorkflow_Documentation_v0_1.md | bytes=39275 | sha256=837520bd62d52667b947817b962ac581f4d7249d85ca0ed01028a78dc2bf6e39
 052. [reference] [knowledge] docs/LOCAL_PORTS_C0.md | bytes=853 | sha256=ea2225d19c34e8d752cf61cde87365cae038e3277943b8ba43d6bc73f0baca9c
 053. [reference] [knowledge] docs/MULTILINGUE_ARCHITECTURE.md | bytes=5064 | sha256=0ecc80588a03bb73f7d17228b19a03c3c7e3ef8ba2ddc33b2c2f8cbad656a13d
 054. [reference] [knowledge] docs/README.md | bytes=8353 | sha256=a29d8784111893ec74a0d55311f573faf1c233a22fa8bf8a62b468345abc0424
@@ -5752,8 +5752,8 @@ No concrete IK-conformant Orgo/Kristal/SemantiK Architect workflow is establishe
 FILE: docs/Konnaxion_UserWorkflow_Documentation_v0_1.md
 AUTHORITY: reference
 CONTENT_ROLE: knowledge
-CONTENT_SHA256: 2e0b0ce626fffb06529935ce0f253a25efd9f5235c574084be22414881886590
-CONTENT_BYTES: 39281
+CONTENT_SHA256: 837520bd62d52667b947817b962ac581f4d7249d85ca0ed01028a78dc2bf6e39
+CONTENT_BYTES: 39275
 ================================================================================================
 
 > **Legacy narrative notice (2026-09-22):** This long-form v0.1 workflow document predates the canonical navigation cleanup. For current product labels, suite grouping, Konsensus ownership and sidebar placement, use `Technical-Reference/NAVIGATION_AND_SHELL_CONTRACT.md`, `Technical-Reference/DocV14/Konnaxion v14 - Site Navigation Map.md`, and `Konnaxion_User_Workflows.md`. In particular, **ethiKos** is the canonical visible spelling; Konsensus is product-owned by ethiKos; EkoH and Team Builder are shared capabilities; Insights is a standalone suite using `/reports/*`; and KonTrol is the administration/governance suite. Older references to a standalone Kollective Intelligence navigation module are historical/conceptual, not the current shell contract.
@@ -5852,7 +5852,7 @@ Apprendre
 - **Samuel — expert métier:** veut contribuer sans imposer son autorité comme vérité unique.
 - **Lina — apprenante:** veut suivre un parcours, prouver ses compétences et obtenir une certification.
 - **Omar — builder:** veut coordonner un projet, préserver les fichiers et produire un pack reproductible.
-- **Ariane — artiste ou médiatrice culturelle:** veut publier une œuvre, l’archiver et collaborer.
+- **Artiste ou médiatrice culturelle:** veut publier une œuvre, l’archiver et collaborer.
 - **Équipe admin — gouvernance et modération:** veut auditer, configurer, modérer et préserver la confiance.
 
 
@@ -6629,7 +6629,7 @@ But utilisateur:
 Scénario:
 
 ```text
-Ariane numérise une collection de photos locales.
+Une artiste numérise une collection de photos locales.
 Elle les ajoute à Konservation.
 Elle crée une galerie virtuelle sur l’histoire d’un quartier.
 ```

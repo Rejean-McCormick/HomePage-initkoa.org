@@ -28,7 +28,7 @@ const THE_FIRE = [
   },
   {
     step: "3. Le Linéaire (L'Expérience)",
-    desc: "Ce qui est rendu à l'humain : une voix (Architect), une interface (Ariane), une histoire.",
+    desc: "Ce qui est rendu à l'humain : une voix (Architect) et une histoire.",
     icon: <Hand className="w-6 h-6 text-emerald-600" />
   }
 ];
